@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-28T16:01:37.880540+00:00",
+  "last_checked_utc": "2026-11-28T20:31:33.779851+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18156,6 +18156,7 @@
     "https://thales.wd3.myworkdayjobs.com/Careers/job/Ottawa/Member-of-Technical-Staff--Intern_R0348683-2",
     "https://thales.wd3.myworkdayjobs.com/Careers/job/Ottawa/Research-and-Innovation-Intern_R0348073-1",
     "https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/Cloud-OTA-Internship_R0340393-1",
+    "https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/Cryptography-Bill-of-Material--CBOM--and-Post-Quantum-Cryptography--PQC--Internship--6-months-full-time-_R0340929-1",
     "https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/STAGE---Agentic-AI-to-support-Web-UI-and-API-testing---H-F_R0344862",
     "https://thales.wd3.myworkdayjobs.com/careers/job/Texas/AppSec-Product-Support-Intern_R0328978-1",
     "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cheadle/XMLNAME-2027-Software-Engineering-Apprentice_R0337863",
@@ -40167,6 +40168,7 @@
     "job:workday:tencent:tencent-cloud-cpaas-product-management-intern_r108020",
     "job:workday:thales:ai-engineer---internship--open-also-to-protected-categories--law-68-99-_r0332137",
     "job:workday:thales:cloud-ota-internship_r0340393-1",
+    "job:workday:thales:cryptography-bill-of-material--cbom--and-post-quantum-cryptography--pqc--internship--6-months-full-time-_r0340929-1",
     "job:workday:thales:hardware-obsolescence-engineer---internship--open-also-to-protected-categories--law-68-99-_r0333671",
     "job:workday:thales:member-of-technical-staff--intern_r0348683-2",
     "job:workday:thales:research-and-innovation-intern_r0348073-1",
@@ -47268,6 +47270,7 @@
     "thales ai engineer internship open also to protected categories law 6899",
     "thales appsec product support intern",
     "thales cloud ota internship",
+    "thales cryptography bill of material cbom and postquantum cryptography pqc internship 6 months full time",
     "thales hardware obsolescence engineer internship open also to protected categories law 6899",
     "thales internship agentic ai to support web ui and api testing",
     "thales member of technical staff intern",
