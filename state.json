@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-29T09:41:32.541120+00:00",
+  "last_checked_utc": "2026-11-29T11:11:33.364920+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1639,6 +1639,8 @@
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Embedded-Software-Engineering-Undergrad-Intern_R016949",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Enterprise-Modeling-and-Simulation-Graduate-Intern_R016933",
+    "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Explosives-Systems-Graduate-Intern_R017303",
+    "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Explosives-Systems-Undergraduate-Intern_R017304",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Formal-Methods-Researcher-Graduate-Intern_R016552",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Undergrad--Intern_R016954",
@@ -31887,6 +31889,8 @@
     "job:workday:aero:xmlname-2027-enterprise-modeling-and-simulation-graduate-intern_r016933",
     "job:workday:aero:xmlname-2027-enterprise-performance-modeling-and-simulation-graduate-intern_r016942",
     "job:workday:aero:xmlname-2027-enterprise-resiliency-modeling-and-simulation-graduate-intern_r017077",
+    "job:workday:aero:xmlname-2027-explosives-systems-graduate-intern_r017303",
+    "job:workday:aero:xmlname-2027-explosives-systems-undergraduate-intern_r017304",
     "job:workday:aero:xmlname-2027-formal-methods-researcher-graduate-intern_r016552",
     "job:workday:aero:xmlname-2027-hardware-security-engineering-grad-intern_r016953",
     "job:workday:aero:xmlname-2027-hardware-security-engineering-undergrad--intern_r016954",
@@ -47332,6 +47336,8 @@
     "the aerospace corporation 2027 enterprise modeling and simulation graduate intern",
     "the aerospace corporation 2027 enterprise performance modeling and simulation graduate intern",
     "the aerospace corporation 2027 enterprise resiliency modeling and simulation graduate intern",
+    "the aerospace corporation 2027 explosives systems graduate intern",
+    "the aerospace corporation 2027 explosives systems undergraduate intern",
     "the aerospace corporation 2027 formal methods researcher graduate intern",
     "the aerospace corporation 2027 hardware security engineering grad intern",
     "the aerospace corporation 2027 hardware security engineering undergrad intern",
