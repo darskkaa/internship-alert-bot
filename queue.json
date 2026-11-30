@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Internship-AI-for-ESG_REQ-10124904",
-    "company": "ING",
-    "role": "Internship AI for ESG",
-    "location": "Bruxelles Avenue Marnix (ING)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T14:12:19.307409+00:00"
-  },
-  {
     "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Manufacturing---Industrial-Engineering_R-26-21458",
     "company": "Moog",
     "role": "Intern, Manufacturing & Industrial Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T06:21:42.908642+00:00"
+  },
+  {
+    "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671",
+    "company": "Rockwell Automation",
+    "role": "Intern, Mechanical Design Engineer",
+    "location": "East Setauket, New York, United States",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T07:01:46.536219+00:00"
   }
 ]
