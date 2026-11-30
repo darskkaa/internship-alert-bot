@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-30T15:01:48.267086+00:00",
+  "last_checked_utc": "2026-11-30T15:11:51.698408+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18673,6 +18673,7 @@
     "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/San-Diego-CA-ASEC/Engineering-Intern_R-101322",
     "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Syracuse-NY/Data-Analytics-and-GIS-Intern_R-101135",
     "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilkes-Barre-PA/Summer-2027-Environmental-Engineer-Intern_R-101185",
+    "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1",
     "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Summer-2027-Engineering-Intern_R-101159",
     "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Basking-Ridge--NJ--V-Teamer-for-a-Day--Verizon-Consumer-Group--Call-Routing-Optimization-Engineering-Summer-2027-Internship_R-1102394",
     "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Basking-Ridge--NJ--VTeamer-for-a-Day--Verizon-Consumer-Group--Data-Science-Summer-2027-Internship_R-1102417",
@@ -40653,6 +40654,7 @@
     "job:workday:vanguard:data-product-analyst-co-op_182921",
     "job:workday:vanguard:grace-hopper---it-internship-co-op---entry-level-full-time-opportunities_182923",
     "job:workday:vanguard:xmlname-2027-spring-summer-co-op-opportunities---dallas_182410",
+    "job:workday:verdantas:civil-engineer-intern_r-101317-1",
     "job:workday:verdantas:data-analytics-and-gis-intern_r-101135",
     "job:workday:verdantas:electrical-engineer-intern_r-101302",
     "job:workday:verdantas:energy-engineering---auditing-intern_r-101293-1",
@@ -48529,6 +48531,7 @@
     "vercel software engineering intern summer 27",
     "vercel software engineering intern winter 27",
     "verdantas 2027 engineering intern",
+    "verdantas civil engineer intern",
     "verdantas data analytics and gis intern",
     "verdantas data analytics intern",
     "verdantas electrical engineer intern",
