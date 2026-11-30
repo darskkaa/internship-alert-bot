@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-30T22:41:44.864436+00:00",
+  "last_checked_utc": "2026-11-30T23:01:52.625008+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5183,6 +5183,7 @@
     "https://cw.wd1.myworkdayjobs.com/external/job/Vancouver-Canada/EIC-Brokerage-Research-Intern_R341887",
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Energy-Data-Analyst_JR101052",
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Energy-Data-Science_JR101053",
+    "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118",
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Technical-Training--On-Site---La-Crosse--WI-_JR101074",
     "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/CCM-Data-Governance---Intern-Summer-2027_R1318977",
     "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Data-Analytics-Intern-Summer-2027_R1317525",
@@ -23385,6 +23386,7 @@
     "daimler truck vehicle electronics programming station intern",
     "dairyland power cooperative intern energy data analyst",
     "dairyland power cooperative intern energy data science",
+    "dairyland power cooperative intern software engineering",
     "dairyland power cooperative intern technical training onsite la crosse wi",
     "daktronics hardware design coop intern firmware",
     "dallas fort worth international airport 2027 undergraduate internship environmental technical projects",
@@ -34257,6 +34259,7 @@
     "job:workday:cvshealth:store-brands-corporate-internship---summer-2027_r1106847",
     "job:workday:cw:eic-brokerage-research-intern_r341887",
     "job:workday:dairynet:intern--energy-data-analyst_jr101052",
+    "job:workday:dairynet:intern--software-engineering_jr101118",
     "job:workday:dairynet:intern--technical-training--on-site---la-crosse--wi-_jr101074",
     "job:workday:danaher:ccm-data-governance---intern-summer-2027_r1318977",
     "job:workday:danaher:data-analytics-intern-summer-2027_r1317525",
