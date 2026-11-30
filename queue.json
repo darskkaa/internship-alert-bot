@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000163324070",
-    "company": "AECOM",
-    "role": "Highway Design Engineering Intern",
-    "location": "Mechanicsburg, PA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:52:14.967313+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Embedded-System-Engineering-Intern_01890950",
-    "company": "RTX",
-    "role": "Embedded System Engineering Intern",
-    "location": "US-CT-WINDSOR LOCKS-B1 ~ 1 Hamilton Rd ~ BLDG 1",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:02:38.255597+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-MFRM-Projects---GRM--Investment-Risk-Intern_R-0000193280",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Winter MFRM Projects - GRM, Investment Risk Intern",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:02:38.255597+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Intern---Quantum-Embedding-for-Strongly-Correlated-Materials_R14629",
-    "company": "National Laboratory of the Rockies",
-    "role": "Undergraduate/Graduate Intern \u2013 Quantum Embedding for Strongly Correlated Materials",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:02:38.255597+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630",
-    "company": "National Laboratory of the Rockies",
-    "role": "Undergaduate/Graduate Intern \u2013 Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:02:38.255597+00:00"
-  },
-  {
-    "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
-    "company": "Samsung",
-    "role": "Data Engineer Intern",
-    "location": "6555 Excellence Way, Plano, TX, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:32:14.039875+00:00"
-  },
-  {
     "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025",
     "company": "Samsung",
     "role": "5G vRAN Automation Intern",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445",
+    "company": "Intermountain Healthcare",
+    "role": "Summer Data Analyst Intern",
+    "location": "Transformation Center",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:41:42.909579+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Quality-Analytics-Undergraduate-Summer-Intern_1667856-1",
+    "company": "Centene",
+    "role": "Quality Analytics Undergraduate Summer Intern",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:41:42.909579+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Undergraduate-Summer-Intern_1667761",
+    "company": "Centene",
+    "role": "Data Science Analyst Undergraduate Summer Intern",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:41:42.909579+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162",
+    "company": "Trimble",
+    "role": "Electrical Engineering Intern",
+    "location": "US - OH, Dayton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:41:42.909579+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163",
+    "company": "Trimble",
+    "role": "Firmware Engineering Intern",
+    "location": "US - OH, Dayton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:41:42.909579+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158",
+    "company": "Trimble",
+    "role": "Mechanical Engineering Intern",
+    "location": "US - OH, Dayton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:41:42.909579+00:00"
   }
 ]
