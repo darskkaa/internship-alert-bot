@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-30T20:11:57.219680+00:00",
+  "last_checked_utc": "2026-11-30T20:21:41.020083+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -4763,6 +4763,7 @@
     "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---Remote/AI---Data-Science-Intern_JR15013",
     "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---Remote/Data-Visualization-Analyst-Spring-Intern_JR15000",
     "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---TN---New-Johnsonville/Chemical-Engineering-Spring-Co-op_JR14977",
+    "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291",
     "https://chevron.wd5.myworkdayjobs.com/University/job/Houston-1400-Smith-Street/XMLNAME-2026-2027-Supply---Trading-TAMU-TRIP-Program-Intern_R000072485",
     "https://chevron.wd5.myworkdayjobs.com/University/job/Houston-Texas-United-States-of-America/XMLNAME-2025-2026-Facilities-Engineering-Civil-Engineering-Intern_R000072347",
     "https://chevron.wd5.myworkdayjobs.com/University/job/Houston-Texas-United-States-of-America/XMLNAME-2026-2027-Earth-Science-Intern_R000072409",
@@ -33844,6 +33845,7 @@
     "job:workday:chemours:chemical-engineer-spring-intern_jr15102",
     "job:workday:chemours:chemical-engineering-spring--summer-co-op_jr15223",
     "job:workday:chemours:chemical-engineering-spring-co-op_jr14977",
+    "job:workday:chemours:chemical-engineering-spring-co-op_jr15291",
     "job:workday:chemours:data-visualization-analyst-spring-intern_jr15000",
     "job:workday:chemours:mechanical-engineering-spring--summer-co-op_jr15224",
     "job:workday:chevron:summer-intern---it-1_r000074164",
