@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Digital-Electronics-Engineering-Intern--3-6-months-_R57319",
-    "company": "Cadence Design Systems",
-    "role": "Digital Electronics Engineering Intern (3-6 months)",
-    "location": "EDINBURGH 01",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T15:42:21.961161+00:00"
-  },
-  {
     "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806784",
     "company": "JP Morgan Chase",
     "role": "Machine Learning Intern - Time Series and Reinforcement Learning",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T08:11:40.757238+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808",
+    "company": "Centene",
+    "role": "Marketing Analytics Undergraduate Summer Intern",
+    "location": "Remote-IL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T10:01:51.889704+00:00"
   }
 ]
