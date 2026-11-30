@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806784",
-    "company": "JP Morgan Chase",
-    "role": "Machine Learning Intern - Time Series and Reinforcement Learning",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T15:42:21.961161+00:00"
-  },
-  {
-    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern--Advanced-Modeling-and-AI-Solutions_JR118093",
-    "company": "Micron Technology",
-    "role": "Intern - Advanced Modeling and AI Solutions",
-    "location": "Boise, ID - Main Site",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T16:12:24.109211+00:00"
-  },
-  {
-    "apply_url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404",
-    "company": "Hewlett Packard (HP)",
-    "role": "Personal Systems Engineering Internship",
-    "location": "Spring, Texas, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T16:12:24.109211+00:00"
-  },
-  {
     "apply_url": "https://www.playfly.com/careers?gh_jid=4486378009",
     "company": "Playfly Sports",
     "role": "Research & Insights Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T10:01:51.889704+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/Enterprise-Risk-Management--Summer-2027--Co-op-Internship----10-Weeks_R260032867",
+    "company": "Bank of Montreal",
+    "role": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
+    "location": "New York, NY, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T12:41:56.560401+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032866",
+    "company": "Bank of Montreal",
+    "role": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+    "location": "New York, NY, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T12:41:56.560401+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
+    "company": "Bank of Montreal",
+    "role": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
+    "location": "Chicago, IL, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T12:41:56.560401+00:00"
   }
 ]
