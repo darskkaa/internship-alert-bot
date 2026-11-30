@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-29T22:51:39.173514+00:00",
+  "last_checked_utc": "2026-11-30T00:41:45.278559+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15156,6 +15156,7 @@
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--Dry-Etch_JR107326",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Process-Safety-Engineer_JR115035",
+    "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Yield-Software-Engineer_JR115864",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---RDA-Application-Engineer_JR115353",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---SMAI-Probe-AI-Engineer_JR114094",
@@ -37670,6 +37671,7 @@
     "job:workday:micron:intern---process-integration-engineer_jr114192",
     "job:workday:micron:intern---process-integration-engineer_jr114654",
     "job:workday:micron:intern---process-safety-engineer_jr115035",
+    "job:workday:micron:intern---product-development-ai_jr116871",
     "job:workday:micron:intern---product-yield-software-engineer_jr115864",
     "job:workday:micron:intern---rda-application-engineer_jr115353",
     "job:workday:micron:intern---segment-marketing-data-analyst_jr116851",
@@ -42443,6 +42445,7 @@
     "micron technology intern process development engineer dry etch",
     "micron technology intern process integration engineer",
     "micron technology intern process safety engineer",
+    "micron technology intern product development ai",
     "micron technology intern product test development engineer",
     "micron technology intern product yield software engineer",
     "micron technology intern rda application engineer",
