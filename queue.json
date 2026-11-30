@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223",
-    "company": "Chemours",
-    "role": "Chemical Engineering Spring- Summer Co-op",
-    "location": "US - NJ - Deepwater",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T23:52:18.722151+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45",
-    "company": "Illumio",
-    "role": "Engineering Intern, Security Platforms",
-    "location": "Sunnyvale, California - HQ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T23:52:18.722151+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af",
     "company": "Illumio",
     "role": "Technical Product Management Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T21:51:44.147420+00:00"
+  },
+  {
+    "apply_url": "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Mississauga/Jr-Engineering-Specialist--Co-op--Materials_R00031812",
+    "company": "Johnson Electric",
+    "role": "Jr. Engineering Specialist (Co-op) Materials",
+    "location": "Canada, Mississauga",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T22:01:51.971842+00:00"
+  },
+  {
+    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-1",
+    "company": "Visa",
+    "role": "Systems Engineer Intern - Summer 2027, Austin, TX",
+    "location": "US - Austin, TX",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T22:01:51.971842+00:00"
   }
 ]
