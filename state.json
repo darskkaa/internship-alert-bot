@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-30T16:31:47.007157+00:00",
+  "last_checked_utc": "2026-11-30T16:41:38.401846+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17484,6 +17484,7 @@
     "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Software-Engineer-Intern_R26_000633",
     "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Software-Engineering-Intern_R26_000623",
     "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Software-Engineering-Intern_R26_000625",
+    "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738",
     "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697",
     "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Science---Engineering-Intern_R26_000659",
     "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688",
@@ -39681,6 +39682,7 @@
     "job:workday:salesforce:summer-2027-intern---tableau-research_jr363252",
     "job:workday:salesforce:summer-2027-intern---tableau-research_jr363252-1",
     "job:workday:salesforce:summer-2027-intern---ui-ux-designer_jr363342",
+    "job:workday:sallie-mae:analytics-summer-intern_r26_000738",
     "job:workday:sallie-mae:data-lifecycle-and-governance-intern_r26_000697",
     "job:workday:sallie-mae:data-science---engineering-intern_r26_000659",
     "job:workday:sallie-mae:software-engineer-intern_r26_000633",
@@ -46068,6 +46070,7 @@
     "salesforce summer 2027 intern tableau research",
     "salesforce summer 2027 intern uiux designer",
     "salesforce tableau research intern",
+    "sallie mae analytics intern",
     "sallie mae data lifecycle and governance intern",
     "sallie mae data science and engineering intern",
     "sallie mae software engineer intern",
