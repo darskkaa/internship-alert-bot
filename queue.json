@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/WASHINGTON-DC---MCLEAN/Metro-DC-Legal--Risk-and-Compliance-Intern---2027_JR-258922-2",
-    "company": "Protiviti",
-    "role": "Metro DC Legal, Risk and Compliance Intern - 2027",
-    "location": "WASHINGTON DC - MCLEAN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T22:02:21.001904+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/brave/jobs/8412598",
-    "company": "Brave",
-    "role": "Systems Build Intern - Waterloo University",
-    "location": "Canada",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T22:02:21.001904+00:00"
-  },
-  {
     "apply_url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923",
     "company": "ZOLL Medical Corporation",
     "role": "Software Engineering Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T18:21:52.770157+00:00"
+  },
+  {
+    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
+    "company": "Texas Instruments",
+    "role": "Systems Engineering Intern - Edge AI",
+    "location": "Dallas, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T18:41:48.899369+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98673",
+    "company": "WSP",
+    "role": "Intern, Geotechnical Engineering",
+    "location": "Vancouver, BC, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T18:41:48.899369+00:00"
   }
 ]
