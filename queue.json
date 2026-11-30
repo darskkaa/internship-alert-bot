@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false",
-    "company": "Lifeway",
-    "role": "Software Engineer Intern - Full Stack - Back-End",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T23:42:12.076938+00:00"
-  },
-  {
     "apply_url": "https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false",
     "company": "Lifeway",
     "role": "Front-End Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T21:02:00.035065+00:00"
+  },
+  {
+    "apply_url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Risk-Reporting-and-Analytics-Intern_R-9856",
+    "company": "UMB",
+    "role": "Risk Reporting and Analytics Intern",
+    "location": "Kansas City MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T21:21:41.647061+00:00"
   }
 ]
