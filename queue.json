@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Manufacturing---Industrial-Engineering_R-26-21458",
-    "company": "Moog",
-    "role": "Intern, Manufacturing & Industrial Engineering",
-    "location": "Buffalo, NY",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T14:52:25.281846+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099/application?embed=true",
     "company": "Benchling",
     "role": "Software Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T07:01:46.536219+00:00"
+  },
+  {
+    "apply_url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525",
+    "company": "Live Nation Entertainment",
+    "role": "Strategy and Analytics Intern",
+    "location": "Beverly Hills, CA, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T08:01:43.936216+00:00"
   }
 ]
