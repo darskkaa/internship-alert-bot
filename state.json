@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-30T22:01:52.002023+00:00",
+  "last_checked_utc": "2026-11-30T22:11:55.123223+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5419,6 +5419,7 @@
     "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253304",
     "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253437",
     "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253444",
+    "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368",
     "https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Analytical-Engineer-Intern_REQ107843",
     "https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Development-Engineer-Intern_REQ107694",
     "https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Electronics-Manufacturing-Engineer-Intern_REQ107696-1",
@@ -30244,6 +30245,7 @@
     "job:oracle:ebgj.fa.us2.oraclecloud.com:253304",
     "job:oracle:ebgj.fa.us2.oraclecloud.com:253437",
     "job:oracle:ebgj.fa.us2.oraclecloud.com:253444",
+    "job:oracle:ebgj.fa.us2.oraclecloud.com:254368",
     "job:oracle:ebwg.fa.us2.oraclecloud.com:19943",
     "job:oracle:ebwh.fa.us2.oraclecloud.com:91780",
     "job:oracle:ebwh.fa.us2.oraclecloud.com:92293",
@@ -42286,6 +42288,7 @@
     "marvell analog layout intern bs",
     "marvell application engineer intern ms summer 2027",
     "marvell applied aiml research scientist intern",
+    "marvell applied aiml research scientist intern ms summer 2027",
     "marvell architecture intern",
     "marvell architecture intern ms",
     "marvell board product engineer intern bs",
@@ -44441,6 +44444,7 @@
     "pella it business analyst intern summer 2027",
     "pella it infrastructure intern summer 2027",
     "pella pella direct sales network pdsn account team intern summer 2027",
+    "pella plant process engineer intern",
     "pella plant process engineer intern summer 2027",
     "pella product engineer intern summer 2027",
     "pella software intern",
