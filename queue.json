@@ -1,125 +1,5 @@
 [
   {
-    "apply_url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948",
-    "company": "Legrand",
-    "role": "Electrical Engineer Intern",
-    "location": "Canonsburg, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:12:11.207828+00:00"
-  },
-  {
-    "apply_url": "https://careers.itw.com/global/en/job/JR11356",
-    "company": "Illinois Tool Works",
-    "role": "Software or Computer Engineer Intern",
-    "location": "Fairmont, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:12:11.207828+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79",
-    "company": "Culver's",
-    "role": "Business Analytics Intern",
-    "location": "Prairie du Sac, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:12:11.207828+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006",
-    "company": "SharkNinja",
-    "role": "Summer 2027: Software Development Test Engineering Co-op(May to August)",
-    "location": "Needham, MA, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:12:11.207828+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006",
-    "company": "SharkNinja",
-    "role": "Summer 2027: Firmware Engineering Intern, Advanced Development (May to August)",
-    "location": "Needham, MA, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:12:11.207828+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293",
-    "company": "Illumio",
-    "role": "Engineering Intern, Architecture Platform",
-    "location": "Sunnyvale, California - HQ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:12:11.207828+00:00"
-  },
-  {
-    "apply_url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
-    "company": "Amazon",
-    "role": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
-    "location": "Sunnyvale, California, USA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:32:09.629960+00:00"
-  },
-  {
-    "apply_url": "https://oscarhealth.com/careers/jobs?gh_jid=8407472",
-    "company": "Oscar Health",
-    "role": "Software Engineering Intern",
-    "location": "New York, New York, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:32:09.629960+00:00"
-  },
-  {
-    "apply_url": "https://boards.greenhouse.io/capitaltg/jobs/5281563007?gh_jid=5281563007",
-    "company": "Capital Technology Group",
-    "role": "Summer Internship - Software Development",
-    "location": "Hybrid (Silver Spring, MD)",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:32:09.629960+00:00"
-  },
-  {
-    "apply_url": "https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007",
-    "company": "Capital Technology Group",
-    "role": "Summer Internship - Data Engineering and Data Science",
-    "location": "Hybrid (Silver Spring, MD)",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T00:32:09.629960+00:00"
-  },
-  {
-    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Business-Systems-Analyst-Intern---Summer-2027_335424",
-    "company": "CACI",
-    "role": "Business Systems Analyst Intern - Summer 2027",
-    "location": "Remote (Any State)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T01:02:14.476939+00:00"
-  },
-  {
-    "apply_url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---North-Falmouth-MA/Engineering-Intern---Summer_REQ34028-1",
-    "company": "Teledyne",
-    "role": "Engineering Intern - Summer",
-    "location": "US - North Falmouth, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T01:02:14.476939+00:00"
-  },
-  {
     "apply_url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---North-Falmouth-MA/Engineering-Intern---Fall_REQ34030",
     "company": "Teledyne",
     "role": "Engineering Intern - Fall",
@@ -2998,5 +2878,125 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T23:11:41.547246+00:00"
+  },
+  {
+    "apply_url": "https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294",
+    "company": "Nightwing Intelligence Solutions",
+    "role": "Cyber Engineer Intern",
+    "location": "Sterling, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://nwis.wd12.myworkdayjobs.com/NW/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293",
+    "company": "Nightwing Intelligence Solutions",
+    "role": "Cyber Engineering Intern",
+    "location": "Greenville, SC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043",
+    "company": "RaceTrac",
+    "role": "Payment Analytics Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933",
+    "company": "Philips",
+    "role": "Upstream Marketing MBA Intern",
+    "location": "San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
+    "company": "Thornton Tomasetti",
+    "role": "AI & Computer Vision Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+    "company": "Waymo",
+    "role": "Generative Sensor Simulation Intern - PhD",
+    "location": "Mountain View, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us",
+    "company": "KPMG",
+    "role": "AI Builder Intern/Co-op",
+    "location": "Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
+    "company": "Paccar",
+    "role": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
+    "location": "Mount Vernon, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors",
+    "company": "Paccar",
+    "role": "Advanced Controls Automated Vehicle Diagnostics Intern 1",
+    "location": "Mount Vernon, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors",
+    "company": "Paccar",
+    "role": "Electrical Validation Engineering Intern",
+    "location": "Mount Vernon, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://qualcomm.eightfold.ai/careers/job/446722433802",
+    "company": "Qualcomm",
+    "role": "Embedded Software Engineering Intern - Interim Engineering Intern - Systems",
+    "location": "Markham, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
+  },
+  {
+    "apply_url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065",
+    "company": "Emergent Holdings",
+    "role": "Patient Experience Intern",
+    "location": "Detroit, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T23:41:45.730292+00:00"
   }
 ]
