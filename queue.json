@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false",
-    "company": "Lifeway",
-    "role": "Front-End Engineer Intern",
-    "location": "Nashville, TN, Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T23:42:12.076938+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate Student Intern (Spring Semester) \u2013 Commercial Vehicle Logistics and Data Science",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T23:42:12.076938+00:00"
-  },
-  {
     "apply_url": "https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027",
     "company": "CornerStone Partners",
     "role": "AI and Automation Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T21:21:41.647061+00:00"
+  },
+  {
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336",
+    "company": "Honeywell",
+    "role": "Intern Bachelors Software Engineer",
+    "location": "Des Moines, IA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T21:32:00.285402+00:00"
+  },
+  {
+    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321",
+    "company": "Ralliant",
+    "role": "Software Platform Engineering Intern (Summer 2027)",
+    "location": "Beaverton, OR, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T21:32:00.285402+00:00"
   }
 ]
