@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932",
-    "company": "The Toro Company",
-    "role": "Data Science Intern - The Toro Company",
-    "location": "Bloomington, MN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T22:52:20.183862+00:00"
-  },
-  {
     "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989",
     "company": "Philips",
     "role": "Intern \u2013 AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T19:31:44.582740+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017139457",
+    "company": "AbbVie",
+    "role": "2027 Tissue Materials Science Intern",
+    "location": "Irvine, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T20:41:49.331606+00:00"
   }
 ]
