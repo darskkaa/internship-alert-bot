@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989",
-    "company": "Philips",
-    "role": "Intern \u2013 AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027",
-    "location": "Bothell, Washington, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T23:12:17.235779+00:00"
-  },
-  {
-    "apply_url": "https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false",
-    "company": "Lifeway",
-    "role": "Summer Internship - Business Intelligence",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T23:42:12.076938+00:00"
-  },
-  {
     "apply_url": "https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false",
     "company": "Lifeway",
     "role": "Software Engineer Intern - Full Stack - Back-End",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T20:41:49.331606+00:00"
+  },
+  {
+    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563",
+    "company": "Draper",
+    "role": "Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027)",
+    "location": "St. Petersburg, FL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T21:02:00.035065+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/nisc/jobs/8430969",
+    "company": "National Information Solutions Cooperative",
+    "role": "Intern - Technical Application Analyst (Financials Software, SQL)",
+    "location": "Mandan, ND",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T21:02:00.035065+00:00"
   }
 ]
