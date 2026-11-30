@@ -1,95 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002",
-    "company": "Samsung Research America",
-    "role": "2027 PhD Intern, AI Research",
-    "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:22:17.166485+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8948210002",
-    "company": "Flagship Pioneering",
-    "role": "Flagship Pioneering: Formulations Research Associate Co-Op",
-    "location": "Cambridge, MA USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:22:17.166485+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002",
-    "company": "Samsung Research America",
-    "role": "2027 Summer Intern, Computer Vision",
-    "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:22:17.166485+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---Diagnostics-Engineer_J-00358468",
-    "company": "ASML",
-    "role": "Internship - Diagnostics Engineer",
-    "location": "Hillsboro, OR, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:32:17.595250+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf",
-    "company": "Exowatt",
-    "role": "Software & AI Spring Intern (Austin, TX)",
-    "location": "Austin, TX",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:42:09.469786+00:00"
-  },
-  {
-    "apply_url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Industrial-Engineer-Intern_R01174377",
-    "company": "3M",
-    "role": "Internship - 2027 Undergraduate Industrial Engineer Intern",
-    "location": "US, Minnesota, Maplewood",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:52:14.967313+00:00"
-  },
-  {
-    "apply_url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449",
-    "company": "3M",
-    "role": "Internship - 2027 Undergraduate Manufacturing Technology Intern",
-    "location": "US, Minnesota, Maplewood",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:52:14.967313+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/exowatt/d31ed418-2635-4c70-a82d-b851dda2a844",
-    "company": "Exowatt",
-    "role": "Mechanical Engineering Spring Intern (Miami, FL)",
-    "location": "Miami, FL",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:52:14.967313+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/exowatt/944f1678-7a96-41f2-93ac-5971097279ac",
-    "company": "Exowatt",
-    "role": "Mechanical Engineering Spring Intern (Austin, TX)",
-    "location": "Austin, TX",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:52:14.967313+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000163324070",
     "company": "AECOM",
     "role": "Highway Design Engineering Intern",
@@ -2998,5 +2908,95 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T16:51:48.390066+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351",
+    "company": "Bank of Montreal",
+    "role": "AI Intern, Summer 2027 (Internship) - 10 weeks",
+    "location": "Chicago, IL, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Cybersecurity-Intern--Summer-2027--Co-op-Internship----4-Months_R260031623-1",
+    "company": "Bank of Montreal",
+    "role": "Junior Cybersecurity Intern, Summer 2027 (Co-op/Internship) - 4 Months",
+    "location": "Toronto, ON, CAN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-1",
+    "company": "Bank of Montreal",
+    "role": "Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months",
+    "location": "Toronto, ON, CAN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621",
+    "company": "Bank of Montreal",
+    "role": "Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+    "location": "Toronto, ON, CAN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620",
+    "company": "Bank of Montreal",
+    "role": "Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+    "location": "Toronto, ON, CAN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
+    "company": "Bank of Montreal",
+    "role": "Software Developer, Summer 2027 (Co-op/Internship) - 12 Months",
+    "location": "Toronto, ON, CAN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597",
+    "company": "Bank of Montreal",
+    "role": "Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+    "location": "Toronto, ON, CAN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
+    "company": "Bank of Montreal",
+    "role": "Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+    "location": "Toronto, ON, CAN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
+  },
+  {
+    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Cybersecurity-Incident-Response--CIRT----Internship_J2473107-1",
+    "company": "Jabil",
+    "role": "Cybersecurity Incident Response (CIRT) - Internship",
+    "location": "St. Petersburg/Tampa, FL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T17:21:53.163850+00:00"
   }
 ]
