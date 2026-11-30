@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-MFRM-Projects---GRM--ESG-Risk-Analytics-Intern_R-0000193117",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Winter MFRM Projects - GRM, ESG Risk Analytics Intern",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:02:28.792074+00:00"
-  },
-  {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571",
-    "company": "Marvell",
-    "role": "AMS CAD Engineer Intern",
-    "location": "Irvine, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T20:22:17.166485+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002",
     "company": "Samsung Research America",
     "role": "2027 PhD Intern, AI Research",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T16:41:38.370902+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486",
+    "company": "KLA",
+    "role": "Mechanical Engineering Internship",
+    "location": "Milpitas, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T16:51:48.390066+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter---GRM--Operational-Risk-and-Regulatory-Management-Intern--4-Months-_R-0000184620-3",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Winter - GRM, Operational Risk and Regulatory Management Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T16:51:48.390066+00:00"
   }
 ]
