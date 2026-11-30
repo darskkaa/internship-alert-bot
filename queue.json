@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2",
-    "company": "Rockwell Automation",
-    "role": "Intern, Software Engineer",
-    "location": "Milwaukee, Wisconsin, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T18:02:30.491169+00:00"
-  },
-  {
     "apply_url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375",
     "company": "3M",
     "role": "Internship - 2027 Undergraduate Process Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T15:41:35.590259+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164341348",
+    "company": "Robert Bosch Venture Capital",
+    "role": "Digital Marketing Intern - AI & Automation - Summer 2027 - Diablo Tools",
+    "location": "Atlanta, GA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T15:51:37.050154+00:00"
   }
 ]
