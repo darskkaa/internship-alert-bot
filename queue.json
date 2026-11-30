@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Software Engineer (Robotics) - Lab Automation",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:32:14.039875+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Electrical-Engineering-Electromagnetic-Environmental-Effects-Intern--Summer-2027-_01885207",
-    "company": "RTX",
-    "role": "Electrical Engineering Electromagnetic Environmental Effects Intern (Summer 2027)",
-    "location": "US-AZ-TUCSON-M02 ~ 1151 E Hermans Rd ~ BLDG M02",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:42:14.825752+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/brave/jobs/8412532",
-    "company": "Brave",
-    "role": "Software Development Intern - Waterloo University - Web3 Core",
-    "location": "Canada",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:42:14.825752+00:00"
-  },
-  {
-    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Juliet-TN/Mechanical-Engineer-Co-op--Summer-2027-_JR0000047210-1",
-    "company": "Marmon Holdings",
-    "role": "Mechanical Engineer Co-op (Summer 2027)",
-    "location": "Mt. Juliet, TN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T22:02:21.001904+00:00"
-  },
-  {
     "apply_url": "https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/WASHINGTON-DC---MCLEAN/Metro-DC-Legal--Risk-and-Compliance-Intern---2027_JR-258922-2",
     "company": "Protiviti",
     "role": "Metro DC Legal, Risk and Compliance Intern - 2027",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T18:01:46.908084+00:00"
+  },
+  {
+    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
+    "company": "Bank of Montreal",
+    "role": "Global Markets Technical Summer Analyst 2028 Internship - New York",
+    "location": "New York, NY, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T18:21:52.770157+00:00"
+  },
+  {
+    "apply_url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-IT-175-IT-Technologist-Intern_124556",
+    "company": "CAE",
+    "role": "C-IT-175 IT Technologist Intern",
+    "location": "Montreal (St. Laurent)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T18:21:52.770157+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
+    "company": "Anduril",
+    "role": "2027 Business Systems Engineer Intern - AES",
+    "location": "Costa Mesa, California, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T18:21:52.770157+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58",
+    "company": "Stand Insurance",
+    "role": "Applied Science Software Engineering Intern, Summer 2027",
+    "location": "San Francisco",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T18:21:52.770157+00:00"
   }
 ]
