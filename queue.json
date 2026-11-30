@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Mechanical-Engineering-Spring--Summer-Co-op_JR15224",
-    "company": "Chemours",
-    "role": "Mechanical Engineering Spring- Summer Co-op",
-    "location": "US - NJ - Deepwater",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T23:52:18.722151+00:00"
-  },
-  {
     "apply_url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223",
     "company": "Chemours",
     "role": "Chemical Engineering Spring- Summer Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T21:41:47.253091+00:00"
+  },
+  {
+    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308",
+    "company": "Ralliant",
+    "role": "Process & Manufacturing Engineering Intern (Summer 2027)",
+    "location": "Springfield, VA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T21:51:44.147420+00:00"
   }
 ]
