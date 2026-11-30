@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Sales--Trading-and-Structuring-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139050",
-    "company": "Barclays",
-    "role": "Sales, Trading and Structuring Analyst Summer Internship Program 2028 New York",
-    "location": "New York, 745 7th Avenue",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T12:51:24.877369+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233",
     "company": "NVIDIA",
     "role": "Applied Research Intern - 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T02:54:39.684031+00:00"
+  },
+  {
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Nicosia/XMLNAME-2027-Summer-Internship-Programme--Nicosia---Limassol-_776838WD",
+    "company": "PricewaterhouseCoopers (PwC)",
+    "role": "2027 Summer Internship Programme (Nicosia & Limassol)",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T03:21:40.228031+00:00"
   }
 ]
