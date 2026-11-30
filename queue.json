@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Clarksburg-WV/System-Administration-Cybersecurity-Intern_R-00197267",
-    "company": "Leidos",
-    "role": "System Administration/Cybersecurity Intern",
-    "location": "Clarksburg, WV",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T17:12:27.686102+00:00"
-  },
-  {
-    "apply_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Toronto---Ontario/DevOps-Winter-Intern_R55074",
-    "company": "Jonas Software",
-    "role": "DevOps Winter Intern",
-    "location": "Canada - Toronto - Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T17:22:30.875641+00:00"
-  },
-  {
     "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2",
     "company": "Rockwell Automation",
     "role": "Intern, Software Engineer",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T15:31:48.466594+00:00"
+  },
+  {
+    "apply_url": "https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-Workday-Technical-Intern_R2008201-1",
+    "company": "NJM Insurance Group",
+    "role": "I.T. Workday Technical Intern",
+    "location": "NJM - Trenton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T15:41:35.590259+00:00"
+  },
+  {
+    "apply_url": "https://careers.jhuapl.edu/jobs/60678?icims=1&lang=en-us",
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "role": "Engineer/Analyst Intern - ISRT and BMC2 Applications",
+    "location": "Laurel, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T15:41:35.590259+00:00"
   }
 ]
