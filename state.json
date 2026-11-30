@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-30T23:01:52.625008+00:00",
+  "last_checked_utc": "2026-11-30T23:11:41.578924+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18423,6 +18423,7 @@
     "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Jr-Security-Analyst-Student-Intern_R-6644",
     "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Junior-Cybersecurity-Operations-Analyst-Intern_R-6671",
     "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Security-Engineering-Intern_R-6656",
+    "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Business-Technology-Analyst_R-6769",
     "https://tower-research.com/open-positions/?gh_jid=8044334",
     "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/XMLNAME-2027-TFS-Data-Science-Internship_10338545-1",
     "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757",
@@ -40618,6 +40619,7 @@
     "job:workday:tmx:jr-security-analyst-student-intern_r-6644",
     "job:workday:tmx:junior-cybersecurity-operations-analyst-intern_r-6671",
     "job:workday:tmx:security-engineering-intern_r-6656",
+    "job:workday:tmx:student-intern--business-technology-analyst_r-6769",
     "job:workday:tmx:student-intern--devops--winterterm-_r-6568",
     "job:workday:toyota:xmlname-2027-tfs-data-science-internship_10338545-1",
     "job:workday:tranetechnologies:software-development-engineering-intern_jr-15648",
@@ -48243,6 +48245,7 @@
     "tmx group jr security analyst student intern",
     "tmx group junior cybersecurity operations analyst intern",
     "tmx group security engineering intern",
+    "tmx group student intern business technology analyst",
     "tmx group student intern devops winterterm",
     "toast engineer intern",
     "together ai hardware security engineer intern summer 2027",
