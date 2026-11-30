@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025",
-    "company": "Samsung",
-    "role": "5G vRAN Automation Intern",
-    "location": "6555 Excellence Way, Plano, TX, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-23T21:32:14.039875+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832",
     "company": "Genentech",
     "role": "2027 Summer Intern - Software Engineer (Robotics) - Lab Automation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-11-30T17:41:42.909579+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
+    "company": "Toyota Research Institute",
+    "role": "Robotics Intern, Mobile Manipulation",
+    "location": "Los Altos, CA",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-11-30T18:01:46.908084+00:00"
   }
 ]
