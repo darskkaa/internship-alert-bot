@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-30T20:01:45.777337+00:00",
+  "last_checked_utc": "2026-11-30T20:11:57.219680+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6348,6 +6348,7 @@
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32360",
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361",
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32368",
+    "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32373",
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32376",
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32378",
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32382",
@@ -30741,6 +30742,7 @@
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:32360",
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:32361",
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:32368",
+    "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:32373",
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:32376",
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:32378",
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:32382",
@@ -43124,6 +43126,7 @@
     "navy federal summer associate internship mobile developer",
     "navy federal summer associate internship payments ai engineer",
     "navy federal summer associate internship product security engineer",
+    "navy federal summer associate internship risk analyst",
     "navy federal summer associate internship security standards governance",
     "navy federal summer associate internship technical product analyst",
     "navy federal summer associate internship technical risk analyst",
