@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950",
-    "company": "Motorola",
-    "role": "Software Engineering Intern - 2027 Internship Program",
-    "location": "Salt Lake City, UT (UT17)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T00:21:20.277606+00:00"
-  },
-  {
     "apply_url": "https://mizuho.wd1.myworkdayjobs.com/Mizuho_Confidential/job/New-York-NY-1271-AOA6th-Ave/Summer-2027-Fixed-Income-Sales-and-Trading-Internship---Derivatives-Risk-Solutions-Americas_R7585",
     "company": "Mizuho Securities USA",
     "role": "Summer 2027 Fixed Income Sales and Trading Internship \u2013 Derivatives Risk Solutions Americas",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T19:41:35.818946+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007",
+    "company": "Anduril",
+    "role": "2027 Optical Engineer Intern",
+    "location": "Boulder, Colorado, United States; Waltham, Massachusetts, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T20:01:49.920660+00:00"
   }
 ]
