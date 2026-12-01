@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Equipment-Engineering-Intern_JR-25645-1",
-    "company": "Bloom Energy",
-    "role": "Equipment Engineering Intern",
-    "location": "Fremont, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T00:21:20.277606+00:00"
-  },
-  {
     "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950",
     "company": "Motorola",
     "role": "Software Engineering Intern - 2027 Internship Program",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T19:31:51.972088+00:00"
+  },
+  {
+    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
+    "company": "Texas Instruments",
+    "role": "Machine Learning Research Engineering Intern - Kilby Labs",
+    "location": "Dallas, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T19:41:35.818946+00:00"
   }
 ]
