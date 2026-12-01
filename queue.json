@@ -1,155 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739",
-    "company": "BEUMER Group",
-    "role": "AI Development Intern",
-    "location": "Somerset, New Jersey, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T04:21:21.322527+00:00"
-  },
-  {
-    "apply_url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/IT-Quantum-Intern_R-9840",
-    "company": "UMB",
-    "role": "IT Quantum Intern",
-    "location": "Kansas City MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T06:01:24.840640+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Site-IT-Experience-Intern_202611-130097",
-    "company": "Roche",
-    "role": "Site IT Experience Intern",
-    "location": "Petaling Jaya",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T06:51:30.537761+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Electromechanical-Engineer-Intern---Manhattan-Beach-CA_R10262100",
-    "company": "Northrop Grumman",
-    "role": "2027 Electromechanical Engineer Intern - Manhattan Beach CA",
-    "location": "United States-California-Manhattan Beach",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T09:21:22.372110+00:00"
-  },
-  {
-    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/Armenia---Gyumri/Software-Engineer-Intern_R5014-26",
-    "company": "Microchip Technology",
-    "role": "Software Engineer Intern",
-    "location": "Armenia - Gyumri",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T12:41:24.153291+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Configuration-Management-Data-Analyst-Intern---Falls-Church-VA_R10262117",
-    "company": "Northrop Grumman",
-    "role": "2027 Configuration Management Data Analyst Intern - Falls Church VA",
-    "location": "United States-Virginia-Falls Church",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T13:51:30.236757+00:00"
-  },
-  {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Verification---Validation---Mass-Spectrometer_R-01374022",
-    "company": "Thermo Fisher Scientific",
-    "role": "Intern \u2013 Verification & Validation - Mass Spectrometer",
-    "location": "Brno, Czechia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T14:21:28.663844+00:00"
-  },
-  {
-    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Data-Scientist-Intern_J2468236",
-    "company": "Jabil",
-    "role": "Data Scientist Intern",
-    "location": "St. Petersburg/Tampa, FL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T14:29:36.136973+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c",
-    "company": "Eight Sleep",
-    "role": "New Grad - Engineering (full-time)",
-    "location": "New York City",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T14:31:29.184871+00:00"
-  },
-  {
-    "apply_url": "https://generac.wd5.myworkdayjobs.com/external/job/Pewaukee-WI---USA/Consumer-Experience-Data-Analyst-Intern_JR17206",
-    "company": "Generac",
-    "role": "Consumer Experience Data Analyst Intern",
-    "location": "Pewaukee, WI - USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T14:51:25.880334+00:00"
-  },
-  {
-    "apply_url": "https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false",
-    "company": "Waters",
-    "role": "IT Digital Intern",
-    "location": "Milford, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T15:41:20.189949+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262127",
-    "company": "Northrop Grumman",
-    "role": "2027 Computer Systems Intern",
-    "location": "7 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T15:41:20.189949+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3",
-    "company": "Apex",
-    "role": "Flight Software Engineering Internship (Summer 2027)",
-    "location": "Los Angeles",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T16:11:37.876772+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915",
-    "company": "Apex",
-    "role": "Software Engineering, Operating Systems Internship (Summer 2027)",
-    "location": "Los Angeles",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T16:21:32.405656+00:00"
-  },
-  {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120690",
-    "company": "Howmet Aerospace",
-    "role": "Quality Engineer Intern Summer 2027",
-    "location": "Rochester, NY, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T16:31:32.918912+00:00"
-  },
-  {
     "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1",
     "company": "Marvell",
     "role": "Applied AI/ML Research Scientist Intern",
@@ -2998,5 +2848,155 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T23:21:39.893201+00:00"
+  },
+  {
+    "apply_url": "https://careers-leye.icims.com/jobs/3562/job?mobile=true&needsRedirect=false",
+    "company": "Lettuce Entertain You",
+    "role": "Lettuce Corporate Intern - Marketing Analytics",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/GIS-Development-Student_10014333",
+    "company": "Bruce Power",
+    "role": "GIS Development Student Intern",
+    "location": "Tiverton, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331",
+    "company": "State of Wisconsin Investment Board",
+    "role": "Data Scientist Intern",
+    "location": "Madison, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Undergraduate-Summer-Intern_1667793-1",
+    "company": "Centene",
+    "role": "Data Analyst Intern",
+    "location": "Missouri",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Software-Engineer-Intern--Undergraduate-_1667716-1",
+    "company": "Centene",
+    "role": "Software Engineer Intern - Undergraduate",
+    "location": "Missouri",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/RPSNA-Lawrence-KS/Building-and-Systems-Engineering-Intern---Summer-2027_REQ_99055-1",
+    "company": "Amcor",
+    "role": "Building and Systems Engineering Intern - Summer 2027",
+    "location": "RPSNA Lawrence KS",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+    "company": "Moloco",
+    "role": "Software Engineer Intern",
+    "location": "Seattle, WA, Menlo Park, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+    "company": "Moloco",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Seattle, WA, Menlo Park, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+    "company": "Formlabs",
+    "role": "Business Systems Engineer Intern",
+    "location": "Somerville, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
+    "company": "Shamrock Foods Company",
+    "role": "Data Analytics Engineer Intern",
+    "location": "Phoenix, AZ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea",
+    "company": "Shamrock Foods Company",
+    "role": "Produce Analytics Intern",
+    "location": "Phoenix, AZ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf",
+    "company": "Shamrock Foods Company",
+    "role": "Sales Analytics Intern",
+    "location": "Phoenix, AZ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471",
+    "company": "Waste Management",
+    "role": "Data Science Intern",
+    "location": "Franklin, TN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
+    "company": "W.W. Grainger",
+    "role": "Data Science Intern",
+    "location": "Lake Forest, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
+    "company": "W.W. Grainger",
+    "role": "Applied Machine Learning Intern - Applied Machine Learning",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:41:34.379485+00:00"
   }
 ]
