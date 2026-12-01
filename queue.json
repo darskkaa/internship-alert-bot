@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Conshohocken-PA/PhD-Intern--Wireless---AI-ML-_REQ26-1174",
-    "company": "Interdigital",
-    "role": "Ph.D. Intern (Wireless + AI/ML)",
-    "location": "Conshohocken, PA +1 more",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T14:51:33.731697+00:00"
-  },
-  {
     "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/HWIL---Real-Time-Simulation-Intern--Summer-2027-_JR003188",
     "company": "Draper",
     "role": "HWIL & Real Time Simulation Intern (Summer 2027)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T03:11:28.547820+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Engineer--Mechanical-Industrial-_J-00358559",
+    "company": "ASML",
+    "role": "Internship - Engineer (Mechanical/Industrial)",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T03:51:29.507636+00:00"
   }
 ]
