@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T08:11:31.392663+00:00",
+  "last_checked_utc": "2026-12-01T09:01:27.015473+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18872,6 +18872,7 @@
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Software-Engineer--Intern---2027-Ashburn--VA_REF089879W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Ashburn_REF088599W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Ashburn_REF089878W-1",
+    "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Consulting---Analytics--MBA-Intern---Summer-2027_REF091143W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Consulting---Analytics-Intern---Summer-2027_REF089900W",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Job-Posting-Title-Associate-Product-Manager--APM--Intern---Summer-2027_REF088604W",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Engineer--Intern---2027-Austin--TX_REF088544W-1",
@@ -41048,6 +41049,7 @@
     "job:workday:viavisolutions:software-engineering-co-op_260005140-1",
     "job:workday:viavisolutions:software-engineering-co-op_260005308-1",
     "job:workday:visa:business-strategy-intern--data-and-ai-team---summer-2027_ref089884w-2",
+    "job:workday:visa:consulting---analytics--mba-intern---summer-2027_ref091143w-1",
     "job:workday:visa:consulting---analytics-intern---summer-2027_ref089900w",
     "job:workday:visa:data-science-intern--data-and-ai-team---summer-2027_ref089883w",
     "job:workday:visa:data-science-intern--data-and-ai-team---summer-2027_ref089883w-1",
@@ -49155,6 +49157,7 @@
     "visa associate product manager intern apm",
     "visa business strategy intern data and ai team summer 2027",
     "visa consulting analytics intern summer 2027",
+    "visa consulting analytics mba intern summer 2027",
     "visa data science intern",
     "visa data science intern data and ai team",
     "visa data science intern data and ai team summer 2027",

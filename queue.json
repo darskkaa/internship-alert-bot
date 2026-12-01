@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811859",
-    "company": "JP Morgan Chase",
-    "role": "2027 Market Risk Management Internship - Emerging Talent Summer Experience Program",
-    "location": "New York, NY, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T17:01:34.548419+00:00"
-  },
-  {
     "apply_url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379",
     "company": "Nasdaq",
     "role": "Data Engineering Intern - 2027 Summer Internship",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T08:11:31.363584+00:00"
+  },
+  {
+    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Consulting---Analytics--MBA-Intern---Summer-2027_REF091143W-1",
+    "company": "Visa",
+    "role": "Consulting & Analytics, MBA Intern - Summer 2027",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T09:01:26.988626+00:00"
   }
 ]
