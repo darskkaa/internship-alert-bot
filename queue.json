@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Southfield-Michigan-US/Student---Engineering-Co-op_R00261071",
-    "company": "Magna",
-    "role": "Intern - Engineering",
-    "location": "Southfield, Michigan, US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T18:31:22.026238+00:00"
-  },
-  {
     "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---New-Haven---CT/Summer-2027-Laboratory-Automation-Intern--Advanced-Robotics-and-Data-Orchestration_R-264990",
     "company": "Alexion",
     "role": "Summer 2027 Laboratory Automation Intern, Advanced Robotics and Data Orchestration",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T14:21:39.258806+00:00"
+  },
+  {
+    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161",
+    "company": "Amentum",
+    "role": "DOD SkillBridge Intern - Software Engineering",
+    "location": "US-TX-Houston",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T14:31:39.733331+00:00"
   }
 ]
