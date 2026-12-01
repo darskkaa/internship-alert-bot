@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T03:51:29.536198+00:00",
+  "last_checked_utc": "2026-12-01T05:11:21.283731+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17749,6 +17749,7 @@
     "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737",
     "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/TWN---Remote/Test-Engineering-Intern_REQ3730",
     "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/TWN---Remote/Test-Engineering-Intern_REQ3732",
+    "https://semtech.wd1.myworkdayjobs.com/SemtechJobs/job/TWN---Remote/Test-Engineering-Intern_REQ3730-2",
     "https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Attleboro-Massachusetts/Mechanical-Engineer-Intern--Aerospace----Summer-2027_IRC98629",
     "https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Dynapower-South-Burlington-VT/Electrical-Engineer-Intern--Dynapower----Summer-2027_IRC98423",
     "https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Dynapower-South-Burlington-VT/Mechanical-Engineer-Intern--Dynapower----Summer-2027_IRC98334",
@@ -40084,6 +40085,7 @@
     "job:workday:semtech:test-engineer-internship--university-placement-year-2027-_req3737",
     "job:workday:semtech:test-engineering-intern_req3667",
     "job:workday:semtech:test-engineering-intern_req3730",
+    "job:workday:semtech:test-engineering-intern_req3730-2",
     "job:workday:semtech:test-engineering-intern_req3732",
     "job:workday:semtech:validation-engineering-intern_req3618",
     "job:workday:semtech:validation-engineering-intern_req3628",
