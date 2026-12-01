@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T16:11:40.019041+00:00",
+  "last_checked_utc": "2026-12-01T16:51:34.587712+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5641,6 +5641,7 @@
     "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45288",
     "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45321",
     "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45478",
+    "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917",
     "https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25529",
     "https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155427",
     "https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155451",
@@ -30543,6 +30544,7 @@
     "job:oracle:egay.fa.us6.oraclecloud.com:45288",
     "job:oracle:egay.fa.us6.oraclecloud.com:45321",
     "job:oracle:egay.fa.us6.oraclecloud.com:45478",
+    "job:oracle:egay.fa.us6.oraclecloud.com:45917",
     "job:oracle:egud.fa.us2.oraclecloud.com:155427",
     "job:oracle:egud.fa.us2.oraclecloud.com:155451",
     "job:oracle:egud.fa.us2.oraclecloud.com:155461",
@@ -44012,6 +44014,7 @@
     "notion software engineer intern summer 2027",
     "notion software engineering intern frontend summer 2027",
     "notion software engineering intern ios summer 2027",
+    "nov engineering intern oil gas industry",
     "nov forward deployed engineer intern",
     "nov marketing and data analyst intern",
     "nov mechanical engineering intern",

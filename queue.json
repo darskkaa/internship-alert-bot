@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000163546809",
-    "company": "Intuitive Surgical",
-    "role": "Product Management MBA Intern",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T21:01:43.129259+00:00"
-  },
-  {
     "apply_url": "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Florence-Kentucky-United-States/Manufacturing-Engineering-Co-Op_R26_00665",
     "company": "Regal Rexnord",
     "role": "Manufacturing Engineering Co-Op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T16:11:39.990539+00:00"
+  },
+  {
+    "apply_url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917",
+    "company": "NOV",
+    "role": "Engineering Intern (Oil & Gas Industry)",
+    "location": "Midland, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T16:51:34.558430+00:00"
   }
 ]
