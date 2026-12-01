@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606205",
-    "company": "WTW",
-    "role": "Early Careers: Corporate Risk and Broking (CRB)- Internship - Broking Placement- Multiple Locations - 2027",
-    "location": "Houston, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T15:31:30.204638+00:00"
-  },
-  {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Commercial-Banking-Rotational-Internship--Office-of-Chief-Data---Analytics--Business-Enablement-and-Strategic-Initiatives---Summer-2027---4-Months_R260032429-2",
-    "company": "Bank of Montreal",
-    "role": "Commercial Banking Rotational Internship (Office of Chief Data & Analytics, Business Enablement and Strategic Initiatives), Summer 2027 - 4 Months",
-    "location": "Toronto, ON, CAN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T15:41:26.768891+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002",
-    "company": "iCapital Network",
-    "role": "SI and Annuities Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T15:41:26.768891+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009",
     "company": "Fanatics",
     "role": "Product Management Intern - Card Tech",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T05:41:24.145408+00:00"
+  },
+  {
+    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Design-Intern_Req39730-2",
+    "company": "iHeartMedia",
+    "role": "UX Design Intern",
+    "location": "New York, NY (55th St)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T06:21:24.031639+00:00"
+  },
+  {
+    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3",
+    "company": "iHeartMedia",
+    "role": "UX Research Team Intern",
+    "location": "New York, NY (55th St)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T06:21:24.031639+00:00"
+  },
+  {
+    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
+    "company": "iHeartMedia",
+    "role": "Sales Research Insights Intern",
+    "location": "New York, NY (55th St)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T06:21:24.031639+00:00"
   }
 ]
