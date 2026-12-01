@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T05:11:21.283731+00:00",
+  "last_checked_utc": "2026-12-01T05:41:24.174702+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17496,6 +17496,7 @@
     "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Atlanta/Project-Engineer-Intern_R-102002",
     "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Atlanta/Project-Engineer-Intern_R-102004",
     "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Atlanta/Project-Engineer-Intern_R-102078",
+    "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Atlanta/Safety-Engineer-Intern---Jan--Co-Op-2027_R-102457",
     "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Atlanta/Safety-Engineer-Intern_R-102039",
     "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Austin/Project-Engineer-Intern_R-102095",
     "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Cedar-Rapids/Field-Engineer-Intern_R-102165",
@@ -39889,6 +39890,7 @@
     "job:workday:ryancompanies:project-engineer-intern_r-102225",
     "job:workday:ryancompanies:project-engineer-intern_r-102247",
     "job:workday:ryancompanies:project-engineer-intern_r-102269",
+    "job:workday:ryancompanies:safety-engineer-intern---jan--co-op-2027_r-102457",
     "job:workday:ryancompanies:safety-engineer-intern_r-102039",
     "job:workday:ryancompanies:safety-engineer-intern_r-102040",
     "job:workday:ryancompanies:safety-engineer-intern_r-102041",
@@ -46322,6 +46324,7 @@
     "ryan companies project engineer intern mission critical",
     "ryan companies project engineer intern summer 2027",
     "ryan companies safety engineer intern",
+    "ryan companies safety engineer intern jan coop 2027",
     "ryan companies scheduling engineer intern",
     "ryan software development intern",
     "ryan software engineer intern",
