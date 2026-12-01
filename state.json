@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T13:31:30.577116+00:00",
+  "last_checked_utc": "2026-12-01T14:11:31.384165+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -4660,6 +4660,7 @@
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/XMLNAME-2027-Summer-Corporate-Intern---Product-Support-Engineering_R0000391403",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Pontiac-Illinois/XMLNAME-2027-Part-Time-Intern---Engineering_R0000399906",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/San-Diego-California/Oil-and-Gas-Project-Application-Engineering-Intern_R0000403393-1",
+    "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Tianjin-Tianjin/Engineering-Intern_R0000407240-1",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Smart-Manufacturing-Engineering-Intern_R0000394667",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Software-Intern_R0000401086",
     "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Channelview-Texas/XMLNAME-2027-Manufacturing-Engineer-Intern_R0000398054",
@@ -22602,6 +22603,7 @@
     "caterpillar inc 2027 summer corporate intern information technology",
     "caterpillar inc 2027 summer corporate intern product support engineering",
     "caterpillar inc 2027 summer intern information technology",
+    "caterpillar inc engineering intern",
     "caterpillar inc oil and gas project application engineering intern",
     "caterpillar inc smart manufacturing engineering intern",
     "caterpillar inc software intern",
@@ -33901,6 +33903,7 @@
     "job:workday:carrier:test-engineering-intern---summer_30220233",
     "job:workday:cartech:business-continuity-data-analyst---reporting-intern_27047",
     "job:workday:cat:design-engineer--intern-_r0000402100",
+    "job:workday:cat:engineering-intern_r0000407240-1",
     "job:workday:cat:engineering-student-internship--tijuana--mx-_r0000397243",
     "job:workday:cat:engineering-student-internship_r0000397241",
     "job:workday:cat:intern-mechanical-engineer_r0000402860",
