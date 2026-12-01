@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T00:11:50.957305+00:00",
+  "last_checked_utc": "2026-12-01T00:21:31.913704+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -13240,6 +13240,7 @@
     "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
     "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply",
     "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
+    "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
     "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
     "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
     "https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db/apply",
@@ -29895,6 +29896,7 @@
     "job:lever:1bcb2094-e52d-4af9-9eee-2bcd655536ca",
     "job:lever:1bdf3754-5649-4a50-913e-b05140cb004f",
     "job:lever:1be0e71a-cf7f-4966-8532-09e6f40bb9dc",
+    "job:lever:1e4756a9-74a7-4406-b5d5-6c708db9d92d",
     "job:lever:200a293f-71ce-4982-a100-ac4b500c4cf7",
     "job:lever:208dd5a2-29b0-4a1a-83b9-b63bd80b1c9c",
     "job:lever:220e4082-4102-4989-8dac-4d8a2172f04a",
@@ -49708,6 +49710,7 @@
     "zoox hardware engineer intern vehicle systems",
     "zoox hardware engineer intern vehicle systems summer 2027",
     "zoox information technology applications intern summer 2027",
+    "zoox phd data scientist intern summer 2027",
     "zoox phd software engineer intern autonomy software summer 2027",
     "zoox program manager infrastructure operations intern summer 2027",
     "zoox safety reporting benchmarking intern",
