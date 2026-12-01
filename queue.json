@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PCT/Research-Intern---Multimodal-Perception--VLA-Models--and-Autonomous-Robotics_R-32261",
-    "company": "Varian",
-    "role": "Research Intern - Multimodal Perception, VLA Models, and Autonomous Robotics",
-    "location": "PCT",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T16:11:20.177210+00:00"
-  },
-  {
     "apply_url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/RPSNA-Lawrence-KS/Thermoform-Engineering-Intern---Summer-2027_REQ_98994",
     "company": "Amcor",
     "role": "Thermoform Engineering Intern - Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T06:51:32.212534+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+    "company": "GoFundMe",
+    "role": "Decision Science Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T07:41:27.940371+00:00"
   }
 ]
