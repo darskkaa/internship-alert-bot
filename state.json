@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T20:31:25.126654+00:00",
+  "last_checked_utc": "2026-12-01T20:51:26.482070+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9214,6 +9214,7 @@
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10637",
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10680",
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10681",
+    "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11153",
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154",
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11167",
@@ -31419,6 +31420,7 @@
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:10637",
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:10680",
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:10681",
+    "job:oracle:ibwujb.fa.ocs.oraclecloud.com:11150",
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:11153",
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:11154",
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:11167",
@@ -45519,6 +45521,7 @@
     "ralliant process engineer intern summer 2027",
     "ralliant process manufacturing engineering intern summer 2027",
     "ralliant research and development coop",
+    "ralliant software architecture intern summer 2027",
     "ralliant software design engineer intern",
     "ralliant software design engineer intern summer 2027",
     "ralliant software engineer intern",

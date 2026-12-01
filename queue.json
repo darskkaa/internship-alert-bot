@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false",
-    "company": "Charles Schwab",
-    "role": "Treasury Modeling Intern",
-    "location": "Lone Tree, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T01:41:22.896406+00:00"
-  },
-  {
     "apply_url": "https://careers.kimley-horn.com/jobs/29737?icims=1&lang=en-us",
     "company": "Kimley-Horn",
     "role": "Data Science Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T20:31:25.100759+00:00"
+  },
+  {
+    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
+    "company": "Ralliant",
+    "role": "Software Architecture Intern (Summer 2027)",
+    "location": "Beaverton, OR, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T20:51:26.450934+00:00"
   }
 ]
