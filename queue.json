@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Seqirus-USA---NC---Holly-Springs/Process-Engineering-Summer-Intern_R-296562",
-    "company": "CSL",
-    "role": "Process Engineering Summer Intern",
-    "location": "Seqirus USA - NC - Holly Springs",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:31:20.682460+00:00"
-  },
-  {
-    "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Cybersecurity-Intern_REQ-10125117",
-    "company": "ING",
-    "role": "Cybersecurity Intern",
-    "location": "Bruxelles Avenue Marnix (ING)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:41:19.157250+00:00"
-  },
-  {
     "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/AI-Engineer-intern-_REQ-10125241",
     "company": "ING",
     "role": "AI Engineer(intern)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T15:51:44.496995+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Dayton/Systems-Engineering-Intern---Electrical-Engineering---Computer-Engineering-Science--Electric-Power----US---Summer-2027_R5030137-1",
+    "company": "GE Aerospace",
+    "role": "Systems Engineering Intern - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Summer 2027",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T16:01:59.925139+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232",
+    "company": "ASML",
+    "role": "Internship - Test Bench Automation",
+    "location": "San Diego, CA, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T16:01:59.925139+00:00"
   }
 ]
