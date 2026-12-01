@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Data-Visualization---Process-Tooling-Intern_R2880422",
-    "company": "Sanofi",
-    "role": "Data Visualization & Process Tooling Intern",
-    "location": "Gent",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T13:51:33.908729+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2",
-    "company": "GE Vernova",
-    "role": "GE Vernova Engineering Automation Internship - Summer 2027",
-    "location": "Charleroi USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T14:21:41.077323+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2",
-    "company": "GE Vernova",
-    "role": "GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027",
-    "location": "Charleroi USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T14:21:41.077323+00:00"
-  },
-  {
     "apply_url": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Conshohocken-PA/PhD-Intern--Wireless---AI-ML-_REQ26-1174",
     "company": "Interdigital",
     "role": "Ph.D. Intern (Wireless + AI/ML)",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T02:51:22.084441+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
+    "company": "NVIDIA",
+    "role": "Hardware Applications Engineer Intern - Physical AI",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T03:11:28.547820+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266",
+    "company": "Roche",
+    "role": "Computational Science Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T03:11:28.547820+00:00"
+  },
+  {
+    "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
+    "company": "Zebra Technologies",
+    "role": "Product Management Intern - Gen AI",
+    "location": "Holtsville, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T03:11:28.547820+00:00"
   }
 ]
