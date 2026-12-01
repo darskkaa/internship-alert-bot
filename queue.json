@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1",
-    "company": "Plains All American Pipeline",
-    "role": "Operations Management System Intern - Digital & AI Innovation",
-    "location": "Houston, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T10:42:12.428197+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI---Automation-Intern--Data-Access-and-Sharing--Basel--6-months-_202610-127145",
     "company": "Roche",
     "role": "AI & Automation Intern, Data Access and Sharing (Basel, 6 months)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T01:01:34.500413+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+    "company": "Snorkel AI",
+    "role": "Research Internship \u2014 Open Benchmarks Red Team",
+    "location": "San Francisco, CA (Hybrid)",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T01:31:31.652799+00:00"
   }
 ]

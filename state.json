@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T01:01:34.530250+00:00",
+  "last_checked_utc": "2026-12-01T01:31:31.680497+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -11155,6 +11155,7 @@
     "https://job-boards.greenhouse.io/smartlyio/jobs/6186907004",
     "https://job-boards.greenhouse.io/smartlyio/jobs/6192857004",
     "https://job-boards.greenhouse.io/snorkelai/jobs/6146378004",
+    "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
     "https://job-boards.greenhouse.io/solutions/jobs/4711210006",
     "https://job-boards.greenhouse.io/solutions/jobs/4715294006",
     "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6210692004",
@@ -28793,6 +28794,7 @@
     "job:greenhouse:6271200004",
     "job:greenhouse:6271338004",
     "job:greenhouse:6271345004",
+    "job:greenhouse:6275128004",
     "job:greenhouse:6283663003",
     "job:greenhouse:6329460002",
     "job:greenhouse:6514169003",
@@ -46947,6 +46949,7 @@
     "smiths detection engineering intern braid design",
     "snap generative media research intern",
     "snorkel ai ai researcher intern",
+    "snorkel ai research internship open benchmarks red team",
     "snowflake applied ai intern warsaw",
     "snowflake product management intern",
     "snowflake product management intern summer 2027",
