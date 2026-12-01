@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414452",
-    "company": "Bandwidth",
-    "role": "Software Engineer Intern",
-    "location": "Raleigh, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T03:11:19.325232+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163602429",
-    "company": "NBCUniversal",
-    "role": "Universal Studios Hollywood, Finance & Strategy, Business Analytics & Industrial Engineering Internship \u2013 Summer 2027",
-    "location": "Universal City, CALIFORNIA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T03:11:19.325232+00:00"
-  },
-  {
     "apply_url": "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Tijuana-Baja-California/Intern-Mechanical-Engineer_R0000402860",
     "company": "Solar Turbines",
     "role": "Intern Mechanical Engineer",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T22:01:47.147900+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Radford/XMLNAME-2027-Engineering-Intern---Radford-VA_R10262600",
+    "company": "Northrop Grumman",
+    "role": "2027 Engineering Intern - Radford VA",
+    "location": "United States-Virginia-Radford",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T22:11:32.000978+00:00"
+  },
+  {
+    "apply_url": "https://mizuho.wd1.myworkdayjobs.com/Mizuho_Confidential/job/New-York-NY-1271-AOA6th-Ave/XMLNAME-2027-Portfolio-Management---Project-Finance-Summer-Intern_R7591",
+    "company": "Mizuho Securities USA",
+    "role": "2027 Portfolio Management - Project Finance Summer Intern",
+    "location": "New York, NY (1271 AOA/6th Ave)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T22:11:32.000978+00:00"
   }
 ]
