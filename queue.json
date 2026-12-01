@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Tijuana-Baja-California/Intern-Mechanical-Engineer_R0000402860",
-    "company": "Solar Turbines",
-    "role": "Intern Mechanical Engineer",
-    "location": "Tijuana, Baja California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T04:11:28.284334+00:00"
-  },
-  {
     "apply_url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
     "company": "Amazon",
     "role": "Front-End Engineer Internship \u2013 2027 (US)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T22:11:32.000978+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069",
+    "company": "Proofpoint",
+    "role": "Software Engineer Intern",
+    "location": "Pittsburgh, PA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T22:51:19.529793+00:00"
   }
 ]
