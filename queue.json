@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/AI-Engineer-intern-_REQ-10125241",
-    "company": "ING",
-    "role": "AI Engineer(intern)",
-    "location": "Bruxelles Avenue Marnix (ING)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:41:19.157250+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627",
-    "company": "Apex",
-    "role": "Mechanical Ground Systems Engineering Internship (Summer 2027)",
-    "location": "Los Angeles",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:51:19.660286+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000163546179",
-    "company": "AECOM",
-    "role": "Civil/Transportation Engineering Intern/Co-op",
-    "location": "Burnaby, BC, Canada",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:51:19.660286+00:00"
-  },
-  {
-    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
-    "company": "Draper",
-    "role": "Simulation Engineering Intern (Summer 2027)",
-    "location": "Cambridge, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:52:35.708873+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d",
-    "company": "Apex",
-    "role": "Software Engineer, Test Automation Internship (Summer 2027)",
-    "location": "Los Angeles",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:52:35.708873+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000163546809",
     "company": "Intuitive Surgical",
     "role": "Product Management MBA Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T16:01:59.925139+00:00"
+  },
+  {
+    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591",
+    "company": "QTS",
+    "role": "Software Engineering & DevOps Intern",
+    "location": "Ashburn, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T16:11:39.990539+00:00"
+  },
+  {
+    "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
+    "company": "BlackRock",
+    "role": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T16:11:39.990539+00:00"
+  },
+  {
+    "apply_url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284",
+    "company": "Verizon Communications",
+    "role": "Marketing Technology Engineering Intern",
+    "location": "Basking Ridge, Bernards, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T16:11:39.990539+00:00"
+  },
+  {
+    "apply_url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
+    "company": "Tokio Marine North America Services",
+    "role": "Information Technology Intern",
+    "location": "Bala Cynwyd, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T16:11:39.990539+00:00"
+  },
+  {
+    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Suwanee-GA/Summer-2027-Internship--Process-Analytics---Technology-Delivery-Team_R2026-1907",
+    "company": "QTS",
+    "role": "Summer 2027 Internship: Process Analytics - Technology Delivery Team",
+    "location": "Suwanee, GA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T16:11:39.990539+00:00"
   }
 ]
