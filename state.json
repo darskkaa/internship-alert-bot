@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T14:11:31.384165+00:00",
+  "last_checked_utc": "2026-12-01T14:21:39.286412+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6884,6 +6884,7 @@
     "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Subang/IT-Support-Intern_R5038715-1",
     "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Subang/IT-Support-Intern_R5041969-1",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Barueri/LATAM-Technical-Training-Intern_R4049054-1",
+    "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Intern-Advanced-Manufacturing-Engineering_R4050326-1",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Krakow/Software-Engineer-Intern_R4040613",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/OH05-01-Beachwood-Science-Park-Drive/Algorithms-Research-Intern_R4047143-1",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Information-Technology-Development-Program---Internship_R4043927-1",
@@ -24858,6 +24859,7 @@
     "ge healthcare engineering development program intern hardware",
     "ge healthcare engineering development program intern software",
     "ge healthcare information technology development program internship",
+    "ge healthcare intern advanced manufacturing engineering",
     "ge healthcare latam technical training intern",
     "ge healthcare software engineer intern",
     "ge healthcare summer 2027 data analytics intern",
@@ -35117,6 +35119,7 @@
     "job:workday:gehc:edison-engineering-development-program-intern---software_r4043933-2",
     "job:workday:gehc:edison-engineering-development-program-internship---hardware_r4043923-1",
     "job:workday:gehc:information-technology-development-program---internship_r4043927-1",
+    "job:workday:gehc:intern-advanced-manufacturing-engineering_r4050326-1",
     "job:workday:gehc:latam-technical-training-intern_r4049054-1",
     "job:workday:gehc:software-engineer-intern_r4040613",
     "job:workday:gehc:software-engineering-summer-intern-2027_r4046481-1",

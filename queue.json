@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273590007",
-    "company": "Tenstorrent",
-    "role": "IT Systems Administrator Co-Op",
-    "location": "Toronto, Ontario, Canada",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T18:01:41.129693+00:00"
-  },
-  {
     "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Southfield-Michigan-US/Student---Engineering-Co-op_R00261071",
     "company": "Magna",
     "role": "Intern - Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T14:11:31.356247+00:00"
+  },
+  {
+    "apply_url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Intern-Advanced-Manufacturing-Engineering_R4050326-1",
+    "company": "GE Healthcare",
+    "role": "Intern Advanced Manufacturing Engineering",
+    "location": "Florence SC USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T14:21:39.258806+00:00"
   }
 ]
