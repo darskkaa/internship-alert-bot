@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---New-Haven---CT/Summer-2027-Laboratory-Automation-Intern--Advanced-Robotics-and-Data-Orchestration_R-264990",
-    "company": "Alexion",
-    "role": "Summer 2027 Laboratory Automation Intern, Advanced Robotics and Data Orchestration",
-    "location": "US - New Haven - CT",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T18:31:22.026238+00:00"
-  },
-  {
     "apply_url": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/XMLNAME-2026-Summer-MBA-Intern---Fixed-Income--Credit-Research-_84641",
     "company": "T. Rowe Price",
     "role": "2027 Summer MBA Intern \u2013 Fixed Income (Credit Research)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T14:31:39.733331+00:00"
+  },
+  {
+    "apply_url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Hosting-Intern---Summer-2027_R9956",
+    "company": "Great American Insurance Company",
+    "role": "IT Hosting Intern - Summer 2027",
+    "location": "Cincinnati, OH (USA)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:11:37.764477+00:00"
   }
 ]
