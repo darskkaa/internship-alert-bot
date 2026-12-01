@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163583264",
-    "company": "NBCUniversal",
-    "role": "Universal Studios Hollywood, Technical Services, Mechanical Engineering Internship \u2013 Summer 2027",
-    "location": "Universal City, CALIFORNIA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T01:41:22.896406+00:00"
-  },
-  {
-    "apply_url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineering-Intern--Electronics---Summer-2027_REQ-1000052694",
-    "company": "Stanley Black & Decker",
-    "role": "Engineering Intern, Electronics - Summer 2027",
-    "location": "Towson, MD, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T02:21:22.236857+00:00"
-  },
-  {
     "apply_url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/XMLNAME-2027-Summer-Internship---Product-Design_REQ-12991",
     "company": "Q2",
     "role": "2027 Summer Internship - Product Design",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T21:01:56.753601+00:00"
+  },
+  {
+    "apply_url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143",
+    "company": "CIBC",
+    "role": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
+    "location": "Boston, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T21:41:43.457882+00:00"
+  },
+  {
+    "apply_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Utah-Valley-Hospital/System-Support-Intern_R190633",
+    "company": "Intermountain Healthcare",
+    "role": "System Support Intern",
+    "location": "Intermountain Health Utah Valley Hospital",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T21:41:43.457882+00:00"
   }
 ]
