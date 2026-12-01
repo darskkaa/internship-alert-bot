@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T13:21:28.411663+00:00",
+  "last_checked_utc": "2026-12-01T13:31:30.577116+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6269,6 +6269,7 @@
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer--Transmission-and-Distribution-Standards-Engineering-Intern--MA--Hybrid-Schedule-_R-032409",
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Windsor-CT/XMLNAME-2027-Summer---Grid-Operations-Technology-Intern_R-032516",
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Yarmouth-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Hybrid-Schedule-_R-032402",
+    "https://exclusivenetworks.wd103.myworkdayjobs.com/Exclusive-Networks-Career/job/Son/Data-Quality---Business-Data-Analyst-Intern_JR2841-1",
     "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Applied-Science-Intern---Masters---2027---Austin--San-Jose--Seattle_R-110379",
     "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Applied-Science-Intern---PhD---2027---Austin--San-Jose--Seattle_R-110382",
     "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585",
@@ -24311,6 +24312,7 @@
     "excellus bcbs college operations analyst intern",
     "excellus bcbs healthcare analytics intern healthcare analytics",
     "excellus bcbs software engineering intern",
+    "exclusive networks data quality business data analyst intern",
     "exegy software automation developer intern",
     "exegy software engineer intern",
     "exegy stagiaire en d\u00e9veloppement logiciel software developer intern",
@@ -34788,6 +34790,7 @@
     "job:workday:eversource:xmlname-2027-summer-distribution-engineering-intern--tilton--nh-hybrid-schedule-_r-032407",
     "job:workday:eversource:xmlname-2027-summer-grid-ops-technology-intern--nh-_r-032518",
     "job:workday:eversource:xmlname-2027-telecommunications-engineering-intern_r-031906",
+    "job:workday:exclusivenetworks:data-quality---business-data-analyst-intern_jr2841-1",
     "job:workday:expedia:applied-science-intern---masters---2027---austin--san-jose--seattle_r-110379",
     "job:workday:expedia:applied-science-intern---masters---2027---austin--san-jose--seattle_r-110379-1",
     "job:workday:expedia:applied-science-intern---masters---2027---london_r-110540",

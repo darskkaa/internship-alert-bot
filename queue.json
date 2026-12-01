@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Colorado-Fort-Collins/Design-Verification-Intern-2027_JR0287637",
-    "company": "Intel",
-    "role": "Design Verification Intern 2027",
-    "location": "4 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T17:31:27.597113+00:00"
-  },
-  {
     "apply_url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---RAF-Lossiemouth-United-Kingdom/Test---Evaluation-Intern-2027---12-Month-Placement_JR2026530394",
     "company": "The Boeing Company",
     "role": "Test & Evaluation Intern 2027 - 12 Month Placement",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T13:21:28.381466+00:00"
+  },
+  {
+    "apply_url": "https://exclusivenetworks.wd103.myworkdayjobs.com/Exclusive-Networks-Career/job/Son/Data-Quality---Business-Data-Analyst-Intern_JR2841-1",
+    "company": "Exclusive Networks",
+    "role": "Data Quality & Business Data Analyst Intern",
+    "location": "Son",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T13:31:30.547838+00:00"
   }
 ]
