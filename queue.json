@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009",
-    "company": "Fanatics",
-    "role": "Product Management Intern - Card Tech",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T15:41:26.768891+00:00"
-  },
-  {
-    "apply_url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PCT/Research-Intern---Computer-Vision-and-Robotics-for-Interventional-AI_R-32162",
-    "company": "Varian",
-    "role": "Research Intern - Computer Vision and Robotics for Interventional AI",
-    "location": "PCT",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T16:11:20.177210+00:00"
-  },
-  {
     "apply_url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PCT/Research-Intern---Multimodal-Perception--VLA-Models--and-Autonomous-Robotics_R-32261",
     "company": "Varian",
     "role": "Research Intern - Multimodal Perception, VLA Models, and Autonomous Robotics",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T06:21:24.031639+00:00"
+  },
+  {
+    "apply_url": "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Cyber-Security-Intern_R2026440",
+    "company": "Blue Cross and Blue Shield of Kansas",
+    "role": "Cyber Security Intern",
+    "location": "Topeka",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T06:51:32.212534+00:00"
+  },
+  {
+    "apply_url": "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Cyber-security-IAM-intern_R2026439",
+    "company": "Blue Cross and Blue Shield of Kansas",
+    "role": "Cyber security/IAM intern",
+    "location": "Topeka",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T06:51:32.212534+00:00"
   }
 ]

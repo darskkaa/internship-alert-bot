@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T06:21:24.053860+00:00",
+  "last_checked_utc": "2026-12-01T06:51:32.235762+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3134,6 +3134,8 @@
     "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Daytona-Beach-FL-USA/Technology-Solutions-Intern_R26_0000003183",
     "https://bbva.wd3.myworkdayjobs.com/BBVA/job/BBVA-One-Canada-Square-44th-Floor-Canary-Wharf--London-E14-5AA-UK/Business-Administration-Intern---Engineering_JR00116970",
     "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Application-Developer---Intern_R2026355",
+    "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Cyber-Security-Intern_R2026440",
+    "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Cyber-security-IAM-intern_R2026439",
     "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/RPA-Engineering-Developer-Intern_R2026350",
     "https://bcbsla.wd1.myworkdayjobs.com/Generation_Blue/job/Corporate---Baton-Rouge-LA/CW-Security-Operation-Center-Engineer-Intern--Fall-2026--Starting-in-December-_R12127",
     "https://bcbsla.wd1.myworkdayjobs.com/Generation_Blue/job/Corporate---Baton-Rouge-LA/Healthcare-Price-and-Transparency-Data-Analyst-Intern_R11903",
@@ -21831,6 +21833,8 @@
     "bloom energy rmcc data science intern",
     "bloom energy rmcc systems engineering intern",
     "blue cross and blue shield of kansas application developer intern",
+    "blue cross and blue shield of kansas cyber security intern",
+    "blue cross and blue shield of kansas cyber securityiam intern",
     "blue cross and blue shield of kansas rpa engineer intern",
     "blue cross blue shield of michigan 2027 summer intern data analytics hedis",
     "blue cross blue shield of michigan 2027 summer intern data analytics program performance",
@@ -33370,6 +33374,8 @@
     "job:workday:bbinsurance:wholesale-risk-management---insurance-intern_r26_0000004070",
     "job:workday:bbva:business-administration-intern---engineering_jr00116970",
     "job:workday:bcbsks:application-developer---intern_r2026355",
+    "job:workday:bcbsks:cyber-security-iam-intern_r2026439",
+    "job:workday:bcbsks:cyber-security-intern_r2026440",
     "job:workday:bcbsla:cw-security-operation-center-engineer-intern--fall-2026--starting-in-december-_r12127",
     "job:workday:bcbsla:healthcare-price-and-transparency-data-analyst-intern_r11903",
     "job:workday:bci:ai-and-automation-engineer-co-op-internship--winter---summer-2027-_jr101597-1",
