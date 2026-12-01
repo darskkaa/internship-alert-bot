@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Florence-Kentucky-United-States/Manufacturing-Engineering-Co-Op_R26_00665",
-    "company": "Regal Rexnord",
-    "role": "Manufacturing Engineering Co-Op",
-    "location": "Florence, Kentucky, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T21:11:17.221483+00:00"
-  },
-  {
-    "apply_url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Standards-Assurance-and-Risk-Monitoring_JR26071467",
-    "company": "Manulife Financial",
-    "role": "Summer Intern 2027 - Standards Assurance and Risk Monitoring",
-    "location": "Toronto, Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T21:42:03.651365+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-MFRM-Projects---GRM--Retail-Risk-Modeling-Intern_R-0000193429",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Winter MFRM Projects - GRM, Retail Risk Modeling Intern",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T22:12:05.290420+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807",
-    "company": "Super",
-    "role": "Data Engineering Intern",
-    "location": "Canada",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T22:52:03.477338+00:00"
-  },
-  {
     "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
     "company": "Lightmatter",
     "role": "Design Verification, Intern Summer 2027",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T16:51:34.558430+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/FPGA-ASIC-Engineer-Intern--Summer-2027-_01892077",
+    "company": "RTX",
+    "role": "FPGA/ASIC Engineer Intern (Summer 2027)",
+    "location": "US-IA-CEDAR RAPIDS-108 ~ 400 Collins Rd NE ~ BLDG 108",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T17:11:43.641591+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Magna/XMLNAME-2027-Industrial-Safety-Engineering-Intern--Spring----Magna-UT_R10262501",
+    "company": "Northrop Grumman",
+    "role": "2027 Industrial Safety Engineering Intern (Spring) - Magna UT",
+    "location": "United States-Utah-Magna",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T17:11:43.641591+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Environmental-Health-and-Safety-Engineer-Intern---Charlottesville-VA_R10262497",
+    "company": "Northrop Grumman",
+    "role": "2027 Environmental Health and Safety Engineer Intern - Charlottesville VA",
+    "location": "United States-Virginia-Charlottesville",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T17:11:43.641591+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1",
+    "company": "GE Aerospace",
+    "role": "GE Aerospace Research - 2027 Internship: Enterprise Optimization",
+    "location": "Niskayuna",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T17:11:43.641591+00:00"
   }
 ]
