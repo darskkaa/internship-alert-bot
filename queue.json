@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003",
-    "company": "Neuralink",
-    "role": "Electrical Test Engineer Intern",
-    "location": "South San Francisco, California, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T00:02:15.910118+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Electronics-Engineer-Intern---Manhattan-Beach-CA_R10262095",
-    "company": "Northrop Grumman",
-    "role": "2027 Electronics Engineer Intern - Manhattan Beach CA",
-    "location": "United States-California-Manhattan Beach",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T00:12:01.850091+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Digital-Engineer-Intern---Manhattan-Beach-CA_R10262090",
     "company": "Northrop Grumman",
     "role": "2027 Digital Engineer Intern - Manhattan Beach CA",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T17:41:28.876397+00:00"
+  },
+  {
+    "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Monitoring-Internship---Summer-2027_35072",
+    "company": "CME Group",
+    "role": "Cyber Defense Monitoring Internship - Summer 2027",
+    "location": "Chicago - 20 S. Wacker",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T18:11:44.218826+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Undergraduate-Summer-Intern_1667798",
+    "company": "Centene",
+    "role": "Pharmacy Services Data Analytics Undergraduate Summer Intern",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T18:11:44.218826+00:00"
   }
 ]
