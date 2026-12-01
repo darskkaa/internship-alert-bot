@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379",
-    "company": "Nasdaq",
-    "role": "Data Engineering Intern - 2027 Summer Internship",
-    "location": "Denver-18 Street",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T17:11:35.205171+00:00"
-  },
-  {
     "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Electrical-Imagery-Test---Design-Engineer-Spring-Intern_R0176177",
     "company": "Amentum",
     "role": "Intern - Electrical/Imagery Test & Design Engineer Spring Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T09:01:26.988626+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520",
+    "company": "Intel",
+    "role": "Compiler Engineer Graduate Intern",
+    "location": "US, California, Folsom",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T09:21:26.824911+00:00"
   }
 ]

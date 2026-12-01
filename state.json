@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T09:01:27.015473+00:00",
+  "last_checked_utc": "2026-12-01T09:21:26.858616+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9388,6 +9388,7 @@
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Signal-integrity-AI-enabling-intern_JR0289302",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Software-Engineer-Graduate-Intern_JR0286489",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/CPU-Core-Physical-Design-Technical-Graduate-Intern--Spring_JR0287613",
+    "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/Information-Security-Engineer-Undergraduate-Intern_JR0287588",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/Software-Development-Graduate-Intern_JR0285451-1",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Santa-Clara/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288138",
@@ -26631,6 +26632,7 @@
     "intel aidriven physical design engineering phd intern",
     "intel aiml software app development intern",
     "intel cloud analytics application phd intern",
+    "intel compiler engineer graduate intern",
     "intel compiler engineering graduate intern",
     "intel compiler engineering intern",
     "intel compiler engineering undergraduate intern sycl runtime",
@@ -36934,6 +36936,7 @@
     "job:workday:intel:ai-solutions-engineering-graduate-intern_jr0286546",
     "job:workday:intel:ai-solutions-engineering-undergraduate-intern_jr0286629",
     "job:workday:intel:cloud-analytics---application-phd-intern_jr0288170",
+    "job:workday:intel:compiler-engineer-graduate-intern_jr0287520",
     "job:workday:intel:compiler-engineering-graduate-intern_jr0287933",
     "job:workday:intel:compiler-engineering-intern_jr0287934",
     "job:workday:intel:compiler-engineering-undergraduate-intern---sycl-runtime_jr0286849",
