@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
-    "company": "Lightmatter",
-    "role": "Design Verification, Intern Summer 2027",
-    "location": "Mountain View, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T23:02:07.442691+00:00"
-  },
-  {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829",
-    "company": "WSP",
-    "role": "Geographic Information Systems Science Intern - Summer 2027",
-    "location": "Denver, CO, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T23:12:04.461870+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/gitai/jobs/5494154008",
     "company": "GITAI",
     "role": "Field Test Operations Intern (January 2027 Start)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T17:11:43.641591+00:00"
+  },
+  {
+    "apply_url": "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Warminster-PA/HSS-Automation-Engineer-Intern_JR0049960",
+    "company": "ALFA LAVAL",
+    "role": "HSS Automation Engineer Intern",
+    "location": "Warminster, PA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T17:31:44.816599+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+    "company": "Snorkel AI",
+    "role": "Research Internship \u2014  Frontier Benchmarks & Environments",
+    "location": "San Francisco, CA (Hybrid)",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T17:31:44.816599+00:00"
   }
 ]
