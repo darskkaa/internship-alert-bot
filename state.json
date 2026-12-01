@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T18:51:42.073563+00:00",
+  "last_checked_utc": "2026-12-01T19:11:46.533362+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -11287,6 +11287,7 @@
     "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
     "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007",
     "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264424007",
+    "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007",
     "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273590007",
     "https://job-boards.greenhouse.io/testnisc/jobs/8167883",
     "https://job-boards.greenhouse.io/testnisc/jobs/8167884",
@@ -28387,6 +28388,7 @@
     "job:greenhouse:5273039007",
     "job:greenhouse:5273149007",
     "job:greenhouse:5273167007",
+    "job:greenhouse:5273589007",
     "job:greenhouse:5273590007",
     "job:greenhouse:5274037007",
     "job:greenhouse:5274361007",
