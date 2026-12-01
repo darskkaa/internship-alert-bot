@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/RPSNA-Lawrence-KS/Thermoform-Engineering-Intern---Summer-2027_REQ_98994",
-    "company": "Amcor",
-    "role": "Thermoform Engineering Intern - Summer 2027",
-    "location": "RPSNA Lawrence KS",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T16:11:20.177210+00:00"
-  },
-  {
-    "apply_url": "https://careers.amd.com/jobs/89564?icims=1&lang=en-us",
-    "company": "AMD",
-    "role": "Masters AI Rack/Cluster Design Engineering Co-op",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T16:11:20.177210+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008",
-    "company": "QuEra Computing",
-    "role": "Site Reliability Engineer Co-op",
-    "location": "Boston, MA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T16:31:31.548528+00:00"
-  },
-  {
-    "apply_url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/AI-Software-Development-Engineer-Intern_R03487",
-    "company": "Altera Corporation",
-    "role": "AI Software Development Engineer Intern",
-    "location": "Toronto, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T16:41:21.183263+00:00"
-  },
-  {
-    "apply_url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
-    "company": "Altera Corporation",
-    "role": "Embedded Solutions Intern",
-    "location": "Toronto, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T16:41:21.183263+00:00"
-  },
-  {
     "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811859",
     "company": "JP Morgan Chase",
     "role": "2027 Market Risk Management Internship - Emerging Talent Summer Experience Program",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T07:41:27.940371+00:00"
+  },
+  {
+    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044",
+    "company": "RaceTrac",
+    "role": "Software Developer Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T08:11:31.363584+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src%3D&gh_jid=8383411",
+    "company": "Robinhood",
+    "role": "Corporate Systems Intern (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T08:11:31.363584+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src%3D&gh_jid=8421861",
+    "company": "Robinhood",
+    "role": "Enterprise Risk Management Intern (Summer 2027)",
+    "location": "Washington, DC",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T08:11:31.363584+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src%3D&gh_jid=8383312",
+    "company": "Robinhood",
+    "role": "Enterprise Security Intern (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T08:11:31.363584+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src%3D&gh_jid=8406644",
+    "company": "Robinhood",
+    "role": "Product Design Intern (Summer 2027)",
+    "location": "New York, NY",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T08:11:31.363584+00:00"
   }
 ]
