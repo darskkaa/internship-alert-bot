@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T00:41:32.386812+00:00",
+  "last_checked_utc": "2026-12-01T00:51:30.416511+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5862,6 +5862,7 @@
     "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10795",
     "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10826",
     "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10876",
+    "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064",
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1941",
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1952",
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1953",
@@ -24620,6 +24621,7 @@
     "fortive ai enablement intern marketing",
     "fortive electrical engineering intern",
     "fortive mechanical engineering intern",
+    "fortive service engineer intern",
     "fortrea aiml rapid development studio intern",
     "fortune brands it infrastructure intern",
     "fortune brands product management intern b2b security",
@@ -30617,6 +30619,7 @@
     "job:oracle:ejta.fa.us6.oraclecloud.com:10795",
     "job:oracle:ejta.fa.us6.oraclecloud.com:10826",
     "job:oracle:ejta.fa.us6.oraclecloud.com:10876",
+    "job:oracle:ejta.fa.us6.oraclecloud.com:11064",
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2021",
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2061",
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2134",

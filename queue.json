@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers/job/Remote---Michigan/Energy-Engineering-Co-Op_R0018492",
-    "company": "CLEAResult",
-    "role": "Energy Engineering Co-Op",
-    "location": "Remote - Michigan",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T09:22:20.815712+00:00"
-  },
-  {
     "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/Cambridge-MA--100-Binney-Street/Summer-2027-Genome-Engineering-Intern_R-264902",
     "company": "Alexion",
     "role": "Summer 2027 Genome Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T00:41:32.353066+00:00"
+  },
+  {
+    "apply_url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064",
+    "company": "Fortive",
+    "role": "Service Engineer Intern",
+    "location": "Everett, WA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T00:51:30.386621+00:00"
   }
 ]
