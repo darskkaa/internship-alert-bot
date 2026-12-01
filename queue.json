@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/gitai/jobs/5494154008",
-    "company": "GITAI",
-    "role": "Field Test Operations Intern (January 2027 Start)",
-    "location": "Los Angeles, California, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T23:32:07.829757+00:00"
-  },
-  {
-    "apply_url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
-    "company": "Amazon",
-    "role": "Front-End Engineer Intern",
-    "location": "Seattle, WA, Chicago, IL, Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T23:42:00.467246+00:00"
-  },
-  {
     "apply_url": "https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003",
     "company": "Neuralink",
     "role": "Electrical Test Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T17:31:44.816599+00:00"
+  },
+  {
+    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer-Intern--IT-Security---Artificial-Intelligence_R-032197",
+    "company": "Eversource Energy",
+    "role": "2027 Summer Intern, IT Security - Artificial Intelligence",
+    "location": "Westwood, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T17:41:28.876397+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "role": "Technical Program Management Intern (Summer 2027)",
+    "location": "Palo Alto, California",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T17:41:28.876397+00:00"
   }
 ]
