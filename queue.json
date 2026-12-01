@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833",
-    "company": "ASML",
-    "role": "Internship - Data Analyst",
-    "location": "San Jose, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T07:12:12.986018+00:00"
-  },
-  {
-    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Penang/IT-Intern---Computer-Science-Software_J2473400",
-    "company": "Jabil",
-    "role": "IT Intern - Computer Science/Software",
-    "location": "Penang",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T07:22:13.702303+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-TECHNICAL-AREAS--PRODUCTION-SUPPORT-INTERN_JR10456505",
-    "company": "Airbus",
-    "role": "#Discover I 2027-2028 TECHNICAL AREAS  PRODUCTION SUPPORT INTERN",
-    "location": "Getafe",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T08:32:14.231954+00:00"
-  },
-  {
     "apply_url": "https://clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers/job/Remote---Michigan/Energy-Engineering-Co-Op_R0018492",
     "company": "CLEAResult",
     "role": "Energy Engineering Co-Op",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T00:21:31.884011+00:00"
+  },
+  {
+    "apply_url": "https://us-erac.icims.com/jobs/592871/job?mobile=true&needsRedirect=false",
+    "company": "Enterprise Holdings",
+    "role": "Product Management Intern",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T00:41:32.353066+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Goleta/XMLNAME-2027-Manufacturing-Engineer-Intern--Goleta-CA_R10262414",
+    "company": "Northrop Grumman",
+    "role": "2027 Manufacturing Engineer Intern- Goleta CA",
+    "location": "United States-California-Goleta",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T00:41:32.353066+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e",
+    "company": "MarshBerry",
+    "role": "Data Analyst Intern",
+    "location": "Beachwood, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T00:41:32.353066+00:00"
   }
 ]
