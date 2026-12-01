@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11249",
-    "company": "Ralliant",
-    "role": "Applications Engineering Intern (Summer 2027)",
-    "location": "Beaverton, OR, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:21:20.881541+00:00"
-  },
-  {
     "apply_url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Seqirus-USA---NC---Holly-Springs/Process-Engineering-Summer-Intern_R-296562",
     "company": "CSL",
     "role": "Process Engineering Summer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
+    "company": "SharkNinja",
+    "role": "Applied AI & Analytics Intern",
+    "location": "Needham, MA, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:51:44.496995+00:00"
   }
 ]
