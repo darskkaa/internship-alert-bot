@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/XMLNAME-2027-Summer-Internship---Product-Design_REQ-12991",
-    "company": "Q2",
-    "role": "2027 Summer Internship - Product Design",
-    "location": "Austin, TX",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T02:41:27.887974+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103",
     "company": "Northrop Grumman",
     "role": "2027 Industrial Engineering Internship - Baltimore MD",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T21:41:43.457882+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
+    "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T21:51:41.064750+00:00"
   }
 ]
