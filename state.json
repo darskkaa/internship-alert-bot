@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T19:11:46.533362+00:00",
+  "last_checked_utc": "2026-12-01T19:21:47.048667+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18624,6 +18624,7 @@
     "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Beatrice-NE/Test-Technician-Intern---Exmark_JR17051",
     "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Advanced-Manufacturing-Engineering-Intern---The-Toro-Company_JR17845",
     "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Advanced-Quality-Engineering-Intern---The-Toro-Company_JR17231",
+    "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Automation-Engineering-Intern---The-Toro-Company_JR18010",
     "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819",
     "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932",
     "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Electrical-Engineering-Intern---The-Toro-Company_JR17076",
@@ -40950,6 +40951,7 @@
     "job:workday:tt:ai---computer-vision-intern_r7675",
     "job:workday:ttc:advanced-manufacturing-engineering-intern---the-toro-company_jr17845",
     "job:workday:ttc:advanced-quality-engineering-intern---the-toro-company_jr17231",
+    "job:workday:ttc:automation-engineering-intern---the-toro-company_jr18010",
     "job:workday:ttc:cloud-software-development-intern---the-toro-company_jr17498",
     "job:workday:ttc:cx-and-customer-lifetime-value---operations-analyst---the-toro-company_jr17819",
     "job:workday:ttc:data-science-intern---the-toro-company_jr17932",
@@ -48233,6 +48235,7 @@
     "the nuclear company tnc nuclear interns 2027",
     "the toro company advanced manufacturing engineering intern the toro company",
     "the toro company advanced quality engineering intern the toro company",
+    "the toro company automation engineering intern the toro company",
     "the toro company cloud software developer intern",
     "the toro company cloud software development intern the toro company",
     "the toro company cx and customer lifetime value intern operations analyst",
