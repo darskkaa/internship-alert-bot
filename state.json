@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T20:11:38.911447+00:00",
+  "last_checked_utc": "2026-12-01T20:31:25.126654+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14216,6 +14216,7 @@
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-Intern_2642328",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-Intern_2642439",
+    "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineer-Intern--C----Linux----Summer-2027_2641878",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineer-Intern_2642721",
@@ -37465,6 +37466,7 @@
     "job:workday:kla:research-scientist-intern---coating-characterization_2642033",
     "job:workday:kla:research-scientist-intern---coating-characterization_2642033-1",
     "job:workday:kla:research-scientist-intern---coating-characterization_2642033-2",
+    "job:workday:kla:research-scientist-intern_2643516",
     "job:workday:kla:software-application-engineer-intern_2643260",
     "job:workday:kla:software-application-engineer-intern_2643260-1",
     "job:workday:kla:software-applications-engineering-intern_2642337",
@@ -41899,6 +41901,7 @@
     "kla product development applications engineer intern broadband plasma division",
     "kla product development engineer intern",
     "kla product development engineering intern",
+    "kla research scientist intern",
     "kla research scientist intern coating characterization",
     "kla research scientist intern plasma light source characterization",
     "kla software application engineer intern",
