@@ -1,95 +1,5 @@
 [
   {
-    "apply_url": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/XMLNAME-2026-Summer-MBA-Intern---Fixed-Income--Credit-Research-_84641",
-    "company": "T. Rowe Price",
-    "role": "2027 Summer MBA Intern \u2013 Fixed Income (Credit Research)",
-    "location": "Baltimore, MD",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T18:41:15.115136+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Campinas/Controls-Engineering-Intern_R5058717-1",
-    "company": "GE Vernova",
-    "role": "Controls Engineering Intern",
-    "location": "Campinas",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T18:51:29.895045+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-MANUFACTURING-ENGINEERING-S19-Internship_JR10456087",
-    "company": "Airbus",
-    "role": "#Discover I 2027-2028 MANUFACTURING ENGINEERING S19 Internship",
-    "location": "Getafe",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T19:21:19.377255+00:00"
-  },
-  {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern---FFIP-Business-Systems-Swiftwater--PA--Frozen-_R2873094",
-    "company": "Sanofi",
-    "role": "2027 Summer Intern - FFIP Business Systems Swiftwater, PA",
-    "location": "Swiftwater, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T19:31:20.231475+00:00"
-  },
-  {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-NCES-statistician-expert-in-AI-Cambridge-MA_R2865668",
-    "company": "Sanofi",
-    "role": "2027 Summer Intern NCES statistician expert in AI Cambridge MA",
-    "location": "Cambridge, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T19:31:20.231475+00:00"
-  },
-  {
-    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/OUJDA-01/Embedded-Systems-Verification-Engineer-Intern_R57191",
-    "company": "Cadence Design Systems",
-    "role": "Embedded Systems Verification Engineer Intern",
-    "location": "OUJDA 01",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T19:41:28.481919+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-and-Metrology-Engineering_J-00358248",
-    "company": "ASML",
-    "role": "Internship - Optical and Metrology Engineering",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T19:51:31.130662+00:00"
-  },
-  {
-    "apply_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Enablement-Co-op_R51041-1",
-    "company": "Jonas Software",
-    "role": "AI Enablement Co-op",
-    "location": "Canada - Markham - Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:11:15.872722+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/FPGA-Electrical-Engineer-Intern--Summer-2027-_01890532",
-    "company": "RTX",
-    "role": "FPGA Electrical Engineer Intern (Summer 2027)",
-    "location": "US-CA-EL SEGUNDO-E01 ~ 2000 E El Segundo Blvd ~ BLDG E01",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T20:21:20.881541+00:00"
-  },
-  {
     "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11249",
     "company": "Ralliant",
     "role": "Applications Engineering Intern (Summer 2027)",
@@ -2998,5 +2908,95 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T15:11:37.764477+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
+    "company": "Wayve",
+    "role": "Spatial AI Intern",
+    "location": "Sunnyvale, CA, Vancouver, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735",
+    "company": "State Street",
+    "role": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738",
+    "company": "State Street",
+    "role": "Enterprise Risk Management \u2013 Interest Rate Risk Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true",
+    "company": "Wayve",
+    "role": "Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false",
+    "company": "West Bend Insurance",
+    "role": "IT Intern - IT Software Engineer",
+    "location": "Madison, WI, West Bend, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783",
+    "company": "Bloom Energy",
+    "role": "Manufacturing Industrial Engineering Intern",
+    "location": "Newark, Delaware",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
+    "company": "Sanofi",
+    "role": "2027 Summer Intern Manufacturing Science and Technology Swiftwater PA",
+    "location": "Swiftwater, PA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Applied-Research-Intern_JREQ205758",
+    "company": "Thomson Reuters",
+    "role": "Applied Research Intern",
+    "location": "N/A",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
+    "company": "Bandwidth",
+    "role": "Data Platform Engineer Intern",
+    "location": "Raleigh, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T15:41:39.201466+00:00"
   }
 ]
