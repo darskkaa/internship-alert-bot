@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Digital-Engineer-Intern---Manhattan-Beach-CA_R10262090",
-    "company": "Northrop Grumman",
-    "role": "2027 Digital Engineer Intern - Manhattan Beach CA",
-    "location": "United States-California-Manhattan Beach",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T00:12:01.850091+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Azusa/XMLNAME-2027-Electronics-Engineer-Intern---Azusa-CA_R10262073-1",
-    "company": "Northrop Grumman",
-    "role": "2027 Electronics Engineer Intern - Azusa CA",
-    "location": "United States-California-Azusa",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T00:12:01.850091+00:00"
-  },
-  {
     "apply_url": "https://careers.medpace.com/jobs/13558?icims=1&lang=en-us",
     "company": "Medpace",
     "role": "Clinical Intelligence Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T18:11:44.218826+00:00"
+  },
+  {
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD",
+    "company": "PricewaterhouseCoopers (PwC)",
+    "role": "State and Local Tax (SALT) - Data Engineering - Intern - Summer 2027",
+    "location": "6 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T18:21:50.028379+00:00"
+  },
+  {
+    "apply_url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374",
+    "company": "Verdantas",
+    "role": "Mechanical Design Engineer Intern",
+    "location": "New York, NY (En-Power)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T18:21:50.028379+00:00"
   }
 ]
