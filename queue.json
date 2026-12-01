@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
-    "company": "Amazon",
-    "role": "Front-End Engineer Internship \u2013 2027 (US)",
-    "location": "Seattle, Washington, USA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T04:21:21.322527+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739",
     "company": "BEUMER Group",
     "role": "AI Development Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T22:51:19.529793+00:00"
+  },
+  {
+    "apply_url": "https://gfs.wd5.myworkdayjobs.com/usjobs-gen-gfs/job/Wyoming-Michigan/Network-Administrator-Associate-Internship_R-60406",
+    "company": "Gordon Food Service",
+    "role": "Network Administrator Associate Internship",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T23:21:39.893201+00:00"
   }
 ]
