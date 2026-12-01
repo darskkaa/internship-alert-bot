@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T00:51:30.416511+00:00",
+  "last_checked_utc": "2026-12-01T01:01:34.530250+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -11331,6 +11331,7 @@
     "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004",
     "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
     "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6239627004",
+    "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
     "https://job-boards.greenhouse.io/usafacts/jobs/4472154009",
     "https://job-boards.greenhouse.io/usafacts/jobs/4478239009",
     "https://job-boards.greenhouse.io/usafacts/jobs/4478253009",
@@ -28668,6 +28669,7 @@
     "job:greenhouse:5474807008",
     "job:greenhouse:5474812008",
     "job:greenhouse:5475081008",
+    "job:greenhouse:5476043008",
     "job:greenhouse:5477146008",
     "job:greenhouse:5478834008",
     "job:greenhouse:5479596008",
@@ -48572,6 +48574,7 @@
     "tyson foods research and development year round intern",
     "tyson foods sensory science summer intern",
     "uber 2027 software engineering intern us",
+    "uber freight software engineer intern summer 2027",
     "uber product management intern",
     "udig software engineer intern",
     "uipath ai engineer intern",

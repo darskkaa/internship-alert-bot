@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/Cambridge-MA--100-Binney-Street/Summer-2027-Genome-Engineering-Intern_R-264902",
-    "company": "Alexion",
-    "role": "Summer 2027 Genome Engineering Intern",
-    "location": "Cambridge MA \u2013 100 Binney Street",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T09:42:15.490106+00:00"
-  },
-  {
     "apply_url": "https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1",
     "company": "Plains All American Pipeline",
     "role": "Operations Management System Intern - Digital & AI Innovation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T00:51:30.386621+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
+    "company": "Uber Freight",
+    "role": "Software Engineer Intern - Summer 2027",
+    "location": "Chicago, IL 60607, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T01:01:34.500413+00:00"
   }
 ]
