@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.kimley-horn.com/jobs/29737?icims=1&lang=en-us",
-    "company": "Kimley-Horn",
-    "role": "Data Science Intern",
-    "location": "Mesa, AZ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T01:41:22.896406+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163583264",
     "company": "NBCUniversal",
     "role": "Universal Studios Hollywood, Technical Services, Mechanical Engineering Internship \u2013 Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T20:51:26.450934+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
+    "company": "Intuitive Surgical",
+    "role": "Product Analytics & Data Science Intern",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T21:01:56.753601+00:00"
   }
 ]
