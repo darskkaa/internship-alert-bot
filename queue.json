@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Intern---Linthicum-MD_R10261959",
-    "company": "Northrop Grumman",
-    "role": "2027 Computer Systems Intern - Linthicum MD",
-    "location": "United States-Maryland-Linthicum",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-24T17:21:22.613065+00:00"
-  },
-  {
     "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Colorado-Fort-Collins/Design-Verification-Intern-2027_JR0287637",
     "company": "Intel",
     "role": "Design Verification Intern 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T11:41:32.068346+00:00"
+  },
+  {
+    "apply_url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84559",
+    "company": "BNY",
+    "role": "2027 BNY Summer Internship Program - Product Management - Dublin",
+    "location": "Dublin, Co. Dublin, Ireland",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-01T13:21:28.381466+00:00"
   }
 ]

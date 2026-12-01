@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-01T11:41:32.092993+00:00",
+  "last_checked_utc": "2026-12-01T13:21:28.411663+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6201,6 +6201,7 @@
     "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82782",
     "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82784",
     "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83098",
+    "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84559",
     "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
     "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004&utm_source=Simplify&ref=Simplify",
     "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
@@ -21889,6 +21890,7 @@
     "bny 2027 bny summer internship program engineering developer lake mary fl",
     "bny 2027 bny summer internship program engineering developer new york ny",
     "bny 2027 bny summer internship program engineering developer pittsburgh pa",
+    "bny 2027 bny summer internship program product management dublin",
     "bny 2027 bny summer internship program product management lake mary fl",
     "bny 2027 bny summer internship program product management luxembourg",
     "bny data science intern engineering",
@@ -30832,6 +30834,7 @@
     "job:oracle:eofe.fa.us2.oraclecloud.com:82782",
     "job:oracle:eofe.fa.us2.oraclecloud.com:82784",
     "job:oracle:eofe.fa.us2.oraclecloud.com:83098",
+    "job:oracle:eofe.fa.us2.oraclecloud.com:84559",
     "job:oracle:eppr.fa.us2.oraclecloud.com:203746",
     "job:oracle:epyc.fa.us2.oraclecloud.com:167672",
     "job:oracle:erqh.fa.us2.oraclecloud.com:34551",
