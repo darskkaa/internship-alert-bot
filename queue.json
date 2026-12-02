@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Padua/Intern-RISK-IT-Audit---Padova--OTS-_776893WD",
-    "company": "PricewaterhouseCoopers (PwC)",
-    "role": "Intern RISK IT Audit - Padova [OTS]",
-    "location": "Padua",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T13:51:35.010335+00:00"
-  },
-  {
     "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Valladolid/Procurement-engineer-intern_366718-1",
     "company": "Signify",
     "role": "Procurement engineer intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T10:11:30.009173+00:00"
+  },
+  {
+    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
+    "company": "Adobe",
+    "role": "2027 Intern \u2013 Product Design",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T10:41:38.751222+00:00"
   }
 ]

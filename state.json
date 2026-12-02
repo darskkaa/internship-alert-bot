@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T10:11:30.034946+00:00",
+  "last_checked_utc": "2026-12-02T10:41:38.779484+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1589,6 +1589,7 @@
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Product-Design-Intern_R172738",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Basel/XMLNAME-2027-Intern--Software-Engineer_R173015",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/XMLNAME-2027-Intern---Security-Engineer_R173000",
+    "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997",
@@ -20048,6 +20049,7 @@
     "adobe 2027 intern emerging technology innovation",
     "adobe 2027 intern experience researcher",
     "adobe 2027 intern machine learning engineer",
+    "adobe 2027 intern product design",
     "adobe 2027 intern product design intern",
     "adobe 2027 intern security engineer",
     "adobe 2027 intern software engineer",
@@ -32458,6 +32460,7 @@
     "job:workday:adobe:xmlname-2027-intern---ai---architecture_r172998",
     "job:workday:adobe:xmlname-2027-intern---applied-and-research-scientist-engineer_r172064",
     "job:workday:adobe:xmlname-2027-intern---data--ai---innovation_r172997",
+    "job:workday:adobe:xmlname-2027-intern---experience-design_r173804",
     "job:workday:adobe:xmlname-2027-intern---experience-researcher_r172996",
     "job:workday:adobe:xmlname-2027-intern---machine-learning-engineer_r171519",
     "job:workday:adobe:xmlname-2027-intern---product-design-intern_r172738",
