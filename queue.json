@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737",
-    "company": "Semtech",
-    "role": "Test Engineer Internship (University Placement Year 2027)",
-    "location": "GBR - Bristol",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T15:51:21.998646+00:00"
-  },
-  {
     "apply_url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724",
     "company": "Semtech",
     "role": "Product Engineer Internship (University Placement Year 2027)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T12:41:47.107083+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42004",
+    "company": "Nokia",
+    "role": "Engineering Support Co-op",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T14:22:13.143555+00:00"
   }
 ]
