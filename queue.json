@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703",
-    "company": "Signet Jewelers",
-    "role": "Software Engineer Intern - Digital Commerce",
-    "location": "Irving, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T01:38:51.076244+00:00"
-  },
-  {
     "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer--Advanced-Data-Capture_JR103913",
     "company": "Zebra Technologies",
     "role": "Electrical Engineer Intern - Advanced Data Capture",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T17:52:17.974279+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100502",
+    "company": "WSP",
+    "role": "Electrical Engineering (Substation) Intern - Spring/Summer 2027",
+    "location": "Hailey, ID, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T18:22:12.115892+00:00"
   }
 ]
