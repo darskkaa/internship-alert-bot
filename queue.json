@@ -1,145 +1,5 @@
 [
   {
-    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Nicosia/XMLNAME-2027-Summer-Internship-Programme--Nicosia---Limassol-_776838WD",
-    "company": "PricewaterhouseCoopers (PwC)",
-    "role": "2027 Summer Internship Programme (Nicosia & Limassol)",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T03:21:40.228031+00:00"
-  },
-  {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707",
-    "company": "Bank of Montreal",
-    "role": "Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months",
-    "location": "Toronto, ON, CAN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T06:21:42.908642+00:00"
-  },
-  {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703",
-    "company": "Bank of Montreal",
-    "role": "Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months",
-    "location": "Toronto, ON, CAN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T06:21:42.908642+00:00"
-  },
-  {
-    "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671",
-    "company": "Rockwell Automation",
-    "role": "Intern, Mechanical Design Engineer",
-    "location": "East Setauket, New York, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T07:01:46.536219+00:00"
-  },
-  {
-    "apply_url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525",
-    "company": "Live Nation Entertainment",
-    "role": "Strategy and Analytics Intern",
-    "location": "Beverly Hills, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T08:01:43.936216+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
-    "company": "Dymon Asia Capital",
-    "role": "Quantitative Research Intern - Systematic Futures",
-    "location": "London, UK, Singapore",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T08:11:40.757238+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201",
-    "company": "Dymon Asia Capital",
-    "role": "Quantitative Engineering & Data Internship - Systematic Futures",
-    "location": "London, UK, Singapore",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T08:11:40.757238+00:00"
-  },
-  {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808",
-    "company": "Centene",
-    "role": "Marketing Analytics Undergraduate Summer Intern",
-    "location": "Remote-IL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T10:01:51.889704+00:00"
-  },
-  {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/Enterprise-Risk-Management--Summer-2027--Co-op-Internship----10-Weeks_R260032867",
-    "company": "Bank of Montreal",
-    "role": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
-    "location": "New York, NY, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T12:41:56.560401+00:00"
-  },
-  {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032866",
-    "company": "Bank of Montreal",
-    "role": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
-    "location": "New York, NY, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T12:41:56.560401+00:00"
-  },
-  {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
-    "company": "Bank of Montreal",
-    "role": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
-    "location": "Chicago, IL, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T12:41:56.560401+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028--Data-Analytics-for-SA-Internship_JR10457492",
-    "company": "Airbus",
-    "role": "#Discover I 2027-2028  Data Analytics for SA Internship",
-    "location": "Getafe Area",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T13:11:47.944144+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028-Systems-Installation-Intern_JR10454799",
-    "company": "Airbus",
-    "role": "#Discover I 2027-2028 Systems Installation Intern",
-    "location": "Getafe Area",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T13:11:47.944144+00:00"
-  },
-  {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824",
-    "company": "Philips",
-    "role": "Internship: Sports Analytics from 3D Video (Master)",
-    "location": "Eindhoven",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T14:51:39.939041+00:00"
-  },
-  {
     "apply_url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1",
     "company": "Verdantas",
     "role": "Civil Engineer Intern",
@@ -2998,5 +2858,145 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T23:32:06.023424+00:00"
+  },
+  {
+    "apply_url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627",
+    "company": "M&T Bank",
+    "role": "Technology Intern",
+    "location": "Buffalo, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794",
+    "company": "State Street",
+    "role": "Liquidity Product Intern - Liquidity Product Team",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1",
+    "company": "Texas Capital Bank",
+    "role": "Technology Intern",
+    "location": "Richardson, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+    "company": "NVIDIA",
+    "role": "Software Engineer Intern - AI Inference Systems",
+    "location": "Canada, Remote in Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980",
+    "company": "Raymond James Financial",
+    "role": "Enterprise Data Office Summer Associate Intern",
+    "location": "Pittsburgh, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Technology-Summer-Associate---Pittsburgh--PA_R-0013984",
+    "company": "Raymond James Financial",
+    "role": "Technology Summer Associate Intern",
+    "location": "Pittsburgh, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true",
+    "company": "Sygaldry Technologies",
+    "role": "Quantum Hardware Intern",
+    "location": "Ann Arbor, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314",
+    "company": "Helcim",
+    "role": "Software Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291767",
+    "company": "Tesla",
+    "role": "CAE Engineer Intern - Drive Systems",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291570",
+    "company": "Tesla",
+    "role": "Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025",
+    "company": "7-Eleven",
+    "role": "Customer Insights Intern",
+    "location": "Irving, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19943",
+    "company": "Synopsys",
+    "role": "R&D Intern - Hav",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19909",
+    "company": "Synopsys",
+    "role": "Computational Mechanics & Meshing Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, AI Wireless Research",
+    "location": "Berkeley Heights, New Jersey, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:42:09.706827+00:00"
   }
 ]
