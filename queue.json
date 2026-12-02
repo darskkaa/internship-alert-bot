@@ -1,305 +1,5 @@
 [
   {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1",
-    "company": "Marvell",
-    "role": "Applied AI/ML Research Scientist Intern",
-    "location": "Santa Clara, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T17:11:22.420884+00:00"
-  },
-  {
-    "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008",
-    "company": "Lightmatter",
-    "role": "Firmware Intern \u2013 Summer 2027",
-    "location": "Boston, MA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T17:21:23.167953+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Industrial-Mechanical-Engineer--Co-op-_J-00359203",
-    "company": "ASML",
-    "role": "Internship - Industrial/Mechanical Engineer (Co-op)",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T17:31:32.898687+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-2",
-    "company": "KLA",
-    "role": "Internship: Computational & Electromagnetics",
-    "location": "Ann Arbor, MI",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T18:21:33.011087+00:00"
-  },
-  {
-    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
-    "company": "Draper",
-    "role": "Cyber Effects Engineering Intern (Summer 2027)",
-    "location": "Cambridge, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T18:21:33.011087+00:00"
-  },
-  {
-    "apply_url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAN05-CCS-Charlotte-5900-Northwoods-Business-Parkway-Charlotte-NC-28269-USA/Software---Controls-Engineering-Intern---Summer_30222979",
-    "company": "Carrier Global",
-    "role": "Software & Controls Engineering Intern - Summer",
-    "location": "CAN05: CCS-Charlotte, 5900 Northwoods Business Parkway, Charlotte, NC, 28269 USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T18:41:25.306079+00:00"
-  },
-  {
-    "apply_url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
-    "company": "Coinbase",
-    "role": "Security Engineer Intern",
-    "location": "Hybrid - New York, NY",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T20:31:31.890226+00:00"
-  },
-  {
-    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/Software-Engineering-Intern--API-Pseudo-Emulator_R57169",
-    "company": "Cadence Design Systems",
-    "role": "Software Engineering Intern \u2013API Pseudo-Emulator",
-    "location": "CESSON SEVIGNE 01",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T20:51:26.724074+00:00"
-  },
-  {
-    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/FPGA-Design-Engineer-Intern_R57302",
-    "company": "Cadence Design Systems",
-    "role": "FPGA Design Engineer Intern",
-    "location": "CESSON SEVIGNE 01",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T20:51:26.724074+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Phd-Graduate-Intern--Electrical-Engineering---Power-electronics-and-grid-modeling_R14648",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate/PhD Graduate Intern: Electrical Engineering \u2013 Power Electronics and Grid Modeling",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T20:51:26.724074+00:00"
-  },
-  {
-    "apply_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080",
-    "company": "Revvity",
-    "role": "Software Engineering Intern, In Vivo Imaging",
-    "location": "Morrisville",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T21:21:20.410917+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000163763619",
-    "company": "AECOM",
-    "role": "Civil-Environmental Engineering Intern",
-    "location": "Calgary, AB, Canada",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T21:21:20.410917+00:00"
-  },
-  {
-    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020507",
-    "company": "Texas Instruments",
-    "role": "Web Marketing Intern - Digital Experience Analytics",
-    "location": "Dallas, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T21:31:22.922286+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009",
-    "company": "Pacific Fusion",
-    "role": "Summer 2027 Positioning Systems Internship",
-    "location": "San Leandro, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T21:31:22.922286+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478",
-    "company": "ASML",
-    "role": "Internship-Timing and Energy Software",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T21:41:30.460332+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859",
-    "company": "ASML",
-    "role": "Internship - Software Engineer",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T21:41:30.460332+00:00"
-  },
-  {
-    "apply_url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10795",
-    "company": "Fortive",
-    "role": "AI Enablement Intern- Marketing",
-    "location": "Everett, WA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T22:01:20.749544+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159",
-    "company": "Wabash Valley Power Alliance",
-    "role": "Energy Efficiency & Demand Response Intern - Summer 2027",
-    "location": "Indianapolis, IN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T23:41:16.963713+00:00"
-  },
-  {
-    "apply_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250630",
-    "company": "Cantor Fitzgerald",
-    "role": "Technology Summer Intern - Development",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T23:41:16.963713+00:00"
-  },
-  {
-    "apply_url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145",
-    "company": "Staples",
-    "role": "Full Stack Software Engineer Intern",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T23:41:16.963713+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/291227",
-    "company": "Tesla",
-    "role": "Robotics Audio DSP Engineer Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T23:41:16.963713+00:00"
-  },
-  {
-    "apply_url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
-    "company": "ManTech",
-    "role": "C++ Developer Intern",
-    "location": "Lexington Park, MD",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T23:41:16.963713+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008",
-    "company": "QuEra Computing",
-    "role": "Internship \u2013 Data Management",
-    "location": "Boston, MA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T23:41:16.963713+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008",
-    "company": "QuEra Computing",
-    "role": "Internship \u2013 Technical Product Management",
-    "location": "Boston, MA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-25T23:51:17.798354+00:00"
-  },
-  {
-    "apply_url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505",
-    "company": "Ancestry",
-    "role": "Product Manager Co-op \u2013 DNA to Family History (Bridges)",
-    "location": "Remote",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:01:37.259690+00:00"
-  },
-  {
-    "apply_url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004",
-    "company": "SambaNova Systems",
-    "role": "Post-Silicon Validation Engineer Intern",
-    "location": "Austin, TX, San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8415223",
-    "company": "Waymo",
-    "role": "Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation",
-    "location": "Mountain View, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
-    "apply_url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004",
-    "company": "SambaNova Systems",
-    "role": "Physical Design Engineer Intern",
-    "location": "Austin, TX, San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
-    "apply_url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004",
-    "company": "SambaNova Systems",
-    "role": "DFT Engineer Intern",
-    "location": "Austin, TX, San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
-    "apply_url": "https://jackhenry.avature.net/careers/JobDetail/17682",
-    "company": "Jack Henry",
-    "role": "Enterprise Pricing & Data Analytics Intern",
-    "location": "Allen, TX, Birmingham, AL, Monett, MO, Lenexa, KS, Springfield, MO, Overland Park, KS",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/digital-control/j/AB9A181560/apply",
     "company": "Digital Control",
     "role": "Software Engineer Intern",
@@ -2998,5 +2698,305 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-01T23:41:34.379485+00:00"
+  },
+  {
+    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046",
+    "company": "RaceTrac",
+    "role": "Retail Technologies Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040",
+    "company": "RaceTrac",
+    "role": "Enterprise Analytics Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1",
+    "company": "RaceTrac",
+    "role": "Data Science Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169",
+    "company": "RaceTrac",
+    "role": "Compliance Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210",
+    "company": "Simons Foundation",
+    "role": "Software Engineer Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038",
+    "company": "RaceTrac",
+    "role": "Fuels and Energy Data and AI Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2",
+    "company": "S&P Global",
+    "role": "Summer Intern - Index Design",
+    "location": "Dallas, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1",
+    "company": "Leidos",
+    "role": "Aviation Software Engineer Intern",
+    "location": "Huntsville, AL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
+    "company": "Adobe",
+    "role": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
+    "location": "SF, San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+    "company": "NVIDIA",
+    "role": "Deep Learning Applied Research Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Smart-Factory-Swiftwater-PA_R2866242",
+    "company": "Sanofi",
+    "role": "Smart Factory Intern",
+    "location": "Swiftwater, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
+    "company": "Proofpoint",
+    "role": "Software Engineering Intern, Agentic Security",
+    "location": "Sunnyvale, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Machine-Learning-Engineer-Intern--Graduate-_1667724",
+    "company": "Centene",
+    "role": "2027 Machine Learning Engineer Intern (Graduate)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Firewall-Security-Engineer-Intern--Undergraduate-_1667745-1",
+    "company": "Centene",
+    "role": "2027 Firewall Security Engineer Intern (Undergraduate)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Cloud-Machine-Learning-Engineer-Intern--Master-s---Summer-2027-_1667725-1",
+    "company": "Centene",
+    "role": "Cloud Machine Learning Engineer Intern (Master's - Summer 2027)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849",
+    "company": "Engelhart",
+    "role": "AI & Agentic Platform Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171",
+    "company": "Engelhart",
+    "role": "Data Engineer Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
+    "company": "Zynga",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/podium81/jobs/8395930",
+    "company": "Podium",
+    "role": "Product Intern",
+    "location": "Lehi, UT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
+    "company": "Tensordyne",
+    "role": "System Software / Embedded Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+    "company": "Microsoft",
+    "role": "Research Intern - Mind Gliders",
+    "location": "Cambridge, MA, Redmond, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+    "company": "Netflix",
+    "role": "Machine Learning/Artificial Intelligence Scientist Intern",
+    "location": "LA, Los Gatos, CA, NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+    "company": "Netflix",
+    "role": "Machine Learning Engineer Intern",
+    "location": "LA, Los Gatos, CA, NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291586",
+    "company": "Tesla",
+    "role": "Electrical Design Engineer Intern - Battery Electronics",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291706",
+    "company": "Tesla",
+    "role": "Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software",
+    "location": "Palo Alto, CA, Houston, TX, Fremont, CA, Austin, TX, Reno, NV, Buffalo, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291709",
+    "company": "Tesla",
+    "role": "Manufacturing Test Engineering Intern",
+    "location": "Houston, TX, Fremont, CA, Reno, NV",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
+    "company": "Vertiv",
+    "role": "Software Engineering Placement Student Intern",
+    "location": "Londonderry, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306",
+    "company": "Ralliant",
+    "role": "Marketing Analyst Intern",
+    "location": "Beaverton, OR",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+    "company": "Snorkel AI",
+    "role": "Research Internship \u2014 RL",
+    "location": "San Francisco, CA (Hybrid)",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668489",
+    "company": "Intuitive Surgical",
+    "role": "Embedded Software Engineering Intern",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:11:34.261574+00:00"
   }
 ]
