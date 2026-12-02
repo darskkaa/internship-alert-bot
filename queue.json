@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Intern-IT-Risk---Application-Security-Analyst_REQ-10125288",
-    "company": "ING",
-    "role": "Intern IT Risk & Application Security Analyst",
-    "location": "Bruxelles Avenue Marnix (ING)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T15:11:27.575771+00:00"
-  },
-  {
     "apply_url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737",
     "company": "Semtech",
     "role": "Test Engineer Internship (University Placement Year 2027)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T11:31:36.427204+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938",
+    "company": "Intel",
+    "role": "Automation and ServiceNow - Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T12:41:47.107083+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T12:21:41.839667+00:00",
+  "last_checked_utc": "2026-12-02T12:41:47.148922+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9462,6 +9462,7 @@
     "https://intel.wd1.myworkdayjobs.com/external/job/PRC-Shanghai/Operations-Research-Engineer-Intern_JR0286945",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Intern_JR0282641",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730",
+    "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Module-Engineering-PhD-Intern_JR0286932",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Operations-Research--Engineering-Analytics-Graduate-Intern_JR0286502",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Signal-Integrity-Engineering-Intern_JR0289449",
@@ -26875,6 +26876,7 @@
     "intel ai solutions engineering undergraduate intern",
     "intel aidriven physical design engineering phd intern",
     "intel aiml software app development intern",
+    "intel automation and servicenow intern",
     "intel cloud analytics application phd intern",
     "intel compiler engineer graduate intern",
     "intel compiler engineering graduate intern",
@@ -37296,6 +37298,7 @@
     "job:workday:intel:ai-solution-architect-graduate-intern_jr0287530",
     "job:workday:intel:ai-solutions-engineering-graduate-intern_jr0286546",
     "job:workday:intel:ai-solutions-engineering-undergraduate-intern_jr0286629",
+    "job:workday:intel:automation-and-servicenow---intern_jr0286938",
     "job:workday:intel:cloud-analytics---application-phd-intern_jr0288170",
     "job:workday:intel:compiler-engineer-graduate-intern_jr0287520",
     "job:workday:intel:compiler-engineering-graduate-intern_jr0287933",
