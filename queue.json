@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Pomigliano-DArco/Internship---Combustor-Manufacturing-Engineer_R5043801-1",
-    "company": "GE Aerospace",
-    "role": "Internship - Combustor Manufacturing Engineer",
-    "location": "Pomigliano D'Arco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T18:21:23.164593+00:00"
-  },
-  {
     "apply_url": "https://intercept.bamboohr.com/careers/50/",
     "company": "Intercept",
     "role": "Analytics & Intelligence Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T14:42:16.206689+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735",
+    "company": "Rivet Industries",
+    "role": "Intern, Hardware Engineering (Summer 2027)",
+    "location": "San Jose, CA",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T15:12:14.175365+00:00"
   }
 ]
