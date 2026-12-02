@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Zamudio/Intern-for--Characterization-of-Advanced-Automation-Applications-on-Universal-Controller-Platform_R5059839-1",
-    "company": "GE Vernova",
-    "role": "Intern for: Characterization of Advanced Automation Applications on Universal Controller Platform",
-    "location": "Zamudio",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T13:41:39.674471+00:00"
-  },
-  {
     "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Budapest-Millennium-Gardens/Software-Engineering-PM-Intern_R00375267",
     "company": "Accenture",
     "role": "Software Engineering PM Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T01:21:48.598505+00:00"
+  },
+  {
+    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120814",
+    "company": "Howmet Aerospace",
+    "role": "Engineering Intern Summer 2027 - HSC",
+    "location": "Hampton, VA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T02:01:35.147401+00:00"
   }
 ]
