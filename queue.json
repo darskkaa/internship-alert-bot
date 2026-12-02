@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Digital-Solutions_R4075",
-    "company": "Servco",
-    "role": "Summer Intern - Digital Solutions",
-    "location": "Honolulu, HI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T02:11:30.895589+00:00"
-  },
-  {
-    "apply_url": "https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Vehicle-Data_R4085",
-    "company": "Servco",
-    "role": "Summer Intern - Vehicle Data",
-    "location": "Honolulu, HI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T02:11:30.895589+00:00"
-  },
-  {
     "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127",
     "company": "RTX",
     "role": "Systems Engineer Co-op - Summer/Fall 2027",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T19:22:14.627484+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
+    "company": "Northrop Grumman",
+    "role": "2027 Software Engineering Intern - Chandler AZ",
+    "location": "United States-Arizona-Chandler",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T19:42:27.156827+00:00"
+  },
+  {
+    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/AZ---Chandler/Intern-Engineering--HPS-_R4958-26",
+    "company": "Microchip Technology",
+    "role": "Intern-Engineering (HPS)",
+    "location": "AZ - Chandler",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T19:42:27.156827+00:00"
   }
 ]
