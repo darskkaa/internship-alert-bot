@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Budapest-Millennium-Gardens/Software-Engineering-PM-Intern_R00375267",
-    "company": "Accenture",
-    "role": "Software Engineering PM Intern",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T15:01:35.766929+00:00"
-  },
-  {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Electronics-Engineering_R-01374016",
-    "company": "Thermo Fisher Scientific",
-    "role": "Intern \u2013 Electronics Engineering",
-    "location": "Brno, Czechia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T15:21:23.119939+00:00"
-  },
-  {
     "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Software-Development---Operations-Engineering_R-01374017",
     "company": "Thermo Fisher Scientific",
     "role": "Intern \u2013 Software Development - Operations Engineering",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T02:01:35.147401+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
+    "company": "ASML",
+    "role": "Operational Efficiency Engineer Intern",
+    "location": "San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T02:41:28.006442+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668289",
+    "company": "Intuitive Surgical",
+    "role": "Medical Imaging Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T02:41:28.006442+00:00"
   }
 ]
