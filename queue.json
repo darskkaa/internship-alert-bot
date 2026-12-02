@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250631",
-    "company": "Cantor Fitzgerald",
-    "role": "BGC\u2019s 2027 US Technology Summer Internship \u2013 Infrastructure",
-    "location": "New York, NY, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T09:11:19.456168+00:00"
-  },
-  {
-    "apply_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250648",
-    "company": "Cantor Fitzgerald",
-    "role": "Cantor 2027 Technology Infrastructure & Automation Internship",
-    "location": "New York, NY, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T09:11:19.456168+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab",
-    "company": "Xona Space Systems",
-    "role": "Software Engineering (Engineering Productivity) Intern",
-    "location": "Burlingame, California",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": true,
-    "detected_at": "2026-11-27T09:11:19.456168+00:00"
-  },
-  {
     "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441",
     "company": "Baker Hughes",
     "role": "Intern - Software Developer - 2027",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T08:11:30.841619+00:00"
+  },
+  {
+    "apply_url": "https://www.calicolabs.com/careers/?gh_jid=8967953002",
+    "company": "Calico Labs",
+    "role": "Machine Learning and Genomics Intern",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T08:41:22.625951+00:00"
+  },
+  {
+    "apply_url": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
+    "company": "Calico Labs",
+    "role": "Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T08:41:22.625951+00:00"
+  },
+  {
+    "apply_url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+    "company": "Calico Labs",
+    "role": "Machine Learning for Molecule Design Intern",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T08:41:22.625951+00:00"
   }
 ]
