@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T03:21:31.289423+00:00",
+  "last_checked_utc": "2026-12-02T04:01:32.932659+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18495,6 +18495,7 @@
     "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Data-Science-Intern---Summer-2027_R2627114",
     "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Enterprise-Risk-Management_R2626403-1",
     "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Investment-Portfolio-Management_R2626689-1",
+    "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
     "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Product-Analytics-Leadership-Development-Program_R2626424-1",
     "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Hartford-_R2626103-1",
     "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Tech---Data-Program-Summer-2027---Software-Engineer-Intern--Hartford-_R2626105-1",
@@ -40984,6 +40985,7 @@
     "job:workday:thehartford:data-science-intern---summer-2027_r2627114",
     "job:workday:thehartford:intern--enterprise-risk-management_r2626403-1",
     "job:workday:thehartford:intern--investment-portfolio-management_r2626689-1",
+    "job:workday:thehartford:intern--model---ai-risk-management_r2627969",
     "job:workday:thehartford:intern--product-analytics-leadership-development-program_r2626424-1",
     "job:workday:thehartford:tech---data-program-summer-2027---data-engineer-intern--charlotte-_r2626648",
     "job:workday:thehartford:tech---data-program-summer-2027---data-engineer-intern--chicago-_r2626650",
@@ -48478,6 +48480,7 @@
     "the hartford data science intern summer 2027",
     "the hartford intern enterprise risk management",
     "the hartford intern investment portfolio management",
+    "the hartford intern model ai risk management",
     "the hartford intern product analytics leadership development program",
     "the hartford software engineer intern tech data program",
     "the hartford software engineer intern technology data",
