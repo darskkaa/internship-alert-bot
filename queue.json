@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131",
-    "company": "NVIDIA",
-    "role": "Finance AI Engineer Intern",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T01:11:41.785940+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
     "company": "NVIDIA",
     "role": "Software Engineer Intern - Simulation Technology",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T16:12:26.337038+00:00"
+  },
+  {
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/SAP-Security-Intern---Brescia--OTS-_777879WD",
+    "company": "PricewaterhouseCoopers (PwC)",
+    "role": "SAP Security Intern - Brescia [OTS]",
+    "location": "Brescia",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T16:22:20.701568+00:00"
   }
 ]
