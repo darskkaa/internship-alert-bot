@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T17:52:18.005016+00:00",
+  "last_checked_utc": "2026-12-02T17:54:31.273528+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5524,6 +5524,7 @@
     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310073",
     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310091",
     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310189",
+    "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254",
     "https://echo.wd1.myworkdayjobs.com/en-US/Echo_Logistics/job/Remote/Software-Engineering-Intern--Chicago_R4645-1",
     "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301899",
     "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301900",
@@ -11001,6 +11002,7 @@
     "https://job-boards.greenhouse.io/olsson/jobs/5465495008",
     "https://job-boards.greenhouse.io/olsson/jobs/5465496008",
     "https://job-boards.greenhouse.io/olsson/jobs/5469628008",
+    "https://job-boards.greenhouse.io/olsson/jobs/5499141008",
     "https://job-boards.greenhouse.io/oneethos/jobs/4459193009",
     "https://job-boards.greenhouse.io/oneethos/jobs/4459298009",
     "https://job-boards.greenhouse.io/optiverprivate/jobs/8402208002",
@@ -29038,6 +29040,7 @@
     "job:greenhouse:5494154008",
     "job:greenhouse:5495029008",
     "job:greenhouse:5495037008",
+    "job:greenhouse:5499141008",
     "job:greenhouse:5513756002",
     "job:greenhouse:5562433004",
     "job:greenhouse:5659745004",
@@ -30706,6 +30709,7 @@
     "job:oracle:ebxs.fa.us2.oraclecloud.com:310073",
     "job:oracle:ebxs.fa.us2.oraclecloud.com:310091",
     "job:oracle:ebxs.fa.us2.oraclecloud.com:310189",
+    "job:oracle:ebxs.fa.us2.oraclecloud.com:310254",
     "job:oracle:ecnf.fa.us2.oraclecloud.com:301899",
     "job:oracle:ecnf.fa.us2.oraclecloud.com:301900",
     "job:oracle:ecnf.fa.us2.oraclecloud.com:301901",
