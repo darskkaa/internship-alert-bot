@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
-    "company": "NVIDIA",
-    "role": "Software Engineer Intern - Simulation Technology",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T01:11:41.785940+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
     "company": "NVIDIA",
     "role": "AI and Quant Devtech Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T16:22:20.701568+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017189496",
+    "company": "AbbVie",
+    "role": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T16:32:09.958161+00:00"
   }
 ]
