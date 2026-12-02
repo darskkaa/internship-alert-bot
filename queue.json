@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724",
-    "company": "Semtech",
-    "role": "Product Engineer Internship (University Placement Year 2027)",
-    "location": "GBR - Bristol",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T15:51:21.998646+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Research-Internship---Retrospective-Safety-Prediction-and-Evidence-Based-Validation--for-6-months-in-Basel-_202611-130530",
     "company": "Roche",
     "role": "AI Research Internship \u2013 Retrospective Safety Prediction and Evidence-Based Validation (for 6 months in Basel)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T14:22:13.143555+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100313",
+    "company": "WSP",
+    "role": "Intern, Mechanical Engineering - Summer 2027 - 8 to 16 Months",
+    "location": "Mississauga, ON, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T14:32:12.752351+00:00"
   }
 ]
