@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T03:11:31.807866+00:00",
+  "last_checked_utc": "2026-12-02T03:21:31.289423+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6858,6 +6858,7 @@
     "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Generative-AI-Software-Development-Internship_RQ228933-1",
     "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship_RQ228931-2",
     "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Summer-Enterprise-IT-Internship_RQ230918",
+    "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Summer-Enterprise-IT-Internship_RQ233176",
     "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ231236",
     "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-MD-Baltimore---6401-Security-Blvd-MDC113/Summer-2027-Jr-Research-Analyst-Internship--_RQ228131",
     "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-NC-Raleigh/Professional-Programmer---Intern_RQ232030",
@@ -35331,6 +35332,7 @@
     "job:workday:gdit:gdit-summer-internship-program---summer-2027-software-development-internship--_rq230643",
     "job:workday:gdit:gdit-summer-internship-program---summer-2027-software-development-internship_rq228931-2",
     "job:workday:gdit:gdit-summer-internship-program---summer-2027-summer-enterprise-it-internship_rq230918",
+    "job:workday:gdit:gdit-summer-internship-program---summer-2027-summer-enterprise-it-internship_rq233176",
     "job:workday:gdit:intern---technical-writer---data-analytics-analyst_rq231236",
     "job:workday:gdit:professional-programmer---intern_rq232030",
     "job:workday:gdit:summer-2027-ai-and-estimation-intern_rq232867",
