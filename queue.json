@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Intern---Marketing-Operations---Cambridge--MA---Summer-2027_593642",
-    "company": "Philips",
-    "role": "Marketing Operations Analyst Intern",
-    "location": "Cambridge, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T02:41:34.761353+00:00"
-  },
-  {
     "apply_url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047",
     "company": "Carpenter Technology",
     "role": "Business Continuity Data Analyst & Reporting Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T21:12:15.316736+00:00"
+  },
+  {
+    "apply_url": "https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Woodland-CA/Engineering-Intern--Summer-2027_10018043",
+    "company": "Watts Water",
+    "role": "Engineering Intern, Summer 2027",
+    "location": "Woodland, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T21:22:19.113822+00:00"
   }
 ]
