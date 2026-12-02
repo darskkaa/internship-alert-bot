@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005",
-    "company": "PatientPoint",
-    "role": "Data Engineer Intern",
-    "location": "Cincinnati, Ohio, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T09:11:19.456168+00:00"
-  },
-  {
     "apply_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250631",
     "company": "Cantor Fitzgerald",
     "role": "BGC\u2019s 2027 US Technology Summer Internship \u2013 Infrastructure",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T05:41:32.746862+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+    "company": "NVIDIA",
+    "role": "Deep Learning Software Engineer Intern",
+    "location": "Toronto, ON, Canada, Canada, Remote in Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T08:11:30.841619+00:00"
   }
 ]
