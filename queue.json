@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747",
-    "company": "Citi",
-    "role": "Markets Analyst Intern - Quantitative Analysis",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T01:38:51.076244+00:00"
-  },
-  {
     "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Mission-Critical-Networks-Software-Engineer---Summer-2027-Internship_R70631",
     "company": "Motorola Solutions",
     "role": "Mission Critical Networks Software Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T19:02:10.478442+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000164869300",
+    "company": "AECOM",
+    "role": "Civil Engineering Co-Op - Remediation",
+    "location": "Atlanta, GA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T19:12:26.918084+00:00"
   }
 ]
