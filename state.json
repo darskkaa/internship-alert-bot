@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T22:12:13.429288+00:00",
+  "last_checked_utc": "2026-12-02T22:32:03.768642+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14303,6 +14303,7 @@
     "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Application-Engineer-Intern_2643260",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineering-Intern_2642004",
+    "https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Internship-Field-Service-Engineer_2643705-2",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-1",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2",
@@ -37774,6 +37775,7 @@
     "job:workday:kla:internship--computational---electromagnetics_2642325",
     "job:workday:kla:internship--computational---electromagnetics_2642325-2",
     "job:workday:kla:internship--computational---electromagnetics_2642325-3",
+    "job:workday:kla:internship-field-service-engineer_2643705-2",
     "job:workday:kla:mechanical-design-engineer-intern_2642150-1",
     "job:workday:kla:mechanical-design-engineer-intern_2642150-2",
     "job:workday:kla:mechanical-design-engineer-intern_2642150-3",
@@ -42285,6 +42287,7 @@
     "kla firmware intern",
     "kla fpga engineer intern",
     "kla internship computational electromagnetics",
+    "kla internship field service engineer",
     "kla machine learning engineer intern",
     "kla mechanical design engineer intern",
     "kla mechanical engineer intern",
