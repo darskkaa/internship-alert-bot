@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Software-Development-Intern_R-01374040",
-    "company": "Thermo Fisher Scientific",
-    "role": "Software Development Intern",
-    "location": "Brno, Czechia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T02:54:39.684031+00:00"
-  },
-  {
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Nicosia/XMLNAME-2027-Summer-Internship-Programme--Nicosia---Limassol-_776838WD",
     "company": "PricewaterhouseCoopers (PwC)",
     "role": "2027 Summer Internship Programme (Nicosia & Limassol)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T22:42:16.691125+00:00"
+  },
+  {
+    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655",
+    "company": "National Laboratory of the Rockies",
+    "role": "Graduate Intern - Power System Protection Study for IBRs and Data Centers",
+    "location": "Golden, CO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T23:32:06.023424+00:00"
   }
 ]
