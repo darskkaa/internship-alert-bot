@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383",
-    "company": "Blizzard Entertainment",
-    "role": "Tech Art Intern",
-    "location": "Irvine, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T04:11:20.022175+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c",
-    "company": "Vital Lyfe",
-    "role": "Supply Chain Engineer Internship - Summer 2027",
-    "location": "Los Angeles - Greater Area",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T04:41:31.365736+00:00"
-  },
-  {
-    "apply_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Intern--Mechanical-Engineering_R572896",
-    "company": "Stryker",
-    "role": "Intern, Mechanical Engineering",
-    "location": "Portage, Michigan",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T07:01:32.916591+00:00"
-  },
-  {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Software-Connectivity_594610",
-    "company": "Philips",
-    "role": "Internship: Software Connectivity",
-    "location": "Eindhoven",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T09:11:25.751752+00:00"
-  },
-  {
-    "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/TWN---Tai-wan---Hsinchu/Field-Application-Engineer-Intern--Taiwan_JR-2604215",
-    "company": "GlobalFoundries",
-    "role": "Field Application Engineer Intern, Taiwan",
-    "location": "TWN - T'ai-wan - Hsinchu",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T11:21:25.077758+00:00"
-  },
-  {
-    "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Norms---Regulation-Engineer-Internship_REQ2026077560",
-    "company": "Valeo",
-    "role": "Norms & Regulation Engineer Internship",
-    "location": "Martos",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T11:31:29.636221+00:00"
-  },
-  {
-    "apply_url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213",
-    "company": "Verisk",
-    "role": "Integration Analyst Intern",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T11:41:15.879373+00:00"
-  },
-  {
     "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Zamudio/Intern-for--Characterization-of-Advanced-Automation-Applications-on-Universal-Controller-Platform_R5059839-1",
     "company": "GE Vernova",
     "role": "Intern for: Characterization of Advanced Automation Applications on Universal Controller Platform",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T01:11:31.853508+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Network-Engineer-Intern---Melbourne-FL_R10262633",
+    "company": "Northrop Grumman",
+    "role": "2027 Network Engineer Intern - Melbourne FL",
+    "location": "United States-Florida-Melbourne",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T01:21:48.598505+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Network-Engineer-Intern_R10262636",
+    "company": "Northrop Grumman",
+    "role": "2027 Network Engineer Intern",
+    "location": "United States-Virginia-Falls Church +2 more",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T01:21:48.598505+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Information-Systems-Analyst-Intern---Huntsville-AL_R10262630",
+    "company": "Northrop Grumman",
+    "role": "2027 Information Systems Analyst Intern - Huntsville AL",
+    "location": "United States-Alabama-Huntsville",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T01:21:48.598505+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
+    "company": "KLA Corporation",
+    "role": "Research Scientist Intern",
+    "location": "Milpitas, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T01:21:48.598505+00:00"
+  },
+  {
+    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347",
+    "company": "Micron Technology",
+    "role": "Intern - Mask Technology",
+    "location": "Boise, ID - Main Site",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T01:21:48.598505+00:00"
+  },
+  {
+    "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Product-Analyst---2027--M-F-D-_R173797",
+    "company": "Baker Hughes",
+    "role": "Intern \u2013 Product Analyst \u2013 2027 (M/F/D)",
+    "location": "IT-FI-FLORENCE-VIA PERFETTI RICASOLI 78",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T01:21:48.598505+00:00"
+  },
+  {
+    "apply_url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Iowa-Red-Oak/Engineering-Intern---Red-Oak--IA--Summer-2027-_WD51516",
+    "company": "Clarios",
+    "role": "Engineering Intern - Red Oak, IA (Summer 2027)",
+    "location": "United States, Iowa, Red Oak",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T01:21:48.598505+00:00"
   }
 ]
