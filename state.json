@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T18:52:14.599168+00:00",
+  "last_checked_utc": "2026-12-02T19:02:10.501495+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5569,6 +5569,7 @@
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016331",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
+    "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016339",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016340",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016343",
@@ -15448,6 +15449,7 @@
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---SMAI-Probe-AI-Engineer_JR114094",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---SMAI-TD-AI-Engineering-Team_JR112991",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---SSD-Firmware_JR115210",
+    "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Software-Engineer_JR108550",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR113469",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Technical-Program-Manager--Program-Management-Office--PMO-_JR115692",
@@ -38498,6 +38500,7 @@
     "job:workday:micron:intern---product-development-ai_jr116871",
     "job:workday:micron:intern---product-yield-software-engineer_jr115864",
     "job:workday:micron:intern---rda-application-engineer_jr115353",
+    "job:workday:micron:intern---sales-operations-ai_jr118889",
     "job:workday:micron:intern---segment-marketing-data-analyst_jr116851",
     "job:workday:micron:intern---semiconductor-global-category-supplier-management_jr114763",
     "job:workday:micron:intern---semiconductor-research---technology-development_jr110876",
@@ -43388,6 +43391,7 @@
     "micron technology intern product test development engineer",
     "micron technology intern product yield software engineer",
     "micron technology intern rda application engineer",
+    "micron technology intern sales operations ai",
     "micron technology intern segment marketing data analyst",
     "micron technology intern semiconductor global category supplier management",
     "micron technology intern semiconductor research technology development",

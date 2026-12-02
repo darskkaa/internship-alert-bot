@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444",
-    "company": "Baker Hughes",
-    "role": "Modelling and Data Analytics Intern",
-    "location": "Farnborough, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T01:38:51.076244+00:00"
-  },
-  {
     "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747",
     "company": "Citi",
     "role": "Markets Analyst Intern - Quantitative Analysis",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T18:52:14.568379+00:00"
+  },
+  {
+    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
+    "company": "Micron Technology",
+    "role": "Intern - Sales Operations AI",
+    "location": "Boise, ID - Main Site",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T19:02:10.478442+00:00"
   }
 ]
