@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Lab-Research-and-Early-Development--MLRED---Oncology-and-Genomics-Molecular-Personalize-Healthcare-Solutions--O-G-mPHCS--Subchapter_202611-130082",
-    "company": "Roche",
-    "role": "2027 Summer Intern - Molecular Lab Research and Early Development (MLRED), Oncology and Genomics Molecular Personalize Healthcare Solutions (O&G mPHCS) Subchapter",
-    "location": "Pleasanton",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:41:15.902912+00:00"
-  },
-  {
-    "apply_url": "https://avav.wd1.myworkdayjobs.com/avav/job/Sunrise-FL/Cyber-Internship_9430",
-    "company": "AeroVironment",
-    "role": "Cyber Internship",
-    "location": "Sunrise, FL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T02:31:20.262867+00:00"
-  },
-  {
     "apply_url": "https://boards.greenhouse.io/opensesame/jobs/8418272",
     "company": "OpenSesame",
     "role": "Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T00:31:32.363911+00:00"
+  },
+  {
+    "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
+    "company": "BlackRock",
+    "role": "2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York",
+    "location": "New York, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:41:26.803737+00:00"
+  },
+  {
+    "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Client-Product---Sales---Relationship-Management---FinTech-Platform---New-York_R267338",
+    "company": "BlackRock",
+    "role": "2027 CUNY Sophomore Internship Program - Client Product - Sales & Relationship Management - FinTech Platform - New York",
+    "location": "New York, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:41:26.803737+00:00"
   }
 ]
