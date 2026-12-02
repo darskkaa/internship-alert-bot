@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Software-Development---Operations-Engineering_R-01374017",
-    "company": "Thermo Fisher Scientific",
-    "role": "Intern \u2013 Software Development - Operations Engineering",
-    "location": "Brno, Czechia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T15:21:23.119939+00:00"
-  },
-  {
-    "apply_url": "https://careers.amd.com/jobs/102333?icims=1&lang=en-us",
-    "company": "AMD",
-    "role": "Hardware Engineering Intern",
-    "location": "Belfast, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T15:40:49.657762+00:00"
-  },
-  {
-    "apply_url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
-    "company": "CAE",
-    "role": "C-GSS-157 Business Intelligence and Applied AI Intern - Sustainable Procurement",
-    "location": "Montreal (St. Laurent)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T19:11:30.195424+00:00"
-  },
-  {
-    "apply_url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-156--Supplier-Data-Agent-Intern_124527-1",
-    "company": "CAE",
-    "role": "C-GSS-156  Supplier Data Agent Intern",
-    "location": "Montreal (St. Laurent)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T19:11:30.195424+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002",
-    "company": "Atoms",
-    "role": "Software Engineering Intern - 2027 Summer Term",
-    "location": "San Francisco, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T19:21:23.989969+00:00"
-  },
-  {
-    "apply_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758",
-    "company": "TMX Group",
-    "role": "Canadian Capital Markets - Data Analyst Intern",
-    "location": "Toronto - 100 Adelaide St W",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T00:21:22.359153+00:00"
-  },
-  {
     "apply_url": "https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101",
     "company": "PQShield",
     "role": "Hardware Engineer Intern - Placement Year",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T02:41:28.006442+00:00"
+  },
+  {
+    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036",
+    "company": "Applied Materials",
+    "role": "Quantum Technology Engineer Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T03:11:31.782879+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Klick1/744000164670459",
+    "company": "Klick",
+    "role": "Associate Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T03:11:31.782879+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Klick1/744000164669430",
+    "company": "Klick",
+    "role": "Associate Data Solutions Consultant Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T03:11:31.782879+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291555",
+    "company": "Tesla",
+    "role": "Test Engineer Intern - Vehicle Engineering",
+    "location": "Palo Alto, CA, Fremont, CA, California",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T03:11:31.782879+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291556",
+    "company": "Tesla",
+    "role": "Hardware Validation Engineer Intern - Optimus",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T03:11:31.782879+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291638",
+    "company": "Tesla",
+    "role": "Hardware Validation Engineer Intern",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T03:11:31.782879+00:00"
   }
 ]
