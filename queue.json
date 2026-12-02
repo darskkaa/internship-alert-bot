@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504",
-    "company": "State Street",
-    "role": "Software Engineer Intern",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T01:11:41.785940+00:00"
-  },
-  {
     "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Intern---Business-Partner_R-264992",
     "company": "Alexion",
     "role": "Business Partner Intern - Business Partner",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T16:42:11.937988+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
+    "company": "Robert Bosch Venture Capital",
+    "role": "AI Research Intern",
+    "location": "Pittsburgh, PA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T17:02:25.933331+00:00"
   }
 ]

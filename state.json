@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T16:42:11.969798+00:00",
+  "last_checked_utc": "2026-12-02T17:02:25.962432+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -13660,6 +13660,7 @@
     "https://jobs.smartrecruiters.com/BoschGroup/744000164346496",
     "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
     "https://jobs.smartrecruiters.com/BoschGroup/744000164350259",
+    "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
     "https://jobs.smartrecruiters.com/CapTechConsulting/744000155019115",
     "https://jobs.smartrecruiters.com/CapTechConsulting/744000155023169",
     "https://jobs.smartrecruiters.com/Carlisle/3743990016774046",
@@ -19837,6 +19838,7 @@
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pawtucket-RI/Supplier-Quality-Engineering-Co-Op_R20944",
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Human-Factors-Engineering-Co-op-Intern_R20375",
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Mechanical-Engineering-Co-op_R20707",
+    "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Mechanical-Engineering-Coop_R20996",
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Operations-Engineering-Co-Op---Spring-Summer_R20411",
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R20618",
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R20619"
@@ -32338,6 +32340,7 @@
     "job:smartrecruiters:744000164670459",
     "job:smartrecruiters:744000164809729",
     "job:smartrecruiters:744000164823832",
+    "job:smartrecruiters:744000164843655",
     "job:smartrecruiters:75886593",
     "job:smartrecruiters:80298252",
     "job:smartrecruiters:81353217",
@@ -41836,6 +41839,7 @@
     "job:workday:zoll:manufacturing-engineering-intern_r20618",
     "job:workday:zoll:manufacturing-engineering-intern_r20619",
     "job:workday:zoll:mechanical-engineering-co-op_r20707",
+    "job:workday:zoll:mechanical-engineering-coop_r20996",
     "job:workday:zoll:mechanical-engineering-intern_r20310",
     "job:workday:zoll:operations-engineering-co-op---spring-summer_r20411",
     "job:workday:zoll:software-automation-intern_r20929",
@@ -46209,6 +46213,7 @@
     "robert bosch venture capital ai application intern",
     "robert bosch venture capital ai application intern 8 months40 hours per week",
     "robert bosch venture capital ai engineering intern",
+    "robert bosch venture capital ai research intern",
     "robert bosch venture capital ai research intern time series foundation models",
     "robert bosch venture capital ai research intern wireless foundation models",
     "robert bosch venture capital artificial intelligence machine learning foundation models intern",
