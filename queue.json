@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://intercept.bamboohr.com/careers/50/",
-    "company": "Intercept",
-    "role": "Analytics & Intelligence Co-op",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T00:11:30.745400+00:00"
-  },
-  {
-    "apply_url": "https://intercept.bamboohr.com/careers/48/",
-    "company": "Intercept",
-    "role": "Product Co-op",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T00:11:30.745400+00:00"
-  },
-  {
-    "apply_url": "https://intercept.bamboohr.com/careers/49/",
-    "company": "Intercept",
-    "role": "Solutions Engineer Co-op",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T00:11:30.745400+00:00"
-  },
-  {
-    "apply_url": "https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/XMLNAME-2027-Summer-Digital-Transformation-Intern_REQ-457",
-    "company": "Federal Home Loan Bank of Dallas",
-    "role": "Digital Transformation Intern",
-    "location": "Irving, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T00:41:42.069217+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1",
     "company": "NVIDIA",
     "role": "Accounting AI Solution Engineer Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T15:12:14.175365+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-905--2551-Riva-Rd--BLDG-905/Systems-Engineering-Summer-2027-Intern--Onsite-_01892451",
+    "company": "RTX",
+    "role": "Systems Engineering Summer 2027 Intern (Onsite)",
+    "location": "US-MD-ANNAPOLIS-905 ~ 2551 Riva Rd ~ BLDG 905",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T15:52:21.332190+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1",
+    "company": "GE Aerospace",
+    "role": "GE Aerospace Research - 2027 Internship:  Electric Machines and Systems",
+    "location": "Niskayuna",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T15:52:21.332190+00:00"
+  },
+  {
+    "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993",
+    "company": "Emerson Electric",
+    "role": "Hardware Engineering Intern - Digital",
+    "location": "Austin, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T15:52:21.332190+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RedBull/744000164823832",
+    "company": "Red Bull",
+    "role": "2027 Internship, Spring - Data Analytics & CRM",
+    "location": "Harrison, NJ, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T15:52:21.332190+00:00"
   }
 ]
