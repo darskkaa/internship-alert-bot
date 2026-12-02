@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer--Advanced-Data-Capture_JR103913",
-    "company": "Zebra Technologies",
-    "role": "Electrical Engineer Intern - Advanced Data Capture",
-    "location": "Holtsville, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-28T01:38:51.076244+00:00"
-  },
-  {
     "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444",
     "company": "Baker Hughes",
     "role": "Modelling and Data Analytics Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T18:22:12.115892+00:00"
+  },
+  {
+    "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014893",
+    "company": "Emerson Electric",
+    "role": "Mechanical Engineering Intern",
+    "location": "Pittsburgh, PA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T18:52:14.568379+00:00"
   }
 ]
