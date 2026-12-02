@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://apply.workable.com/digital-control/j/AB9A181560/apply",
-    "company": "Digital Control",
-    "role": "Software Engineer Intern",
-    "location": "Kent, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
-    "apply_url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764",
-    "company": "Total Quality Logistics",
-    "role": "Data Science & Analytics Intern",
-    "location": "Cincinnati, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
-    "apply_url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757",
-    "company": "Total Quality Logistics",
-    "role": "AI Product Intern",
-    "location": "Cincinnati, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
-    "apply_url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763",
-    "company": "Total Quality Logistics",
-    "role": "Software Development Intern",
-    "location": "Cincinnati, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
     "apply_url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765",
     "company": "Total Quality Logistics",
     "role": "Product Management Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T00:11:34.261574+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
+    "company": "Intuitive Surgical",
+    "role": "Software Engineering Intern",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:21:30.983621+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668000",
+    "company": "Intuitive Surgical",
+    "role": "AI Solutions Engineering Intern, Global Operations",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:21:30.983621+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668224",
+    "company": "Intuitive Surgical",
+    "role": "Data Science & Analytics Engineering Intern",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:21:30.983621+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164669499",
+    "company": "Intuitive Surgical",
+    "role": "Manufacturing & Label Engineering Intern",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:21:30.983621+00:00"
   }
 ]
