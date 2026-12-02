@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765",
-    "company": "Total Quality Logistics",
-    "role": "Product Management Intern",
-    "location": "Cincinnati, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-26T00:11:14.291490+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Lab-Research-and-Early-Development--MLRED---Oncology-and-Genomics-Molecular-Personalize-Healthcare-Solutions--O-G-mPHCS--Subchapter_202611-130082",
     "company": "Roche",
     "role": "2027 Summer Intern - Molecular Lab Research and Early Development (MLRED), Oncology and Genomics Molecular Personalize Healthcare Solutions (O&G mPHCS) Subchapter",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T00:21:30.983621+00:00"
+  },
+  {
+    "apply_url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202",
+    "company": "Medtronic",
+    "role": "Intern: Customer Analytics & Digital Demand Generation",
+    "location": "Brampton, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T00:31:32.363911+00:00"
   }
 ]
