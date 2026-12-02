@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T09:11:42.905009+00:00",
+  "last_checked_utc": "2026-12-02T10:11:30.034946+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17392,6 +17392,7 @@
     "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Government_R118611",
     "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Insurance_R118879",
     "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/London-Wall/Intern_R119888",
+    "https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513",
     "https://repsol.wd3.myworkdayjobs.com/Repsol/job/Alaska/Drilling-Engineering-Intern---Silverwind-Exploration-Project--Summer-2027-_84059-1",
     "https://repsol.wd3.myworkdayjobs.com/Repsol/job/Alaska/Subsurface-Engineering-Intern_84011-1",
     "https://repsol.wd3.myworkdayjobs.com/Repsol/job/Downtown-Houston/Electrical-Engineering-Intern_84100",
@@ -40015,6 +40016,7 @@
     "job:workday:relx:product-management-intern--insurance_r118879",
     "job:workday:relx:software-engineer-internship_r118692",
     "job:workday:relx:voice-of-customer---customer-insights-intern_r118938",
+    "job:workday:renishaw:work-experience_r10513",
     "job:workday:repsol:development-engineering-intern_83948-1",
     "job:workday:repsol:development-planning-engineering-intern_83951-1",
     "job:workday:repsol:drilling-engineering-intern---silverwind-exploration-project--summer-2027-_84059-1",
@@ -45969,6 +45971,7 @@
     "renesas electronics system verification engineer intern",
     "renesas electronics system verification engineering intern",
     "renesas electronics validation intern",
+    "renishaw work experience intern",
     "rentvision software engineering intern",
     "replit cohort 0",
     "replit software engineer intern summer 2027",

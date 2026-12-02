@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441",
-    "company": "Baker Hughes",
-    "role": "Intern - Software Developer - 2027",
-    "location": "GB-NU-CRAMLINGTON-ATLEY WAY NORTH NELSON INDUSTRIAL ESTATE",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T13:41:29.019508+00:00"
-  },
-  {
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Padua/Intern-RISK-IT-Audit---Padova--OTS-_776893WD",
     "company": "PricewaterhouseCoopers (PwC)",
     "role": "Intern RISK IT Audit - Padova [OTS]",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T08:41:22.625951+00:00"
+  },
+  {
+    "apply_url": "https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513",
+    "company": "Renishaw",
+    "role": "Work Experience Intern",
+    "location": "New Mills, High Peak, UK, Miskin, Pontyclun, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T10:11:30.009173+00:00"
   }
 ]
