@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T19:52:07.868387+00:00",
+  "last_checked_utc": "2026-12-02T20:02:34.012607+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -13569,6 +13569,7 @@
     "https://jobs.smartrecruiters.com/AECOM2/744000164847377",
     "https://jobs.smartrecruiters.com/AECOM2/744000164849209",
     "https://jobs.smartrecruiters.com/AECOM2/744000164869300",
+    "https://jobs.smartrecruiters.com/AECOM2/744000164877759",
     "https://jobs.smartrecruiters.com/AbbVie/3743990014697918",
     "https://jobs.smartrecruiters.com/AbbVie/3743990014860211",
     "https://jobs.smartrecruiters.com/AbbVie/3743990014860306",
@@ -14104,6 +14105,7 @@
     "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164380730",
     "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164854277",
     "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164865035",
+    "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164877834",
     "https://jobs.smartrecruiters.com/VusionGroupSA/744000149935589",
     "https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000149873771",
     "https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000149874105",
@@ -32379,6 +32381,8 @@
     "job:smartrecruiters:744000164854277",
     "job:smartrecruiters:744000164865035",
     "job:smartrecruiters:744000164869300",
+    "job:smartrecruiters:744000164877759",
+    "job:smartrecruiters:744000164877834",
     "job:smartrecruiters:75886593",
     "job:smartrecruiters:80298252",
     "job:smartrecruiters:81353217",
