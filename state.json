@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T04:01:32.932659+00:00",
+  "last_checked_utc": "2026-12-02T04:41:27.556541+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2601,6 +2601,7 @@
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Imaging-product-engineer_J-00355220",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Product-Engineer-Computational-Model_J-00355245",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477",
+    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Generative-AI-developer_J-00355346",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Optical-Imaging-Product-Engineer_J-00355188",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Optical-Modeling-and-Simulation-Engineering_J-00354940",
@@ -21290,7 +21291,9 @@
     "asml internshipcoop data engineer",
     "asml internshipdata ai controls",
     "asml internshipfield service engineer",
+    "asml internshipfirmware engineer",
     "asml internshipgenerative ai developer",
+    "asml internshipoperational efficiency engineer",
     "asml internshipoptical imaging product engineer",
     "asml internshipoptical modeling and simulation engineering",
     "asml internshiptiming and energy software",
@@ -33247,6 +33250,7 @@
     "job:workday:asml:internship-co-op--data-engineer_j-00355626",
     "job:workday:asml:internship-data---ai--controls_j-00357861",
     "job:workday:asml:internship-field-service-engineer_j-00355817",
+    "job:workday:asml:internship-firmware-engineer_j-00357390",
     "job:workday:asml:internship-generative-ai-developer_j-00355346",
     "job:workday:asml:internship-operational-efficiency-engineer_j-00358669",
     "job:workday:asml:internship-optical-imaging-product-engineer_j-00355188",
