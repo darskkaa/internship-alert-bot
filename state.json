@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T11:21:24.857520+00:00",
+  "last_checked_utc": "2026-12-02T11:31:36.454538+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1704,6 +1704,7 @@
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Discover-I-2027-2028-INTERNSHIP-in-Structural-Test-Laboratory---Systems-Area_JR10453849",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Discover-I-2027-2028-INTERNSHIP-in-Structural-Test-Laboratory---Systems-Area_JR10457475",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/MASTER-IN-AIRFRAME-TECHNOLOGY-2027--MAIR2027--INTERNSHIP-_JR10448000",
+    "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--DISCOVER-I-2027-2028-Engineering-Services-Procurement-Internship_JR10458566",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028---Digital-Transformation---Data-Strategy_JR10455853",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028--Data-Analytics-for-SA-Internship_JR10457492",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028-Health-Management-and-Predictive-Analytics-Engineer-Internship_JR10457290",
@@ -20241,6 +20242,7 @@
     "airbus discover i 20272028 composite process engineer internship",
     "airbus discover i 20272028 data analytics for sa internship",
     "airbus discover i 20272028 digital transformation data strategy internship",
+    "airbus discover i 20272028 engineering services procurement internship",
     "airbus discover i 20272028 eurodrone process engineer intern",
     "airbus discover i 20272028 generation and management of ac icds using ai technology intern",
     "airbus discover i 20272028 health management and predictive analytics engineer internship",
@@ -32617,6 +32619,7 @@
     "job:workday:ag:xmlname--discover-i-2027-2028-ai-repair-solutions_jr10455556",
     "job:workday:ag:xmlname--discover-i-2027-2028-composite-process-engineer-intern_jr10456446",
     "job:workday:ag:xmlname--discover-i-2027-2028-composite-process-engineer-internship_jr10456435",
+    "job:workday:ag:xmlname--discover-i-2027-2028-engineering-services-procurement-internship_jr10458566",
     "job:workday:ag:xmlname--discover-i-2027-2028-eurodrone-process-engineer-intern_jr10455451",
     "job:workday:ag:xmlname--discover-i-2027-2028-eurodrone-process-engineer_jr10457669",
     "job:workday:ag:xmlname--discover-i-2027-2028-generation-and-management-of-ac-icds-using-ai-technology-intern_jr10457169",

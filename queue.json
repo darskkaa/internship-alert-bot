@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Valladolid/Procurement-engineer-intern_366718-1",
-    "company": "Signify",
-    "role": "Procurement engineer intern",
-    "location": "Valladolid",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-27T15:11:27.575771+00:00"
-  },
-  {
     "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Intern-IT-Risk---Application-Security-Analyst_REQ-10125288",
     "company": "ING",
     "role": "Intern IT Risk & Application Security Analyst",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-02T10:41:38.751222+00:00"
+  },
+  {
+    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--DISCOVER-I-2027-2028-Engineering-Services-Procurement-Internship_JR10458566",
+    "company": "Airbus",
+    "role": "#DISCOVER I 2027-2028 Engineering Services Procurement Internship",
+    "location": "Getafe Area",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-02T11:31:36.427204+00:00"
   }
 ]
