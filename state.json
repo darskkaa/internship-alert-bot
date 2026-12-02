@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T04:41:27.556541+00:00",
+  "last_checked_utc": "2026-12-02T05:41:32.773986+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9428,6 +9428,7 @@
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Intern--Internal-Audit---Enterprise-Risk-Management--June---August-2027--Hybrid-_REQ-2026-17994",
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/San-Diego-California/Intern--DevOps-Engineer--June-August-2027--Onsite-_REQ-2026-18202",
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts-Acton---Office/Co-op---Supplier-Quality-Engineering--January---June-2027--Onsite-_REQ-2026-18126",
+    "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170",
     "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288138",
     "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Colorado-Fort-Collins/Design-Verification-Intern-2027_JR0287646",
     "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139",
@@ -26818,6 +26819,7 @@
     "insulet corporation intern devops engineer juneaugust 2027 onsite",
     "insulet intern devops engineer juneaugust 2027 onsite",
     "insulet intern internal audit enterprise risk management june august 2027 hybrid",
+    "insulet intern product management june august 2027 hybrid",
     "insulet life cycle engineering coop electrical",
     "integra fec spring business development research intern",
     "integra fec spring data analyst intern",
@@ -37242,6 +37244,7 @@
     "job:workday:insulet:co-op--systems-engineering--january-june-2027--hybrid-_req-2026-18061",
     "job:workday:insulet:intern--devops-engineer--june-august-2027--onsite-_req-2026-18202",
     "job:workday:insulet:intern--internal-audit---enterprise-risk-management--june---august-2027--hybrid-_req-2026-17994",
+    "job:workday:insulet:intern--product-management--june---august-2027--hybrid-_req-2026-18170",
     "job:workday:intel:ai-data-science---software-engineering-phd-intern-new-2027_jr0288136",
     "job:workday:intel:ai-data-science---software-engineering-phd-intern-new-2027_jr0288138",
     "job:workday:intel:ai-data-science---software-engineering-phd-intern-new-2027_jr0288139",
