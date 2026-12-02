@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-02T11:31:36.454538+00:00",
+  "last_checked_utc": "2026-12-02T12:21:41.839667+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16799,6 +16799,7 @@
     "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/New-Kensington-Pennsylvania-United-States/Intern---Systems-Engineer---New-Kensington--PA---Summer-2027_592850",
     "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/New-Kensington-Pennsylvania-United-States/Intern---Systems-Test-Engineering---New-Kensington--PA---Summer-2027_591469",
     "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Orange-OH-Ohio-United-States/Data-Management-Co-op_584478",
+    "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Advanced-Manufacturing-Engineer---Plymouth--MN---Summer-2027_596341",
     "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Packaging-Engineer---Plymouth--MN---January-2027_591609",
     "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Graduate-Level-Co-op---Data-Scientist---Plymouth--MN---Summer-2027_590567",
     "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---AI-Engineer--Enterprise-AI---Workflow-Automation---Plymouth--MN---Summer-2027_591991",
@@ -39574,6 +39575,7 @@
     "job:workday:pg:technical-projects-intern_r000147816",
     "job:workday:pg:xmlname--january-2027-start-date--analytics---insights-internship_r000158430",
     "job:workday:pg:xmlname--january-2027-start-date--information-technology-internship_r000157428",
+    "job:workday:philips:co-op---advanced-manufacturing-engineer---plymouth--mn---summer-2027_596341",
     "job:workday:philips:co-op---biological-safety-engineering---murrysville--pa---january-june-2027_591554",
     "job:workday:philips:co-op---data-engineer--biocompatibility----murrysville--pa---january-to-june-2027_591730",
     "job:workday:philips:co-op---design-engineering---latham--ny---january-june-2027_590362",
@@ -45160,6 +45162,7 @@
     "philips ai analytics analyst intern",
     "philips ai engineer intern enterprise ai workflow automation",
     "philips aiagentic embedded software development intern",
+    "philips coop advanced manufacturing engineer plymouth mn summer 2027",
     "philips coop biological safety engineering murrysville pa januaryjune 2027",
     "philips coop data engineer biocompatibility murrysville pa january to june 2027",
     "philips coop data management cleveland oh january 2027",
