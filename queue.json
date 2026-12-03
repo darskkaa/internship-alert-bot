@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294",
-    "company": "Nightwing Intelligence Solutions",
-    "role": "Cyber Engineer Intern",
-    "location": "Sterling, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T23:41:45.730292+00:00"
-  },
-  {
     "apply_url": "https://nwis.wd12.myworkdayjobs.com/NW/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293",
     "company": "Nightwing Intelligence Solutions",
     "role": "Cyber Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T18:12:21.246237+00:00"
+  },
+  {
+    "apply_url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1",
+    "company": "General Dynamics Information Technology",
+    "role": "Security Technical Intern",
+    "location": "USA MD Windsor Mill  - 2270 Rolling Run Dr (MDS070)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T18:42:13.861086+00:00"
   }
 ]

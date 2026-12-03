@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T18:12:21.279964+00:00",
+  "last_checked_utc": "2026-12-03T18:42:13.891408+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6878,6 +6878,7 @@
     "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Annapolis-Junction/Summer-2027-Software-Developer-Internship_RQ225456-1",
     "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Annapolis-Junction/Summer-2027-Software-Developer-Internship_RQ225469-1",
     "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Annapolis-Junction/Summer-2027-Software-Developer-Internship_RQ225717-1",
+    "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1",
     "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church---3150-Fairview-Park-Dr-VAS095/GDIT-2027-Summer-AI---ML-Internship_RQ225401",
     "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-AI-Machine-Learning-Internship--DC-Metro-Area_RQ225912",
     "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Engineering--General--Internship_RQ232323-1",
@@ -25456,6 +25457,7 @@
     "general dynamics information technology professional programmer intern",
     "general dynamics information technology ptoc aimachine learning internship dc metro area",
     "general dynamics information technology quality assurance associate intern",
+    "general dynamics information technology security technical intern",
     "general dynamics information technology software developer intern",
     "general dynamics information technology software development intern",
     "general dynamics information technology summer 2027 ai and estimation intern",
@@ -35670,6 +35672,7 @@
     "job:workday:gdit:gdit-summer-internship-program---summer-2027-summer-enterprise-it-internship_rq233176",
     "job:workday:gdit:intern---technical-writer---data-analytics-analyst_rq231236",
     "job:workday:gdit:professional-programmer---intern_rq232030",
+    "job:workday:gdit:security-technical-intern_rq231525-1",
     "job:workday:gdit:summer-2027-ai-and-estimation-intern_rq232867",
     "job:workday:gdit:summer-2027-ai-machine-learning-internship--dc-metro-area_rq225912",
     "job:workday:gdit:summer-2027-engineering--general--internship_rq232323",
