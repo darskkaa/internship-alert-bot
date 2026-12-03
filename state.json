@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T19:22:21.964872+00:00",
+  "last_checked_utc": "2026-12-03T19:32:26.000623+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17961,6 +17961,8 @@
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Scoppito/Quality-Systems-Internship----Digital---Validation-Projects_R2877329",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Scoppito/Quality-Systems-Internship_R2877324",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern---FFIP-Business-Systems-Swiftwater--PA--Frozen-_R2873094",
+    "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Analytical-Sciences-Swiftwater-PA_R2865056",
+    "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Analytical-Sciences-Swiftwater-PA_R2865057",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Automation-and-Manufacturing-Sys-Swiftwater-PA_R2865046",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Pharmacovigilance-Scientist-Swiftwater-PA_R2865514",
@@ -40819,6 +40821,8 @@
     "job:workday:sanofi:xmlname-2027-summer-co-op-manufacturing-science--analytics--and-technology--framingham--ma_r2865211",
     "job:workday:sanofi:xmlname-2027-summer-intern---computational-medicinal-chemistry--cambridge--ma_r2865701",
     "job:workday:sanofi:xmlname-2027-summer-intern---ffip-business-systems-swiftwater--pa--frozen-_r2873094",
+    "job:workday:sanofi:xmlname-2027-summer-intern-analytical-sciences-swiftwater-pa_r2865056",
+    "job:workday:sanofi:xmlname-2027-summer-intern-analytical-sciences-swiftwater-pa_r2865057",
     "job:workday:sanofi:xmlname-2027-summer-intern-automation-and-manufacturing-sys-swiftwater-pa_r2865046",
     "job:workday:sanofi:xmlname-2027-summer-intern-biostatistics-interactive-benchmarking-platform--cambridge-ma_r2865024",
     "job:workday:sanofi:xmlname-2027-summer-intern-consumer-experience-product-design-cambridge-ma_r2866238",
@@ -47447,6 +47451,7 @@
     "sanofi 2027 spring coop process and cmc data science waltham ma",
     "sanofi 2027 spring coop virology platform global antigen design waltham ma",
     "sanofi 2027 summer coop manufacturing science analytics and technology framingham ma",
+    "sanofi 2027 summer intern analytical sciences swiftwater pa",
     "sanofi 2027 summer intern automation and manufacturing sys swiftwater pa",
     "sanofi 2027 summer intern biostatistics interactive benchmarking platform cambridge ma",
     "sanofi 2027 summer intern computational medicinal chemistry cambridge ma",
