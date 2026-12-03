@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T17:12:14.910224+00:00",
+  "last_checked_utc": "2026-12-03T17:32:29.150330+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17167,6 +17167,7 @@
     "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Suwanee-GA/Summer-2027-Internship--Process-Analytics---Technology-Delivery-Team_R2026-1907",
     "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-AZ-Phoenix-2-DC2/Summer-2027-Internship--Construction-Project-Development-Engineer_R2026-2266",
     "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Atlanta-Suwanee-1-DC1/Summer-2027-Internship--Information-Security-Operations-Analyst_R2026-2273",
+    "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-TX-Irving-1-DC1/Summer-2027-Internship--QA-Engineer_R2026-2632",
     "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-TX-Wilmer-2-DC3-DFW2DC3/Summer-2027-Internship--Facilities-Engineering-and-Commissioning_R2026-1971",
     "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-1-DC1/Summer-2027-Internship--Enterprise-IT-Support_R2026-1986",
     "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-1-DC1/Summer-2027-Internship--People-Services-Data-Analytics_R2026-2307",
@@ -40151,6 +40152,7 @@
     "job:workday:qtsdatacenters:summer-2027-internship--internal-data-center-infrastructure-projects_r2026-1906",
     "job:workday:qtsdatacenters:summer-2027-internship--people-services-data-analytics_r2026-2307",
     "job:workday:qtsdatacenters:summer-2027-internship--process-analytics---technology-delivery-team_r2026-1907",
+    "job:workday:qtsdatacenters:summer-2027-internship--qa-engineer_r2026-2632",
     "job:workday:qtsdatacenters:summer-2027-internship--sales-engineer_r2026-1992",
     "job:workday:qtsdatacenters:summer-2027-internship--software-engineering---devops_r2026-2591",
     "job:workday:qtsdatacenters:summer-2027-internship--sustainability_r2026-1900",
@@ -46087,6 +46089,7 @@
     "qts summer 2027 internship internal data center infrastructure projects",
     "qts summer 2027 internship people services data analytics",
     "qts summer 2027 internship process analytics technology delivery team",
+    "qts summer 2027 internship qa engineer",
     "qts summer 2027 internship sales engineer",
     "qts summer 2027 internship software engineering devops",
     "qts summer 2027 internship tableau analytics and business intelligence",
