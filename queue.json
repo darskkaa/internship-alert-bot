@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
-    "company": "Anduril",
-    "role": "2027 Business Systems Engineer Intern - AES",
-    "location": "Costa Mesa, California, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T18:21:52.770157+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58",
     "company": "Stand Insurance",
     "role": "Applied Science Software Engineering Intern, Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T11:32:18.906984+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Gebze/Additive-Manufacturing-Production-Engineering-Intern--6-Months-_R5043902-2",
+    "company": "GE Aerospace",
+    "role": "Additive Manufacturing Production Engineering Intern (6 Months)",
+    "location": "Gebze",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T11:42:31.197251+00:00"
   }
 ]
