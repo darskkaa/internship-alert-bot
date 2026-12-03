@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002",
-    "company": "SPLC",
-    "role": "Development Intern - Systems & Data Integrity",
-    "location": "Atlanta, GA, Montgomery, AL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:11:50.923520+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
     "company": "Gusto",
     "role": "Software Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T20:02:21.198449+00:00"
+  },
+  {
+    "apply_url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/HUman-Resources-Systems-Intern--Summer-2027-_R16795",
+    "company": "DriveTime",
+    "role": "HUman Resources Systems Intern (Summer 2027)",
+    "location": "1720 W Rio Salado Pkwy Tempe, AZ 85281",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:12:11.057953+00:00"
   }
 ]
