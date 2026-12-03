@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118",
-    "company": "Dairyland Power Cooperative",
-    "role": "Intern, Software Engineering",
-    "location": "La Crosse, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T23:01:52.601412+00:00"
-  },
-  {
     "apply_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Business-Technology-Analyst_R-6769",
     "company": "TMX Group",
     "role": "Student Intern, Business Technology Analyst",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T17:32:29.125373+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T17:42:09.825782+00:00"
   }
 ]
