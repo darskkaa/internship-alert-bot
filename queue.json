@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
-    "company": "Cybernetic Labs",
-    "role": "Software Engineer, Intern",
-    "location": "San Francisco",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T22:21:40.350578+00:00"
-  },
-  {
     "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Product-Verification-Test-Engineering-Intern_J2473081",
     "company": "Jabil",
     "role": "Product Verification Test Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T17:02:27.214954+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000165094193",
+    "company": "Western Digital",
+    "role": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer",
+    "location": "Fremont, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T17:12:14.881107+00:00"
   }
 ]
