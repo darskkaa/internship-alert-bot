@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
-    "company": "iHeartMedia",
-    "role": "Sales Research Insights Intern",
-    "location": "New York, NY (55th St)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T06:21:24.031639+00:00"
-  },
-  {
-    "apply_url": "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Cyber-Security-Intern_R2026440",
-    "company": "Blue Cross and Blue Shield of Kansas",
-    "role": "Cyber Security Intern",
-    "location": "Topeka",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T06:51:32.212534+00:00"
-  },
-  {
-    "apply_url": "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Cyber-security-IAM-intern_R2026439",
-    "company": "Blue Cross and Blue Shield of Kansas",
-    "role": "Cyber security/IAM intern",
-    "location": "Topeka",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T06:51:32.212534+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
     "company": "GoFundMe",
     "role": "Decision Science Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T21:32:16.337645+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Network-Automation-Intern_R10262921",
+    "company": "Northrop Grumman",
+    "role": "2027 Network Automation Intern",
+    "location": "United States-California-Redondo Beach",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:52:21.008922+00:00"
+  },
+  {
+    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114421",
+    "company": "Arconic",
+    "role": "Intern - Mechanical Engineer",
+    "location": "Springdale, AR, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:52:21.008922+00:00"
+  },
+  {
+    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114420",
+    "company": "Arconic",
+    "role": "Intern - Industrial Engineer",
+    "location": "Springdale, AR, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:52:21.008922+00:00"
   }
 ]
