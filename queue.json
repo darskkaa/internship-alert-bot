@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1",
-    "company": "Signet Jewelers",
-    "role": "AWS Developer Intern",
-    "location": "Dallas, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:11:50.923520+00:00"
-  },
-  {
     "apply_url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2",
     "company": "University Corporation for Atmospheric Research",
     "role": "EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T19:42:20.481611+00:00"
+  },
+  {
+    "apply_url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Asset-Management-Analyst-Intern---Summer-2027_R9906",
+    "company": "Great American Insurance Company",
+    "role": "IT Asset Management Analyst Intern - Summer 2027",
+    "location": "Cincinnati, OH (USA)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T19:52:22.389479+00:00"
   }
 ]
