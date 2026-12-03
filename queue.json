@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2",
-    "company": "University Corporation for Atmospheric Research",
-    "role": "EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams",
-    "location": "Boulder, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:11:50.923520+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008",
-    "company": "ASML",
-    "role": "AI & Computational Science Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:11:50.923520+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002",
     "company": "SPLC",
     "role": "Development Intern - Systems & Data Integrity",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T19:52:22.389479+00:00"
+  },
+  {
+    "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774454",
+    "company": "JP Morgan Chase",
+    "role": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program \u2013 Analytics Solutions",
+    "location": "Columbus, OH, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:02:21.198449+00:00"
+  },
+  {
+    "apply_url": "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836",
+    "company": "ALFA LAVAL",
+    "role": "AI & Digital Transformation intern \u2013 Engineering & Market Support",
+    "location": "Aalborg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:02:21.198449+00:00"
   }
 ]
