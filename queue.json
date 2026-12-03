@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Consulting---Analytics--MBA-Intern---Summer-2027_REF091143W-1",
-    "company": "Visa",
-    "role": "Consulting & Analytics, MBA Intern - Summer 2027",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T09:01:26.988626+00:00"
-  },
-  {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520",
-    "company": "Intel",
-    "role": "Compiler Engineer Graduate Intern",
-    "location": "US, California, Folsom",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T09:21:26.824911+00:00"
-  },
-  {
-    "apply_url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213",
-    "company": "NCR Atleos",
-    "role": "Robotics & Automation Intern",
-    "location": "Dundee, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T11:41:32.068346+00:00"
-  },
-  {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
-    "company": "Microsoft",
-    "role": "UX Engineer Intern",
-    "location": "Redmond, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T11:41:32.068346+00:00"
-  },
-  {
-    "apply_url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84559",
-    "company": "BNY",
-    "role": "2027 BNY Summer Internship Program - Product Management - Dublin",
-    "location": "Dublin, Co. Dublin, Ireland",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T13:21:28.381466+00:00"
-  },
-  {
-    "apply_url": "https://exclusivenetworks.wd103.myworkdayjobs.com/Exclusive-Networks-Career/job/Son/Data-Quality---Business-Data-Analyst-Intern_JR2841-1",
-    "company": "Exclusive Networks",
-    "role": "Data Quality & Business Data Analyst Intern",
-    "location": "Son",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T13:31:30.547838+00:00"
-  },
-  {
     "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Tianjin-Tianjin/Engineering-Intern_R0000407240-1",
     "company": "Caterpillar Inc.",
     "role": "Engineering Intern",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T22:22:10.865146+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
+    "company": "KLA Corporation",
+    "role": "Computer Vision / Algorithm Engineering Intern",
+    "location": "Milpitas, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:22:03.262711+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Boise-ID/Internship-Field-Service-Engineer_2643705",
+    "company": "KLA Corporation",
+    "role": "Internship Field Service Engineer",
+    "location": "Boise, ID",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:22:03.262711+00:00"
+  },
+  {
+    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352731",
+    "company": "Oracle",
+    "role": "OCI Undergrad Technical Intern - Return Internship, Summer 2027",
+    "location": "Nashville, TN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:22:03.262711+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029",
+    "company": "Northrop Grumman",
+    "role": "2027 Test Engineering Intern - Promontory UT",
+    "location": "United States-Utah-Corinne",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:22:03.262711+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2",
+    "company": "KLA Corporation",
+    "role": "Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay",
+    "location": "Ann Arbor, MI",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:22:03.262711+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+    "company": "KLA",
+    "role": "Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay",
+    "location": "Ann Arbor, MI",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:22:03.262711+00:00"
   }
 ]
