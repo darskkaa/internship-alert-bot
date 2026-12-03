@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
-    "company": "Gusto",
-    "role": "Software Engineer Intern",
-    "location": "SF, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:11:50.923520+00:00"
-  },
-  {
-    "apply_url": "https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72",
-    "company": "Washington Nationals",
-    "role": "Major League Operations Intern",
-    "location": "Washington, DC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:11:50.923520+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
-    "company": "Zoox",
-    "role": "PhD Data Scientist Intern [Summer 2027]",
-    "location": "Foster City, CA",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:21:31.884011+00:00"
-  },
-  {
-    "apply_url": "https://us-erac.icims.com/jobs/592871/job?mobile=true&needsRedirect=false",
-    "company": "Enterprise Holdings",
-    "role": "Product Management Intern",
-    "location": "St. Louis, MO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:41:32.353066+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Goleta/XMLNAME-2027-Manufacturing-Engineer-Intern--Goleta-CA_R10262414",
     "company": "Northrop Grumman",
     "role": "2027 Manufacturing Engineer Intern- Goleta CA",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T20:12:11.057953+00:00"
+  },
+  {
+    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127",
+    "company": "Dairyland Power Cooperative",
+    "role": "Intern, Reliability Engineering (On-Site - La Crosse, WI)",
+    "location": "La Crosse, Wisconsin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:22:04.850993+00:00"
+  },
+  {
+    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Telecommunications-Engineer--On-Site---La-Crosse--WI-_JR101140",
+    "company": "Dairyland Power Cooperative",
+    "role": "Intern, Telecommunications Engineer (On-Site - La Crosse, WI)",
+    "location": "La Crosse, Wisconsin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:22:04.850993+00:00"
+  },
+  {
+    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Electrical-Engineering--On-Site---La-Crosse--WI-_JR101129",
+    "company": "Dairyland Power Cooperative",
+    "role": "Intern, Electrical Engineering (On-Site - La Crosse, WI)",
+    "location": "La Crosse, Wisconsin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:22:04.850993+00:00"
+  },
+  {
+    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Transmission-Planning-Engineer--On-Site---La-Crosse--WI-_JR101137",
+    "company": "Dairyland Power Cooperative",
+    "role": "Intern, Transmission Planning Engineer (On-Site - La Crosse, WI)",
+    "location": "La Crosse, Wisconsin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:22:04.850993+00:00"
   }
 ]
