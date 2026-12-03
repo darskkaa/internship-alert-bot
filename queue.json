@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
-    "company": "Toyota Research Institute",
-    "role": "Robotics Intern, Mobile Manipulation",
-    "location": "Los Altos, CA",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T18:01:46.908084+00:00"
-  },
-  {
     "apply_url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
     "company": "Bank of Montreal",
     "role": "Global Markets Technical Summer Analyst 2028 Internship - New York",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T03:52:04.925178+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Bioanalytical-Sciences_202611-130707",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Bioanalytical Sciences",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T05:52:13.796356+00:00"
   }
 ]
