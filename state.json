@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T03:22:14.161654+00:00",
+  "last_checked_utc": "2026-12-03T03:42:17.076060+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -12519,6 +12519,7 @@
     "https://jobs.ashbyhq.com/seqholdings/9dc9a7f3-198a-43c0-be75-a3aba228bf2c",
     "https://jobs.ashbyhq.com/serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b",
     "https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application?embed=true",
+    "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true",
     "https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?embed=true",
     "https://jobs.ashbyhq.com/shield/2d4c1eef-2569-46e1-9924-23588d5c5e86",
     "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true",
@@ -27405,6 +27406,7 @@
     "job:ashby:0daacf58-a15d-4c6f-bfa0-0fc069e4956e",
     "job:ashby:0e111ca4-3837-43d2-8507-6030a0dc32d9",
     "job:ashby:0f3d8bb1-43a9-47f8-9d80-4418b5c1bc7e",
+    "job:ashby:0f594320-1dba-406e-93c9-97c8396297ef",
     "job:ashby:0f7fefdb-7218-40c6-893f-859b08fb3935",
     "job:ashby:0fa1ca8f-0dca-43cc-a5fa-59c40840986f",
     "job:ashby:10b27be5-ec32-4e4d-9a91-8eb898d957af",
@@ -47578,6 +47580,7 @@
     "shield ai 2027 summer intern supplier development engineer 6463",
     "shield ai component engineer coop",
     "shield ai data science intern",
+    "shield ai electrical engineering coop electrical engineering hardware test",
     "shield ai electrical engineering coop january 2027",
     "shield ai electrical engineering intern xbat avionics r4475",
     "shield ai electrical engineering spring coop january 2027 r4475",
