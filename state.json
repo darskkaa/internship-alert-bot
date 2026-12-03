@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T01:32:15.798678+00:00",
+  "last_checked_utc": "2026-12-03T01:42:05.544535+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9256,6 +9256,7 @@
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160530",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160536",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161021",
+    "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161022",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161883",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161885",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161886",
@@ -9287,6 +9288,7 @@
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160530",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160536",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161021",
+    "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161022",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161883",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161885",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161886",
@@ -31772,6 +31774,7 @@
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:160530",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:160536",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:161021",
+    "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:161022",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:161883",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:161885",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:161886",
