@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T10:12:22.608426+00:00",
+  "last_checked_utc": "2026-12-03T10:22:16.857887+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6983,6 +6983,7 @@
     "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD---Summer-2026-Interns-Only-_R0065435",
     "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Pewaukee-WI---USA/Consumer-Experience-Data-Analyst-Intern_JR17206",
     "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Waukesha-WI---USA/Data-Science-Intern---Summer-2027_JR17001",
+    "https://generac.wd5.myworkdayjobs.com/external/job/Canada---Toronto/Intern-Engineering_JR16837",
     "https://generac.wd5.myworkdayjobs.com/external/job/North-Billerica-MA---USA/Mechanical-Design-Engineering-Intern_JR14679",
     "https://generac.wd5.myworkdayjobs.com/external/job/Pewaukee-WI---USA/Consumer-Experience-Data-Analyst-Intern_JR17206",
     "https://generac.wd5.myworkdayjobs.com/external/job/Reno-NV---USA/Intern-Firmware-Engineering_JR16149",
@@ -35687,6 +35688,7 @@
     "job:workday:generac:intern--electrical-engineering_jr16432-1",
     "job:workday:generac:intern-ai-engineering_jr17511",
     "job:workday:generac:intern-ai-engineering_jr17736",
+    "job:workday:generac:intern-engineering_jr16837",
     "job:workday:generac:intern-engineering_jr17278",
     "job:workday:generac:intern-engineering_jr17279",
     "job:workday:generac:intern-engineering_jr17280",
