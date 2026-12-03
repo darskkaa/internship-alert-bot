@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T11:12:16.826112+00:00",
+  "last_checked_utc": "2026-12-03T11:32:18.937306+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -8467,6 +8467,7 @@
     "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506991",
     "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507010",
     "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507070",
+    "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014674",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007361",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007497",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007579",
@@ -31587,6 +31588,7 @@
     "job:oracle:hctz.fa.us2.oraclecloud.com:2506991",
     "job:oracle:hctz.fa.us2.oraclecloud.com:2507010",
     "job:oracle:hctz.fa.us2.oraclecloud.com:2507070",
+    "job:oracle:hcxs.fa.us2.oraclecloud.com:21014674",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1007361",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1007497",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1007579",
@@ -42520,6 +42522,7 @@
     "kpmg technical consultant intern coop global compliance and transformation",
     "krafton stagiaire en programmation ui ui programming intern",
     "krafton stagiaire en soutien technique ti it support intern",
+    "kroll intern portfolio valuation",
     "kulicke soffa intern software engineering",
     "kulicke soffa intern wb process engineering",
     "kyndryl marketing intern marketing analysis",
