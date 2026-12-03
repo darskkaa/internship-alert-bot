@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064",
-    "company": "Fortive",
-    "role": "Service Engineer Intern",
-    "location": "Everett, WA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:51:30.386621+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
-    "company": "Uber Freight",
-    "role": "Software Engineer Intern - Summer 2027",
-    "location": "Chicago, IL 60607, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T01:01:34.500413+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
-    "company": "Snorkel AI",
-    "role": "Research Internship \u2014 Open Benchmarks Red Team",
-    "location": "San Francisco, CA (Hybrid)",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T01:31:31.652799+00:00"
-  },
-  {
     "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-1",
     "company": "GE Vernova",
     "role": "GE Vernova Advanced Research Fellow Intern - Materials Coating & Modeling - Summer 2027",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T20:32:25.400676+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Spring-Mechanical-Design-Engineer-Co-op---Sunnyvale-CA_R10262255-1",
+    "company": "Northrop Grumman",
+    "role": "2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA",
+    "location": "United States-California-Sunnyvale",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:42:06.333380+00:00"
+  },
+  {
+    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637",
+    "company": "Jabil",
+    "role": "Software Engineer Intern (Power Electronics)",
+    "location": "St. Petersburg/Tampa, FL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:42:06.333380+00:00"
+  },
+  {
+    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/IT-Advanced-Planning-Intern_J2472507",
+    "company": "Jabil",
+    "role": "IT Advanced Planning Intern",
+    "location": "St. Petersburg/Tampa, FL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T20:42:06.333380+00:00"
   }
 ]
