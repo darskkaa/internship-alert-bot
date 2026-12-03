@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T03:42:17.076060+00:00",
+  "last_checked_utc": "2026-12-03T03:52:04.953671+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16245,6 +16245,7 @@
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Advanced-Building-Equipment-Research-Group_R14567",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Connected-Vehicle--V2X--Communications-Modeling-and-Traffic-Simulation_R14564",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Focused-Ion-Beam--Electron-Microscopy--and-Autonomous-Characterization_R14431",
+    "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---LLM-Reliability-and-Uncertainty-for-AI-Science-Assistants_R14416",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655",
@@ -39314,6 +39315,7 @@
     "job:workday:nrel:graduate-intern---advanced-building-equipment-research-group_r14567",
     "job:workday:nrel:graduate-intern---connected-vehicle--v2x--communications-modeling-and-traffic-simulation_r14564",
     "job:workday:nrel:graduate-intern---focused-ion-beam--electron-microscopy--and-autonomous-characterization_r14431",
+    "job:workday:nrel:graduate-intern---integration-and-impact-of-large-data-centers-on-power-systems_r14656",
     "job:workday:nrel:graduate-intern---llm-reliability-and-uncertainty-for-ai-science-assistants_r14416",
     "job:workday:nrel:graduate-intern---power-data-analysis-for-ai-data-centers_r14575",
     "job:workday:nrel:graduate-intern---power-system-protection-study-for-ibrs-and-data-centers_r14655",
@@ -43946,6 +43948,7 @@
     "national laboratory of the rockies graduate intern agentic aidriven computational synthesis of pgmfree fuel cell catalysts",
     "national laboratory of the rockies graduate intern agentic sidriven computational synthesis of pgmfree fuel cell catalysts",
     "national laboratory of the rockies graduate intern connected vehicle v2x communications modeling and traffic simulation",
+    "national laboratory of the rockies graduate intern integration and impact of large data centers on power systems",
     "national laboratory of the rockies graduate intern interfacing the anderson impurity model benchmark for correlated electron systems",
     "national laboratory of the rockies graduate intern llm reliability and uncertainty for ai science assistants",
     "national laboratory of the rockies graduate intern power data analysis for ai data centers",

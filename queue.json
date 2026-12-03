@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158",
-    "company": "Trimble",
-    "role": "Mechanical Engineering Intern",
-    "location": "US - OH, Dayton",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T17:41:42.909579+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
     "company": "Toyota Research Institute",
     "role": "Robotics Intern, Mobile Manipulation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T03:42:17.043902+00:00"
+  },
+  {
+    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656",
+    "company": "National Laboratory of the Rockies",
+    "role": "Graduate Intern - Integration and Impact of Large Data Centers on Power Systems",
+    "location": "Golden, CO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T03:52:04.925178+00:00"
   }
 ]
