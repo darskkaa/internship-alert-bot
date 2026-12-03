@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
-    "company": "Robert Bosch Venture Capital",
-    "role": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
-    "location": "Atlanta, GA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T16:31:46.972039+00:00"
-  },
-  {
     "apply_url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738",
     "company": "Sallie Mae",
     "role": "Analytics Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T00:12:19.662152+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "role": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
+    "location": "Irvine, California",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T00:32:22.271230+00:00"
   }
 ]
