@@ -1,85 +1,5 @@
 [
   {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
-    "company": "KLA",
-    "role": "Engineering AI Analytics for Robotics Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T02:51:22.084441+00:00"
-  },
-  {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
-    "company": "NVIDIA",
-    "role": "Hardware Applications Engineer Intern - Physical AI",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T03:11:28.547820+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266",
-    "company": "Roche",
-    "role": "Computational Science Intern",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T03:11:28.547820+00:00"
-  },
-  {
-    "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
-    "company": "Zebra Technologies",
-    "role": "Product Management Intern - Gen AI",
-    "location": "Holtsville, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T03:11:28.547820+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Engineer--Mechanical-Industrial-_J-00358559",
-    "company": "ASML",
-    "role": "Internship - Engineer (Mechanical/Industrial)",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T03:51:29.507636+00:00"
-  },
-  {
-    "apply_url": "https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Atlanta/Safety-Engineer-Intern---Jan--Co-Op-2027_R-102457",
-    "company": "Ryan Companies",
-    "role": "Safety Engineer Intern - Jan/ Co-Op 2027",
-    "location": "Atlanta",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T05:41:24.145408+00:00"
-  },
-  {
-    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Design-Intern_Req39730-2",
-    "company": "iHeartMedia",
-    "role": "UX Design Intern",
-    "location": "New York, NY (55th St)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T06:21:24.031639+00:00"
-  },
-  {
-    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3",
-    "company": "iHeartMedia",
-    "role": "UX Research Team Intern",
-    "location": "New York, NY (55th St)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T06:21:24.031639+00:00"
-  },
-  {
     "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
     "company": "iHeartMedia",
     "role": "Sales Research Insights Intern",
@@ -2998,5 +2918,85 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T21:22:29.231936+00:00"
+  },
+  {
+    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Data-Driven-Process-Improvement---Process-Mining-in-Finance--non-thesis-_596211",
+    "company": "Philips",
+    "role": "Internship: Data-Driven Process Improvement & Process Mining in Finance (non-thesis)",
+    "location": "Eindhoven",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:32:16.337645+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052",
+    "company": "RTX",
+    "role": "Intern Summer 2027 -  Engineering - Agile Software Development - Onsite",
+    "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:32:16.337645+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
+    "company": "Bloom Energy",
+    "role": "Manufacturing Engineering Intern",
+    "location": "Newark, Delaware",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:32:16.337645+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Manufacturing-Engineering-Undergraduate-Intern_JR0287160",
+    "company": "Intel",
+    "role": "Manufacturing Engineering Undergraduate Intern",
+    "location": "4 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:32:16.337645+00:00"
+  },
+  {
+    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120894",
+    "company": "Howmet Aerospace",
+    "role": "Launch Engineering Intern",
+    "location": "Del Rio, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:32:16.337645+00:00"
+  },
+  {
+    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120893",
+    "company": "Howmet Aerospace",
+    "role": "Process Engineering Intern",
+    "location": "Del Rio, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:32:16.337645+00:00"
+  },
+  {
+    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897",
+    "company": "Howmet Aerospace",
+    "role": "Manufacturing Engineering Intern",
+    "location": "Del Rio, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:32:16.337645+00:00"
+  },
+  {
+    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120892",
+    "company": "Howmet Aerospace",
+    "role": "Automation / Program Engineering Intern",
+    "location": "Del Rio, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:32:16.337645+00:00"
   }
 ]
