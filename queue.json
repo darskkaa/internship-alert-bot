@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
-    "company": "Snorkel AI",
-    "role": "Research Internship \u2014 Human AI Systems",
-    "location": "San Francisco, CA (Hybrid)",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T02:01:49.492545+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-1",
-    "company": "KLA",
-    "role": "Software Quality Engineering Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T02:51:22.084441+00:00"
-  },
-  {
     "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
     "company": "KLA",
     "role": "Engineering AI Analytics for Robotics Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T21:12:13.944296+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
+    "company": "WSP",
+    "role": "Web Developer Intern \u2013 January 2027",
+    "location": "Vancouver, BC, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:22:29.231936+00:00"
+  },
+  {
+    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009110",
+    "company": "Stantec",
+    "role": "Civil Engineering Technologies or Construction Management Interns - Summer 2027",
+    "location": "Saskatoon, SK, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:22:29.231936+00:00"
   }
 ]
