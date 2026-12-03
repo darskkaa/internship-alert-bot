@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-1",
-    "company": "GE Vernova",
-    "role": "GE Vernova Advanced Research Fellow Intern - Materials Coating & Modeling - Summer 2027",
-    "location": "Niskayuna",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T01:41:27.706329+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
     "company": "Snorkel AI",
     "role": "Research Internship \u2014 Human AI Systems",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T20:42:06.333380+00:00"
+  },
+  {
+    "apply_url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Waterloo-Ontario/Winter-Co-op-2027---Technology_JR26081171",
+    "company": "Manulife Financial",
+    "role": "Winter Co-op 2027 - Technology",
+    "location": "Waterloo, Ontario",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T21:12:13.944296+00:00"
   }
 ]
