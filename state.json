@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T02:12:05.031776+00:00",
+  "last_checked_utc": "2026-12-03T02:22:07.808576+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15599,6 +15599,7 @@
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Co-Op--Compliance-and-Data-QC_R19862",
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Co-Op--Facilities--Plant---Project-Engineering_R19952",
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Co-Op--Process-Engineering--CQV---Manufacturing-Engineering_R19956",
+    "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Maintenance---Operations--M-O--Co-Op---Software-Focus_R20036",
     "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865",
     "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Norwood-Massachusetts/Intern--Applied-Technologies--Summer-2027-_R19734",
     "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
@@ -38710,6 +38711,7 @@
     "job:workday:modernatx:co-op--research-analytics_r19899",
     "job:workday:modernatx:co-op--research-engineering-and-ai-integration_r19893",
     "job:workday:modernatx:intern--biometrics_r19865",
+    "job:workday:modernatx:maintenance---operations--m-o--co-op---software-focus_r20036",
     "job:workday:modernatx:xmlname-2027-co-op--investigator-site-budgets---contracts-and-data-integration---reporting_r20170",
     "job:workday:modernatx:xmlname-2027-co-op--mrna-design-engineering_r20125",
     "job:workday:modernatx:xmlname-2027-co-op--mrna-design-engineering_r20128",
@@ -43652,6 +43654,7 @@
     "moderna coop process engineering cqv manufacturing engineering",
     "moderna coop research analytics",
     "moderna coop research engineering and ai integration",
+    "moderna maintenance operations mo coop software focus",
     "modernizing medicine software engineer intern",
     "modernizing medicine software engineering intern",
     "mohawk product management intern",
