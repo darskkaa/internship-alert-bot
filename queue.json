@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
-    "company": "GoFundMe",
-    "role": "Decision Science Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T07:41:27.940371+00:00"
-  },
-  {
-    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044",
-    "company": "RaceTrac",
-    "role": "Software Developer Intern",
-    "location": "Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T08:11:31.363584+00:00"
-  },
-  {
-    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src%3D&gh_jid=8383411",
-    "company": "Robinhood",
-    "role": "Corporate Systems Intern (Summer 2027)",
-    "location": "Menlo Park, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T08:11:31.363584+00:00"
-  },
-  {
-    "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src%3D&gh_jid=8421861",
-    "company": "Robinhood",
-    "role": "Enterprise Risk Management Intern (Summer 2027)",
-    "location": "Washington, DC",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T08:11:31.363584+00:00"
-  },
-  {
     "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src%3D&gh_jid=8383312",
     "company": "Robinhood",
     "role": "Enterprise Security Intern (Summer 2027)",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T21:52:21.008922+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Chandler-AZ-USA/Internship---Field-Applications-Engineer_J-00358901",
+    "company": "ASML",
+    "role": "Internship - Field Applications Engineer",
+    "location": "Chandler, AZ, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T22:02:15.442172+00:00"
+  },
+  {
+    "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
+    "company": "CME Group",
+    "role": "Data & Analytics Intern - Summer 2027",
+    "location": "Chicago - 20 S. Wacker",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T22:02:15.442172+00:00"
+  },
+  {
+    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620",
+    "company": "Moog",
+    "role": "Intern, Electrical Engineering - FPGA Design",
+    "location": "Buffalo, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T22:02:15.442172+00:00"
+  },
+  {
+    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Project-Engineering_R-26-21724",
+    "company": "Moog",
+    "role": "Intern, Project Engineering",
+    "location": "Buffalo, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T22:02:15.442172+00:00"
   }
 ]
