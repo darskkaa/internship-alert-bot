@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T16:12:32.899808+00:00",
+  "last_checked_utc": "2026-12-03T16:22:13.122551+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -13367,6 +13367,7 @@
     "https://jobs.lever.co/tri/0d74ff26-05cc-4616-bda0-97d821c9452b",
     "https://jobs.lever.co/tri/0e7063a7-7761-4843-bc28-bf7870fa44b3",
     "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642",
+    "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149",
     "https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047",
     "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd",
     "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e",
@@ -30437,6 +30438,7 @@
     "job:lever:0f42ac76-3821-4805-8b59-446477d1e1db",
     "job:lever:10746b3d-1760-4573-9b63-b93f5a5e4fc0",
     "job:lever:11da7518-14d4-4960-a3aa-57dc010f3642",
+    "job:lever:11f5b186-4016-43b8-b180-12ec70f95149",
     "job:lever:12e87c91-f00f-4aa4-a3cf-4280c3a1779d",
     "job:lever:130ee501-bd22-4d44-b651-39581ef97743",
     "job:lever:1411252b-9a78-428f-917e-05ba38fa2c26",
@@ -49456,6 +49458,7 @@
     "toyota research institute robotics intern prototyping and research operations",
     "toyota research institute robotics intern prototyping and robotics operations",
     "toyota research institute robotics intern spatial intelligence for robotics",
+    "toyota research institute robotics intern tactile sensing",
     "toyota research institute robotics intern teleoperation and spatial computing",
     "toyota research institute robotics intern trustworthy learning under uncertainty",
     "toyota research institute robotics intern ux design",
