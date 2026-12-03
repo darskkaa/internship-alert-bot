@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
-    "company": "Texas Instruments",
-    "role": "Systems Engineering Intern - Edge AI",
-    "location": "Dallas, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T18:41:48.899369+00:00"
-  },
-  {
     "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98673",
     "company": "WSP",
     "role": "Intern, Geotechnical Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T12:52:09.063929+00:00"
+  },
+  {
+    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009139",
+    "company": "Stantec",
+    "role": "Applied Research Intern - Water (Spring/Summer 2027)",
+    "location": "Denver, CO, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T13:22:37.468424+00:00"
   }
 ]

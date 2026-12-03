@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T12:52:09.092460+00:00",
+  "last_checked_utc": "2026-12-03T13:22:37.508703+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -8579,6 +8579,7 @@
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009024",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009026",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068",
+    "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009139",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009156",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26007510",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008230",
@@ -31701,6 +31702,7 @@
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009024",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009026",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009068",
+    "job:oracle:hdhl.fa.us6.oraclecloud.com:1009139",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009156",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26007510",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26008230",
@@ -48067,6 +48069,7 @@
     "stanley black decker packaging science engineering intern graphicsgraphic design summer 2027",
     "stanley black decker pmo engineering intern summer 2027",
     "stanley black decker uxui design intern summer 2027",
+    "stantec applied research intern water springsummer 2027",
     "stantec bridge design intern infrastructure summer 2027",
     "stantec building science coopintern summer 2027",
     "stantec civil engineering coop student summer 2027 16 months",
