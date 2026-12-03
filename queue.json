@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308",
-    "company": "Ralliant",
-    "role": "Process & Manufacturing Engineering Intern (Summer 2027)",
-    "location": "Springfield, VA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T21:51:44.147420+00:00"
-  },
-  {
-    "apply_url": "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Mississauga/Jr-Engineering-Specialist--Co-op--Materials_R00031812",
-    "company": "Johnson Electric",
-    "role": "Jr. Engineering Specialist (Co-op) Materials",
-    "location": "Canada, Mississauga",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T22:01:51.971842+00:00"
-  },
-  {
-    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-1",
-    "company": "Visa",
-    "role": "Systems Engineer Intern - Summer 2027, Austin, TX",
-    "location": "US - Austin, TX",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T22:01:51.971842+00:00"
-  },
-  {
     "apply_url": "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368",
     "company": "Pella",
     "role": "Plant Process Engineer Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T16:32:27.516374+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true",
+    "company": "Podium Automation",
+    "role": "Software Engineer Intern - Summer 2027",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T16:42:25.125970+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
+    "company": "iCapital Network",
+    "role": "Pre-Investments Technology Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T16:42:25.125970+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000165086561",
+    "company": "AECOM",
+    "role": "Civil Engineering Intern II",
+    "location": "Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T16:42:25.125970+00:00"
   }
 ]
