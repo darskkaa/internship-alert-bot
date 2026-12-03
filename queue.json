@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58",
-    "company": "Stand Insurance",
-    "role": "Applied Science Software Engineering Intern, Summer 2027",
-    "location": "San Francisco",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T18:21:52.770157+00:00"
-  },
-  {
     "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
     "company": "Texas Instruments",
     "role": "Systems Engineering Intern - Edge AI",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T11:42:31.197251+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-time-Software-Engineer-Co-op--Remote---Closed-_01892812",
+    "company": "RTX",
+    "role": "Part time Software Engineer Co-op (Remote) (Closed)",
+    "location": "US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T12:52:09.063929+00:00"
   }
 ]
