@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T20:42:06.365555+00:00",
+  "last_checked_utc": "2026-12-03T21:02:08.791201+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14559,6 +14559,7 @@
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00193820",
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00193990",
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00193992",
+    "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Albuquerque-NM/Mechanical-Engineering-Intern_R-00193159",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Albuquerque-NM/Mechanical-Engineering-Intern_R-00195800",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Alexandria-VA/Cybersecurity-Analyst-Intern_R-00190671",
@@ -38299,6 +38300,7 @@
     "job:workday:leidos:technical-intern_r-00193820",
     "job:workday:leidos:technical-intern_r-00193990",
     "job:workday:leidos:technical-intern_r-00193992",
+    "job:workday:leidos:technical-intern_r-00198247",
     "job:workday:leonardocompany:electronic-engineering-meng--placement_r0034557",
     "job:workday:leonardocompany:industrial-placement-test-systems-engineer_r0034207",
     "job:workday:leonardocompany:summer-placement-electronic-engineer_r0034554",
