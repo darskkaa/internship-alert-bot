@@ -1,105 +1,5 @@
 [
   {
-    "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Tianjin-Tianjin/Engineering-Intern_R0000407240-1",
-    "company": "Caterpillar Inc.",
-    "role": "Engineering Intern",
-    "location": "Tianjin, Tianjin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T14:11:31.356247+00:00"
-  },
-  {
-    "apply_url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Intern-Advanced-Manufacturing-Engineering_R4050326-1",
-    "company": "GE Healthcare",
-    "role": "Intern Advanced Manufacturing Engineering",
-    "location": "Florence SC USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T14:21:39.258806+00:00"
-  },
-  {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161",
-    "company": "Amentum",
-    "role": "DOD SkillBridge Intern - Software Engineering",
-    "location": "US-TX-Houston",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T14:31:39.733331+00:00"
-  },
-  {
-    "apply_url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Hosting-Intern---Summer-2027_R9956",
-    "company": "Great American Insurance Company",
-    "role": "IT Hosting Intern - Summer 2027",
-    "location": "Cincinnati, OH (USA)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:11:37.764477+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
-    "company": "Wayve",
-    "role": "Spatial AI Intern",
-    "location": "Sunnyvale, CA, Vancouver, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
-    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735",
-    "company": "State Street",
-    "role": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
-    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738",
-    "company": "State Street",
-    "role": "Enterprise Risk Management \u2013 Interest Rate Risk Intern",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true",
-    "company": "Wayve",
-    "role": "Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
-    "apply_url": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false",
-    "company": "West Bend Insurance",
-    "role": "IT Intern - IT Software Engineer",
-    "location": "Madison, WI, West Bend, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783",
-    "company": "Bloom Energy",
-    "role": "Manufacturing Industrial Engineering Intern",
-    "location": "Newark, Delaware",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
     "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
     "company": "Sanofi",
     "role": "2027 Summer Intern Manufacturing Science and Technology Swiftwater PA",
@@ -2998,5 +2898,105 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T23:22:03.262711+00:00"
+  },
+  {
+    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028",
+    "company": "T-Mobile",
+    "role": "Data Science Intern",
+    "location": "Frisco, TX, Overland Park, KS",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
+    "company": "Zebra Technologies",
+    "role": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
+    "location": "Holtsville, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555",
+    "company": "Analog Devices",
+    "role": "Design Evaluation Engineer Intern - Summer 2027",
+    "location": "Wilmington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1",
+    "company": "Elevance Health",
+    "role": "Behavioral Health Product Management Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243459-1",
+    "company": "PNC Financial Services",
+    "role": "Product Innovation Intern",
+    "location": "Philadelphia, PA, Pittsburgh, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true",
+    "company": "Starfish Space",
+    "role": "Electrical Engineering Intern",
+    "location": "Tukwila, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
+    "company": "Draper",
+    "role": "Systems Engineer Intern",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101",
+    "company": "Glencore",
+    "role": "Industrial Placement Programme Intern - Commercial Engineering",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
+    "company": "Reyes Coca-Cola",
+    "role": "Data Science Intern",
+    "location": "Niles, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors",
+    "company": "Hyundai Motor Company",
+    "role": "ADAS Software Engineer Intern",
+    "location": "Superior Township, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T23:42:09.129163+00:00"
   }
 ]
