@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
-    "company": "Signet Jewelers",
-    "role": "Developer Intern",
-    "location": "Dallas, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T00:11:50.923520+00:00"
-  },
-  {
     "apply_url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1",
     "company": "Signet Jewelers",
     "role": "AWS Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T19:32:25.978041+00:00"
+  },
+  {
+    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W-1",
+    "company": "Visa",
+    "role": "Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA",
+    "location": "US - Ashburn, VA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T19:42:20.481611+00:00"
   }
 ]

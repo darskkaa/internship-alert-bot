@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T19:32:26.000623+00:00",
+  "last_checked_utc": "2026-12-03T19:42:20.512010+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19232,6 +19232,7 @@
     "https://visa.wd5.myworkdayjobs.com/Visa/job/GB---London-United-Kingdom/VCA-Intern--IDS-_REF086121W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Reading-United-Kingdom/Software-Engineer-Intern_REF090466W",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/PA---Panama-City-Panama/Risk-Intern_REF086150W-1",
+    "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Network-and-Security-Engineering-Intern---2027--Ashburn--VA_REF089778W",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Software-Engineer--Intern---2027-Ashburn--VA_REF088577W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Software-Engineer--Intern---2027-Ashburn--VA_REF089879W-1",
@@ -41894,6 +41895,7 @@
     "job:workday:viavisolutions:optical---electrical-engineering-intern_260004968-2",
     "job:workday:viavisolutions:software-engineering-co-op_260005140-1",
     "job:workday:viavisolutions:software-engineering-co-op_260005308-1",
+    "job:workday:visa:associate-cybersecurity-engineer--intern---2027-ashburn-va_ref091284w-1",
     "job:workday:visa:business-strategy-intern--data-and-ai-team---summer-2027_ref089884w-2",
     "job:workday:visa:consulting---analytics--mba-intern---summer-2027_ref091143w-1",
     "job:workday:visa:consulting---analytics-intern---summer-2027_ref089900w",
@@ -50202,6 +50204,7 @@
     "visa 2027 sophomore internship program software engineer intern bellevue",
     "visa 2027 sophomore internship program software engineer intern foster city",
     "visa 2027 sophomore internship program software engineer intern highlands ranch",
+    "visa associate cybersecurity engineer intern 2027 ashburn va",
     "visa associate product manager intern apm",
     "visa business strategy intern data and ai team summer 2027",
     "visa consulting analytics intern summer 2027",
