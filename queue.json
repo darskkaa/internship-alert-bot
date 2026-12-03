@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019774",
-    "company": "Texas Instruments",
-    "role": "Product/Test Engineering Intern",
-    "location": "Dallas, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T19:31:44.582740+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017139457",
-    "company": "AbbVie",
-    "role": "2027 Tissue Materials Science Intern",
-    "location": "Irvine, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T20:41:49.331606+00:00"
-  },
-  {
     "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563",
     "company": "Draper",
     "role": "Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T15:32:20.380820+00:00"
+  },
+  {
+    "apply_url": "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201",
+    "company": "AeroVironment",
+    "role": "Mechanical Engineering Intern -Titan",
+    "location": "San Diego, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T15:42:30.546429+00:00"
+  },
+  {
+    "apply_url": "https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us",
+    "company": "First Citizens BancShares",
+    "role": "Model Risk/Validation Intern - Model Risk Management/Validation",
+    "location": "Raleigh, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T15:42:30.546429+00:00"
   }
 ]
