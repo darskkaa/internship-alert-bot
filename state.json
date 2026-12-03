@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T10:42:07.338548+00:00",
+  "last_checked_utc": "2026-12-03T10:52:12.492356+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17629,6 +17629,7 @@
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Mannheim/Intern-Near-Patient-Care-Research-and-Early-Development_202611-129317-1",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Mississauga/XMLNAME-2027-Winter-Internship----External-Quality-System-Intern_202608-121342",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/Internship---Data-and-Digital-Enablement--PRLABD-_202610-126742-3",
+    "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/Internship---Nucleic-Acid-Sciences-for-Gene-Therapy-Technical-Development--m-f-d-_202611-130745-1",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Enterprise-Master-Data-Management---Intern_202609-124194",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/IT-Training---Transition-Intern_202610-127551-1",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Intern---Data---Analytics-Specialist_202610-127835",
@@ -40372,6 +40373,7 @@
     "job:workday:roche:internship---agentic-ai-for-environmental-regulatory-compliance_202609-124819",
     "job:workday:roche:internship---ai-metadata-augmentation_202609-123518",
     "job:workday:roche:internship---data-and-digital-enablement--prlabd-_202610-126742-3",
+    "job:workday:roche:internship---nucleic-acid-sciences-for-gene-therapy-technical-development--m-f-d-_202611-130745-1",
     "job:workday:roche:internship---software-and-data-engineer--for-12-months-in-rotkreuz-_202610-127501",
     "job:workday:roche:internship--generative-ai-designer--as-of-january-2027-for-12-months-in-rotkreuz-_202610-127757",
     "job:workday:roche:internship-in-ai-for-laboratory-automation--pharma-research---early-development-_202610-125772",
@@ -46567,6 +46569,7 @@
     "roche 2027 summer intern mechanical engineer systems and hardware development",
     "roche 2027 summer intern microfluidic systems integration research",
     "roche 2027 summer intern molecular lab research and early development mlred oncology and genomics molecular personalize healthcare solutions og mphcs subchapter",
+    "roche 2027 summer intern product definition roche diagnostic solution rds computational science and informatics csi pathology lab solution",
     "roche 2027 summer intern service data and analytics",
     "roche 2027 summer intern software applications and pipelines rd internal solutions computational science and informatics",
     "roche 2027 summer intern systems engineer instrument development",
@@ -46597,6 +46600,7 @@
     "roche internship in ai for laboratory automation pharma research early development",
     "roche internship in external quality for students in life sciences 12 months kaiseraugst",
     "roche internship in manufacturing science and technology 12 months",
+    "roche internship nucleic acid sciences for gene therapy technical development mfd",
     "roche internship process engineer for 12 months in basel",
     "roche internship software and data engineer for 12 months in rotkreuz",
     "roche it training transition intern",

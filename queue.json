@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
-    "company": "Bank of Montreal",
-    "role": "Global Markets Technical Summer Analyst 2028 Internship - New York",
-    "location": "New York, NY, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T18:21:52.770157+00:00"
-  },
-  {
     "apply_url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-IT-175-IT-Technologist-Intern_124556",
     "company": "CAE",
     "role": "C-IT-175 IT Technologist Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T05:52:13.796356+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/Internship---Nucleic-Acid-Sciences-for-Gene-Therapy-Technical-Development--m-f-d-_202611-130745-1",
+    "company": "Roche",
+    "role": "Internship - Nucleic Acid Sciences for Gene Therapy Technical Development (m/f/d)",
+    "location": "Penzberg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T10:52:12.461129+00:00"
   }
 ]
