@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368",
-    "company": "Pella",
-    "role": "Plant Process Engineer Intern",
-    "location": "Murray, KY, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T22:11:55.090074+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639",
-    "company": "National Laboratory of the Rockies",
-    "role": "Spring Semester Undergraduate Intern \u2013 Vehicle Infrastructure Analysis",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-11-30T22:21:40.350578+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
     "company": "Cybernetic Labs",
     "role": "Software Engineer, Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T16:42:25.125970+00:00"
+  },
+  {
+    "apply_url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809",
+    "company": "Xylem",
+    "role": "Manufacturing Engineering Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T17:02:27.214954+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Technology-Strategy-Intern--Undergraduate-_1667735-1",
+    "company": "Centene",
+    "role": "2027 Technology Strategy Intern (Undergraduate)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-03T17:02:27.214954+00:00"
   }
 ]
