@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T01:12:03.684565+00:00",
+  "last_checked_utc": "2026-12-03T01:22:05.706305+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15988,6 +15988,7 @@
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Intern-Software-Engineer_R10250669",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Manufacturing-Engineer-Intern---San-Diego-CA_R10255134",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Materials-and-Process-Engineering-Intern---San-Diego-CA_R10256955",
+    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Software-Engineer-Intern---San-Diego-CA_R10252150",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Structural-Engineer-Intern---San-Diego-CA_R10256968-1",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/Engineering-Software-and-Analysis-Intern_R10258772",
@@ -39139,6 +39140,7 @@
     "job:workday:ngc:xmlname-2027-optics-photonic-engineering-intern---apopka-fl_r10260049",
     "job:workday:ngc:xmlname-2027-parts-materials-and-process-engineering-intern--roy-ut_r10258242-1",
     "job:workday:ngc:xmlname-2027-parts-materials-and-process-engineering-intern--roy-ut_r10258248",
+    "job:workday:ngc:xmlname-2027-process-engineering-intern---san-diego-ca_r10262873",
     "job:workday:ngc:xmlname-2027-propulsion-engineering-intern---promontory-ut_r10260223",
     "job:workday:ngc:xmlname-2027-propulsion-test-engineer-intern---edwards-afb-ca_r10261436",
     "job:workday:ngc:xmlname-2027-returning-mechanical-engineer-intern---sunnyvale-ca_r10254941",
@@ -44476,6 +44478,7 @@
     "northrop grumman 2027 operations tool engineer intern",
     "northrop grumman 2027 opticsphotonic engineering intern apopka fl",
     "northrop grumman 2027 parts materials and process engineering intern roy ut",
+    "northrop grumman 2027 process engineering intern san diego ca",
     "northrop grumman 2027 propulsion engineering intern promontory ut",
     "northrop grumman 2027 propulsion test engineer intern edwards afb ca",
     "northrop grumman 2027 returning mechanical engineer intern sunnyvale ca",
