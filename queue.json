@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171",
-    "company": "Engelhart",
-    "role": "Data Engineer Intern",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
-    "company": "Zynga",
-    "role": "Machine Learning Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/podium81/jobs/8395930",
-    "company": "Podium",
-    "role": "Product Intern",
-    "location": "Lehi, UT",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
     "company": "Tensordyne",
     "role": "System Software / Embedded Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T19:51:20.814623+00:00"
+  },
+  {
+    "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
+    "company": "General Motors",
+    "role": "2027 Summer Intern - AI Acceleration Engineering",
+    "location": "Warren, Michigan, United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T20:11:16.738952+00:00"
+  },
+  {
+    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017588",
+    "company": "Texas Instruments",
+    "role": "Sales Engineering Intern (Austin, TX)",
+    "location": "Austin, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T20:11:16.738952+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
+    "company": "USAFacts",
+    "role": "Graduate Research & Data Analyst Intern",
+    "location": "Bellevue, WA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T20:11:16.738952+00:00"
   }
 ]
