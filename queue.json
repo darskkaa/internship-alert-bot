@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002",
-    "company": "Samsung Research America",
-    "role": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
-    "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T21:51:41.064750+00:00"
-  },
-  {
     "apply_url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/CAN---Ottawa-Canada/Engineering-Intern_JR2026530416-1",
     "company": "The Boeing Company",
     "role": "Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T10:51:23.086921+00:00"
+  },
+  {
+    "apply_url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288",
+    "company": "The Aerospace Corporation",
+    "role": "2027 Power and Analog Circuit Engineering Undergrad Intern",
+    "location": "El Segundo, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T12:41:15.373280+00:00"
   }
 ]

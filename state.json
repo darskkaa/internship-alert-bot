@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T11:11:13.148321+00:00",
+  "last_checked_utc": "2026-12-04T12:41:15.401540+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1660,6 +1660,7 @@
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Power-Systems-Engineering-Undergraduate-Intern_R016530",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Graduate-Intern_R016531",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Intern_R016430",
+    "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergraduate-Intern_R016533",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Propulsion-Engineering-Graduate-Intern_R016729",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Propulsion-Science-Undergraduate-Intern_R017148",
@@ -33039,6 +33040,7 @@
     "job:workday:aero:xmlname-2027-network-systems-grad-intern_r016836",
     "job:workday:aero:xmlname-2027-power-and-analog-circuit-engineering-graduate-intern_r016531",
     "job:workday:aero:xmlname-2027-power-and-analog-circuit-engineering-intern_r016430",
+    "job:workday:aero:xmlname-2027-power-and-analog-circuit-engineering-undergrad-intern_r017288",
     "job:workday:aero:xmlname-2027-power-and-analog-circuit-engineering-undergraduate-intern_r016533",
     "job:workday:aero:xmlname-2027-power-systems-engineering-graduate-intern_r016527",
     "job:workday:aero:xmlname-2027-power-systems-engineering-undergraduate-intern_r016530",
@@ -49169,6 +49171,7 @@
     "the aerospace corporation 2027 network systems grad intern",
     "the aerospace corporation 2027 power and analog circuit engineering grad intern",
     "the aerospace corporation 2027 power and analog circuit engineering graduate intern",
+    "the aerospace corporation 2027 power and analog circuit engineering undergrad intern",
     "the aerospace corporation 2027 power and analog circuit engineering undergraduate intern",
     "the aerospace corporation 2027 power systems engineering graduate intern",
     "the aerospace corporation 2027 power systems engineering undergraduate intern",
