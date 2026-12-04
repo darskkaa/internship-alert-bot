@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate--Spring--Intern---Mechanical-Engineering_R14617",
-    "company": "National Laboratory of the Rockies",
-    "role": "Undergraduate (Spring) Intern - Mechanical Engineering",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T22:01:47.147900+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Radford/XMLNAME-2027-Engineering-Intern---Radford-VA_R10262600",
     "company": "Northrop Grumman",
     "role": "2027 Engineering Intern - Radford VA",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T13:51:19.257149+00:00"
+  },
+  {
+    "apply_url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002",
+    "company": "Johnson & Johnson",
+    "role": "AI/ML Intern",
+    "location": "Maidenhead, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T14:11:30.338800+00:00"
   }
 ]
