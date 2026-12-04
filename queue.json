@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
-    "company": "Snorkel AI",
-    "role": "Research Internship \u2014 RL",
-    "location": "San Francisco, CA (Hybrid)",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668489",
-    "company": "Intuitive Surgical",
-    "role": "Embedded Software Engineering Intern",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
-    "company": "Intuitive Surgical",
-    "role": "Software Engineering Intern",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:21:30.983621+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668000",
-    "company": "Intuitive Surgical",
-    "role": "AI Solutions Engineering Intern, Global Operations",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:21:30.983621+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668224",
     "company": "Intuitive Surgical",
     "role": "Data Science & Analytics Engineering Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T22:41:20.339196+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09",
+    "company": "CHIRP Robotics",
+    "role": "Hardware Intern \u2013 Electrical / Embedded Systems",
+    "location": "Torrance, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": true,
+    "detected_at": "2026-12-04T22:51:19.852942+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100599",
+    "company": "WSP",
+    "role": "Construction Engineering Intern - Summer 2027",
+    "location": "West Palm Beach, FL, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:51:19.852942+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
+    "company": "DLH",
+    "role": "AI & Technology Support Intern (Job 1552)",
+    "location": "United States - Remote",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:51:19.852942+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
+    "company": "Gelber Group",
+    "role": "Infrastructure Internship (Part-Time School Year / 2027 Graduation)",
+    "location": "Chicago, IL",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:51:19.852942+00:00"
   }
 ]
