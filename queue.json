@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea",
-    "company": "Shamrock Foods Company",
-    "role": "Produce Analytics Intern",
-    "location": "Phoenix, AZ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf",
-    "company": "Shamrock Foods Company",
-    "role": "Sales Analytics Intern",
-    "location": "Phoenix, AZ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
     "apply_url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471",
     "company": "Waste Management",
     "role": "Data Science Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T16:31:22.587010+00:00"
+  },
+  {
+    "apply_url": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Johannesburg/Investigative-Research-Intern---12-month-Fixed-Term-contract_R81281-1",
+    "company": "Sedgwick Claims Management Services",
+    "role": "Investigative Research Intern - 12 month Fixed Term contract",
+    "location": "Johannesburg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T16:51:30.630647+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017250267",
+    "company": "AbbVie",
+    "role": "2027 Biologics Analytical Research & Development Intern",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T16:51:30.630647+00:00"
   }
 ]
