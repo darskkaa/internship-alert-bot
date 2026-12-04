@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD",
-    "company": "PricewaterhouseCoopers (PwC)",
-    "role": "State and Local Tax (SALT) - Data Engineering - Intern - Summer 2027",
-    "location": "6 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T18:21:50.028379+00:00"
-  },
-  {
-    "apply_url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374",
-    "company": "Verdantas",
-    "role": "Mechanical Design Engineer Intern",
-    "location": "New York, NY (En-Power)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T18:21:50.028379+00:00"
-  },
-  {
     "apply_url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Automation-Engineering-Intern---The-Toro-Company_JR18010",
     "company": "The Toro Company",
     "role": "Automation Engineering Intern - The Toro Company",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T02:22:09.862986+00:00"
+  },
+  {
+    "apply_url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+    "company": "Keysight Technologies",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Santa Rosa, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T02:42:18.747867+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/291830",
+    "company": "Tesla",
+    "role": "Software Engineer Intern - Robotaxi",
+    "location": "Austin, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T02:42:18.747867+00:00"
   }
 ]
