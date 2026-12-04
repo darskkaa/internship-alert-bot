@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-    "company": "Microsoft",
-    "role": "Research Intern - Mind Gliders",
-    "location": "Cambridge, MA, Redmond, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://explore.jobs.netflix.net/careers/job/790319819645",
-    "company": "Netflix",
-    "role": "Machine Learning/Artificial Intelligence Scientist Intern",
-    "location": "LA, Los Gatos, CA, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://explore.jobs.netflix.net/careers/job/790319819644",
     "company": "Netflix",
     "role": "Machine Learning Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T20:51:22.217789+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612",
+    "company": "Bloom Energy",
+    "role": "MLOps Software Engineering Intern (MS/PhD)",
+    "location": "San Jose, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T21:11:25.640671+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614",
+    "company": "Bloom Energy",
+    "role": "Data Science Intern, Edge AI / Model Optimization (MS/PhD)",
+    "location": "San Jose, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T21:11:25.640671+00:00"
   }
 ]
