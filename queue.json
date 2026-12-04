@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-    "company": "Netflix",
-    "role": "Machine Learning Engineer Intern",
-    "location": "LA, Los Gatos, CA, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/291586",
     "company": "Tesla",
     "role": "Electrical Design Engineer Intern - Battery Electronics",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T21:11:25.640671+00:00"
+  },
+  {
+    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/Digital-Verification-Intern_R57455",
+    "company": "Cadence Design Systems",
+    "role": "Digital Verification Intern",
+    "location": "CESSON SEVIGNE 01",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:01:27.648542+00:00"
   }
 ]
