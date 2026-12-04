@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T17:21:19.106025+00:00",
+  "last_checked_utc": "2026-12-04T17:31:20.878177+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5573,6 +5573,7 @@
     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310091",
     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310189",
     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254",
+    "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310260",
     "https://echo.wd1.myworkdayjobs.com/en-US/Echo_Logistics/job/Remote/Software-Engineering-Intern--Chicago_R4645-1",
     "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301899",
     "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301900",
@@ -31160,6 +31161,7 @@
     "job:oracle:ebxs.fa.us2.oraclecloud.com:310091",
     "job:oracle:ebxs.fa.us2.oraclecloud.com:310189",
     "job:oracle:ebxs.fa.us2.oraclecloud.com:310254",
+    "job:oracle:ebxs.fa.us2.oraclecloud.com:310260",
     "job:oracle:ecnf.fa.us2.oraclecloud.com:301899",
     "job:oracle:ecnf.fa.us2.oraclecloud.com:301900",
     "job:oracle:ecnf.fa.us2.oraclecloud.com:301901",
