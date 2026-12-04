@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/291709",
-    "company": "Tesla",
-    "role": "Manufacturing Test Engineering Intern",
-    "location": "Houston, TX, Fremont, CA, Reno, NV",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
-    "company": "Vertiv",
-    "role": "Software Engineering Placement Student Intern",
-    "location": "Londonderry, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306",
     "company": "Ralliant",
     "role": "Marketing Analyst Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T22:11:18.027465+00:00"
+  },
+  {
+    "apply_url": "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149",
+    "company": "Solar Turbines",
+    "role": "Intern Engineering",
+    "location": "Rio de Janeiro, Rio de Janeiro",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:21:13.780921+00:00"
+  },
+  {
+    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
+    "company": "iHeartMedia",
+    "role": "Digital Product Management Intern",
+    "location": "New York, NY (55th St)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:21:13.780921+00:00"
   }
 ]
