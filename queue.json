@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/CAN---Ottawa-Canada/Engineering-Intern_JR2026530416-1",
-    "company": "The Boeing Company",
-    "role": "Engineering Intern",
-    "location": "5 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T22:01:47.147900+00:00"
-  },
-  {
     "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate--Spring--Intern---Mechanical-Engineering_R14617",
     "company": "National Laboratory of the Rockies",
     "role": "Undergraduate (Spring) Intern - Mechanical Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T12:41:15.373280+00:00"
+  },
+  {
+    "apply_url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/Hyderabad-SAL-IN/Technology-Intern_REQ-27475",
+    "company": "GE Appliances",
+    "role": "Technology-Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T13:51:19.257149+00:00"
   }
 ]
