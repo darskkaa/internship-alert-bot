@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T20:41:29.594856+00:00",
+  "last_checked_utc": "2026-12-04T20:51:22.247107+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9430,6 +9430,7 @@
     "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6613",
     "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6614",
     "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6650",
+    "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
     "https://ice.jibeapply.com/jobs/14053?icims=1",
     "https://ice.jibeapply.com/jobs/14055?icims=1",
     "https://ice.jibeapply.com/jobs/14057?icims=1",
@@ -32219,6 +32220,7 @@
     "job:oracle:icbpjb.fa.ocs.oraclecloud.com:6613",
     "job:oracle:icbpjb.fa.ocs.oraclecloud.com:6614",
     "job:oracle:icbpjb.fa.ocs.oraclecloud.com:6650",
+    "job:oracle:icbpjb.fa.ocs.oraclecloud.com:6894",
     "job:oracle:icfcjb.fa.ocs.oraclecloud.com:119718",
     "job:oracle:icfcjb.fa.ocs.oraclecloud.com:119821",
     "job:oracle:icfcjb.fa.ocs.oraclecloud.com:119843",
@@ -43148,6 +43150,7 @@
     "laxir junior fullstack engineer intern",
     "lazard 2027 ai engineer summer internship",
     "lazard 2027 data engineer summer internship",
+    "lazard 2027 data governance summer internship",
     "lazard 2027 data scientist summer internship",
     "lazard 2027 emerging markets equity research summer internship",
     "lazard 2027 global fixed income summer internship",

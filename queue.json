@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
-    "company": "Tensordyne",
-    "role": "System Software / Embedded Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
     "company": "Microsoft",
     "role": "Research Intern - Mind Gliders",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T20:11:16.738952+00:00"
+  },
+  {
+    "apply_url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
+    "company": "Lazard",
+    "role": "2027 Data Governance Summer Internship",
+    "location": "New York, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T20:51:22.217789+00:00"
   }
 ]
