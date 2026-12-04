@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
-    "company": "Moloco",
-    "role": "Machine Learning Engineer Intern",
-    "location": "Seattle, WA, Menlo Park, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
-    "apply_url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
-    "company": "Formlabs",
-    "role": "Business Systems Engineer Intern",
-    "location": "Somerville, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
-    "company": "Shamrock Foods Company",
-    "role": "Data Analytics Engineer Intern",
-    "location": "Phoenix, AZ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
     "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea",
     "company": "Shamrock Foods Company",
     "role": "Produce Analytics Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T16:11:32.662707+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-PC-Network-Support-Tech-Intern---Roy-UT_R10263069",
+    "company": "Northrop Grumman",
+    "role": "2027 PC Network Support Tech Intern - Roy UT",
+    "location": "United States-Utah-Roy",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T16:31:22.587010+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872",
+    "company": "Northrop Grumman",
+    "role": "2027 Test Engineer Intern - Rolling Meadows IL",
+    "location": "United States-Illinois-Rolling Meadows",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T16:31:22.587010+00:00"
+  },
+  {
+    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Pleasant-TX/Maintenance-Engineering-Intern_JR0000047383",
+    "company": "Marmon Holdings",
+    "role": "Maintenance Engineering Intern",
+    "location": "Mt. Pleasant, TX",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T16:31:22.587010+00:00"
   }
 ]
