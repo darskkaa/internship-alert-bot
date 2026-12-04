@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
-    "company": "Sanofi",
-    "role": "2027 Summer Intern Manufacturing Science and Technology Swiftwater PA",
-    "location": "Swiftwater, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
     "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Applied-Research-Intern_JREQ205758",
     "company": "Thomson Reuters",
     "role": "Applied Research Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-03T23:42:09.129163+00:00"
+  },
+  {
+    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Plastics-Engineering-Intern_J2474282",
+    "company": "Jabil",
+    "role": "Plastics Engineering Intern",
+    "location": "Clinton, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:02:33.956589+00:00"
   }
 ]

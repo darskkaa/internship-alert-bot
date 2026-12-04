@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-03T23:42:09.154518+00:00",
+  "last_checked_utc": "2026-12-04T00:02:33.988307+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9745,6 +9745,7 @@
     "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/Software-Engineering-Intern_J2472697",
     "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/Validation-Engineer-Intern_J2469310",
     "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Automation-Engineering-Intern_J2466618",
+    "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Plastics-Engineering-Intern_J2474282",
     "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Engineering-Internships---Florence--KY_J2468521",
     "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2466637",
     "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386",
@@ -27487,6 +27488,7 @@
     "jabil mechanical engineering intern",
     "jabil mechanical system architect intern",
     "jabil operations analytics reporting intern",
+    "jabil plastics engineering intern",
     "jabil product verification test engineering intern",
     "jabil server platform intern",
     "jabil software engineer intern power electronics",
@@ -37972,6 +37974,7 @@
     "job:workday:jabil:mechanical-engineering-intern_j2470824-1",
     "job:workday:jabil:mechanical-system-architect-intern_j2469350",
     "job:workday:jabil:operations-analytics---reporting-intern_j2465601",
+    "job:workday:jabil:plastics-engineering-intern_j2474282",
     "job:workday:jabil:product-verification-test-engineering-intern_j2473081",
     "job:workday:jabil:server-platform-intern_j2464685",
     "job:workday:jabil:software-engineer-intern--power-electronics-_j2470637",
