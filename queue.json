@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Machine-Learning-Engineer-Intern--Graduate-_1667724",
-    "company": "Centene",
-    "role": "2027 Machine Learning Engineer Intern (Graduate)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Firewall-Security-Engineer-Intern--Undergraduate-_1667745-1",
-    "company": "Centene",
-    "role": "2027 Firewall Security Engineer Intern (Undergraduate)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Cloud-Machine-Learning-Engineer-Intern--Master-s---Summer-2027-_1667725-1",
-    "company": "Centene",
-    "role": "Cloud Machine Learning Engineer Intern (Master's - Summer 2027)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849",
     "company": "Engelhart",
     "role": "AI & Agentic Platform Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T19:01:26.127819+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650",
+    "company": "Bloom Energy",
+    "role": "Controls Engineering Intern",
+    "location": "San Jose, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T19:31:20.749997+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Inverters_JR-25725",
+    "company": "Bloom Energy",
+    "role": "Electrical Engineering Intern, Inverters",
+    "location": "Fremont, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T19:31:20.749997+00:00"
+  },
+  {
+    "apply_url": "https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931",
+    "company": "State of Nebraska",
+    "role": "Roadway Design Engineering Intern",
+    "location": "Lincoln, NE",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T19:31:20.749997+00:00"
   }
 ]
