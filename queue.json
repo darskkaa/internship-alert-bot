@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306",
-    "company": "Ralliant",
-    "role": "Marketing Analyst Intern",
-    "location": "Beaverton, OR",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
     "company": "Snorkel AI",
     "role": "Research Internship \u2014 RL",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T22:21:13.780921+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305",
+    "company": "Intel",
+    "role": "Research PhD Intern - AI Systems",
+    "location": "US, Oregon, Hillsboro",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:41:20.339196+00:00"
   }
 ]

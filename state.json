@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T22:21:13.813173+00:00",
+  "last_checked_utc": "2026-12-04T22:41:20.374632+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9674,6 +9674,7 @@
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer-PhD-Intern-2027_JR0288661",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer-PhD-Intern-New-2027_JR0287977",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Process-Integration-and-Yield-Engineering-PhD-Intern_JR0287132",
+    "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Robotics-PhD-Intern_JR0288833",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Semiconductor-Device-Modeling-Intern_JR0289406",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Silicon-Hardware-Engineering---Intern--Bachelor-s_JR0286829",
@@ -27415,6 +27416,7 @@
     "intel process integration development engineer phd intern 2027",
     "intel process integration development engineer phd intern new 2027",
     "intel process integration yield engineering phd intern",
+    "intel research phd intern ai systems",
     "intel research scientist intern graphics ml",
     "intel research scientist phd intern graphics ml",
     "intel robotics phd intern",
@@ -38053,6 +38055,7 @@
     "job:workday:intel:process-integration-and-yield-engineering-phd-intern_jr0287132",
     "job:workday:intel:process-integration-development-engineer-phd-intern-2027_jr0288661",
     "job:workday:intel:process-integration-development-engineer-phd-intern-new-2027_jr0287977",
+    "job:workday:intel:research-phd-intern---ai-systems_jr0289305",
     "job:workday:intel:research-scientist-intern---graphics--ml_jr0287525",
     "job:workday:intel:robotics-phd-intern_jr0288833",
     "job:workday:intel:semiconductor-device-modeling-intern_jr0289406",
