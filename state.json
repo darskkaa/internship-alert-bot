@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T03:52:03.577361+00:00",
+  "last_checked_utc": "2026-12-04T04:12:17.198336+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14448,6 +14448,8 @@
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Intern---PLM-BI---Analytics_2641568",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-3",
+    "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804",
+    "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Uncertainty-Quantification-and-Risk-Analysis-for-CFD-Models_2642806-2",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Mechanical-Design-Engineer-Intern_2642150-1",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Mechanical-Engineering-Intern_2640653",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705",
@@ -38231,8 +38233,10 @@
     "job:workday:kla:internship--computational---electromagnetics_2642325",
     "job:workday:kla:internship--computational---electromagnetics_2642325-2",
     "job:workday:kla:internship--computational---electromagnetics_2642325-3",
+    "job:workday:kla:internship--machine-learning---ai-intern--physics-informed-modeling-of-wafer-shape-and-bonding-induced-overlay_2642804",
     "job:workday:kla:internship--machine-learning---ai-intern--physics-informed-modeling-of-wafer-shape-and-bonding-induced-overlay_2642804-1",
     "job:workday:kla:internship--machine-learning---ai-intern--physics-informed-modeling-of-wafer-shape-and-bonding-induced-overlay_2642804-2",
+    "job:workday:kla:internship--uncertainty-quantification-and-risk-analysis-for-cfd-models_2642806-2",
     "job:workday:kla:internship--uncertainty-quantification-and-risk-analysis-for-cfd-models_2642806-3",
     "job:workday:kla:internship-field-service-engineer_2643705",
     "job:workday:kla:internship-field-service-engineer_2643705-2",
