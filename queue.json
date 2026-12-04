@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007",
-    "company": "Anduril",
-    "role": "2027 Optical Engineer Intern",
-    "location": "Boulder, Colorado, United States; Waltham, Massachusetts, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T20:01:49.920660+00:00"
-  },
-  {
     "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
     "company": "KLA",
     "role": "Research Scientist Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T07:01:28.215645+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19805",
+    "company": "Synopsys",
+    "role": "Software Engineering Intern - Year in Industry",
+    "location": "Horsham, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T07:41:14.106060+00:00"
   }
 ]
