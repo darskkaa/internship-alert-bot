@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471",
-    "company": "Waste Management",
-    "role": "Data Science Intern",
-    "location": "Franklin, TN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
     "apply_url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
     "company": "W.W. Grainger",
     "role": "Data Science Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T16:51:30.630647+00:00"
+  },
+  {
+    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Herndon---13857-Mclearen-Road-VAS091/Summer-2027-Enterprise-IT-Quality-Assurance---Business-Process-Analysis-Internship_RQ232387",
+    "company": "General Dynamics Information Technology",
+    "role": "Summer 2027 Enterprise IT Quality Assurance & Business Process Analysis Internship",
+    "location": "USA VA Herndon - 13857 Mclearen Road (VAS091)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T17:01:31.457859+00:00"
   }
 ]
