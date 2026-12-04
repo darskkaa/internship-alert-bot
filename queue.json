@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849",
-    "company": "Engelhart",
-    "role": "AI & Agentic Platform Intern",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171",
     "company": "Engelhart",
     "role": "Data Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T19:31:20.749997+00:00"
+  },
+  {
+    "apply_url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Edwards-CA/Systems-Safety-Engineering-Intern_R-100871",
+    "company": "Analytical Mechanics Associates",
+    "role": "Systems Safety Engineering Intern",
+    "location": "Edwards, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T19:51:20.814623+00:00"
   }
 ]
