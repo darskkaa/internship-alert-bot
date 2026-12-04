@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143",
-    "company": "CIBC",
-    "role": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
-    "location": "Boston, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T21:41:43.457882+00:00"
-  },
-  {
     "apply_url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Utah-Valley-Hospital/System-Support-Intern_R190633",
     "company": "Intermountain Healthcare",
     "role": "System Support Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T09:21:30.173112+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Technical-Account-Manager-Co-op_R15077",
+    "company": "Proofpoint",
+    "role": "Technical Account Manager Co-op",
+    "location": "Pittsburgh, PA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T09:41:31.977554+00:00"
   }
 ]

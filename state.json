@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T09:21:30.205254+00:00",
+  "last_checked_utc": "2026-12-04T09:41:32.006236+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17142,6 +17142,7 @@
     "https://procogia.com/about-us/careers/?gh_jid=5448685008",
     "https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/AI-and-Automation--IT--Intern_R6883",
     "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069",
+    "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Technical-Account-Manager-Co-op_R15077",
     "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080",
     "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
     "https://prospectequities.applytojob.com/apply/XTbzSAcNtg/Backend-Frontend-Developer-Intern",
@@ -40352,6 +40353,7 @@
     "job:workday:proofpoint:ai-gtm-engineer-intern---marketing-intelligence_r15080",
     "job:workday:proofpoint:software-engineer-intern_r15069",
     "job:workday:proofpoint:software-engineering-intern--agentic-security_r15072",
+    "job:workday:proofpoint:technical-account-manager-co-op_r15077",
     "job:workday:prysmiangroup:ai-software-developer-intern_r-37133",
     "job:workday:prysmiangroup:engineering-co-op_r-31422",
     "job:workday:prysmiangroup:engineering-intern_r-38214-2",
@@ -46300,6 +46302,7 @@
     "proofpoint ai gtm engineer intern marketing intelligence",
     "proofpoint software engineer intern",
     "proofpoint software engineering intern agentic security",
+    "proofpoint technical account manager coop",
     "prophet design intern",
     "prophet talent acquisition intern",
     "prospect equities backend frontend developer intern",
