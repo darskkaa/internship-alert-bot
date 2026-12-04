@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T15:11:25.609859+00:00",
+  "last_checked_utc": "2026-12-04T15:21:31.539179+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9395,6 +9395,7 @@
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320",
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321",
     "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324",
+    "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383",
     "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6603",
     "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6604",
     "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6605",
@@ -32127,6 +32128,7 @@
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
     "job:oracle:ibwujb.fa.ocs.oraclecloud.com:11324",
+    "job:oracle:ibwujb.fa.ocs.oraclecloud.com:11383",
     "job:oracle:icbpjb.fa.ocs.oraclecloud.com:6604",
     "job:oracle:icbpjb.fa.ocs.oraclecloud.com:6605",
     "job:oracle:icbpjb.fa.ocs.oraclecloud.com:6606",
