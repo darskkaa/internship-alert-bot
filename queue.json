@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
-    "company": "Intuitive Surgical",
-    "role": "Product Analytics & Data Science Intern",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T21:01:56.753601+00:00"
-  },
-  {
     "apply_url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143",
     "company": "CIBC",
     "role": "2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T08:11:13.873816+00:00"
+  },
+  {
+    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/Armenia---Gyumri/Intern---Verification-Engineer_R5163-26",
+    "company": "Microchip Technology",
+    "role": "Intern - Verification Engineer",
+    "location": "Armenia - Gyumri",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T09:21:30.173112+00:00"
   }
 ]
