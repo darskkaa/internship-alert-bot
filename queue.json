@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
-    "company": "Texas Instruments",
-    "role": "Machine Learning Research Engineering Intern - Kilby Labs",
-    "location": "Dallas, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T19:41:35.818946+00:00"
-  },
-  {
     "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007",
     "company": "Anduril",
     "role": "2027 Optical Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T04:42:04.571361+00:00"
+  },
+  {
+    "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Cybersecurity-Internship---2027-Intake_51591000",
+    "company": "DXC Technology",
+    "role": "Cybersecurity Internship - 2027 Intake",
+    "location": "MYS - PETALING JAYA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T07:01:28.215645+00:00"
   }
 ]
