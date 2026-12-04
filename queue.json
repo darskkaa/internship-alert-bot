@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038",
-    "company": "RaceTrac",
-    "role": "Fuels and Energy Data and AI Intern",
-    "location": "Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2",
-    "company": "S&P Global",
-    "role": "Summer Intern - Index Design",
-    "location": "Dallas, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1",
     "company": "Leidos",
     "role": "Aviation Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T18:31:21.767655+00:00"
+  },
+  {
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+    "company": "Honeywell",
+    "role": "Intern (Master's) Data Eng",
+    "location": "Atlanta, GA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T18:41:13.302460+00:00"
+  },
+  {
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328",
+    "company": "Honeywell",
+    "role": "Data Science Engineer (PhD Coop)",
+    "location": "Atlanta, GA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T18:41:13.302460+00:00"
   }
 ]
