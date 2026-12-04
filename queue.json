@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
-    "company": "NVIDIA",
-    "role": "Deep Learning Applied Research Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Smart-Factory-Swiftwater-PA_R2866242",
-    "company": "Sanofi",
-    "role": "Smart Factory Intern",
-    "location": "Swiftwater, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
-    "company": "Proofpoint",
-    "role": "Software Engineering Intern, Agentic Security",
-    "location": "Sunnyvale, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Machine-Learning-Engineer-Intern--Graduate-_1667724",
     "company": "Centene",
     "role": "2027 Machine Learning Engineer Intern (Graduate)",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T18:57:44.349578+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
+    "company": "ASML",
+    "role": "Internship- Repair & Reuse Database",
+    "location": "San Diego, CA, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T19:01:26.127819+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Dallas-TX-USA/Internship--Applications-Engineer_J-00359627",
+    "company": "ASML",
+    "role": "Internship- Applications Engineer",
+    "location": "Dallas, TX, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T19:01:26.127819+00:00"
+  },
+  {
+    "apply_url": "https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/Baltimore-MD/Technology-Intern_R2612-53477",
+    "company": "OneMain Financial",
+    "role": "Technology Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T19:01:26.127819+00:00"
   }
 ]
