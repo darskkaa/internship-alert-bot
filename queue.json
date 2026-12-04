@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
-    "company": "KLA",
-    "role": "Research Scientist Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T20:31:25.100759+00:00"
-  },
-  {
-    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
-    "company": "Ralliant",
-    "role": "Software Architecture Intern (Summer 2027)",
-    "location": "Beaverton, OR, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T20:51:26.450934+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
     "company": "Intuitive Surgical",
     "role": "Product Analytics & Data Science Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T07:41:14.106060+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933",
+    "company": "NVIDIA",
+    "role": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation",
+    "location": "Canada, Santa Clara, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T08:11:13.873816+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080",
+    "company": "Proofpoint",
+    "role": "AI GTM Engineer Intern - Marketing Intelligence",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T08:11:13.873816+00:00"
   }
 ]
