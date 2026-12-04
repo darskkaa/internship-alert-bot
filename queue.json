@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Radford/XMLNAME-2027-Engineering-Intern---Radford-VA_R10262600",
-    "company": "Northrop Grumman",
-    "role": "2027 Engineering Intern - Radford VA",
-    "location": "United States-Virginia-Radford",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T22:11:32.000978+00:00"
-  },
-  {
     "apply_url": "https://mizuho.wd1.myworkdayjobs.com/Mizuho_Confidential/job/New-York-NY-1271-AOA6th-Ave/XMLNAME-2027-Portfolio-Management---Project-Finance-Summer-Intern_R7591",
     "company": "Mizuho Securities USA",
     "role": "2027 Portfolio Management - Project Finance Summer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T14:11:30.338800+00:00"
+  },
+  {
+    "apply_url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+    "company": "Amazon",
+    "role": "Software Engineering Intern",
+    "location": "San Francisco, California, USA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T15:11:25.581398+00:00"
   }
 ]
