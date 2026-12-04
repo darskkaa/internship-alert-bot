@@ -1,125 +1,5 @@
 [
   {
-    "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Switzerland-Zug-Zug/Applied-Research-Intern_JREQ205758",
-    "company": "Thomson Reuters",
-    "role": "Applied Research Intern",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
-    "company": "Bandwidth",
-    "role": "Data Platform Engineer Intern",
-    "location": "Raleigh, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:41:39.201466+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
-    "company": "SharkNinja",
-    "role": "Applied AI & Analytics Intern",
-    "location": "Needham, MA, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T15:51:44.496995+00:00"
-  },
-  {
-    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Dayton/Systems-Engineering-Intern---Electrical-Engineering---Computer-Engineering-Science--Electric-Power----US---Summer-2027_R5030137-1",
-    "company": "GE Aerospace",
-    "role": "Systems Engineering Intern - Electrical Engineering & Computer Engineering/Science (Electric Power) - US - Summer 2027",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T16:01:59.925139+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232",
-    "company": "ASML",
-    "role": "Internship - Test Bench Automation",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T16:01:59.925139+00:00"
-  },
-  {
-    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591",
-    "company": "QTS",
-    "role": "Software Engineering & DevOps Intern",
-    "location": "Ashburn, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T16:11:39.990539+00:00"
-  },
-  {
-    "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
-    "company": "BlackRock",
-    "role": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T16:11:39.990539+00:00"
-  },
-  {
-    "apply_url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284",
-    "company": "Verizon Communications",
-    "role": "Marketing Technology Engineering Intern",
-    "location": "Basking Ridge, Bernards, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T16:11:39.990539+00:00"
-  },
-  {
-    "apply_url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
-    "company": "Tokio Marine North America Services",
-    "role": "Information Technology Intern",
-    "location": "Bala Cynwyd, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T16:11:39.990539+00:00"
-  },
-  {
-    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Suwanee-GA/Summer-2027-Internship--Process-Analytics---Technology-Delivery-Team_R2026-1907",
-    "company": "QTS",
-    "role": "Summer 2027 Internship: Process Analytics - Technology Delivery Team",
-    "location": "Suwanee, GA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T16:11:39.990539+00:00"
-  },
-  {
-    "apply_url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917",
-    "company": "NOV",
-    "role": "Engineering Intern (Oil & Gas Industry)",
-    "location": "Midland, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T16:51:34.558430+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/FPGA-ASIC-Engineer-Intern--Summer-2027-_01892077",
-    "company": "RTX",
-    "role": "FPGA/ASIC Engineer Intern (Summer 2027)",
-    "location": "US-IA-CEDAR RAPIDS-108 ~ 400 Collins Rd NE ~ BLDG 108",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T17:11:43.641591+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Magna/XMLNAME-2027-Industrial-Safety-Engineering-Intern--Spring----Magna-UT_R10262501",
     "company": "Northrop Grumman",
     "role": "2027 Industrial Safety Engineering Intern (Spring) - Magna UT",
@@ -2998,5 +2878,125 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T00:02:33.956589+00:00"
+  },
+  {
+    "apply_url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false",
+    "company": "Waters",
+    "role": "IT Intern - AI Center of Excellence",
+    "location": "Milford, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230",
+    "company": "GlobalFoundries",
+    "role": "Commercial Data & Insights Intern",
+    "location": "Austin, TX, Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
+    "company": "Blue Cross Blue Shield of Massachusetts",
+    "role": "Healthcare Data Analytics & Cost Reporting Intern",
+    "location": "Hingham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170",
+    "company": "General Dynamics Information Technology",
+    "role": "Technical Writer / Data Analytics Analyst Intern",
+    "location": "Bossier City, LA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
+    "company": "Arkansas Blue Cross",
+    "role": "Data Engineer Intern",
+    "location": "Little Rock, AR",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
+    "company": "Cambridge Associates",
+    "role": "Data Science & AI Engineer Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474",
+    "company": "GE Appliances",
+    "role": "AI Lab Co-op: Synthetic Crowds & AI for Insights",
+    "location": "Louisville, KY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+    "company": "Motorola Solutions",
+    "role": "Data Scientist Intern",
+    "location": "Schaumburg, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us",
+    "company": "Schneider Electric",
+    "role": "Product & Marketing Intern",
+    "location": "Boston, MA, Nashville, TN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816",
+    "company": "Starkey",
+    "role": "Systems Engineering Intern \u2013 Data Analytics",
+    "location": "Eden Prairie, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+    "company": "Microsoft",
+    "role": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+    "location": "Redmond, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3",
+    "company": "Toyota Research Institute",
+    "role": "Robotics Intern, Research Transfer and Operations",
+    "location": "Los Altos, CA",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T00:12:31.410042+00:00"
   }
 ]
