@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T01:05:34.484499+00:00",
+  "last_checked_utc": "2026-12-04T01:21:16.447788+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3974,6 +3974,7 @@
     "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Technical-Writer-Intern_10001601-1",
     "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/Data-Analyst--Quality-Intern_10001414",
     "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/IE-Engineer-Intern_10000945",
+    "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/IT-Intern_10000932",
     "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/Raw-Material-Test-Engineer--INTERN-_10001423",
     "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Walnut-Creek-CA/Intern--IT-Infrastructure-Support_10001383",
     "https://capgroup.wd1.myworkdayjobs.com/en-US/capitalgroupcareers/job/Charlotte/CAMPUS--Data---Technology-Summer-Associate--Charlotte-NC--2027-_JR7385",
@@ -22994,6 +22995,7 @@
     "canadian solar data engineering intern",
     "canadian solar ie engineer intern",
     "canadian solar intern it infrastructure support",
+    "canadian solar it intern",
     "canadian solar raw material test engineer intern",
     "canadian solar technical writer intern",
     "cantor fitzgerald bgcs 2027 us technology summer internship infrastructure",
@@ -34652,6 +34654,7 @@
     "job:workday:canadiansolar:data-engineering-intern_10001603",
     "job:workday:canadiansolar:ie-engineer-intern_10000945",
     "job:workday:canadiansolar:intern--it-infrastructure-support_10001383",
+    "job:workday:canadiansolar:it-intern_10000932",
     "job:workday:canadiansolar:raw-material-test-engineer--intern-_10001423",
     "job:workday:canadiansolar:technical-writer-intern_10001601-1",
     "job:workday:capgroup:campus--capital-group-rotational-program---data---tech-track-summer-associate--london--2027-_jr7451",
