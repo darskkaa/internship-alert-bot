@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
-    "company": "W.W. Grainger",
-    "role": "Data Science Intern",
-    "location": "Lake Forest, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
-    "apply_url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
-    "company": "W.W. Grainger",
-    "role": "Applied Machine Learning Intern - Applied Machine Learning",
-    "location": "Chicago, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
     "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046",
     "company": "RaceTrac",
     "role": "Retail Technologies Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T17:01:31.457859+00:00"
+  },
+  {
+    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/East-Granby-CT/Process-Engineering-Intern_JR0000047398-1",
+    "company": "Marmon Holdings",
+    "role": "Process Engineering Intern",
+    "location": "East Granby, CT",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T17:21:19.068934+00:00"
+  },
+  {
+    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875",
+    "company": "Howmet Aerospace",
+    "role": "Product Engineer Co-Op",
+    "location": "LaPorte, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T17:21:19.068934+00:00"
   }
 ]
