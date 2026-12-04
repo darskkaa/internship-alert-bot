@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T20:11:16.770903+00:00",
+  "last_checked_utc": "2026-12-04T20:41:29.594856+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15336,6 +15336,7 @@
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/East-Granby-CT/Process-Engineering-Intern_JR0000047398-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Goldsboro-NC/PROCESS-ENGINEER-INTERN_JR0000046275-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Hesse-DE/Automation---Continuous-Improvement-Engineering-Intern_JR0000044955",
+    "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milford-NH/Process-Engineering-Intern_JR0000047412-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Juliet-TN/Mechanical-Engineer-Co-op--Summer-2027-_JR0000047210-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Pleasant-TX/Design-Engineering-Intern_JR0000047375-1",
@@ -15344,6 +15345,7 @@
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Saddle-Brook-NJ/Finance-Systems---Accounts-Payable-Automation-Intern_JR0000047372",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Sauget-IL/AI-Intern_JR0000045510",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Sault-Ste-Marie-MI/Engineering-Intern-LSSU-Students-Only_JR0000045217",
+    "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Seymour-CT/Process-Engineering-Intern_JR0000047414-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/USA_NC_Holly-Springs_161-Tradition-Trail/Engineering-Co-op_JR0000045243-4",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/USA_NC_Holly-Springs_161-Tradition-Trail/Engineering-Intern_JR0000045242-4",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_MSIP_Internships/job/Charlotte-NC/Forward-Deployment-Engineer-Intern_JR0000045825-5",
@@ -38834,6 +38836,8 @@
     "job:workday:marmon:mechanical-engineering-intern_jr0000047405-1",
     "job:workday:marmon:process-engineer-intern_jr0000046275-1",
     "job:workday:marmon:process-engineering-intern_jr0000047398-1",
+    "job:workday:marmon:process-engineering-intern_jr0000047412-1",
+    "job:workday:marmon:process-engineering-intern_jr0000047414-1",
     "job:workday:martinmarietta:intern--data-scientist_jr024144-1",
     "job:workday:martinmarietta:intern--geographic-information-systems--summer-2027-_jr023605",
     "job:workday:martinmarietta:intern--is-infrastructure_jr023723",
