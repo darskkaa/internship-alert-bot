@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T01:22:28.584914+00:00",
+  "last_checked_utc": "2026-12-04T01:32:03.179495+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14411,6 +14411,7 @@
     "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-1",
     "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-2",
     "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+    "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Uncertainty-Quantification-and-Risk-Analysis-for-CFD-Models_2642806-3",
     "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Mechanical-Design-Engineer-Intern_2642150-2",
     "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Mechanical-Engineering-Intern_2640653-1",
     "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-1",
@@ -38216,6 +38217,7 @@
     "job:workday:kla:internship--computational---electromagnetics_2642325-3",
     "job:workday:kla:internship--machine-learning---ai-intern--physics-informed-modeling-of-wafer-shape-and-bonding-induced-overlay_2642804-1",
     "job:workday:kla:internship--machine-learning---ai-intern--physics-informed-modeling-of-wafer-shape-and-bonding-induced-overlay_2642804-2",
+    "job:workday:kla:internship--uncertainty-quantification-and-risk-analysis-for-cfd-models_2642806-3",
     "job:workday:kla:internship-field-service-engineer_2643705",
     "job:workday:kla:internship-field-service-engineer_2643705-2",
     "job:workday:kla:mechanical-design-engineer-intern_2642150-1",
@@ -42800,6 +42802,7 @@
     "kla internship computational electromagnetics",
     "kla internship field service engineer",
     "kla internship machine learning ai intern physicsinformed modeling of wafer shape and bondinginduced overlay",
+    "kla internship uncertainty quantification and risk analysis for cfd models",
     "kla machine learning engineer intern",
     "kla mechanical design engineer intern",
     "kla mechanical engineer intern",
@@ -49779,6 +49782,7 @@
     "toyota research institute automated driving advanced development intern machine learning research",
     "toyota research institute automated driving advanced development intern machine learning research cambridge",
     "toyota research institute automated driving advanced development intern machine learning research explainable ai",
+    "toyota research institute automated driving advanced development intern ml research",
     "toyota research institute bridging atomistic modeling to real electrochemical systems modeling intern",
     "toyota research institute future product innovation research intern computational cognitive science",
     "toyota research institute future product innovation research intern human computer interaction",
