@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa",
-    "company": "Rivian and Volkswagen Group Technologies",
-    "role": "Technical Program Management Intern (Summer 2027)",
-    "location": "Palo Alto, California",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T17:41:28.876397+00:00"
-  },
-  {
     "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Monitoring-Internship---Summer-2027_35072",
     "company": "CME Group",
     "role": "Cyber Defense Monitoring Internship - Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T01:21:16.417890+00:00"
+  },
+  {
+    "apply_url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Quality-Engineering-Intern_UNI4756-1",
+    "company": "Hewlett Packard (HP)",
+    "role": "Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)",
+    "location": "Spring, Texas, United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T01:22:28.553708+00:00"
   }
 ]
