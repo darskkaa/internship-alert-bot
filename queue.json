@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/291586",
-    "company": "Tesla",
-    "role": "Electrical Design Engineer Intern - Battery Electronics",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/291706",
-    "company": "Tesla",
-    "role": "Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software",
-    "location": "Palo Alto, CA, Houston, TX, Fremont, CA, Austin, TX, Reno, NV, Buffalo, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:11:34.261574+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/291709",
     "company": "Tesla",
     "role": "Manufacturing Test Engineering Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T22:01:27.648542+00:00"
+  },
+  {
+    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327",
+    "company": "Texas Instruments",
+    "role": "Magnetics Systems Engineering Intern",
+    "location": "Santa Clara, CA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:11:18.027465+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "role": "Mechanical Lab Engineering Intern (May/June - December 2027)",
+    "location": "Palo Alto, California",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T22:11:18.027465+00:00"
   }
 ]
