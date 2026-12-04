@@ -1,105 +1,5 @@
 [
   {
-    "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Client-Product---Sales---Relationship-Management---FinTech-Platform---New-York_R267338",
-    "company": "BlackRock",
-    "role": "2027 CUNY Sophomore Internship Program - Client Product - Sales & Relationship Management - FinTech Platform - New York",
-    "location": "New York, NY",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:41:26.803737+00:00"
-  },
-  {
-    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Systems-Engineering-Intern_J2472022",
-    "company": "Jabil",
-    "role": "Systems Engineering Intern",
-    "location": "St. Petersburg/Tampa, FL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:11:31.853508+00:00"
-  },
-  {
-    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Manufacturing-Engineer-Intern_J2471223",
-    "company": "Jabil",
-    "role": "Manufacturing Engineer Intern",
-    "location": "St. Petersburg/Tampa, FL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:11:31.853508+00:00"
-  },
-  {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158483",
-    "company": "Honeywell",
-    "role": "Chemical Engineering Intern (Master's Level)",
-    "location": "Allentown, PA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:11:31.853508+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Network-Engineer-Intern---Melbourne-FL_R10262633",
-    "company": "Northrop Grumman",
-    "role": "2027 Network Engineer Intern - Melbourne FL",
-    "location": "United States-Florida-Melbourne",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:21:48.598505+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Network-Engineer-Intern_R10262636",
-    "company": "Northrop Grumman",
-    "role": "2027 Network Engineer Intern",
-    "location": "United States-Virginia-Falls Church +2 more",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:21:48.598505+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Information-Systems-Analyst-Intern---Huntsville-AL_R10262630",
-    "company": "Northrop Grumman",
-    "role": "2027 Information Systems Analyst Intern - Huntsville AL",
-    "location": "United States-Alabama-Huntsville",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:21:48.598505+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
-    "company": "KLA Corporation",
-    "role": "Research Scientist Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:21:48.598505+00:00"
-  },
-  {
-    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347",
-    "company": "Micron Technology",
-    "role": "Intern - Mask Technology",
-    "location": "Boise, ID - Main Site",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:21:48.598505+00:00"
-  },
-  {
-    "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Product-Analyst---2027--M-F-D-_R173797",
-    "company": "Baker Hughes",
-    "role": "Intern \u2013 Product Analyst \u2013 2027 (M/F/D)",
-    "location": "IT-FI-FLORENCE-VIA PERFETTI RICASOLI 78",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:21:48.598505+00:00"
-  },
-  {
     "apply_url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Iowa-Red-Oak/Engineering-Intern---Red-Oak--IA--Summer-2027-_WD51516",
     "company": "Clarios",
     "role": "Engineering Intern - Red Oak, IA (Summer 2027)",
@@ -2998,5 +2898,105 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T23:21:23.602309+00:00"
+  },
+  {
+    "apply_url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753",
+    "company": "Live Nation Entertainment",
+    "role": "Product Management Intern - Festiverse - College Associate",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461",
+    "company": "First Financial Bank",
+    "role": "Advanced Analytics & Product Delivery Intern",
+    "location": "Cincinnati, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true",
+    "company": "Teza Technologies",
+    "role": "Quantitative Research Intern",
+    "location": "London, UK, Austin, TX, Yerevan, Armenia",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
+    "company": "US Foods",
+    "role": "Application Developer Intern",
+    "location": "Rosemont, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
+    "company": "Jones Lang LaSalle",
+    "role": "Data Analytics Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us",
+    "company": "Integration Innovation (i3)",
+    "role": "Software Engineering Intern",
+    "location": "Huntsville, AL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us",
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "role": "Distributed Tactical Awareness & Decision-Making Group Intern",
+    "location": "Laurel, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/292179",
+    "company": "Tesla",
+    "role": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
+    "company": "McKinstry",
+    "role": "AI Software Development Intern",
+    "location": "Seattle, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false",
+    "company": "McKinstry",
+    "role": "AI Intern",
+    "location": "Seattle, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:41:17.275972+00:00"
   }
 ]
