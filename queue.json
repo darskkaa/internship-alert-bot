@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
-    "company": "BlackRock",
-    "role": "2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York",
-    "location": "New York, NY",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T00:41:26.803737+00:00"
-  },
-  {
     "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Client-Product---Sales---Relationship-Management---FinTech-Platform---New-York_R267338",
     "company": "BlackRock",
     "role": "2027 CUNY Sophomore Internship Program - Client Product - Sales & Relationship Management - FinTech Platform - New York",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T23:01:30.730271+00:00"
+  },
+  {
+    "apply_url": "https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1",
+    "company": "Littelfuse",
+    "role": "New Product Development Engineering Intern",
+    "location": "Champaign - Oak Street",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T23:21:23.602309+00:00"
   }
 ]
