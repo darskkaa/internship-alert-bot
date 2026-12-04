@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://mizuho.wd1.myworkdayjobs.com/Mizuho_Confidential/job/New-York-NY-1271-AOA6th-Ave/XMLNAME-2027-Portfolio-Management---Project-Finance-Summer-Intern_R7591",
-    "company": "Mizuho Securities USA",
-    "role": "2027 Portfolio Management - Project Finance Summer Intern",
-    "location": "New York, NY (1271 AOA/6th Ave)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T22:11:32.000978+00:00"
-  },
-  {
-    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069",
-    "company": "Proofpoint",
-    "role": "Software Engineer Intern",
-    "location": "Pittsburgh, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T22:51:19.529793+00:00"
-  },
-  {
-    "apply_url": "https://gfs.wd5.myworkdayjobs.com/usjobs-gen-gfs/job/Wyoming-Michigan/Network-Administrator-Associate-Internship_R-60406",
-    "company": "Gordon Food Service",
-    "role": "Network Administrator Associate Internship",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:21:39.893201+00:00"
-  },
-  {
-    "apply_url": "https://careers-leye.icims.com/jobs/3562/job?mobile=true&needsRedirect=false",
-    "company": "Lettuce Entertain You",
-    "role": "Lettuce Corporate Intern - Marketing Analytics",
-    "location": "Chicago, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
-    "apply_url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/GIS-Development-Student_10014333",
-    "company": "Bruce Power",
-    "role": "GIS Development Student Intern",
-    "location": "Tiverton, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T23:41:34.379485+00:00"
-  },
-  {
     "apply_url": "https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331",
     "company": "State of Wisconsin Investment Board",
     "role": "Data Scientist Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T15:11:25.581398+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209",
+    "company": "ASML",
+    "role": "Electrical Connectivity Design Engineering Intern - Electronics Development",
+    "location": "Wilton, CT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T15:41:34.167102+00:00"
+  },
+  {
+    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2",
+    "company": "CareBridge",
+    "role": "Engineering Intern",
+    "location": "Indianapolis, IN, Richmond, VA, Chicago, IL, Mason, OH, Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T15:41:34.167102+00:00"
+  },
+  {
+    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2",
+    "company": "CareBridge",
+    "role": "Engineering Graduate Intern",
+    "location": "Indianapolis, IN, Richmond, VA, Chicago, IL, Mason, OH, Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T15:41:34.167102+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply",
+    "company": "Ekimetrics",
+    "role": "Data Science & Marketing Effectiveness Intern - 6 Months",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T15:41:34.167102+00:00"
+  },
+  {
+    "apply_url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us",
+    "company": "Chick-fil-A",
+    "role": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T15:41:34.167102+00:00"
   }
 ]
