@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Magna/XMLNAME-2027-Industrial-Safety-Engineering-Intern--Spring----Magna-UT_R10262501",
-    "company": "Northrop Grumman",
-    "role": "2027 Industrial Safety Engineering Intern (Spring) - Magna UT",
-    "location": "United States-Utah-Magna",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T17:11:43.641591+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Environmental-Health-and-Safety-Engineer-Intern---Charlottesville-VA_R10262497",
-    "company": "Northrop Grumman",
-    "role": "2027 Environmental Health and Safety Engineer Intern - Charlottesville VA",
-    "location": "United States-Virginia-Charlottesville",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T17:11:43.641591+00:00"
-  },
-  {
-    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1",
-    "company": "GE Aerospace",
-    "role": "GE Aerospace Research - 2027 Internship: Enterprise Optimization",
-    "location": "Niskayuna",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T17:11:43.641591+00:00"
-  },
-  {
-    "apply_url": "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Warminster-PA/HSS-Automation-Engineer-Intern_JR0049960",
-    "company": "ALFA LAVAL",
-    "role": "HSS Automation Engineer Intern",
-    "location": "Warminster, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T17:31:44.816599+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
-    "company": "Snorkel AI",
-    "role": "Research Internship \u2014  Frontier Benchmarks & Environments",
-    "location": "San Francisco, CA (Hybrid)",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-01T17:31:44.816599+00:00"
-  },
-  {
     "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer-Intern--IT-Security---Artificial-Intelligence_R-032197",
     "company": "Eversource Energy",
     "role": "2027 Summer Intern, IT Security - Artificial Intelligence",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T00:12:31.410042+00:00"
+  },
+  {
+    "apply_url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469",
+    "company": "The Andersons",
+    "role": "Application Development Intern - Information Services",
+    "location": "Maumee, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T01:05:34.453630+00:00"
+  },
+  {
+    "apply_url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474",
+    "company": "The Andersons",
+    "role": "Data Analytics Intern - Information Services",
+    "location": "Maumee, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T01:05:34.453630+00:00"
+  },
+  {
+    "apply_url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472",
+    "company": "The Andersons",
+    "role": "AI Development Intern - Information Services",
+    "location": "Maumee, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T01:05:34.453630+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19962",
+    "company": "Synopsys",
+    "role": "Research and Development Intern",
+    "location": "Marlborough, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T01:05:34.453630+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/Antares/749bf6f3-b376-4a5c-84d6-949691d194f8",
+    "company": "Antares Nuclear",
+    "role": "Nuclear Engineering Intern (MS/PhD) - Summer 2027",
+    "location": "Los Angeles",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-04T01:05:34.453630+00:00"
   }
 ]
