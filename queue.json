@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
-    "company": "Northrop Grumman",
-    "role": "2027 Software Engineering Intern - Chandler AZ",
-    "location": "United States-Arizona-Chandler",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T19:42:27.156827+00:00"
-  },
-  {
-    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/AZ---Chandler/Intern-Engineering--HPS-_R4958-26",
-    "company": "Microchip Technology",
-    "role": "Intern-Engineering (HPS)",
-    "location": "AZ - Chandler",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T19:42:27.156827+00:00"
-  },
-  {
-    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Diego-CA/Presales-Systems-Engineer-Intern--Summer-2027-Internship-_R71130",
-    "company": "Motorola",
-    "role": "Presales Systems Engineer Intern (Summer 2027 Internship)",
-    "location": "San Diego, CA, More...",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T19:52:07.842903+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017196804",
-    "company": "AbbVie",
-    "role": "2027 AIMS Biologics Analytical Research & Development Intern",
-    "location": "North Chicago, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T19:52:07.842903+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Power-Electronics---Summer-2027_R5059984-2",
-    "company": "GE Vernova",
-    "role": "GE Vernova Advanced Research Fellow Intern - Power Electronics - Summer 2027",
-    "location": "Niskayuna",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T20:12:20.712512+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179",
-    "company": "Nokia",
-    "role": "Opto-Electronic Subsystems Summer Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T20:52:07.960939+00:00"
-  },
-  {
     "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42146",
     "company": "Nokia",
     "role": "Opto-Electronic Subsystems Intl. Co-op",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T20:41:28.033731+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Data-Scientist---Oman_RQ118791",
+    "company": "BP",
+    "role": "Intern - Upstream - Data Scientist - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T21:11:13.512270+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Mechanical-Engineer---Oman_RQ118793",
+    "company": "BP",
+    "role": "Intern - Upstream - Mechanical Engineer - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T21:11:13.512270+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786",
+    "company": "BP",
+    "role": "Intern - Upstream - Operations Engineer - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T21:11:13.512270+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Electrical--Engineer---Oman_RQ118790",
+    "company": "BP",
+    "role": "Intern - Upstream - Electrical  Engineer - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T21:11:13.512270+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Engineer---Oman_RQ118792",
+    "company": "BP",
+    "role": "Intern - Upstream - Process Engineer - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T21:11:13.512270+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Instrument-and-Control-Engineer---Oman_RQ118788",
+    "company": "BP",
+    "role": "Intern - Upstream - Instrument and Control Engineer - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T21:11:13.512270+00:00"
   }
 ]
