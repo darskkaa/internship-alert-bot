@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
-    "company": "Robert Bosch Venture Capital",
-    "role": "AI Research Intern",
-    "location": "Pittsburgh, PA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T17:02:25.933331+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164854277",
     "company": "Veolia",
     "role": "Project Engineering Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T04:31:32.410277+00:00"
+  },
+  {
+    "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930",
+    "company": "Hewlett Packard Enterprise",
+    "role": "HPE Labs Research Associate Intern",
+    "location": "Milpitas, California, United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T06:11:19.045555+00:00"
   }
 ]
