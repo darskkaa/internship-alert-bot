@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c",
-    "company": "Rivian and Volkswagen Group Technologies",
-    "role": "Data Engineering Intern - AI & Analytics (May/June - December 2027)",
-    "location": "Palo Alto, California",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T21:42:09.005991+00:00"
-  },
-  {
     "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359",
     "company": "RTX",
     "role": "Engineering Intern Summer 2027 \u2013 Agile Software Development - Onsite",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T21:51:55.784581+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Supply-Chain-Network-Optimization-Intern_2643708",
+    "company": "KLA",
+    "role": "Supply Chain Network Optimization Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T22:41:52.542994+00:00"
   }
 ]
