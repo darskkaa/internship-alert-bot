@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993",
-    "company": "Emerson Electric",
-    "role": "Hardware Engineering Intern - Digital",
-    "location": "Austin, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T15:52:21.332190+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/RedBull/744000164823832",
-    "company": "Red Bull",
-    "role": "2027 Internship, Spring - Data Analytics & CRM",
-    "location": "Harrison, NJ, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T15:52:21.332190+00:00"
-  },
-  {
-    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034",
-    "company": "RaceTrac",
-    "role": "Operation Data and Analytics Intern",
-    "location": "Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T16:12:26.337038+00:00"
-  },
-  {
-    "apply_url": "https://cw.wd1.myworkdayjobs.com/external/job/Toronto-Ontario-Canada/EIC-Research-Intern_R345827",
-    "company": "Cushman & Wakefield",
-    "role": "EIC Research Intern",
-    "location": "Toronto, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T16:12:26.337038+00:00"
-  },
-  {
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/SAP-Security-Intern---Brescia--OTS-_777879WD",
     "company": "PricewaterhouseCoopers (PwC)",
     "role": "SAP Security Intern - Brescia [OTS]",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T01:41:14.178535+00:00"
+  },
+  {
+    "apply_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+    "company": "Snap",
+    "role": "Research Intern",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T02:41:16.158962+00:00"
+  },
+  {
+    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+    "company": "Applied Materials",
+    "role": "Product Line Management Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T02:41:16.158962+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
+    "company": "Starfish Space",
+    "role": "Software Engineer Intern",
+    "location": "Tukwila, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T02:41:16.158962+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+    "company": "TerraPower",
+    "role": "Operations Technical Data Intern",
+    "location": "Everett, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T02:41:16.158962+00:00"
   }
 ]
