@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/SAP-Security-Intern---Brescia--OTS-_777879WD",
-    "company": "PricewaterhouseCoopers (PwC)",
-    "role": "SAP Security Intern - Brescia [OTS]",
-    "location": "Brescia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T16:22:20.701568+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017189496",
-    "company": "AbbVie",
-    "role": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
-    "location": "North Chicago, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T16:32:09.958161+00:00"
-  },
-  {
     "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS3--1847-W-Main-Rd--NIMITZ-WEST-BLDG/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892549",
     "company": "RTX",
     "role": "Mechanical Engineering Intern (Summer 2027) (Onsite)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T02:41:16.158962+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+    "company": "NVIDIA",
+    "role": "Agentic AI Engineer Intern - Summer 2027",
+    "location": "Canada, Santa Clara, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T03:11:14.485255+00:00"
+  },
+  {
+    "apply_url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775",
+    "company": "Hewlett Packard (HP)",
+    "role": "Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling",
+    "location": "Corvallis, Oregon, United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T03:11:14.485255+00:00"
   }
 ]
