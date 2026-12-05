@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-05T10:11:16.411589+00:00",
+  "last_checked_utc": "2026-12-05T11:01:15.271657+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -11428,6 +11428,7 @@
     "https://job-boards.greenhouse.io/sevenresearch/jobs/4895007008",
     "https://job-boards.greenhouse.io/sevenresearch/jobs/4895047008",
     "https://job-boards.greenhouse.io/sevenresearch/jobs/4895082008",
+    "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
     "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4655076006",
     "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4669676006",
     "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713783006",
@@ -29655,6 +29656,7 @@
     "job:greenhouse:5495037008",
     "job:greenhouse:5499141008",
     "job:greenhouse:5500796008",
+    "job:greenhouse:5503416008",
     "job:greenhouse:5513756002",
     "job:greenhouse:5562433004",
     "job:greenhouse:5659745004",
@@ -48352,6 +48354,7 @@
     "seven research core developer summer intern",
     "seven research deep learning researcher intern",
     "seven research deep learning researcher summer intern",
+    "seven research machine learning engineer summer intern",
     "seven research quantitative researcher intern",
     "seven research quantitative researcher summer intern",
     "shamrock foods company data analytics engineer intern",
