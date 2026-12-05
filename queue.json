@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000164869300",
-    "company": "AECOM",
-    "role": "Civil Engineering Co-Op - Remediation",
-    "location": "Atlanta, GA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T19:12:26.918084+00:00"
-  },
-  {
-    "apply_url": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Fort-Mill-SC-US/Transportation-Strategy-Engineering-Intern_DT-20937-1",
-    "company": "Daimler Truck",
-    "role": "Transportation Strategy Engineering Intern",
-    "location": "Fort Mill, SC US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T19:22:14.627484+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
     "company": "Northrop Grumman",
     "role": "2027 Software Engineering Intern - Chandler AZ",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T11:01:15.243312+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Information-Technology---Oman_RQ118780",
+    "company": "BP",
+    "role": "Intern - Upstream - Information Technology - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T20:41:28.033731+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Quality-Engineer---Oman_RQ118787",
+    "company": "BP",
+    "role": "Intern - Upstream - Quality Engineer - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T20:41:28.033731+00:00"
   }
 ]
