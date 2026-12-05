@@ -1,185 +1,5 @@
 [
   {
-    "apply_url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Iowa-Red-Oak/Engineering-Intern---Red-Oak--IA--Summer-2027-_WD51516",
-    "company": "Clarios",
-    "role": "Engineering Intern - Red Oak, IA (Summer 2027)",
-    "location": "United States, Iowa, Red Oak",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T01:21:48.598505+00:00"
-  },
-  {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120814",
-    "company": "Howmet Aerospace",
-    "role": "Engineering Intern Summer 2027 - HSC",
-    "location": "Hampton, VA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T02:01:35.147401+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
-    "company": "ASML",
-    "role": "Operational Efficiency Engineer Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T02:41:28.006442+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000164668289",
-    "company": "Intuitive Surgical",
-    "role": "Medical Imaging Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T02:41:28.006442+00:00"
-  },
-  {
-    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036",
-    "company": "Applied Materials",
-    "role": "Quantum Technology Engineer Intern",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T03:11:31.782879+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Klick1/744000164670459",
-    "company": "Klick",
-    "role": "Associate Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T03:11:31.782879+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Klick1/744000164669430",
-    "company": "Klick",
-    "role": "Associate Data Solutions Consultant Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T03:11:31.782879+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/291555",
-    "company": "Tesla",
-    "role": "Test Engineer Intern - Vehicle Engineering",
-    "location": "Palo Alto, CA, Fremont, CA, California",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T03:11:31.782879+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/291556",
-    "company": "Tesla",
-    "role": "Hardware Validation Engineer Intern - Optimus",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T03:11:31.782879+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/291638",
-    "company": "Tesla",
-    "role": "Hardware Validation Engineer Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T03:11:31.782879+00:00"
-  },
-  {
-    "apply_url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
-    "company": "The Hartford",
-    "role": "Intern, Model & AI Risk Management",
-    "location": "Hartford, CT",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T04:01:32.897876+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390",
-    "company": "ASML",
-    "role": "Internship-Firmware Engineer",
-    "location": "San Jose, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T04:41:27.534766+00:00"
-  },
-  {
-    "apply_url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170",
-    "company": "Insulet",
-    "role": "Intern, Product Management: June - August 2027 (Hybrid)",
-    "location": "US - Massachusetts",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T05:41:32.746862+00:00"
-  },
-  {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-    "company": "NVIDIA",
-    "role": "Deep Learning Software Engineer Intern",
-    "location": "Toronto, ON, Canada, Canada, Remote in Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T08:11:30.841619+00:00"
-  },
-  {
-    "apply_url": "https://www.calicolabs.com/careers/?gh_jid=8967953002",
-    "company": "Calico Labs",
-    "role": "Machine Learning and Genomics Intern",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T08:41:22.625951+00:00"
-  },
-  {
-    "apply_url": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
-    "company": "Calico Labs",
-    "role": "Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T08:41:22.625951+00:00"
-  },
-  {
-    "apply_url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
-    "company": "Calico Labs",
-    "role": "Machine Learning for Molecule Design Intern",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T08:41:22.625951+00:00"
-  },
-  {
-    "apply_url": "https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513",
-    "company": "Renishaw",
-    "role": "Work Experience Intern",
-    "location": "New Mills, High Peak, UK, Miskin, Pontyclun, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T10:11:30.009173+00:00"
-  },
-  {
     "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
     "company": "Adobe",
     "role": "2027 Intern \u2013 Product Design",
@@ -2998,5 +2818,185 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-04T23:41:17.275972+00:00"
+  },
+  {
+    "apply_url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042",
+    "company": "RaceTrac",
+    "role": "Data Governance Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+    "company": "Parsons",
+    "role": "Data Science Intern",
+    "location": "Huntsville, AL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
+    "company": "Draper",
+    "role": "Machine Intelligence Intern",
+    "location": "Cambridge, MA, Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982",
+    "company": "OCLC",
+    "role": "Software Engineer Intern",
+    "location": "Dublin, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3",
+    "company": "NCR Voyix",
+    "role": "Software Engineer Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1",
+    "company": "University Corporation for Atmospheric Research",
+    "role": "Student Intern",
+    "location": "Remote in USA, Boulder, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
+    "company": "Applied Materials",
+    "role": "Systems Engineering Intern - Optics",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
+    "company": "Crane Co.",
+    "role": "Software Engineer Intern",
+    "location": "Lynnwood, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009",
+    "company": "Ambiq",
+    "role": "Verification Engineer Intern",
+    "location": "Austin, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009",
+    "company": "Tactile Medical",
+    "role": "Data Analytics Intern - Enablement",
+    "location": "Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
+    "company": "Tactile Medical",
+    "role": "Digital Firmware Engineer Intern",
+    "location": "Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009",
+    "company": "Tactile Medical",
+    "role": "Salesforce Software Engineer Intern",
+    "location": "Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://kawartha.bamboohr.com/careers/694/",
+    "company": "Kawartha Dairy",
+    "role": "Sales Analytics Student Intern - Sales Strategy & Business Analytics",
+    "location": "Kawartha Lakes, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423",
+    "company": "Coherent",
+    "role": "Electrical Engineer Intern",
+    "location": "Fremont, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
+    "company": "Spotify",
+    "role": "Research Scientist Intern - Content Platform",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply",
+    "company": "Spotify",
+    "role": "Research Scientist Intern - Personalization",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
+    "company": "CIBC",
+    "role": "Payments Associate Intern - Master\u2019s Student - Alternate Solutions Group",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://lifeattiktok.com/search/7715241627905100037",
+    "company": "TikTok",
+    "role": "Product Operations Project Intern - Search Model Data",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:11:22.240020+00:00"
   }
 ]
