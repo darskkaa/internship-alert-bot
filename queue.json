@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
-    "company": "Adobe",
-    "role": "2027 Intern \u2013 Product Design",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T10:41:38.751222+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--DISCOVER-I-2027-2028-Engineering-Services-Procurement-Internship_JR10458566",
-    "company": "Airbus",
-    "role": "#DISCOVER I 2027-2028 Engineering Services Procurement Internship",
-    "location": "Getafe Area",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T11:31:36.427204+00:00"
-  },
-  {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938",
-    "company": "Intel",
-    "role": "Automation and ServiceNow - Intern",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T12:41:47.107083+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42004",
-    "company": "Nokia",
-    "role": "Engineering Support Co-op",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T14:22:13.143555+00:00"
-  },
-  {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100313",
-    "company": "WSP",
-    "role": "Intern, Mechanical Engineering - Summer 2027 - 8 to 16 Months",
-    "location": "Mississauga, ON, Canada",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T14:32:12.752351+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000164809729",
     "company": "AECOM",
     "role": "Highway Engineering Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T00:11:22.240020+00:00"
+  },
+  {
+    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+    "company": "T-Mobile",
+    "role": "Software Engineering AI & Data Intelligence Intern",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:41:22.994111+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
+    "company": "Xometry",
+    "role": "Marketing Analytics Intern",
+    "location": "Lexington, KY, North Bethesda, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:41:22.994111+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+    "company": "TerraPower",
+    "role": "AI Developer Intern - HR Technology & Workforce Intelligence",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:41:22.994111+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+    "company": "TerraPower",
+    "role": "AI Developer Intern - Finance",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:41:22.994111+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+    "company": "TerraPower",
+    "role": "Digital Twin Developer Intern",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T00:41:22.994111+00:00"
   }
 ]
