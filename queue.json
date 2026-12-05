@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-905--2551-Riva-Rd--BLDG-905/Systems-Engineering-Summer-2027-Intern--Onsite-_01892451",
-    "company": "RTX",
-    "role": "Systems Engineering Summer 2027 Intern (Onsite)",
-    "location": "US-MD-ANNAPOLIS-905 ~ 2551 Riva Rd ~ BLDG 905",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T15:52:21.332190+00:00"
-  },
-  {
     "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1",
     "company": "GE Aerospace",
     "role": "GE Aerospace Research - 2027 Internship:  Electric Machines and Systems",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T00:51:12.680882+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723",
+    "company": "Bloom Energy",
+    "role": "Electrical Engineering Intern, Microgrids",
+    "location": "Fremont, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T01:21:20.961698+00:00"
   }
 ]
