@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-05T01:21:20.996526+00:00",
+  "last_checked_utc": "2026-12-05T01:41:14.214183+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18863,6 +18863,7 @@
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-intern-Omni-Modal---_R106650",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-2",
+    "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Machine-Learning-Intern_R108140-1",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Research-Intern---Video-World-Models--Research---ML-Systems-_R107752-1",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158-1",
@@ -41931,6 +41932,7 @@
     "job:workday:tencent:it-operations-intern_r107720",
     "job:workday:tencent:it-operations-intern_r108176-1",
     "job:workday:tencent:it-operations-intern_r108176-2",
+    "job:workday:tencent:large-model-algorithm-researcher-intern_r108458-1",
     "job:workday:tencent:machine-learning-intern_r108140",
     "job:workday:tencent:machine-learning-intern_r108140-1",
     "job:workday:tencent:mechanical-engineering-intern_r108380",
@@ -49294,6 +49296,7 @@
     "tencent game research development intern engine research",
     "tencent hunyuan multimodal algorithm researcher internomnimodal",
     "tencent it operations intern",
+    "tencent large model algorithm researcher intern",
     "tencent machine learning intern",
     "tencent mechanical engineering intern",
     "tencent multimodal algorithm researcher intern omnimodal",
