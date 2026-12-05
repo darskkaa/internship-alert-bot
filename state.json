@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-05T04:11:15.983967+00:00",
+  "last_checked_utc": "2026-12-05T04:31:32.438927+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6909,6 +6909,7 @@
     "https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lawrence-MA-USA/R-D-Engineering-Co-op_R0271308",
     "https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lawrence-MA-USA/Software-Engineering-Co-op_R0271309",
     "https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lawrence-MA-USA/V-V-Systems-Engineer-Co-op_R0277323",
+    "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/College-Intern---Security-Analyst_R262434",
     "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/London-United-Kingdom/XMLNAME-2027-Summer-Internship--Data---Analytics_JR260771",
     "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/United-States/XMLNAME-2027-Intern---Technology_JR260339-1",
     "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/United-States/XMLNAME-2027-Intern---Technology_JR260339-1?utm_source=Simplify&ref=Simplify",
@@ -25503,6 +25504,7 @@
     "fresenius medical care rd engineering coop human factors and usability",
     "fresenius medical care software engineering coop",
     "fresenius medical care vv systems engineer coop",
+    "frost college intern security analyst",
     "fti consulting data analytics intern",
     "fti consulting technology intern",
     "fti consulting technology intern technology",
@@ -36119,6 +36121,7 @@
     "job:workday:freseniusmedicalcare:r-d-engineering-co-op_r0271308",
     "job:workday:freseniusmedicalcare:software-engineering-co-op_r0271309",
     "job:workday:freseniusmedicalcare:v-v-systems-engineer-co-op_r0277323",
+    "job:workday:frostbank:college-intern---security-analyst_r262434",
     "job:workday:fticonsulting:xmlname-2027-summer-internship--data---analytics_jr260771",
     "job:workday:gables:business-analytics-intern_2026-11903",
     "job:workday:gafsgi:ai-intern_26421",

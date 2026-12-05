@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---CCP-MO/Test-Engineer-Co-Op_R0018589",
-    "company": "Nidec",
-    "role": "Test Engineer Co-Op",
-    "location": "North America/USA/Missouri/St. Louis - CCP, MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T16:42:11.937988+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
     "company": "Robert Bosch Venture Capital",
     "role": "AI Research Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T04:11:15.953514+00:00"
+  },
+  {
+    "apply_url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/College-Intern---Security-Analyst_R262434",
+    "company": "Frost",
+    "role": "College Intern - Security Analyst",
+    "location": "San Antonio, TX - One Frost",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T04:31:32.410277+00:00"
   }
 ]
