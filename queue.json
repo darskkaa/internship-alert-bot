@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014893",
-    "company": "Emerson Electric",
-    "role": "Mechanical Engineering Intern",
-    "location": "Pittsburgh, PA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T18:52:14.568379+00:00"
-  },
-  {
     "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
     "company": "Micron Technology",
     "role": "Intern - Sales Operations AI",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T09:11:24.076643+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
+    "company": "Tactile Medical",
+    "role": "Payer Relations Intern",
+    "location": "Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-05T09:41:12.494415+00:00"
   }
 ]
