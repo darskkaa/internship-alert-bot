@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627",
-    "company": "M&T Bank",
-    "role": "Technology Intern",
-    "location": "Buffalo, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T23:42:09.706827+00:00"
-  },
-  {
     "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794",
     "company": "State Street",
     "role": "Liquidity Product Intern - Liquidity Product Team",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-06T13:32:07.639171+00:00"
+  },
+  {
+    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1",
+    "company": "Cadence Design Systems",
+    "role": "Intern Design Engineering",
+    "location": "Nanjing",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-06T17:25:35.218283+00:00"
   }
 ]
