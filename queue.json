@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Internship-Field-Service-Engineer_2643705-2",
-    "company": "KLA",
-    "role": "Internship Field Service Engineer",
-    "location": "Boise, ID",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T22:32:03.736152+00:00"
-  },
-  {
     "apply_url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
     "company": "SOTI",
     "role": "Software Developer Intern - Full-Stack Development (May 2027 - 12 months)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-06T06:02:20.800860+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
+    "company": "Intel",
+    "role": "GPU Compiler Engineering Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-06T09:03:30.434176+00:00"
   }
 ]
