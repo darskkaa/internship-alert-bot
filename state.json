@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-06T01:11:59.887381+00:00",
+  "last_checked_utc": "2026-12-06T05:52:02.877261+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3708,6 +3708,7 @@
     "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Mechanical-Engineer---Oman_RQ118793",
     "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786",
     "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Engineer---Oman_RQ118792",
+    "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Safety-and-Risk-Management---Oman_RQ118783",
     "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Quality-Engineer---Oman_RQ118787",
     "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/United-Kingdom---London/Summer-Internship---Supply--Trading---Shipping---UK_RQ117128",
     "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/United-Kingdom---Sunbury/Summer-Internship---Subsurface-Technology---Reservoir-Engineering_RQ117086",
@@ -22864,6 +22865,7 @@
     "bp intern upstream operations engineer oman",
     "bp intern upstream petroleumreservoir engineer az",
     "bp intern upstream process engineer oman",
+    "bp intern upstream process safety and risk management oman",
     "bp intern upstream quality engineer oman",
     "bp internupstreamcivil engineeraz",
     "bp internupstreamcorrosion and materials engineeraz",
@@ -34728,6 +34730,7 @@
     "job:workday:bpinternational:intern---upstream---operations-engineer---oman_rq118786",
     "job:workday:bpinternational:intern---upstream---petroleum-reservoir-engineer---az_rq117997",
     "job:workday:bpinternational:intern---upstream---process-engineer---oman_rq118792",
+    "job:workday:bpinternational:intern---upstream---process-safety-and-risk-management---oman_rq118783",
     "job:workday:bpinternational:intern---upstream---quality-engineer---oman_rq118787",
     "job:workday:bpinternational:intern-upstream-civil-engineer-az_rq118011",
     "job:workday:bpinternational:intern-upstream-corrosion-and-materials-engineer-az_rq118023",

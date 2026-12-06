@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359",
-    "company": "RTX",
-    "role": "Engineering Intern Summer 2027 \u2013 Agile Software Development - Onsite",
-    "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T21:52:11.679704+00:00"
-  },
-  {
     "apply_url": "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16669",
     "company": "Zachry Group",
     "role": "Civil Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-05T22:41:52.542994+00:00"
+  },
+  {
+    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Safety-and-Risk-Management---Oman_RQ118783",
+    "company": "BP",
+    "role": "Intern - Upstream - Process Safety and Risk Management - Oman",
+    "location": "Oman - Muscat",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-06T05:52:02.844544+00:00"
   }
 ]
