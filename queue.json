@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
-    "company": "SOTI",
-    "role": "Software Developer Intern - Full-Stack Development (May 2027 - 12 months)",
-    "location": "Mississauga, Canada \u2013 Meadowvale Office (HQ)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T22:42:16.691125+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4",
-    "company": "Rivian and Volkswagen Group Technologies",
-    "role": "Software Engineering Intern - Applications (May/June - December 2027)",
-    "location": "Irvine, California",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T22:42:16.691125+00:00"
-  },
-  {
     "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655",
     "company": "National Laboratory of the Rockies",
     "role": "Graduate Intern - Power System Protection Study for IBRs and Data Centers",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-06T09:03:30.434176+00:00"
+  },
+  {
+    "apply_url": "https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors",
+    "company": "Skyworks",
+    "role": "Component Engineering Co-op",
+    "location": "Irvine, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-06T11:12:06.477413+00:00"
+  },
+  {
+    "apply_url": "https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors",
+    "company": "TE Connectivity",
+    "role": "Product Management Intern",
+    "location": "Middletown, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-06T11:12:06.477413+00:00"
   }
 ]
