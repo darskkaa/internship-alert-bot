@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-06T17:25:35.249736+00:00",
+  "last_checked_utc": "2026-12-06T20:42:08.409789+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14664,6 +14664,7 @@
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Intern---PLM-BI---Analytics_2641568-2",
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325",
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2",
+    "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Internship--Uncertainty-Quantification-and-Risk-Analysis-for-CFD-Models_2642806",
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Mechanical-Design-Engineer-Intern_2642150-3",
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Mechanical-Engineering-Intern_2640653-2",
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
@@ -38626,6 +38627,7 @@
     "job:workday:kla:internship--machine-learning---ai-intern--physics-informed-modeling-of-wafer-shape-and-bonding-induced-overlay_2642804",
     "job:workday:kla:internship--machine-learning---ai-intern--physics-informed-modeling-of-wafer-shape-and-bonding-induced-overlay_2642804-1",
     "job:workday:kla:internship--machine-learning---ai-intern--physics-informed-modeling-of-wafer-shape-and-bonding-induced-overlay_2642804-2",
+    "job:workday:kla:internship--uncertainty-quantification-and-risk-analysis-for-cfd-models_2642806",
     "job:workday:kla:internship--uncertainty-quantification-and-risk-analysis-for-cfd-models_2642806-2",
     "job:workday:kla:internship--uncertainty-quantification-and-risk-analysis-for-cfd-models_2642806-3",
     "job:workday:kla:internship-field-service-engineer_2643705",
@@ -43237,6 +43239,7 @@
     "kla corporation internship computational electromagnetics",
     "kla corporation internship field service engineer",
     "kla corporation internship machine learning ai intern physicsinformed modeling of wafer shape and bondinginduced overlay",
+    "kla corporation internship uncertainty quantification and risk analysis for cfd models",
     "kla corporation machine learning engineer intern",
     "kla corporation mechanical design engineer intern",
     "kla corporation mechanical engineer intern",
