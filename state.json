@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-06T05:52:02.877261+00:00",
+  "last_checked_utc": "2026-12-06T06:02:20.829443+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -8065,6 +8065,7 @@
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-109--400-Collins-Rd-NE--BLDG-109/Industrial-Engineering-Co-Op--Spring-Summer-2027-_01871431",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-109--400-Collins-Rd-NE--BLDG-109/Manufacturing-Electrical-Engineering-Co-Op--Spring-Summer-2027-_01871448",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Avionics-Test-Engineering--Systems-Engineer-Intern--Onsite-_01876518",
+    "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Next-Gen-Systems---Intern-Summer-2027---Onsite_01887587",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Systems-Engineering-Intern-Summer-2027---Onsite_01886275",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/XMLNAME-2027-Summer-Intern--Systems-Engineering---Onsite_01881739",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Electrical-Engineering-Intern--Summer-2027--Onsite-_01885147",
@@ -37111,6 +37112,7 @@
     "job:workday:globalhr:mission-systems-supplier-quality-intern--summer-2027-_01876246",
     "job:workday:globalhr:modeling--simulation---analysis-intern--summer-2027-_01867118",
     "job:workday:globalhr:network-systems-engineering-intern--onsite_01873238",
+    "job:workday:globalhr:next-gen-systems---intern-summer-2027---onsite_01887587",
     "job:workday:globalhr:npi-manufacturing-engineer-intern--summer-2027-_01886220",
     "job:workday:globalhr:operations-engineering-intern--summer-2027-_01878570",
     "job:workday:globalhr:operations-engineering-intern--summer-2027-_01879152",
@@ -47859,6 +47861,7 @@
     "rtx mission systems supplier quality intern summer 2027",
     "rtx modeling simulation analysis intern summer 2027",
     "rtx network systems engineering intern onsite",
+    "rtx next gen systems intern summer 2027 onsite",
     "rtx npi manufacturing engineer intern summer 2027",
     "rtx operations engineering intern summer 2027",
     "rtx operations engineering specialist coop onsite",
