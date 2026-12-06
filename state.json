@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-06T12:22:21.059162+00:00",
+  "last_checked_utc": "2026-12-06T13:32:07.664476+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18929,6 +18929,7 @@
     "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158",
     "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/United-Kingdom-London/NLP-Research-Intern_R106758",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/AI-Game-AI-Research-Intern_R106377-1",
+    "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Game-Research---Development-Intern--Engine-Research_R107344-1",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Tencent-Cloud-CPaaS-Product-Management-Intern_R108020",
     "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/AI-Business-Analyst-Intern_R108039-1",
@@ -42060,6 +42061,7 @@
     "job:workday:tencent:cyber-security-engineer-intern_r108141-1",
     "job:workday:tencent:cyber-security-engineer-intern_r108141-2",
     "job:workday:tencent:data-science-intern_r108213",
+    "job:workday:tencent:game-engineer--intern-_r107485-1",
     "job:workday:tencent:game-research---development-intern--engine-research_r107344",
     "job:workday:tencent:game-research---development-intern--engine-research_r107344-1",
     "job:workday:tencent:game-research---development-intern--engine-research_r107363",
@@ -49484,6 +49486,7 @@
     "tencent cloud media services intern",
     "tencent cyber security engineer intern",
     "tencent data science intern",
+    "tencent game engineer intern",
     "tencent game research development intern engine research",
     "tencent hunyuan multimodal algorithm researcher internomnimodal",
     "tencent it operations intern",

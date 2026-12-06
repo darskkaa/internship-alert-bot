@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate Intern - Power System Protection Study for IBRs and Data Centers",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T23:32:06.023424+00:00"
-  },
-  {
     "apply_url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627",
     "company": "M&T Bank",
     "role": "Technology Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-06T11:12:06.477413+00:00"
+  },
+  {
+    "apply_url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1",
+    "company": "Tencent",
+    "role": "Game Engineer (Intern)",
+    "location": "N/A",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-06T13:32:07.639171+00:00"
   }
 ]
