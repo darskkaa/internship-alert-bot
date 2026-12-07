@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Maintenance---Operations--M-O--Co-Op---Software-Focus_R20036",
-    "company": "Moderna",
-    "role": "Maintenance & Operations (M&O) Co-Op - Software Focus",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T02:22:07.775232+00:00"
-  },
-  {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270",
-    "company": "Philips",
-    "role": "MBA Marketing Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T02:42:02.328615+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
-    "company": "GoFundMe",
-    "role": "Software Engineer Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T02:42:02.328615+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687",
-    "company": "Roche",
-    "role": "Product Definition Intern - Multiple Teams",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T03:12:09.310963+00:00"
-  },
-  {
     "apply_url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1",
     "company": "Revelyst",
     "role": "Marketing Analyst Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T16:25:00.560186+00:00"
+  },
+  {
+    "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832",
+    "company": "Booz Allen",
+    "role": "Quantum Computing Research Intern - University",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:42:10.527405+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894",
+    "company": "State of North Carolina",
+    "role": "Economic Research Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:42:10.527405+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100443",
+    "company": "WSP",
+    "role": "Intern, Transmission Line Engineering - Summer 2027 - 8 Months",
+    "location": "Toronto, ON, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:42:10.527405+00:00"
+  },
+  {
+    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Co-op--Research---Development_R-01366598-1",
+    "company": "Thermo Fisher Scientific",
+    "role": "Co-op, Research & Development",
+    "location": "Hillsboro, Oregon, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:42:10.527405+00:00"
   }
 ]
