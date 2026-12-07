@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809",
-    "company": "Xylem",
-    "role": "Manufacturing Engineering Intern",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T17:02:27.214954+00:00"
-  },
-  {
     "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Technology-Strategy-Intern--Undergraduate-_1667735-1",
     "company": "Centene",
     "role": "2027 Technology Strategy Intern (Undergraduate)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T21:12:13.082692+00:00"
+  },
+  {
+    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Tewkesbury-GBR/Systems-Engineering-Intern_R-26-21773-1",
+    "company": "Moog",
+    "role": "Systems Engineering Intern",
+    "location": "Tewkesbury, GBR",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:22:07.766253+00:00"
   }
 ]
