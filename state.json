@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07T16:22:28.222460+00:00",
+  "last_checked_utc": "2026-12-07T16:25:00.593650+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5359,6 +5359,7 @@
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Energy-Data-Analyst_JR101052",
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Energy-Data-Science_JR101053",
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Network-Technician--On-Site---La-Crosse--WI-_JR101138",
+    "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Performance-Engineering--On-Site---La-Crosse--WI-_JR101141",
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127",
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118",
     "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Technical-Training--On-Site---La-Crosse--WI-_JR101074",
@@ -24350,6 +24351,7 @@
     "dairyland power cooperative intern energy data analyst",
     "dairyland power cooperative intern energy data science",
     "dairyland power cooperative intern network technician onsite la crosse wi",
+    "dairyland power cooperative intern performance engineering onsite la crosse wi",
     "dairyland power cooperative intern reliability engineering onsite la crosse wi",
     "dairyland power cooperative intern software engineering",
     "dairyland power cooperative intern software engineering onsite la crosse wi",
@@ -35688,6 +35690,7 @@
     "job:workday:dairynet:intern--electrical-engineering--on-site---la-crosse--wi-_jr101129",
     "job:workday:dairynet:intern--energy-data-analyst_jr101052",
     "job:workday:dairynet:intern--network-technician--on-site---la-crosse--wi-_jr101138",
+    "job:workday:dairynet:intern--performance-engineering--on-site---la-crosse--wi-_jr101141",
     "job:workday:dairynet:intern--reliability-engineering--on-site---la-crosse--wi-_jr101127",
     "job:workday:dairynet:intern--software-engineering_jr101118",
     "job:workday:dairynet:intern--technical-training--on-site---la-crosse--wi-_jr101074",
