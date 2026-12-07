@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Test-Engineering_R26634-1",
-    "company": "Sierra Space",
-    "role": "Intern Test Engineering - Test Engineering",
-    "location": "Durham, NC, Louisville, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
-    "apply_url": "https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748",
-    "company": "Withum",
-    "role": "Technology Innovation Intern",
-    "location": "Hanover, NJ, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
-    "apply_url": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job",
-    "company": "Atlassian",
-    "role": "Financial Data Analyst Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
-    "apply_url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897",
-    "company": "Arkansas Blue Cross",
-    "role": "Data Integration Developer Intern",
-    "location": "Little Rock, AR",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009",
-    "company": "Langan Engineering & Environmental Services",
-    "role": "GIS Intern Co-op - GIS",
-    "location": "Philadelphia, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
-    "company": "GoFundMe",
-    "role": "Machine Learning Engineer Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
     "apply_url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151",
     "company": "Staples",
     "role": "Software Engineer Intern - Enterprise Product & Pricing Platforms",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T15:22:26.795683+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Findlay-Township/Power-Conversion-and-Storage-Engineering-Intern---Summer-2027-1_R5061100",
+    "company": "GE Vernova",
+    "role": "Power Conversion and Storage Engineering Intern - Summer 2027-1",
+    "location": "Findlay Township",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:32:35.129013+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650",
+    "company": "State of North Carolina",
+    "role": "Environmental Science Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:32:35.129013+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/ACC-Research---Compliance-Intern_JR-129669",
+    "company": "State of North Carolina",
+    "role": "ACC Research & Compliance Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:32:35.129013+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/DNCR-Risk-and-Resilience-Assessment-Intern_JR-129676",
+    "company": "State of North Carolina",
+    "role": "DNCR Risk and Resilience Assessment Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:32:35.129013+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Johnston-County-NC/Bentonville-Battlefield-Research-Library-Intern_JR-129696",
+    "company": "State of North Carolina",
+    "role": "Bentonville Battlefield Research Library Intern",
+    "location": "Johnston County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:32:35.129013+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/WNC-Recovery-Grants-Program-Data-Analysis---Program-Evaluation-Intern_JR-129872",
+    "company": "State of North Carolina",
+    "role": "WNC Recovery Grants Program Data Analysis & Program Evaluation Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:32:35.129013+00:00"
   }
 ]
