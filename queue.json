@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate Intern - Integration and Impact of Large Data Centers on Power Systems",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T03:52:04.925178+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Bioanalytical-Sciences_202611-130707",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Bioanalytical Sciences",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T05:52:13.796356+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/Internship---Nucleic-Acid-Sciences-for-Gene-Therapy-Technical-Development--m-f-d-_202611-130745-1",
     "company": "Roche",
     "role": "Internship - Nucleic Acid Sciences for Gene Therapy Technical Development (m/f/d)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T17:02:23.307832+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706",
+    "company": "State of North Carolina",
+    "role": "Geographic Information System GIS Intern",
+    "location": "N/A",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T17:12:19.619234+00:00"
+  },
+  {
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+    "company": "Pinterest",
+    "role": "Software Engineer Intern, AI Enablement (USA)",
+    "location": "San Francisco, CA, US; Seattle, WA, US",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T17:12:19.619234+00:00"
   }
 ]
