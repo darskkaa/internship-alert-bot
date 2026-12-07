@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07T20:32:14.285949+00:00",
+  "last_checked_utc": "2026-12-07T20:42:12.661989+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2685,6 +2685,7 @@
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00358240",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357286",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357417",
+    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer_J-00359472",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Supplier-Quality-Engineer_J-00357508",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Tool-Center-Engineer--Co-op-_J-00358223",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Mechatronics-Engineer_J-00356535",
@@ -21941,6 +21942,7 @@
     "asml internship optical engineering",
     "asml internship optical engineering non product metrology",
     "asml internship platform software engineer in test",
+    "asml internship process engineer",
     "asml internship product engineer computational model",
     "asml internship repair reuse database",
     "asml internship software development engineer in test",
@@ -34253,6 +34255,7 @@
     "job:workday:asml:internship---optical-engineer--co-op-_j-00357417",
     "job:workday:asml:internship---optical-engineering--non-product-metrology_j-00355369",
     "job:workday:asml:internship---optical-engineering_j-00355371",
+    "job:workday:asml:internship---process-engineer_j-00359472",
     "job:workday:asml:internship---software-engineer-in-test--mod-_j-00354568",
     "job:workday:asml:internship---software-engineer_j-00357859",
     "job:workday:asml:internship---software-engineer_j-00359214",
