@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07T18:52:20.870250+00:00",
+  "last_checked_utc": "2026-12-07T19:02:21.931944+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19673,6 +19673,7 @@
     "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Spring-Co-Op-2027--Commercial-Analytics_REQ-31112-1",
     "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Spring-Co-Op-2027--Manufacturing-Digital-Systems_REQ-31004-1",
     "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Spring-Co-Op-2027--Supply-Chain-Master-Data-Management_REQ-31000-1",
+    "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
     "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1",
     "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Material-Science_REQ-31308-2",
     "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--OSD-Process-Data-Analytics_REQ-31312",
@@ -42781,6 +42782,7 @@
     "job:workday:vrtx:spring-co-op-2027--commercial-analytics_req-31112-1",
     "job:workday:vrtx:spring-co-op-2027--manufacturing-digital-systems_req-31004-1",
     "job:workday:vrtx:spring-co-op-2027--supply-chain-master-data-management_req-31000-1",
+    "job:workday:vrtx:summer-2027-intern--statistical-programming_req-31411-1",
     "job:workday:vrtx:summer-intern-2027--digital-pathology-and-ai-validation_req-31421-1",
     "job:workday:vrtx:summer-intern-2027--material-science_req-31308-2",
     "job:workday:vrtx:summer-intern-2027--osd-process-data-analytics_req-31312",
@@ -43215,6 +43217,7 @@
     "jp morgan chase 2027 consumer community banking risk modeling associate program summer internship",
     "jp morgan chase 2027 focused analytics solutions team fast intern associate program analytics solutions",
     "jp morgan chase 2027 market risk management internship emerging talent summer experience program",
+    "jp morgan chase 2027 quantitative research markets summer internship analyst united states",
     "jp morgan chase applied ai intern hr cdao",
     "jp morgan chase asset management data scientist summer associate intern",
     "jp morgan chase consumer community banking intern",
@@ -51135,6 +51138,7 @@
     "vertex pharmaceuticals spring coop 2027 process engineering data analytics",
     "vertex pharmaceuticals spring coop 2027 supply chain master data management",
     "vertex pharmaceuticals spring coop 2027 technical operations packaging",
+    "vertex pharmaceuticals summer 2027 intern statistical programming",
     "vertex pharmaceuticals summer intern 2027 digital pathology and ai validation",
     "vertex pharmaceuticals summer intern 2027 material science",
     "vertex pharmaceuticals summer intern 2027 osd process data analytics",
