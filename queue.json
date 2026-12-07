@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868",
-    "company": "Northrop Grumman",
-    "role": "2027 Test Engineer Intern - Sykesville MD",
-    "location": "United States-Maryland-Sykesville",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:42:06.226627+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/podium81/jobs/8396524",
-    "company": "Podium",
-    "role": "Software Engineer Intern",
-    "location": "Lehi, UT",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:42:06.226627+00:00"
-  },
-  {
-    "apply_url": "https://qualcomm.eightfold.ai/careers/job/446722470696",
-    "company": "Qualcomm",
-    "role": "AI/ML Research Intern - Autonomous Agents",
-    "location": "Markham, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:42:06.226627+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4",
     "company": "Rivian and Volkswagen Group Technologies",
     "role": "Software Engineering Intern - Vehicle Controls (May/June - December 2027)",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T15:52:13.013179+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666",
+    "company": "State of North Carolina",
+    "role": "Public Science Events Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:02:38.408966+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Youth-Programming-Intern_JR-129880",
+    "company": "State of North Carolina",
+    "role": "Youth Programming Intern",
+    "location": "Wake County Wake",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:02:38.408966+00:00"
+  },
+  {
+    "apply_url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Colorado---Loveland/Tooling-Engineering-Intern_REQ52725",
+    "company": "Nordson",
+    "role": "Tooling Engineering Intern",
+    "location": "USA - Colorado - Loveland",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:02:38.408966+00:00"
   }
 ]
