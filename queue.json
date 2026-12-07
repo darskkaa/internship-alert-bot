@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship",
-    "company": "Space Dynamics Laboratory",
-    "role": "Applied Scientific AI and Machine Learning Intern",
-    "location": "Albuquerque, NM",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:12:32.862611+00:00"
-  },
-  {
     "apply_url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28887",
     "company": "GHD",
     "role": "Consulting Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T19:52:14.348182+00:00"
+  },
+  {
+    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
+    "company": "Draper",
+    "role": "Systems Integration & Test Intern (Summer 2027)",
+    "location": "Cambridge, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T20:22:16.010001+00:00"
   }
 ]
