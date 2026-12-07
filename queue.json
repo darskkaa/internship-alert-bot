@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Technology-Strategy-Intern--Undergraduate-_1667735-1",
-    "company": "Centene",
-    "role": "2027 Technology Strategy Intern (Undergraduate)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T17:02:27.214954+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000165094193",
-    "company": "Western Digital",
-    "role": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer",
-    "location": "Fremont, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T17:12:14.881107+00:00"
-  },
-  {
     "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-TX-Irving-1-DC1/Summer-2027-Internship--QA-Engineer_R2026-2632",
     "company": "QTS",
     "role": "Summer 2027 Internship: QA Engineer",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T21:22:07.766253+00:00"
+  },
+  {
+    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Rexdale-Ontario/Automation---Maintenance-Engineering-Co-op-Student-1_R17137",
+    "company": "Menasha Corporation",
+    "role": "Automation & Maintenance Engineering Co-op Student-1",
+    "location": "Rexdale, Ontario",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:42:06.349272+00:00"
+  },
+  {
+    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114434",
+    "company": "Arconic",
+    "role": "Electrical Engineer Intern- Returning to Davenport Works",
+    "location": "Davenport, IA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:42:06.349272+00:00"
   }
 ]
