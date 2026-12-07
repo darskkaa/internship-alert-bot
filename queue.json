@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1",
-    "company": "Marvell",
-    "role": "Hardware & Design Verification Intern, BS - Summer 2027",
-    "location": "Santa Clara, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:32:27.516374+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true",
-    "company": "Podium Automation",
-    "role": "Software Engineer Intern - Summer 2027",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:42:25.125970+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
-    "company": "iCapital Network",
-    "role": "Pre-Investments Technology Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:42:25.125970+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000165086561",
-    "company": "AECOM",
-    "role": "Civil Engineering Intern II",
-    "location": "Chicago, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:42:25.125970+00:00"
-  },
-  {
     "apply_url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Cheektowaga-New-York/Manufacturing-Engineering-Intern_R51809",
     "company": "Xylem",
     "role": "Manufacturing Engineering Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T20:42:12.627741+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Manufacturing-Engineering-Intern---San-Diego-CA_R10263238",
+    "company": "Northrop Grumman",
+    "role": "2027 Manufacturing Engineering Intern - San Diego CA",
+    "location": "United States-California-San Diego",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:12:13.082692+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Manufacturing-Process-Engineering-Intern---Rolling-Meadows-IL_R10263213",
+    "company": "Northrop Grumman",
+    "role": "2027 Manufacturing Process Engineering Intern - Rolling Meadows IL",
+    "location": "United States-Illinois-Rolling Meadows",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:12:13.082692+00:00"
+  },
+  {
+    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678",
+    "company": "National Laboratory of the Rockies",
+    "role": "Graduate Year Round Intern \u2013 Data Center Dynamic Modeling and Bulk Power System Impact Assessment",
+    "location": "Golden, CO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:12:13.082692+00:00"
+  },
+  {
+    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Year-Round----Engineered-Wood--Roll-to-Roll-Processing--and-Latex-Report-Writing---Chemist-Mechanical-Engineer-Civil-Engineer_R14650",
+    "company": "National Laboratory of the Rockies",
+    "role": "Graduate Intern (Year-Round) \u2013 Engineered Wood, Roll-to-Roll Processing, and Latex Report Writing \u2013 Chemist/Mechanical Engineer/Civil Engineer",
+    "location": "Golden, CO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:12:13.082692+00:00"
   }
 ]
