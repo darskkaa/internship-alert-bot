@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
-    "company": "Diamond Foundry",
-    "role": "Front End Engineering Team Intern",
-    "location": "Bay Area, California",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
     "company": "Empire State Realty Trust",
     "role": "Network & Infrastructure Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T22:42:20.351018+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
+    "company": "G2",
+    "role": "AI Engineering Intern",
+    "location": "Chicago, IL",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T22:52:04.809392+00:00"
   }
 ]
