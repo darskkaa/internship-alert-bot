@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314",
-    "company": "Helcim",
-    "role": "Software Intern",
-    "location": "Calgary, AB, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T23:42:09.706827+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/291767",
     "company": "Tesla",
     "role": "CAE Engineer Intern - Drive Systems",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T08:32:16.835727+00:00"
+  },
+  {
+    "apply_url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790",
+    "company": "Honeywell Aerospace",
+    "role": "Embedded Software Engineer Intern",
+    "location": "Tewkesbury, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T11:42:07.257362+00:00"
   }
 ]
