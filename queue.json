@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19943",
-    "company": "Synopsys",
-    "role": "R&D Intern - Hav",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T23:42:09.706827+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19909",
-    "company": "Synopsys",
-    "role": "Computational Mechanics & Meshing Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T23:42:09.706827+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002",
-    "company": "Samsung Research America",
-    "role": "2027 Summer Intern, AI Wireless Research",
-    "location": "Berkeley Heights, New Jersey, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T23:42:09.706827+00:00"
-  },
-  {
-    "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432",
-    "company": "Boston Dynamics",
-    "role": "Electrical Engineer Co-op",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
     "apply_url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Test-Engineering_R26634-1",
     "company": "Sierra Space",
     "role": "Intern Test Engineering - Test Engineering",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T15:12:11.864888+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/R-D-Analytical-Chemistry-Intern---PFAS-Research_JR-129778",
+    "company": "State of North Carolina",
+    "role": "R&D Analytical Chemistry Intern \u2013 PFAS Research",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:22:26.795683+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Natural-Sciences-Communication-Specialist---Intern_JR-129609",
+    "company": "State of North Carolina",
+    "role": "Natural Sciences Communication Specialist - Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:22:26.795683+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Digital-Research-and-Exhibits-Intern_JR-129874",
+    "company": "State of North Carolina",
+    "role": "Digital Research and Exhibits Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:22:26.795683+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687",
+    "company": "State of North Carolina",
+    "role": "Groundwater Quality Data & Visualization Intern",
+    "location": "Raleigh Wake",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:22:26.795683+00:00"
   }
 ]
