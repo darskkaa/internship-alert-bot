@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014674",
-    "company": "Kroll",
-    "role": "Intern, Portfolio Valuation",
-    "location": "Nashville, TN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T11:32:18.906984+00:00"
-  },
-  {
     "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Gebze/Additive-Manufacturing-Production-Engineering-Intern--6-Months-_R5043902-2",
     "company": "GE Aerospace",
     "role": "Additive Manufacturing Production Engineering Intern (6 Months)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T17:22:13.364467+00:00"
+  },
+  {
+    "apply_url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/298994",
+    "company": "Dell Technologies",
+    "role": "OEM Solutions Sales Engineering Undergraduate Intern",
+    "location": "TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T17:42:12.031503+00:00"
   }
 ]
