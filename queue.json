@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873",
-    "company": "Northrop Grumman",
-    "role": "2027 Process Engineering Intern - San Diego CA",
-    "location": "United States-California-San Diego",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T01:22:05.680196+00:00"
-  },
-  {
-    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Network-Technician--On-Site---La-Crosse--WI-_JR101138",
-    "company": "Dairyland Power Cooperative",
-    "role": "Intern, Network Technician (On-Site - La Crosse, WI)",
-    "location": "La Crosse, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T01:52:13.106250+00:00"
-  },
-  {
-    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Transmission-Design-Engineer--On-Site---La-Crosse--WI-_JR101130",
-    "company": "Dairyland Power Cooperative",
-    "role": "Intern, Transmission Design Engineer (On-Site - La Crosse, WI)",
-    "location": "La Crosse, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T01:52:13.106250+00:00"
-  },
-  {
     "apply_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
     "company": "TMX Group",
     "role": "Student Intern, Developer",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T16:12:13.108059+00:00"
+  },
+  {
+    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1",
+    "company": "CACI",
+    "role": "Finance Operations, Automation and AI Intern - Summer 2027",
+    "location": "Reston, VA, US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:22:28.191192+00:00"
+  },
+  {
+    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Dulles-VA-US/Systems-Engineering-Intern---Summer-2027_335770",
+    "company": "CACI",
+    "role": "Systems Engineering Intern - Summer 2027",
+    "location": "Dulles, VA, US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:22:28.191192+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Shellfish-Growing-Area-Management-Researcher-Intern_JR-129730-1",
+    "company": "State of North Carolina",
+    "role": "Shellfish Growing Area Management Researcher Intern",
+    "location": "Carteret County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:22:28.191192+00:00"
   }
 ]
