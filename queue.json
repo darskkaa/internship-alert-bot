@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true",
-    "company": "Shield AI",
-    "role": "Electrical Engineering Co-op - Electrical Engineering - Hardware Test",
-    "location": "Seattle, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T03:42:17.043902+00:00"
-  },
-  {
     "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656",
     "company": "National Laboratory of the Rockies",
     "role": "Graduate Intern - Integration and Impact of Large Data Centers on Power Systems",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T16:52:08.318701+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017281856",
+    "company": "AbbVie",
+    "role": "2027 Drug Product Design and Development Intern",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T17:02:23.307832+00:00"
   }
 ]
