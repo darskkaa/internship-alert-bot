@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/291570",
-    "company": "Tesla",
-    "role": "Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T23:42:09.706827+00:00"
-  },
-  {
     "apply_url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025",
     "company": "7-Eleven",
     "role": "Customer Insights Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T12:52:07.888018+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
+    "company": "Nokia",
+    "role": "Passive Optical Network Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T13:52:23.436695+00:00"
   }
 ]
