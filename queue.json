@@ -1,95 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017228406",
-    "company": "AbbVie",
-    "role": "2027 Agentic AI Intern (PhD)",
-    "location": "Cambridge, MA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:22:21.941234+00:00"
-  },
-  {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Analytical-Sciences-Swiftwater-PA_R2865057",
-    "company": "Sanofi",
-    "role": "2027 Summer Intern Analytical Sciences Swiftwater PA",
-    "location": "Swiftwater, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:32:25.978041+00:00"
-  },
-  {
-    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W-1",
-    "company": "Visa",
-    "role": "Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA",
-    "location": "US - Ashburn, VA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:42:20.481611+00:00"
-  },
-  {
-    "apply_url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Asset-Management-Analyst-Intern---Summer-2027_R9906",
-    "company": "Great American Insurance Company",
-    "role": "IT Asset Management Analyst Intern - Summer 2027",
-    "location": "Cincinnati, OH (USA)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:52:22.389479+00:00"
-  },
-  {
-    "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774454",
-    "company": "JP Morgan Chase",
-    "role": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program \u2013 Analytics Solutions",
-    "location": "Columbus, OH, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:02:21.198449+00:00"
-  },
-  {
-    "apply_url": "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836",
-    "company": "ALFA LAVAL",
-    "role": "AI & Digital Transformation intern \u2013 Engineering & Market Support",
-    "location": "Aalborg",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:02:21.198449+00:00"
-  },
-  {
-    "apply_url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/HUman-Resources-Systems-Intern--Summer-2027-_R16795",
-    "company": "DriveTime",
-    "role": "HUman Resources Systems Intern (Summer 2027)",
-    "location": "1720 W Rio Salado Pkwy Tempe, AZ 85281",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:12:11.057953+00:00"
-  },
-  {
-    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127",
-    "company": "Dairyland Power Cooperative",
-    "role": "Intern, Reliability Engineering (On-Site - La Crosse, WI)",
-    "location": "La Crosse, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:22:04.850993+00:00"
-  },
-  {
-    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Telecommunications-Engineer--On-Site---La-Crosse--WI-_JR101140",
-    "company": "Dairyland Power Cooperative",
-    "role": "Intern, Telecommunications Engineer (On-Site - La Crosse, WI)",
-    "location": "La Crosse, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:22:04.850993+00:00"
-  },
-  {
     "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Electrical-Engineering--On-Site---La-Crosse--WI-_JR101129",
     "company": "Dairyland Power Cooperative",
     "role": "Intern, Electrical Engineering (On-Site - La Crosse, WI)",
@@ -2998,5 +2908,95 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T23:12:13.905058+00:00"
+  },
+  {
+    "apply_url": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411",
+    "company": "Vertex Pharmaceuticals",
+    "role": "Statistical Programming Intern - Statistical Programming",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992",
+    "company": "OCLC",
+    "role": "Security Engineer Intern",
+    "location": "Dublin, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1",
+    "company": "Marvell",
+    "role": "RTL Design Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005",
+    "company": "Marvell",
+    "role": "Synthesis and STA Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Recovery-Court-Data-Support_JR-129901",
+    "company": "State of North Carolina",
+    "role": "Recovery Court Data Support Intern",
+    "location": "North Carolina",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759",
+    "company": "State of North Carolina",
+    "role": "Application Development Intern",
+    "location": "North Carolina",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
+    "company": "Smartsheet",
+    "role": "Software Engineering Intern - Subscriptions Team",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319",
+    "company": "Renesas Electronics",
+    "role": "Analog Design Intern",
+    "location": "Duluth, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017292445",
+    "company": "AbbVie",
+    "role": "RDQA External Partner Oversight Intern",
+    "location": "North Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:42:05.493669+00:00"
   }
 ]
