@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025",
-    "company": "7-Eleven",
-    "role": "Customer Insights Intern",
-    "location": "Irving, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-02T23:42:09.706827+00:00"
-  },
-  {
     "apply_url": "https://synopsys.avature.net/careers/JobDetail/19943",
     "company": "Synopsys",
     "role": "R&D Intern - Hav",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T13:52:23.436695+00:00"
+  },
+  {
+    "apply_url": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Melville_NY/PhD-Intern--6G-RAN-Research_REQ26-1179",
+    "company": "Interdigital",
+    "role": "Ph.D. Intern, 6G RAN Research",
+    "location": "3 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:12:11.864888+00:00"
   }
 ]
