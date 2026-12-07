@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518",
-    "company": "Honeywell",
-    "role": "Product Management Intern (Richardson, TX)",
-    "location": "Richardson, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158532",
-    "company": "Honeywell",
-    "role": "Solution Development Engineer Co-Op (Atlanta, GA)",
-    "location": "Atlanta, GA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
-    "company": "CARIAD",
-    "role": "Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization",
-    "location": "Mountain View, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017228406",
     "company": "AbbVie",
     "role": "2027 Agentic AI Intern (PhD)",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T23:02:07.750602+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262",
+    "company": "Northrop Grumman",
+    "role": "2027 AI and Data Analyst Intern - Falls Church VA",
+    "location": "United States-Virginia-Falls Church",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:12:13.905058+00:00"
+  },
+  {
+    "apply_url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026",
+    "company": "3M",
+    "role": "Reliability Engineer Intern (Mechanical Engineering Intern)",
+    "location": "US, Minnesota, Maplewood",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:12:13.905058+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+    "company": "XPENG Motors",
+    "role": "Research Scientist Intern \u2014 Foundation Models, World Models, and Closed-Loop RL",
+    "location": "Santa Clara, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:12:13.905058+00:00"
   }
 ]
