@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
-    "company": "Lucid Motors",
-    "role": "Intern, IT Infrastructure, Summer 2027",
-    "location": "Newark, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
     "apply_url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828",
     "company": "Mayo Clinic",
     "role": "Intern- Computational Pathology and AI",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T22:02:17.991965+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267",
+    "company": "Royal Bank of Canada",
+    "role": "2027 PH&N Institutional, Summer Data Team Co-Op (4 months)",
+    "location": "VANCOUVER, British Columbia, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T22:22:14.813540+00:00"
   }
 ]
