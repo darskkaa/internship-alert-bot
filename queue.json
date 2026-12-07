@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201",
-    "company": "AeroVironment",
-    "role": "Mechanical Engineering Intern -Titan",
-    "location": "San Diego, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T15:42:30.546429+00:00"
-  },
-  {
     "apply_url": "https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us",
     "company": "First Citizens BancShares",
     "role": "Model Risk/Validation Intern - Model Risk Management/Validation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T18:42:30.057867+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
+    "company": "KLA",
+    "role": "AI/ML Engineering Intern \u2013 Model Evaluation, Scalability & Agentic AI",
+    "location": "Milpitas, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T18:52:20.834531+00:00"
   }
 ]
