@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Gebze/Additive-Manufacturing-Production-Engineering-Intern--6-Months-_R5043902-2",
-    "company": "GE Aerospace",
-    "role": "Additive Manufacturing Production Engineering Intern (6 Months)",
-    "location": "Gebze",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T11:42:31.197251+00:00"
-  },
-  {
     "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-time-Software-Engineer-Co-op--Remote---Closed-_01892812",
     "company": "RTX",
     "role": "Part time Software Engineer Co-op (Remote) (Closed)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T17:42:12.031503+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797",
+    "company": "Nokia",
+    "role": "Bell Labs Platform & ASIC Research Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T18:02:19.635719+00:00"
   }
 ]
