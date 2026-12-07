@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801",
-    "company": "Environmental Defense Fund",
-    "role": "Flood Resilience Intern",
-    "location": "New Orleans, LA, Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:12:32.862611+00:00"
-  },
-  {
-    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512",
-    "company": "Johnson Controls",
-    "role": "Digital Engineering Intern",
-    "location": "New Freedom, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:12:32.862611+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689",
-    "company": "SOCOTEC UK & Ireland",
-    "role": "AI Intern",
-    "location": "London, UK, Altrincham, UK, Bretby, Burton-on-Trent, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:12:32.862611+00:00"
-  },
-  {
     "apply_url": "https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship",
     "company": "Space Dynamics Laboratory",
     "role": "Applied Scientific AI and Machine Learning Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T19:34:39.074126+00:00"
+  },
+  {
+    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Structured-Finance-Credit-Risk-Summer-Intern_Req1641042",
+    "company": "Santander",
+    "role": "2027 Structured Finance Credit Risk Summer Intern",
+    "location": "Madison Ave Corp",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T19:52:14.348182+00:00"
+  },
+  {
+    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206",
+    "company": "Ralliant",
+    "role": "Hardware Engineering Intern (Summer 2027)",
+    "location": "Beaverton, OR, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T19:52:14.348182+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
+    "company": "Intuitive Surgical",
+    "role": "Computer Vision Engineering Intern",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T19:52:14.348182+00:00"
   }
 ]
