@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1",
-    "company": "Revelyst",
-    "role": "Marketing Analyst Intern",
-    "location": "Irvine, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T03:12:09.310963+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true",
     "company": "Shield AI",
     "role": "Electrical Engineering Co-op - Electrical Engineering - Hardware Test",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T16:42:10.527405+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893",
+    "company": "State of North Carolina",
+    "role": "Energy & Infrastructure Intern",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T16:52:08.318701+00:00"
   }
 ]
