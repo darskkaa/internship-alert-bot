@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
-    "company": "Oracle",
-    "role": "OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027",
-    "location": "Nashville, TN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T18:12:21.246237+00:00"
-  },
-  {
-    "apply_url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1",
-    "company": "General Dynamics Information Technology",
-    "role": "Security Technical Intern",
-    "location": "USA MD Windsor Mill  - 2270 Rolling Run Dr (MDS070)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T18:42:13.861086+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
-    "company": "Sonatype",
-    "role": "Software Engineer Intern - 2027 Summer",
-    "location": "Atlanta, GA - Hybrid",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T18:52:07.367278+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374",
-    "company": "Blacksmith",
-    "role": "Software Engineering Intern",
-    "location": "New York City",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a",
-    "company": "Coco Robotics",
-    "role": "ML Engineer Internship",
-    "location": "LA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
     "apply_url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
     "company": "Lucid Motors",
     "role": "Intern, IT Infrastructure, Summer 2027",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T21:52:09.912098+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Industrial-Engineering-Intern---San-Diego-CA_R10263245",
+    "company": "Northrop Grumman",
+    "role": "2027 Industrial Engineering Intern - San Diego CA",
+    "location": "United States-California-San Diego",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T22:02:17.991965+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/AI-Program-Intern_R15095-1",
+    "company": "Proofpoint",
+    "role": "AI Program Intern",
+    "location": "Draper, UT",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T22:02:17.991965+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
+    "company": "Proofpoint",
+    "role": "AI Engineer Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T22:02:17.991965+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
+    "company": "Proofpoint",
+    "role": "AI Platform Engineer Intern - Enterprise AI Enablement",
+    "location": "Sunnyvale, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T22:02:17.991965+00:00"
+  },
+  {
+    "apply_url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394",
+    "company": "GM financial",
+    "role": "Intern - Robotic Process Automation",
+    "location": "Irving, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T22:02:17.991965+00:00"
   }
 ]
