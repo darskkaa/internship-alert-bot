@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
-    "company": "Empire State Realty Trust",
-    "role": "Network & Infrastructure Intern",
-    "location": "New York, New York, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
     "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518",
     "company": "Honeywell",
     "role": "Product Management Intern (Richardson, TX)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T22:52:04.809392+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
+    "company": "Nokia",
+    "role": "Optics Mfg Industrial Engineering Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T23:02:07.750602+00:00"
   }
 ]

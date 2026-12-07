@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07T22:52:04.844087+00:00",
+  "last_checked_utc": "2026-12-07T23:02:07.786329+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6708,6 +6708,7 @@
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42146",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
+    "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
     "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38335",
     "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213",
     "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4682",
@@ -32211,6 +32212,7 @@
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42146",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42179",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42544",
+    "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619",
     "job:oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com:38335",
     "job:oracle:fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com:4213",
     "job:oracle:fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com:4682",
@@ -45524,6 +45526,7 @@
     "nokia optical test automation coopintern",
     "nokia optical test coop",
     "nokia optical test coopintern",
+    "nokia optics mfg industrial engineering intern",
     "nokia optoelectronic subsystems intern",
     "nokia optoelectronic subsystems intl coop",
     "nokia optoelectronic subsystems summer intern",
