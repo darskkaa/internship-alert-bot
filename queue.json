@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/Armenia---Yerevan/Intern---FPGA-RTL-Design_R5161-26",
-    "company": "Microchip Technology",
-    "role": "Intern - FPGA RTL Design",
-    "location": "Armenia - Yerevan",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T15:52:12.008752+00:00"
-  },
-  {
-    "apply_url": "https://levistraussandco.wd5.myworkdayjobs.com/external/job/Milan-Italy/Wholesale-Trading-Analyst-Intern_R-0160890-1",
-    "company": "Levi Strauss & Co.",
-    "role": "Wholesale Trading Analyst Intern",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:02:18.337872+00:00"
-  },
-  {
-    "apply_url": "https://careers-dewberry.icims.com/jobs/18352/job?mobile=true&needsRedirect=false",
-    "company": "Dewberry",
-    "role": "GIS Analyst Intern",
-    "location": "Tampa, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:12:32.862611+00:00"
-  },
-  {
     "apply_url": "https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801",
     "company": "Environmental Defense Fund",
     "role": "Flood Resilience Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T19:12:24.718126+00:00"
+  },
+  {
+    "apply_url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255",
+    "company": "Torch Technologies",
+    "role": "Electrical Engineering Intern \u2013 Summer 2027 \u2013 Returning Interns Only",
+    "location": "Huntsville, AL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T19:34:39.074126+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017287546",
+    "company": "AbbVie",
+    "role": "2027 R&D Process Engineering Intern (PhD)",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T19:34:39.074126+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
+    "company": "Robert Bosch Venture Capital",
+    "role": "AI for Embedded System Intern",
+    "location": "Pittsburgh, PA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T19:34:39.074126+00:00"
   }
 ]
