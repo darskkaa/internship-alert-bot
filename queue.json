@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28887",
-    "company": "GHD",
-    "role": "Consulting Intern",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:12:32.862611+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149",
-    "company": "Toyota Research Institute",
-    "role": "Robotics Intern, Tactile Sensing",
-    "location": "Cambridge, MA",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T16:22:13.089974+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887",
     "company": "Northrop Grumman",
     "role": "2027 Computer Systems Analyst Intern - Baltimore MD",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T20:22:16.010001+00:00"
+  },
+  {
+    "apply_url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---CPSO-AI-Enabled-Staff-Allocation--Summer-2027-_R-261851",
+    "company": "Amgen",
+    "role": "Undergrad Intern \u2013 CPSO AI-Enabled Staff Allocation (Summer 2027)",
+    "location": "United States - Remote",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T20:32:14.260084+00:00"
+  },
+  {
+    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Long-term-Internship---Cabin-Engineering_JR10458415",
+    "company": "Airbus",
+    "role": "Long-term Internship - Cabin Engineering",
+    "location": "Mobile Area, AL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T20:32:14.260084+00:00"
   }
 ]
