@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07T19:02:21.931944+00:00",
+  "last_checked_utc": "2026-12-07T19:12:24.750271+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15492,6 +15492,7 @@
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Charlotte-NC/Forward-Deployment-Engineer-Intern_JR0000045825",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Project-Management-Intern_JR0000045089-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/Intern---AI-Technology-Solutions_JR0000046903",
+    "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/M365-SharePoint-Engineer_JR0000046139-2",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/East-Granby-CT/Process-Engineering-Intern_JR0000047398-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Goldsboro-NC/PROCESS-ENGINEER-INTERN_JR0000046275-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Hesse-DE/Automation---Continuous-Improvement-Engineering-Intern_JR0000044955",
@@ -39235,6 +39236,7 @@
     "job:workday:marmon:forward-deployment-engineer-intern_jr0000045825-5",
     "job:workday:marmon:intern---ai-technology-solutions_jr0000046903",
     "job:workday:marmon:intern---manufacturing-engineer_jr0000047001",
+    "job:workday:marmon:m365-sharepoint-engineer_jr0000046139-2",
     "job:workday:marmon:maintenance-engineering-intern_jr0000047383",
     "job:workday:marmon:mechanical-engineer-co-op--summer-2027-_jr0000047210-1",
     "job:workday:marmon:mechanical-engineer-intern_jr0000036528-1",
@@ -44126,6 +44128,7 @@
     "marmon holdings forward deployed engineer intern",
     "marmon holdings intern ai technology solutions",
     "marmon holdings intern manufacturing engineer",
+    "marmon holdings m365 sharepoint engineerintern",
     "marmon holdings maintenance engineering intern",
     "marmon holdings mechanical engineer coop summer 2027",
     "marmon holdings mechanical engineer intern",
