@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/minitab/jobs/8222281003",
-    "company": "Minitab",
-    "role": "DevOps Software Engineering Intern",
-    "location": "State College, Pennsylvania, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T19:12:13.875282+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
     "company": "Diamond Foundry",
     "role": "Front End Engineering Team Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T22:32:07.488798+00:00"
+  },
+  {
+    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Alajuela/Manufacturing-Engineering-Support-Intern_596323",
+    "company": "Philips",
+    "role": "Manufacturing Engineering Support Intern",
+    "location": "Alajuela",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T22:42:20.351018+00:00"
   }
 ]
