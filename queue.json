@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-time-Software-Engineer-Co-op--Remote---Closed-_01892812",
-    "company": "RTX",
-    "role": "Part time Software Engineer Co-op (Remote) (Closed)",
-    "location": "US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T12:52:09.063929+00:00"
-  },
-  {
     "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009139",
     "company": "Stantec",
     "role": "Applied Research Intern - Water (Spring/Summer 2027)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T18:02:19.635719+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269",
+    "company": "Veolia",
+    "role": "Quality Engineering Intern",
+    "location": "Boulder, CO, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T18:12:14.106985+00:00"
   }
 ]
