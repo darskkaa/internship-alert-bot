@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-TX-Irving-1-DC1/Summer-2027-Internship--QA-Engineer_R2026-2632",
-    "company": "QTS",
-    "role": "Summer 2027 Internship: QA Engineer",
-    "location": "US TX Irving 1 DC1",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T17:32:29.125373+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T17:42:09.825782+00:00"
-  },
-  {
     "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
     "company": "Oracle",
     "role": "OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T21:42:06.349272+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-US-Coop-Analytical-Chemistry-AI-in-NMR-Cambridge_R2865706",
+    "company": "Sanofi",
+    "role": "2027 US Coop Analytical Chemistry AI in NMR Cambridge",
+    "location": "Cambridge, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:52:09.912098+00:00"
+  },
+  {
+    "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Large-Molecule-Analytical-Sciences-Co-op_R413293",
+    "company": "Merck",
+    "role": "2027 Future Talent Program \u2013 Large Molecule Analytical Sciences Co-op",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T21:52:09.912098+00:00"
   }
 ]
