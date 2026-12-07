@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply",
-    "company": "Diamond Foundry",
-    "role": "Device Engineering Intern",
-    "location": "South SF, Stanford, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
-    "apply_url": "https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors",
-    "company": "Hyundai Motor Company",
-    "role": "UX Prototype Intern",
-    "location": "Irvine, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:12:19.662152+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
-    "company": "Rivian and Volkswagen Group Technologies",
-    "role": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
-    "location": "Irvine, California",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:32:22.271230+00:00"
-  },
-  {
-    "apply_url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
-    "company": "Tapestry",
-    "role": "Data Analyst Intern",
-    "location": "Jacksonville, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T00:42:06.226627+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868",
     "company": "Northrop Grumman",
     "role": "2027 Test Engineer Intern - Sykesville MD",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T15:42:21.771036+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786",
+    "company": "State of North Carolina",
+    "role": "Geographic Information System (GIS) Technician Intern",
+    "location": "Wake County Wake",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:52:13.013179+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Natural-Science-Internship_JR-129613",
+    "company": "State of North Carolina",
+    "role": "Museum of Natural Science Internship",
+    "location": "Wake County, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:52:13.013179+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Historical-Data-Manager-Intern_JR-129682",
+    "company": "State of North Carolina",
+    "role": "Historical Data Manager Intern",
+    "location": "Wake County Wake",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:52:13.013179+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165785707",
+    "company": "Robert Bosch Venture Capital",
+    "role": "Quality Engineering Co-op 2027",
+    "location": "Pineville, NC, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T15:52:13.013179+00:00"
   }
 ]
