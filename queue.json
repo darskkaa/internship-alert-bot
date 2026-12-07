@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016",
-    "company": "Texas Instruments",
-    "role": "Product/Test Engineer Intern - ATD",
-    "location": "Dallas, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T15:22:24.265008+00:00"
-  },
-  {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640",
-    "company": "Intel",
-    "role": "SOC Design Verification Intern (2026 intern)",
-    "location": "US, California, Santa Clara",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T15:32:20.380820+00:00"
-  },
-  {
     "apply_url": "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201",
     "company": "AeroVironment",
     "role": "Mechanical Engineering Intern -Titan",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T18:32:28.157088+00:00"
+  },
+  {
+    "apply_url": "https://flowserve.wd1.myworkdayjobs.com/applied/job/Kalamazoo-Michigan-US/Product-Development-Engineering-Intern_R-22041",
+    "company": "Flowserve",
+    "role": "Product Development Engineering Intern",
+    "location": "Kalamazoo, Michigan US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T18:42:30.057867+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Office-of-Governor-Josh-Stein---Research-Intern_JR-129829",
+    "company": "State of North Carolina",
+    "role": "Office of Governor Josh Stein - Research Intern",
+    "location": "N/A",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T18:42:30.057867+00:00"
   }
 ]
