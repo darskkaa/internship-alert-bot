@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/Internship---Nucleic-Acid-Sciences-for-Gene-Therapy-Technical-Development--m-f-d-_202611-130745-1",
-    "company": "Roche",
-    "role": "Internship - Nucleic Acid Sciences for Gene Therapy Technical Development (m/f/d)",
-    "location": "Penzberg",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T10:52:12.461129+00:00"
-  },
-  {
     "apply_url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014674",
     "company": "Kroll",
     "role": "Intern, Portfolio Valuation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T17:12:19.619234+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017282886",
+    "company": "AbbVie",
+    "role": "2027 Drug Product Design and Development Intern (PhD)",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-07T17:22:13.364467+00:00"
   }
 ]
