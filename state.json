@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07T19:52:14.391625+00:00",
+  "last_checked_utc": "2026-12-07T20:02:24.473689+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15491,6 +15491,7 @@
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Amherst-NH/ACS-Engineering-Intern_JR0000047406-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Amherst-NH/Mechanical-Engineering-Intern_JR0000047405-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Batavia-OH/Engineering-Co-op_JR0000046232-1",
+    "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Batavia-OH/Engineering-Co-op_JR0000047445",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Bellows-Falls-VT/Intern---Manufacturing-Engineer_JR0000047001",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Boyne-City-MI/Engineering-Intern_JR0000031422",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Charlotte-NC/Forward-Deployment-Engineer-Intern_JR0000045825",
@@ -39240,6 +39241,7 @@
     "job:workday:marmon:engineering-co-op_jr0000045243-3",
     "job:workday:marmon:engineering-co-op_jr0000045243-4",
     "job:workday:marmon:engineering-co-op_jr0000046232-1",
+    "job:workday:marmon:engineering-co-op_jr0000047445",
     "job:workday:marmon:engineering-intern-lssu-students-only_jr0000045217",
     "job:workday:marmon:engineering-intern_jr0000031422",
     "job:workday:marmon:engineering-intern_jr0000045242-3",
