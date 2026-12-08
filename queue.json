@@ -1,95 +1,5 @@
 [
   {
-    "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
-    "company": "General Motors",
-    "role": "2027 Summer Intern - AI Acceleration Engineering",
-    "location": "Warren, Michigan, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T20:11:16.738952+00:00"
-  },
-  {
-    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017588",
-    "company": "Texas Instruments",
-    "role": "Sales Engineering Intern (Austin, TX)",
-    "location": "Austin, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T20:11:16.738952+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
-    "company": "USAFacts",
-    "role": "Graduate Research & Data Analyst Intern",
-    "location": "Bellevue, WA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T20:11:16.738952+00:00"
-  },
-  {
-    "apply_url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
-    "company": "Lazard",
-    "role": "2027 Data Governance Summer Internship",
-    "location": "New York, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T20:51:22.217789+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612",
-    "company": "Bloom Energy",
-    "role": "MLOps Software Engineering Intern (MS/PhD)",
-    "location": "San Jose, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T21:11:25.640671+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614",
-    "company": "Bloom Energy",
-    "role": "Data Science Intern, Edge AI / Model Optimization (MS/PhD)",
-    "location": "San Jose, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T21:11:25.640671+00:00"
-  },
-  {
-    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/Digital-Verification-Intern_R57455",
-    "company": "Cadence Design Systems",
-    "role": "Digital Verification Intern",
-    "location": "CESSON SEVIGNE 01",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:01:27.648542+00:00"
-  },
-  {
-    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327",
-    "company": "Texas Instruments",
-    "role": "Magnetics Systems Engineering Intern",
-    "location": "Santa Clara, CA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:11:18.027465+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61",
-    "company": "Rivian and Volkswagen Group Technologies",
-    "role": "Mechanical Lab Engineering Intern (May/June - December 2027)",
-    "location": "Palo Alto, California",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:11:18.027465+00:00"
-  },
-  {
     "apply_url": "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149",
     "company": "Solar Turbines",
     "role": "Intern Engineering",
@@ -2998,5 +2908,95 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T23:32:05.051128+00:00"
+  },
+  {
+    "apply_url": "https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false",
+    "company": "Kentucky Farm Bureau",
+    "role": "Business Research Assistant Intern",
+    "location": "Louisville, KY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false",
+    "company": "Kentucky Farm Bureau",
+    "role": "Application Programmer Analyst Intern",
+    "location": "Louisville, KY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true",
+    "company": "The American Housing Corporation",
+    "role": "Software Engineering Intern",
+    "location": "Austin, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
+    "company": "Boston Dynamics",
+    "role": "Compute Electrical Engineer Co-op",
+    "location": "Waltham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
+    "company": "Lucid Motors",
+    "role": "IT AI Engineering Intern",
+    "location": "Newark, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891",
+    "company": "Boston Scientific",
+    "role": "Software Engineer Intern",
+    "location": "Arden Hills, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07",
+    "company": "Shamrock Foods Company",
+    "role": "Business Analytics Intern - Commercial Sales",
+    "location": "Phoenix, AZ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply",
+    "company": "Virginia Green",
+    "role": "Applications & Analytics Intern",
+    "location": "Richmond, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5",
+    "company": "Williams International",
+    "role": "Full Stack Developer Intern",
+    "location": "Pontiac, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:42:04.379100+00:00"
   }
 ]
