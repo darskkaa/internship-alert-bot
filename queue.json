@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
-    "company": "Arkansas Blue Cross",
-    "role": "Data Engineer Intern",
-    "location": "Little Rock, AR",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
-    "apply_url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
-    "company": "Cambridge Associates",
-    "role": "Data Science & AI Engineer Intern",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
-    "apply_url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474",
-    "company": "GE Appliances",
-    "role": "AI Lab Co-op: Synthetic Crowds & AI for Insights",
-    "location": "Louisville, KY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
-    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
-    "company": "Motorola Solutions",
-    "role": "Data Scientist Intern",
-    "location": "Schaumburg, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
     "apply_url": "https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us",
     "company": "Schneider Electric",
     "role": "Product & Marketing Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T15:02:17.617330+00:00"
+  },
+  {
+    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+    "company": "Marmon Holdings",
+    "role": "ERP Data Reporting Intern",
+    "location": "Chicago, IL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:12:15.424254+00:00"
+  },
+  {
+    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+    "company": "Marmon Holdings",
+    "role": "AI Development Intern, Data Services Intern",
+    "location": "Chicago, IL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:12:15.424254+00:00"
+  },
+  {
+    "apply_url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184",
+    "company": "Axcelis Technologies",
+    "role": "Data Scientist Co-op",
+    "location": "Beverly, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:12:15.424254+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166001572",
+    "company": "Renesas Electronics",
+    "role": "Mixed-Signal System Design Intern",
+    "location": "Austin, TX, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:12:15.424254+00:00"
   }
 ]
