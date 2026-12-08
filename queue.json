@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
-    "company": "Microsoft",
-    "role": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
-    "location": "Redmond, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3",
-    "company": "Toyota Research Institute",
-    "role": "Robotics Intern, Research Transfer and Operations",
-    "location": "Los Altos, CA",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
-    "apply_url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469",
-    "company": "The Andersons",
-    "role": "Application Development Intern - Information Services",
-    "location": "Maumee, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T01:05:34.453630+00:00"
-  },
-  {
-    "apply_url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474",
-    "company": "The Andersons",
-    "role": "Data Analytics Intern - Information Services",
-    "location": "Maumee, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T01:05:34.453630+00:00"
-  },
-  {
     "apply_url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472",
     "company": "The Andersons",
     "role": "AI Development Intern - Information Services",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T15:32:11.184970+00:00"
+  },
+  {
+    "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Houston-Texas-United-States-of-America/Systems-Engineering-Intern_1213649",
+    "company": "Hewlett Packard Enterprise",
+    "role": "Systems Engineering Intern",
+    "location": "Houston, Texas, United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:42:19.386471+00:00"
+  },
+  {
+    "apply_url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us",
+    "company": "Medpace",
+    "role": "Software Development Co-op",
+    "location": "Cincinnati, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:42:19.386471+00:00"
+  },
+  {
+    "apply_url": "https://careers.noblis.org/jobs/29435?icims=1&lang=en-us",
+    "company": "Noblis",
+    "role": "Computer Hardware Integration Intern",
+    "location": "Virginia Beach, VA, San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:42:19.386471+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2",
+    "company": "Banner Engineering",
+    "role": "Electrical Engineer Intern",
+    "location": "Plymouth, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:42:19.386471+00:00"
   }
 ]
