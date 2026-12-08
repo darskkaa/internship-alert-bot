@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T23:12:07.246412+00:00",
+  "last_checked_utc": "2026-12-08T23:22:19.011013+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18326,6 +18326,7 @@
     "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Orlando-Florida-United-States/Intern---Embedded-Controls-Engineering_R26-5043-2",
     "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Milwaukee-South-2nd-Street/Intern--Cybersecurity_R26-8514-1",
     "https://rockwoolgroup.wd3.myworkdayjobs.com/ROCKWOOL/job/Chicago-Illinois/Associate-Product-Management-Intern_R0036805-2",
+    "https://rockwoolgroup.wd3.myworkdayjobs.com/ROCKWOOL/job/Ranson-West-Virginia/Engineering-Internship_R0037195",
     "https://roguefitness.wd1.myworkdayjobs.com/RogueFitness_External_Careers/job/Columbus-Ohio/AI-Engineer-Intern_R-103005",
     "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Cybersecurity--Governance---Risk_REQ_243186-1",
     "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Information-Systems---Technology_REQ_243093",
@@ -41921,6 +41922,7 @@
     "job:workday:rockwellautomation:summer-intern--mechanical-engineer_r26-8671",
     "job:workday:rockwellautomation:summer-intern--mechanical-engineer_r26-8671-1",
     "job:workday:rockwoolgroup:associate-product-management-intern_r0036805-2",
+    "job:workday:rockwoolgroup:engineering-internship_r0037195",
     "job:workday:roguefitness:ai-engineer-intern_r-103005",
     "job:workday:rrhs:rit-co-op--cybersecurity--governance---risk_req_243186-1",
     "job:workday:rrhs:rit-co-op--data---analytics-services_req_243644",
@@ -48358,6 +48360,7 @@
     "rockwell automation pmb hardware engineering intern",
     "rockwool group associate product management intern",
     "rockwool group associate product management intern fulltimeonsite",
+    "rockwool group engineering internship",
     "rogue fitness ai engineer intern",
     "roku ai engineering intern",
     "roku software engineer intern",
