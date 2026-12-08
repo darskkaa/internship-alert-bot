@@ -1,165 +1,5 @@
 [
   {
-    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Electrical-Engineering--On-Site---La-Crosse--WI-_JR101129",
-    "company": "Dairyland Power Cooperative",
-    "role": "Intern, Electrical Engineering (On-Site - La Crosse, WI)",
-    "location": "La Crosse, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:22:04.850993+00:00"
-  },
-  {
-    "apply_url": "https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Transmission-Planning-Engineer--On-Site---La-Crosse--WI-_JR101137",
-    "company": "Dairyland Power Cooperative",
-    "role": "Intern, Transmission Planning Engineer (On-Site - La Crosse, WI)",
-    "location": "La Crosse, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:22:04.850993+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
-    "company": "RTX",
-    "role": "Part Time Co-op \u2013 Software Engineer  (Remote)",
-    "location": "US-TX-RICHARDSON-C17 ~ 1717 Cityline Dr ~ CITYLINE C17",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:32:25.400676+00:00"
-  },
-  {
-    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007852",
-    "company": "Stantec",
-    "role": "Electrical Engineering Intern - Water (Summer 2027)",
-    "location": "Phoenix, AZ, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:32:25.400676+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Spring-Mechanical-Design-Engineer-Co-op---Sunnyvale-CA_R10262255-1",
-    "company": "Northrop Grumman",
-    "role": "2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA",
-    "location": "United States-California-Sunnyvale",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:42:06.333380+00:00"
-  },
-  {
-    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637",
-    "company": "Jabil",
-    "role": "Software Engineer Intern (Power Electronics)",
-    "location": "St. Petersburg/Tampa, FL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:42:06.333380+00:00"
-  },
-  {
-    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/IT-Advanced-Planning-Intern_J2472507",
-    "company": "Jabil",
-    "role": "IT Advanced Planning Intern",
-    "location": "St. Petersburg/Tampa, FL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T20:42:06.333380+00:00"
-  },
-  {
-    "apply_url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Waterloo-Ontario/Winter-Co-op-2027---Technology_JR26081171",
-    "company": "Manulife Financial",
-    "role": "Winter Co-op 2027 - Technology",
-    "location": "Waterloo, Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:12:13.944296+00:00"
-  },
-  {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
-    "company": "WSP",
-    "role": "Web Developer Intern \u2013 January 2027",
-    "location": "Vancouver, BC, Canada",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:22:29.231936+00:00"
-  },
-  {
-    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009110",
-    "company": "Stantec",
-    "role": "Civil Engineering Technologies or Construction Management Interns - Summer 2027",
-    "location": "Saskatoon, SK, Canada",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:22:29.231936+00:00"
-  },
-  {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Data-Driven-Process-Improvement---Process-Mining-in-Finance--non-thesis-_596211",
-    "company": "Philips",
-    "role": "Internship: Data-Driven Process Improvement & Process Mining in Finance (non-thesis)",
-    "location": "Eindhoven",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:32:16.337645+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052",
-    "company": "RTX",
-    "role": "Intern Summer 2027 -  Engineering - Agile Software Development - Onsite",
-    "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:32:16.337645+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
-    "company": "Bloom Energy",
-    "role": "Manufacturing Engineering Intern",
-    "location": "Newark, Delaware",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:32:16.337645+00:00"
-  },
-  {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Manufacturing-Engineering-Undergraduate-Intern_JR0287160",
-    "company": "Intel",
-    "role": "Manufacturing Engineering Undergraduate Intern",
-    "location": "4 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:32:16.337645+00:00"
-  },
-  {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120894",
-    "company": "Howmet Aerospace",
-    "role": "Launch Engineering Intern",
-    "location": "Del Rio, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:32:16.337645+00:00"
-  },
-  {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120893",
-    "company": "Howmet Aerospace",
-    "role": "Process Engineering Intern",
-    "location": "Del Rio, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:32:16.337645+00:00"
-  },
-  {
     "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897",
     "company": "Howmet Aerospace",
     "role": "Manufacturing Engineering Intern",
@@ -2998,5 +2838,165 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-07T23:42:05.493669+00:00"
+  },
+  {
+    "apply_url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
+    "company": "Firefly Aerospace",
+    "role": "Electrical Engineer Intern",
+    "location": "Cedar Park, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
+    "company": "Firefly Aerospace",
+    "role": "Software Engineering Intern",
+    "location": "Cedar Park, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true",
+    "company": "Austin Sensing Company",
+    "role": "R&D Special Projects Engineer Intern",
+    "location": "Austin, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true",
+    "company": "Austin Sensing Company",
+    "role": "Electrical Engineer Intern",
+    "location": "Austin, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true",
+    "company": "Parspec",
+    "role": "Application Engineer Intern",
+    "location": "San Mateo, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
+    "company": "AeroVironment",
+    "role": "Data Analytics and GenAI Intern",
+    "location": "Albuquerque, NM",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+    "company": "AeroVironment",
+    "role": "Data Analytics and Generative AI Intern",
+    "location": "Simi Valley, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594",
+    "company": "Cooper Standard",
+    "role": "AI & Digital Tools Intern - Fluids Product Development",
+    "location": "Northville, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501",
+    "company": "Ally Financial",
+    "role": "Technology Intern - Software Engineering",
+    "location": "Detroit, MI, Charlotte, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002",
+    "company": "iCapital Network",
+    "role": "Data Governance Intern - Engineering and Analytics",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
+    "company": "Samsung Research America",
+    "role": "2027 Spring/Summer Intern - Memory and Personalization",
+    "location": "Mountain View, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
+    "company": "Smartsheet",
+    "role": "Product Management Intern - AI Experiences Team",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
+    "company": "Smartsheet",
+    "role": "Software Engineering Intern - Table Team",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004",
+    "company": "HeartFlow",
+    "role": "Software Development Intern - Reporting and Visualization",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
+    "company": "MerQube",
+    "role": "Financial Engineering Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://uop.avature.net/careers/JobDetail/26100",
+    "company": "University of Phoenix",
+    "role": "Application Engineer Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:12:09.188512+00:00"
   }
 ]
