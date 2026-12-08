@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
-    "company": "Reyes Coca-Cola",
-    "role": "Data Science Intern",
-    "location": "Niles, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
     "apply_url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors",
     "company": "Hyundai Motor Company",
     "role": "ADAS Software Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T10:12:24.637341+00:00"
+  },
+  {
+    "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/User-Experience-Research-Intern_367193",
+    "company": "Signify",
+    "role": "User Experience Research Intern",
+    "location": "Eindhoven",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T10:32:04.711802+00:00"
   }
 ]
