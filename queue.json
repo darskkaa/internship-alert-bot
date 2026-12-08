@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872",
-    "company": "Northrop Grumman",
-    "role": "2027 Test Engineer Intern - Rolling Meadows IL",
-    "location": "United States-Illinois-Rolling Meadows",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T16:31:22.587010+00:00"
-  },
-  {
     "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Pleasant-TX/Maintenance-Engineering-Intern_JR0000047383",
     "company": "Marmon Holdings",
     "role": "Maintenance Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T20:12:09.111210+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d",
+    "company": "Kepler Communications",
+    "role": "IT Intern (May 2027) (4 - 8 months)",
+    "location": "Toronto, Ontario",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T20:22:21.413319+00:00"
   }
 ]
