@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T20:42:08.306762+00:00",
+  "last_checked_utc": "2026-12-08T21:02:24.614711+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6743,6 +6743,7 @@
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42004",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42146",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179",
+    "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42523",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42628",
@@ -32440,6 +32441,7 @@
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42004",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42146",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42179",
+    "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42523",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42544",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42628",
@@ -45883,6 +45885,7 @@
     "nokia silicon photonics packaging engineer coop",
     "nokia software engineer coop",
     "nokia software engineer coop deepfield",
+    "nokia technical documentation writer summer intern",
     "nokia wifi research coop",
     "nordson applicationsystem engineer i intern",
     "nordson electrical engineering intern",

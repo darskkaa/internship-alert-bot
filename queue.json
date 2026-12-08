@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017250267",
-    "company": "AbbVie",
-    "role": "2027 Biologics Analytical Research & Development Intern",
-    "location": "North Chicago, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T16:51:30.630647+00:00"
-  },
-  {
     "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Herndon---13857-Mclearen-Road-VAS091/Summer-2027-Enterprise-IT-Quality-Assurance---Business-Process-Analysis-Internship_RQ232387",
     "company": "General Dynamics Information Technology",
     "role": "Summer 2027 Enterprise IT Quality Assurance & Business Process Analysis Internship",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T20:42:08.267438+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42523",
+    "company": "Nokia",
+    "role": "Technical Documentation Writer Summer Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T21:02:24.583410+00:00"
   }
 ]
