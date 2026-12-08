@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T04:22:17.060152+00:00",
+  "last_checked_utc": "2026-12-08T06:02:11.821145+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18130,6 +18130,7 @@
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Lab-Research-and-Early-Development--MLRED---Oncology-and-Genomics-Molecular-Personalize-Healthcare-Solutions--O-G-mPHCS--Subchapter_202611-130082",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship---Software-and-Data-Engineer--for-12-months-in-Rotkreuz-_202610-127501",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship--Generative-AI-Designer--as-of-January-2027-for-12-months-in-Rotkreuz-_202610-127757",
+    "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/AI-Business-Development-Intern_202611-128725",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Workforce-Optimization---Strategies--Data-Science--Intern_202610-125516",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-129030",
@@ -41544,6 +41545,7 @@
     "job:workday:roche:internship---nucleic-acid-sciences-for-gene-therapy-technical-development--m-f-d-_202611-130745-1",
     "job:workday:roche:internship---software-and-data-engineer--for-12-months-in-rotkreuz-_202610-127501",
     "job:workday:roche:internship--generative-ai-designer--as-of-january-2027-for-12-months-in-rotkreuz-_202610-127757",
+    "job:workday:roche:internship--international-product-manager-intern-in-neurology--12-months-in-rotkreuz-_202611-130294",
     "job:workday:roche:internship-in-ai-for-laboratory-automation--pharma-research---early-development-_202610-125772",
     "job:workday:roche:internship-in-external-quality-for-students-in-life-sciences--12-months--kaiseraugst-_202610-126953",
     "job:workday:roche:internship-in-manufacturing-science-and-technology--12-months-_202611-128573",
@@ -47946,6 +47948,7 @@
     "roche internship in ai for laboratory automation pharma research early development",
     "roche internship in external quality for students in life sciences 12 months kaiseraugst",
     "roche internship in manufacturing science and technology 12 months",
+    "roche internship international product manager intern in neurology 12 months in rotkreuz",
     "roche internship nucleic acid sciences for gene therapy technical development mfd",
     "roche internship process engineer for 12 months in basel",
     "roche internship software and data engineer for 12 months in rotkreuz",
