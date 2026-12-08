@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T10:32:04.741770+00:00",
+  "last_checked_utc": "2026-12-08T11:42:10.764767+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18195,6 +18195,7 @@
     "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Test-Engineering--Milwaukee--WI-_R26-7553",
     "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473",
     "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Orlando-Florida-United-States/Intern---Embedded-Controls-Engineering_R26-5043-1",
+    "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Pune-India/Engineering-Intern_R26-9241",
     "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473",
     "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/United-States-of-America-Milwaukee-South-2nd-Street/Intern--Cybersecurity_R26-8514",
     "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration-and-Development--OTTO-by-Rockwell-Automation-_R26-6721",
@@ -41646,6 +41647,7 @@
     "job:workday:rockwellautomation:co-op--user-experience---robotics_r26-6732",
     "job:workday:rockwellautomation:co-op--user-experience---robotics_r26-8569-2",
     "job:workday:rockwellautomation:co-op--warehouse-engineering_r26-8236-2",
+    "job:workday:rockwellautomation:engineering-intern_r26-9241",
     "job:workday:rockwellautomation:firmware-engineer-intern_r26-8321",
     "job:workday:rockwellautomation:firmware-engineer-intern_r26-8321-2",
     "job:workday:rockwellautomation:intern---embedded-controls-engineering_r26-5043-1",
@@ -48073,6 +48075,7 @@
     "rockwell automation coop warehouse engineering",
     "rockwell automation electrical engineer coop",
     "rockwell automation embedded software engineer coop",
+    "rockwell automation engineering intern",
     "rockwell automation hardware development engineer coop",
     "rockwell automation hardware development engineer intern",
     "rockwell automation intern ai software engineering juneaugust 2027",

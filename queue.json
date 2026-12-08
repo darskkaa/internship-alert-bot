@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors",
-    "company": "Hyundai Motor Company",
-    "role": "ADAS Software Engineer Intern",
-    "location": "Superior Township, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
     "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Plastics-Engineering-Intern_J2474282",
     "company": "Jabil",
     "role": "Plastics Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T10:32:04.711802+00:00"
+  },
+  {
+    "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Pune-India/Engineering-Intern_R26-9241",
+    "company": "Rockwell Automation",
+    "role": "Engineering Intern",
+    "location": "4 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T11:42:10.731261+00:00"
   }
 ]
