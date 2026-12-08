@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472",
-    "company": "The Andersons",
-    "role": "AI Development Intern - Information Services",
-    "location": "Maumee, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T01:05:34.453630+00:00"
-  },
-  {
     "apply_url": "https://synopsys.avature.net/careers/JobDetail/19962",
     "company": "Synopsys",
     "role": "Research and Development Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T15:42:19.386471+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9",
+    "company": "Base Power",
+    "role": "Supplier Industrialization Engineering Intern",
+    "location": "Austin, TX",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:52:08.575753+00:00"
   }
 ]
