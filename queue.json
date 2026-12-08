@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210",
-    "company": "Draper",
-    "role": "Systems Concepts & Design Intern (Summer 2027)",
-    "location": "Cambridge, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T02:22:09.862986+00:00"
-  },
-  {
     "apply_url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
     "company": "Keysight Technologies",
     "role": "Machine Learning Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T16:42:09.222407+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166025939",
+    "company": "AECOM",
+    "role": "Science Intern \u2013 Hiring Event with AECOM \u2013 Coral Gables, FL",
+    "location": "Coral Gables, FL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T17:02:25.831385+00:00"
   }
 ]
