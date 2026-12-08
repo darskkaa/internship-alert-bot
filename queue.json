@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Pleasant-TX/Design-Engineering-Intern_JR0000047375-1",
-    "company": "Marmon Holdings",
-    "role": "Design Engineering Intern",
-    "location": "Mt. Pleasant, TX",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T16:11:32.662707+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-PC-Network-Support-Tech-Intern---Roy-UT_R10263069",
     "company": "Northrop Grumman",
     "role": "2027 PC Network Support Tech Intern - Roy UT",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T19:42:20.746329+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319524",
+    "company": "AbbVie",
+    "role": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:52:06.156001+00:00"
   }
 ]
