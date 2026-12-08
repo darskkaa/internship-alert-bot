@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T20:02:30.521270+00:00",
+  "last_checked_utc": "2026-12-08T20:12:09.141757+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2615,6 +2615,7 @@
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-and-Metrology-Engineering_J-00358248",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214",
+    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Technical-Author-Knowledge-Management_J-00359009",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-and-Measurement-Facilities--Electrical-Engineer-_J-00357421",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-and-Measurement-Facilities--Liquid-Metal-Erosion-_J-00357423",
@@ -22133,6 +22134,7 @@
     "asml internship software quality assurance",
     "asml internship supplier quality engineer",
     "asml internship supply chain analytics",
+    "asml internship technical authorknowledge management",
     "asml internship test and measurement facilities electrical engineer",
     "asml internship test and measurement facilities liquid metal erosion",
     "asml internship test bench automation",
@@ -34549,6 +34551,7 @@
     "job:workday:asml:internship---software-quality-assurance_j-00354563",
     "job:workday:asml:internship---supplier-quality-engineer_j-00357508",
     "job:workday:asml:internship---supply-chain-analytics_j-00356114",
+    "job:workday:asml:internship---technical-author-knowledge-management_j-00359009",
     "job:workday:asml:internship---test-and-measurement-facilities--electrical-engineer-_j-00357421",
     "job:workday:asml:internship---test-and-measurement-facilities--liquid-metal-erosion-_j-00357423",
     "job:workday:asml:internship---test-bench-automation_j-00359232",
