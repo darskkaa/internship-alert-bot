@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/Armenia---Gyumri/Intern---Verification-Engineer_R5163-26",
-    "company": "Microchip Technology",
-    "role": "Intern - Verification Engineer",
-    "location": "Armenia - Gyumri",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T09:21:30.173112+00:00"
-  },
-  {
     "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Technical-Account-Manager-Co-op_R15077",
     "company": "Proofpoint",
     "role": "Technical Account Manager Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T17:42:10.133043+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4",
+    "company": "HRL Laboratories",
+    "role": "GNC Embedded Software engineer Co-Op/Intern",
+    "location": "Malibu, CA",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T17:52:12.380106+00:00"
   }
 ]
