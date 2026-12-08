@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Dallas-TX-USA/Internship--Applications-Engineer_J-00359627",
-    "company": "ASML",
-    "role": "Internship- Applications Engineer",
-    "location": "Dallas, TX, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T19:01:26.127819+00:00"
-  },
-  {
-    "apply_url": "https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/Baltimore-MD/Technology-Intern_R2612-53477",
-    "company": "OneMain Financial",
-    "role": "Technology Intern",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T19:01:26.127819+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650",
-    "company": "Bloom Energy",
-    "role": "Controls Engineering Intern",
-    "location": "San Jose, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T19:31:20.749997+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Inverters_JR-25725",
-    "company": "Bloom Energy",
-    "role": "Electrical Engineering Intern, Inverters",
-    "location": "Fremont, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T19:31:20.749997+00:00"
-  },
-  {
     "apply_url": "https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931",
     "company": "State of Nebraska",
     "role": "Roadway Design Engineering Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T22:42:06.335442+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Tool-Design-Engineering-Intern--Summer-2027-_01893061",
+    "company": "RTX",
+    "role": "Tool Design Engineering Intern (Summer 2027)",
+    "location": "US-CT-WINDSOR LOCKS-B1 ~ 1 Hamilton Rd ~ BLDG 1",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:12:07.211338+00:00"
+  },
+  {
+    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Intelligent-Infrastructure-Services_R00380382",
+    "company": "Accenture",
+    "role": "Internship - Intelligent Infrastructure Services",
+    "location": "N/A",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:12:07.211338+00:00"
+  },
+  {
+    "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291",
+    "company": "Barclays",
+    "role": "2027 Customer and Digital - Data Science Summer Internship Programme Glasgow",
+    "location": "Glasgow Campus",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:12:07.211338+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
+    "company": "Zoox",
+    "role": "UX Researcher Intern, Rider Experience [Summer 2027]",
+    "location": "Foster City, CA",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:12:07.211338+00:00"
   }
 ]
