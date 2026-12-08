@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Johannesburg/Investigative-Research-Intern---12-month-Fixed-Term-contract_R81281-1",
-    "company": "Sedgwick Claims Management Services",
-    "role": "Investigative Research Intern - 12 month Fixed Term contract",
-    "location": "Johannesburg",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T16:51:30.630647+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017250267",
     "company": "AbbVie",
     "role": "2027 Biologics Analytical Research & Development Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T20:32:17.063560+00:00"
+  },
+  {
+    "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475",
+    "company": "BlackRock",
+    "role": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago",
+    "location": "Chicago, IL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T20:42:08.267438+00:00"
   }
 ]
