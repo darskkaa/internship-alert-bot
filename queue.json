@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
-    "company": "KLA Corporation",
-    "role": "Computer Vision / Algorithm Engineering Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:22:03.262711+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Boise-ID/Internship-Field-Service-Engineer_2643705",
-    "company": "KLA Corporation",
-    "role": "Internship Field Service Engineer",
-    "location": "Boise, ID",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:22:03.262711+00:00"
-  },
-  {
-    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352731",
-    "company": "Oracle",
-    "role": "OCI Undergrad Technical Intern - Return Internship, Summer 2027",
-    "location": "Nashville, TN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:22:03.262711+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029",
     "company": "Northrop Grumman",
     "role": "2027 Test Engineering Intern - Promontory UT",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T01:12:14.747687+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
+    "company": "NVIDIA",
+    "role": "Product Management MBA Intern",
+    "location": "Canada, Santa Clara, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T02:42:06.212658+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
+    "company": "Smartsheet",
+    "role": "Software Engineer Intern - Find Team",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T02:42:06.212658+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+    "company": "Smartsheet",
+    "role": "Software Engineering Intern - Vsactual",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T02:42:06.212658+00:00"
   }
 ]
