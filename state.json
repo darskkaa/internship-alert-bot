@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T17:22:16.262988+00:00",
+  "last_checked_utc": "2026-12-08T17:32:23.419621+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15552,6 +15552,7 @@
     "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Summer-Intern-2027---AI_JR26081688-1",
     "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Summer-Intern-2027---Infrastructure-Equity-Internship_JR26081107-1",
     "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Summer-Intern-2027---Product-Design_JR26091226",
+    "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Technology-Risk-Metrics---Analytics---Insights-Co-op-Intern_JR26100761",
     "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---AI--12-Months-_JR26081678-1",
     "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---AI_JR26081677-1",
     "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Business-Technology_JR26080362",
@@ -39469,6 +39470,7 @@
     "job:workday:manulife:summer-intern-2027---software-engineering_jr26081686",
     "job:workday:manulife:summer-intern-2027---software-engineering_jr26081686-1",
     "job:workday:manulife:summer-intern-2027---standards-assurance-and-risk-monitoring_jr26071467",
+    "job:workday:manulife:technology-risk-metrics---analytics---insights-co-op-intern_jr26100761",
     "job:workday:manulife:winter-co-op-2027---ai--12-months-_jr26081678",
     "job:workday:manulife:winter-co-op-2027---ai--12-months-_jr26081678-1",
     "job:workday:manulife:winter-co-op-2027---ai_jr26081677",
@@ -44416,6 +44418,7 @@
     "manulife financial summer intern 2027 software engineering 8 months",
     "manulife financial summer intern 2027 software engineering security operations",
     "manulife financial summer intern 2027 standards assurance and risk monitoring",
+    "manulife financial technology risk metrics analytics insights coopintern",
     "manulife financial winter coop 2027 ai",
     "manulife financial winter coop 2027 ai 12 months",
     "manulife financial winter coop 2027 alm data management analytics",

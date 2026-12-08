@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933",
-    "company": "NVIDIA",
-    "role": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T08:11:13.873816+00:00"
-  },
-  {
     "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080",
     "company": "Proofpoint",
     "role": "AI GTM Engineer Intern - Marketing Intelligence",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T17:22:16.229658+00:00"
+  },
+  {
+    "apply_url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Technology-Risk-Metrics---Analytics---Insights-Co-op-Intern_JR26100761",
+    "company": "Manulife Financial",
+    "role": "Technology Risk Metrics \u2013 Analytics & Insights Co-op/Intern",
+    "location": "Toronto, Ontario",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T17:32:23.390054+00:00"
   }
 ]
