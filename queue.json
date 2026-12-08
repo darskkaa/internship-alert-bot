@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
-    "company": "Draper",
-    "role": "Systems Engineer Intern",
-    "location": "Cambridge, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101",
-    "company": "Glencore",
-    "role": "Industrial Placement Programme Intern - Commercial Engineering",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
     "apply_url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
     "company": "Reyes Coca-Cola",
     "role": "Data Science Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T09:42:07.708928+00:00"
+  },
+  {
+    "apply_url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
+    "company": "Nestle",
+    "role": "Ecommerce Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T10:12:24.637341+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
+    "company": "Thorlabs",
+    "role": "Graduate Software Engineering Scholarship Programme Intern",
+    "location": "Ely, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T10:12:24.637341+00:00"
   }
 ]
