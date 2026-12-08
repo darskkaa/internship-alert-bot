@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028",
-    "company": "T-Mobile",
-    "role": "Data Science Intern",
-    "location": "Frisco, TX, Overland Park, KS",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
-    "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
-    "company": "Zebra Technologies",
-    "role": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
-    "location": "Holtsville, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
-    "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555",
-    "company": "Analog Devices",
-    "role": "Design Evaluation Engineer Intern - Summer 2027",
-    "location": "Wilmington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
-    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1",
-    "company": "Elevance Health",
-    "role": "Behavioral Health Product Management Intern",
-    "location": "Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
-    "apply_url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243459-1",
-    "company": "PNC Financial Services",
-    "role": "Product Innovation Intern",
-    "location": "Philadelphia, PA, Pittsburgh, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:42:09.129163+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true",
     "company": "Starfish Space",
     "role": "Electrical Engineering Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T06:32:15.354254+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Factory-Quality-Engineer_J-00358879",
+    "company": "ASML",
+    "role": "Internship - Factory Quality Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T08:42:06.872549+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---G2M---Mechanical-Competency-Engineer_J-00358876",
+    "company": "ASML",
+    "role": "Internship - G2M & Mechanical Competency Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T08:42:06.872549+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884",
+    "company": "ASML",
+    "role": "Internship \u2013 Production Data Analyst",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T08:42:06.872549+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Optical-Alignment---Metrology-Competency-Engineer_J-00358865",
+    "company": "ASML",
+    "role": "Internship -  Optical Alignment & Metrology Competency Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T08:42:06.872549+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics---Test-Competency-Engineer_J-00358877",
+    "company": "ASML",
+    "role": "Internship \u2013 Mechatronics & Test Competency Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T08:42:06.872549+00:00"
   }
 ]
