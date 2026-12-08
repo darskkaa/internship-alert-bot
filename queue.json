@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
-    "company": "Keysight Technologies",
-    "role": "Machine Learning Engineer Intern",
-    "location": "Santa Rosa, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T02:42:18.747867+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/291830",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - Robotaxi",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T02:42:18.747867+00:00"
-  },
-  {
     "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Undergraduate-Summer-Intern_1667823",
     "company": "Centene",
     "role": "Medical Management Program & Portfolio Management Undergraduate Summer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T17:02:25.831385+00:00"
+  },
+  {
+    "apply_url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/RPSNA-Lawrence-KS/Engineering-Intern---Summer-2027_REQ_99384",
+    "company": "Amcor",
+    "role": "Engineering Intern - Summer 2027",
+    "location": "RPSNA Lawrence KS",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T17:04:22.428570+00:00"
+  },
+  {
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161427",
+    "company": "Honeywell",
+    "role": "Global Security Software Intern (Masters)",
+    "location": "Atlanta, GA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T17:04:22.428570+00:00"
   }
 ]
