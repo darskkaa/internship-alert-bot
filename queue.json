@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19962",
-    "company": "Synopsys",
-    "role": "Research and Development Intern",
-    "location": "Marlborough, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T01:05:34.453630+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/Antares/749bf6f3-b376-4a5c-84d6-949691d194f8",
-    "company": "Antares Nuclear",
-    "role": "Nuclear Engineering Intern (MS/PhD) - Summer 2027",
-    "location": "Los Angeles",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T01:05:34.453630+00:00"
-  },
-  {
     "apply_url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/IT-Intern_10000932",
     "company": "Canadian Solar",
     "role": "IT Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T15:52:08.575753+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us",
+    "company": "Arthur J. Gallagher & Co.",
+    "role": "Actuarial Intern",
+    "location": "Leeds, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T16:12:14.961907+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002",
+    "company": "Kroll Bond Rating Agency",
+    "role": "Quantitative Modeling Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T16:12:14.961907+00:00"
   }
 ]
