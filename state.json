@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T17:32:23.419621+00:00",
+  "last_checked_utc": "2026-12-08T17:42:10.171610+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19753,6 +19753,7 @@
     "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Electrical---Optical-Engineering-Intern_260005046-1",
     "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Electrical-Engineer-Intern_260005049-1",
     "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Optical---Electrical-Engineering-Intern_260004968-2",
+    "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464",
     "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Lenexa-KS-USA/Digital-Hardware-Engineering-Intern_260005289-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/GB---London-United-Kingdom/Software-Engineer-Intern_REF090469W-1",
@@ -43069,6 +43070,7 @@
     "job:workday:viavisolutions:optical---electrical-engineering-intern_260004968-2",
     "job:workday:viavisolutions:software-engineering-co-op_260005140-1",
     "job:workday:viavisolutions:software-engineering-co-op_260005308-1",
+    "job:workday:viavisolutions:summer-intern--software-engineer--full-time-_260005464",
     "job:workday:visa:associate-cybersecurity-engineer--intern---2027-ashburn-va_ref091284w-1",
     "job:workday:visa:business-strategy-intern--data-and-ai-team---summer-2027_ref089884w-2",
     "job:workday:visa:consulting---analytics--mba-intern---summer-2027_ref091143w-1",
@@ -46897,6 +46899,7 @@
     "persona ai humanoid robotics software intern",
     "persona ai humanoid robotics software internship",
     "persona ai intern manipulation engineer",
+    "persona ai intern software engineer",
     "persona ai machine learning intern manipulation",
     "persona ai machine learning internship manipulation",
     "persona ai robotics software intern manipulation",
@@ -51634,6 +51637,7 @@
     "viavi solutions optical electrical engineering intern",
     "viavi solutions robotics intern",
     "viavi solutions software engineering coop",
+    "viavi solutions summer intern software engineer fulltime",
     "viget software developer intern",
     "viget software developer intern 2027",
     "viking global data science intern",
