@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149-1",
-    "company": "Caterpillar Inc.",
-    "role": "Intern Engineering",
-    "location": "Rio de Janeiro, Rio de Janeiro",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T16:11:32.662707+00:00"
-  },
-  {
     "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Mt-Pleasant-TX/Design-Engineering-Intern_JR0000047375-1",
     "company": "Marmon Holdings",
     "role": "Design Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T19:32:08.426864+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
+    "company": "AbbVie",
+    "role": "2027 RDQA AI Tools Intern",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:42:20.746329+00:00"
   }
 ]
