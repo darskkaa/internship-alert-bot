@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2",
-    "company": "CareBridge",
-    "role": "Engineering Intern",
-    "location": "Indianapolis, IN, Richmond, VA, Chicago, IL, Mason, OH, Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T15:41:34.167102+00:00"
-  },
-  {
-    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2",
-    "company": "CareBridge",
-    "role": "Engineering Graduate Intern",
-    "location": "Indianapolis, IN, Richmond, VA, Chicago, IL, Mason, OH, Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T15:41:34.167102+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply",
-    "company": "Ekimetrics",
-    "role": "Data Science & Marketing Effectiveness Intern - 6 Months",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T15:41:34.167102+00:00"
-  },
-  {
-    "apply_url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us",
-    "company": "Chick-fil-A",
-    "role": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
-    "location": "Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T15:41:34.167102+00:00"
-  },
-  {
-    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Saddle-Brook-NJ/Finance-Systems---Accounts-Payable-Automation-Intern_JR0000047372",
-    "company": "Marmon Holdings",
-    "role": "Finance Systems & Accounts Payable Automation Intern",
-    "location": "Saddle Brook, NJ",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T15:51:19.764554+00:00"
-  },
-  {
     "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/National-Programming-Group-Intern_Req39806-3",
     "company": "iHeartMedia",
     "role": "National Programming Group Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T19:12:19.845854+00:00"
+  },
+  {
+    "apply_url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956",
+    "company": "ZOLL Medical Corporation",
+    "role": "Test Development Engineering Co-Op",
+    "location": "Chelmsford, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:22:13.710145+00:00"
+  },
+  {
+    "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/NLD---North-Brabant---Boxmeer/Intern--Bachelors-or-Master-Data-Science-Chemometrics--Biopharmaceutical-Engineering--Automation-Engineering---Biotechnology-Services_R430912-1",
+    "company": "Merck",
+    "role": "Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services",
+    "location": "NLD - North Brabant - Boxmeer",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:22:13.710145+00:00"
+  },
+  {
+    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/MA---Lawrence/Intern---Technician--Yield-and-Product-Engineering-_R5093-26",
+    "company": "Microchip Technology",
+    "role": "Intern \u2013 Technician (Yield and Product Engineering)",
+    "location": "MA - Lawrence",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:22:13.710145+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, Computational Designer",
+    "location": "201 Spear Street, San Francisco, CA, USA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:22:13.710145+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, Computational Designer, 3D Specialist",
+    "location": "201 Spear Street, San Francisco, CA, USA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:22:13.710145+00:00"
   }
 ]
