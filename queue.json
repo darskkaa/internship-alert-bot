@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897",
-    "company": "Howmet Aerospace",
-    "role": "Manufacturing Engineering Intern",
-    "location": "Del Rio, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:32:16.337645+00:00"
-  },
-  {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120892",
-    "company": "Howmet Aerospace",
-    "role": "Automation / Program Engineering Intern",
-    "location": "Del Rio, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:32:16.337645+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Network-Automation-Intern_R10262921",
-    "company": "Northrop Grumman",
-    "role": "2027 Network Automation Intern",
-    "location": "United States-California-Redondo Beach",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:52:21.008922+00:00"
-  },
-  {
-    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114421",
-    "company": "Arconic",
-    "role": "Intern - Mechanical Engineer",
-    "location": "Springdale, AR, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:52:21.008922+00:00"
-  },
-  {
-    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114420",
-    "company": "Arconic",
-    "role": "Intern - Industrial Engineer",
-    "location": "Springdale, AR, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T21:52:21.008922+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Chandler-AZ-USA/Internship---Field-Applications-Engineer_J-00358901",
-    "company": "ASML",
-    "role": "Internship - Field Applications Engineer",
-    "location": "Chandler, AZ, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T22:02:15.442172+00:00"
-  },
-  {
     "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
     "company": "CME Group",
     "role": "Data & Analytics Intern - Summer 2027",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T00:12:09.188512+00:00"
+  },
+  {
+    "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297",
+    "company": "Bristol Myers Squibb",
+    "role": "Deep Learning & Foundation Models for Drug Discovery Intern",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:42:07.547387+00:00"
+  },
+  {
+    "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
+    "company": "Bristol Myers Squibb",
+    "role": "Data Science Intern - Data Science - Pharmacometric Programming",
+    "location": "Cambridge, MA, Princeton, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:42:07.547387+00:00"
+  },
+  {
+    "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+    "company": "Boston Dynamics",
+    "role": "Platform Electrical Engineer Co-op",
+    "location": "Waltham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:42:07.547387+00:00"
+  },
+  {
+    "apply_url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
+    "company": "Underwriters Laboratories",
+    "role": "Data Science Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:42:07.547387+00:00"
+  },
+  {
+    "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
+    "company": "Zebra Technologies",
+    "role": "Firmware / Software Engineer Intern",
+    "location": "Lincolnshire, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:42:07.547387+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20005",
+    "company": "Synopsys",
+    "role": "R&D Intern - AI-Driven FPGA",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T00:42:07.547387+00:00"
   }
 ]
