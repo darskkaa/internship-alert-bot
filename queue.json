@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Technical-Account-Manager-Co-op_R15077",
-    "company": "Proofpoint",
-    "role": "Technical Account Manager Co-op",
-    "location": "Pittsburgh, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T09:41:31.977554+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Patient-Simulation-Internship--6-months-as-of-March-2027-in-Basel-_202611-130671",
     "company": "Roche",
     "role": "AI Patient Simulation Internship (6 months as of March 2027 in Basel)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T17:52:12.380106+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000166040699",
+    "company": "Intuitive Surgical",
+    "role": "Mechanical Engineering Intern \u2013 Intuitive Foundation",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T18:12:06.554449+00:00"
   }
 ]
