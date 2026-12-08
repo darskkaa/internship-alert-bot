@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
-    "company": "Tanium",
-    "role": "Product Management Intern \u2013\u00a0Summer 2027",
-    "location": "Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid)",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T18:31:21.767655+00:00"
-  },
-  {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
-    "company": "Honeywell",
-    "role": "Intern (Master's) Data Eng",
-    "location": "Atlanta, GA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T18:41:13.302460+00:00"
-  },
-  {
     "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328",
     "company": "Honeywell",
     "role": "Data Science Engineer (PhD Coop)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T21:52:06.687806+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166072299",
+    "company": "Veolia",
+    "role": "Process Engineering Intern",
+    "location": "Minnetonka, MN, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T22:02:15.563240+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166072309",
+    "company": "AECOM",
+    "role": "Engineering Intern - Hiring Event with AECOM - Coral Gables, FL",
+    "location": "Coral Gables, FL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T22:02:15.563240+00:00"
   }
 ]
