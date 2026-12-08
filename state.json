@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T16:42:09.253918+00:00",
+  "last_checked_utc": "2026-12-08T16:52:13.896703+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5752,6 +5752,7 @@
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25007757",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25012948",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25012970",
+    "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25013575",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25013623",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25013674",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015924",
@@ -31751,6 +31752,7 @@
     "job:oracle:edbz.fa.us2.oraclecloud.com:25007757",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25012948",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25012970",
+    "job:oracle:edbz.fa.us2.oraclecloud.com:25013575",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25013623",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25013674",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25015924",
