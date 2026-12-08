@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T16:22:26.702200+00:00",
+  "last_checked_utc": "2026-12-08T16:32:20.819834+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17544,6 +17544,7 @@
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electoral-Reform-Research-Assistant-Part-Time_REQ_0000083798-1",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Support-Specialist-Intern_REQ_0000082932-1",
+    "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Support-Specialist-Intern_REQ_0000084856-1",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Technologist-Intern_REQ_0000077694-1",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Guidance-and-Control-Research---Development-Internship_REQ_0000071517-1",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Mechanical-Engineering-Internship_REQ_0000083725-1",
@@ -41243,6 +41244,7 @@
     "job:workday:psu:electrical-engineering-designer-intern_req_0000084512",
     "job:workday:psu:embedded-systems-and-hardware-co-op_req_0000066566-2",
     "job:workday:psu:engineering-support-specialist-intern_req_0000082932-1",
+    "job:workday:psu:engineering-support-specialist-intern_req_0000084856-1",
     "job:workday:psu:engineering-technologist-intern_req_0000077694-1",
     "job:workday:psu:guidance-and-control-research---development-internship_req_0000071517-1",
     "job:workday:psu:mechanical-engineering-internship_req_0000083725-1",
