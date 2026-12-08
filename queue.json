@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170",
-    "company": "General Dynamics Information Technology",
-    "role": "Technical Writer / Data Analytics Analyst Intern",
-    "location": "Bossier City, LA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
     "apply_url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
     "company": "Arkansas Blue Cross",
     "role": "Data Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T14:12:07.944138+00:00"
+  },
+  {
+    "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland---Longford/Internship-Science_31155782",
+    "company": "Abbott",
+    "role": "Internship Science",
+    "location": "6 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:02:17.617330+00:00"
   }
 ]
