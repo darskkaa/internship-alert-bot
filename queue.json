@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mukilteo-WA/Summer-Internship---Mechanical-Engineering_JR10460691",
-    "company": "Airbus",
-    "role": "Summer Internship - Mechanical Engineering",
-    "location": "Mukilteo, WA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T04:42:04.571361+00:00"
-  },
-  {
-    "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Cybersecurity-Internship---2027-Intake_51591000",
-    "company": "DXC Technology",
-    "role": "Cybersecurity Internship - 2027 Intake",
-    "location": "MYS - PETALING JAYA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T07:01:28.215645+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19805",
-    "company": "Synopsys",
-    "role": "Software Engineering Intern - Year in Industry",
-    "location": "Horsham, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T07:41:14.106060+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933",
     "company": "NVIDIA",
     "role": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T17:12:17.747779+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647",
+    "company": "Bloom Energy",
+    "role": "Manufacturing Engineer Intern",
+    "location": "San Jose, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T17:22:16.229658+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813",
+    "company": "Bloom Energy",
+    "role": "Mechanical Engineering Intern",
+    "location": "San Jose, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T17:22:16.229658+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/AI-Ecosystem-Sales-Associate-Intern_JR-25455",
+    "company": "Bloom Energy",
+    "role": "AI Ecosystem Sales Associate Intern",
+    "location": "San Jose, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T17:22:16.229658+00:00"
   }
 ]
