@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Quality-Engineering-Intern_UNI4756-1",
-    "company": "Hewlett Packard (HP)",
-    "role": "Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)",
-    "location": "Spring, Texas, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T01:22:28.553708+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Uncertainty-Quantification-and-Risk-Analysis-for-CFD-Models_2642806-3",
-    "company": "KLA",
-    "role": "Internship: Uncertainty Quantification and Risk Analysis for CFD Models",
-    "location": "Ann Arbor, MI",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T01:32:03.143656+00:00"
-  },
-  {
     "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210",
     "company": "Draper",
     "role": "Systems Concepts & Design Intern (Summer 2027)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T16:22:26.673277+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42628",
+    "company": "Nokia",
+    "role": "Bell Labs Radio Systems 6G Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T16:42:09.222407+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166023959",
+    "company": "Renesas Electronics",
+    "role": "Intern, Process Engineer",
+    "location": "Palm Bay, Florida, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T16:42:09.222407+00:00"
   }
 ]
