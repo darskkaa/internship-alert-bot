@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002",
-    "company": "Johnson & Johnson",
-    "role": "AI/ML Intern",
-    "location": "Maidenhead, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T14:11:30.338800+00:00"
-  },
-  {
-    "apply_url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
-    "company": "Amazon",
-    "role": "Software Engineering Intern",
-    "location": "San Francisco, California, USA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T15:11:25.581398+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209",
-    "company": "ASML",
-    "role": "Electrical Connectivity Design Engineering Intern - Electronics Development",
-    "location": "Wilton, CT",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T15:41:34.167102+00:00"
-  },
-  {
     "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2",
     "company": "CareBridge",
     "role": "Engineering Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T18:42:08.668041+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Market-Technology-Intern--Undergraduate-_1667732-1",
+    "company": "Centene",
+    "role": "2027 Market Technology Intern (Undergraduate)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:12:19.845854+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Audit-Analytics-Intern--Undergraduate---Summer-_1660341-1",
+    "company": "Centene",
+    "role": "Audit Analytics Intern (Undergraduate - Summer)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:12:19.845854+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa",
+    "company": "Kepler Communications",
+    "role": "Systems Engineering Intern (May 2027) (8-16 months)",
+    "location": "Toronto, Ontario",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:12:19.845854+00:00"
   }
 ]
