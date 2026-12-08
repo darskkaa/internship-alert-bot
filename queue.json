@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Mesquite-TX/IT-Intern_10000932",
-    "company": "Canadian Solar",
-    "role": "IT Intern",
-    "location": "Mesquite, TX",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T01:21:16.417890+00:00"
-  },
-  {
     "apply_url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Quality-Engineering-Intern_UNI4756-1",
     "company": "Hewlett Packard (HP)",
     "role": "Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T16:12:14.961907+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000166016920",
+    "company": "Intuitive Surgical",
+    "role": "Manufacturing Engineering Intern",
+    "location": "Blacksburg, VA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T16:22:26.673277+00:00"
   }
 ]
