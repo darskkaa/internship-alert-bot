@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
-    "company": "CME Group",
-    "role": "Data & Analytics Intern - Summer 2027",
-    "location": "Chicago - 20 S. Wacker",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T22:02:15.442172+00:00"
-  },
-  {
-    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620",
-    "company": "Moog",
-    "role": "Intern, Electrical Engineering - FPGA Design",
-    "location": "Buffalo, NY",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T22:02:15.442172+00:00"
-  },
-  {
-    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Project-Engineering_R-26-21724",
-    "company": "Moog",
-    "role": "Intern, Project Engineering",
-    "location": "Buffalo, NY",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T22:02:15.442172+00:00"
-  },
-  {
-    "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Greensburg-IN/Valeo-Production-Systems-Engineering-Intern-Trainee_REQ2026083925",
-    "company": "Valeo",
-    "role": "Valeo Production Systems Engineering Intern/Trainee",
-    "location": "Greensburg, IN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T22:12:13.308227+00:00"
-  },
-  {
-    "apply_url": "https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/USA---Virginia---Blacksburg/Mining-Engineering-Technical-Sales-Intern_R00303116-1",
-    "company": "Ecolab",
-    "role": "Mining Engineering Technical Sales Intern",
-    "location": "USA - Virginia - Blacksburg",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T22:22:10.865146+00:00"
-  },
-  {
     "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
     "company": "KLA Corporation",
     "role": "Computer Vision / Algorithm Engineering Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T00:42:07.547387+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004",
+    "company": "HeartFlow",
+    "role": "Information Security Analyst Intern (Summer 2027)",
+    "location": "San Francisco, California",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T01:12:14.747687+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
+    "company": "GRVTY",
+    "role": "AI Scientist Intern",
+    "location": "Cambridge, Massachusetts, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T01:12:14.747687+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
+    "company": "iCapital Network",
+    "role": "Platform Infrastructure - Summer 2027 Intern",
+    "location": "New York, New York, United States",
+    "source": "Zshah",
+    "sponsorship_flag": true,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T01:12:14.747687+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690",
+    "company": "Trace3",
+    "role": "Software Engineer Intern",
+    "location": "Colorado Springs, CO",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": true,
+    "detected_at": "2026-12-08T01:12:14.747687+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
+    "company": "Woven",
+    "role": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
+    "location": "Palo Alto, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T01:12:14.747687+00:00"
   }
 ]
