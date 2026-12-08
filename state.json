@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T08:42:06.906941+00:00",
+  "last_checked_utc": "2026-12-08T09:42:07.740710+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15597,6 +15597,7 @@
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Intern--Test-Engineering_2603828",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/PhD-Intern--Packaging-Substrate-Engineering_2604420",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Product-Quality-Engineer-Intern_2604438",
+    "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Reliability-Intern_2604618",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Kanagawa/Intern--Application-Engineer_2604625",
@@ -39566,6 +39567,7 @@
     "job:workday:marvell:project-management-intern--mba---summer-2027_2604440-1",
     "job:workday:marvell:reliability-intern_2604001",
     "job:workday:marvell:reliability-intern_2604001-1",
+    "job:workday:marvell:reliability-intern_2604618",
     "job:workday:marvell:rtl-design-intern--bs---summer-2027_2604006",
     "job:workday:marvell:rtl-design-intern--bs---summer-2027_2604006-1",
     "job:workday:marvell:security-verification-validation-engineer-intern--bs---summer-2027_2604148",
@@ -44488,6 +44490,7 @@
     "marvell intern test engineering",
     "marvell machine learning engineer intern bsms summer 2027",
     "marvell materials and reliability engineering intern",
+    "marvell optical reliability engineering intern",
     "marvell phd intern aiml design automation",
     "marvell phd intern architecture dsp systems architecture",
     "marvell phd intern packaging substrate engineering",
