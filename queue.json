@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288",
-    "company": "The Aerospace Corporation",
-    "role": "2027 Power and Analog Circuit Engineering Undergrad Intern",
-    "location": "El Segundo, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T12:41:15.373280+00:00"
-  },
-  {
     "apply_url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/Hyderabad-SAL-IN/Technology-Intern_REQ-27475",
     "company": "GE Appliances",
     "role": "Technology-Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T18:22:13.442659+00:00"
+  },
+  {
+    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Sr-Co-op--Research---Development_R-01366614",
+    "company": "Thermo Fisher Scientific",
+    "role": "Sr. Co-op, Research & Development",
+    "location": "Hillsboro, Oregon, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T18:32:13.966797+00:00"
   }
 ]

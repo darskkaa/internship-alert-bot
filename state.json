@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T18:22:13.468198+00:00",
+  "last_checked_utc": "2026-12-08T18:32:13.996490+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19284,6 +19284,7 @@
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Sr-Systems-Engineer-Intern---Detection-and-Analytics_R-01374034-1",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Grand-Island-New-York-USA/Manufacturing-Engineering-Intern_R-01366890-1",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Co-op--Research---Development_R-01366598-1",
+    "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Sr-Co-op--Research---Development_R-01366614",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Ho-Chi-Minh-City-Vietnam/Sr-Operations-Data-Analytics-Intern_R-01366619",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Logan-Utah-USA/Sr-Operations-Data-Analytics-Intern_R-01366619",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Mississauga-Canada/Lab-Execution-Systems-Co-Op_R-01366616",
@@ -42703,6 +42704,7 @@
     "job:workday:thermofisher:process-engineering-co-op_r-01372577",
     "job:workday:thermofisher:project-engineering-co-op_r-01366590",
     "job:workday:thermofisher:software-development-intern_r-01374040",
+    "job:workday:thermofisher:sr-co-op--research---development_r-01366614",
     "job:workday:thermofisher:sr-intern---data-analytics---ai-ml--service-ability_r-01374061",
     "job:workday:thermofisher:sr-intern---python-developer-for-digital-services_r-01374102",
     "job:workday:thermofisher:sr-intern---python-developer-for-machine-learning---digital-services_r-01374101-1",
@@ -50691,6 +50693,7 @@
     "thermo fisher scientific project engineering coop",
     "thermo fisher scientific senior operations data analytics intern",
     "thermo fisher scientific software development intern",
+    "thermo fisher scientific sr coop research development",
     "thermo fisher scientific sr intern data analytics aiml service ability",
     "thermo fisher scientific sr intern python developer for digital services",
     "thermo fisher scientific sr intern python developer for machine learning digital services",
