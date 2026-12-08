@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us",
-    "company": "Schneider Electric",
-    "role": "Product & Marketing Intern",
-    "location": "Boston, MA, Nashville, TN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
     "apply_url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816",
     "company": "Starkey",
     "role": "Systems Engineering Intern \u2013 Data Analytics",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T15:12:15.424254+00:00"
+  },
+  {
+    "apply_url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Intern---Manufacturing-Engineer_R0152728",
+    "company": "Hitachi",
+    "role": "Intern - Manufacturing Engineer",
+    "location": "Hagerstown, Maryland, United States",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T15:22:20.087337+00:00"
   }
 ]
