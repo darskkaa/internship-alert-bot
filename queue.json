@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Herndon---13857-Mclearen-Road-VAS091/Summer-2027-Enterprise-IT-Quality-Assurance---Business-Process-Analysis-Internship_RQ232387",
-    "company": "General Dynamics Information Technology",
-    "role": "Summer 2027 Enterprise IT Quality Assurance & Business Process Analysis Internship",
-    "location": "USA VA Herndon - 13857 Mclearen Road (VAS091)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T17:01:31.457859+00:00"
-  },
-  {
-    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/East-Granby-CT/Process-Engineering-Intern_JR0000047398-1",
-    "company": "Marmon Holdings",
-    "role": "Process Engineering Intern",
-    "location": "East Granby, CT",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T17:21:19.068934+00:00"
-  },
-  {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875",
-    "company": "Howmet Aerospace",
-    "role": "Product Engineer Co-Op",
-    "location": "LaPorte, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T17:21:19.068934+00:00"
-  },
-  {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301",
-    "company": "Honeywell",
-    "role": "Full Stack Data Engineer (Masters Coop)",
-    "location": "Atlanta, GA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T18:11:13.899436+00:00"
-  },
-  {
     "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Amherst-NH/ACS-Engineering-Intern_JR0000047406-1",
     "company": "Marmon Holdings",
     "role": "ACS Engineering Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T21:02:24.583410+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879",
+    "company": "Intel",
+    "role": "SCPO Supply Chain Planning and AI Intern",
+    "location": "4 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T21:12:10.231508+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857",
+    "company": "Intel",
+    "role": "Data Science and Analytics Graduate Intern New 2027",
+    "location": "US, Oregon, Hillsboro",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T21:12:10.231508+00:00"
+  },
+  {
+    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219",
+    "company": "Draper",
+    "role": "Systems Concepts and Design Intern (Summer 2027)",
+    "location": "Cambridge, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T21:12:10.231508+00:00"
+  },
+  {
+    "apply_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Fulfillment-and-Automation-Intern_R-2725223",
+    "company": "Walmart",
+    "role": "(USA) Summer 2027 Corporate Intern:  Fulfillment and Automation Intern",
+    "location": "(USA) Together Building AR Bentonville Home Office",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T21:12:10.231508+00:00"
   }
 ]
