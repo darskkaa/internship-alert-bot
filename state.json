@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T06:02:11.821145+00:00",
+  "last_checked_utc": "2026-12-08T06:32:15.387892+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14765,6 +14765,7 @@
     "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
     "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineering-Intern_2642004-1",
     "https://kla.wd1.myworkdayjobs.com/search/job/Boise-ID/Internship-Field-Service-Engineer_2643705",
+    "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1",
     "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569-1",
     "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
     "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044",
@@ -38894,6 +38895,7 @@
     "job:workday:kla:advanced-algorithm-intern_2641569",
     "job:workday:kla:advanced-algorithm-intern_2641569-1",
     "job:workday:kla:ai-ml-engineering-intern---model-evaluation--scalability---agentic-ai_2641389",
+    "job:workday:kla:ai-ml-engineering-intern---model-evaluation--scalability---agentic-ai_2641389-1",
     "job:workday:kla:ai-ml-software-engineer---intern_2641701",
     "job:workday:kla:ai-ml-software-engineer---intern_2641701-1",
     "job:workday:kla:algorithm-engineering-intern--ai--computer-vision---software-engineering-_2641392-1",
@@ -43614,6 +43616,7 @@
     "kla applications engineering intern",
     "kla computer visionmachine learning intern",
     "kla corporation advanced algorithm intern",
+    "kla corporation aiml engineering intern model evaluation scalability agentic ai",
     "kla corporation aiml software engineer intern",
     "kla corporation algorithm engineering intern",
     "kla corporation algorithm engineering intern ai computer vision software engineering",
