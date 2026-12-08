@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029",
-    "company": "Northrop Grumman",
-    "role": "2027 Test Engineering Intern - Promontory UT",
-    "location": "United States-Utah-Corinne",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-03T23:22:03.262711+00:00"
-  },
-  {
     "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2",
     "company": "KLA Corporation",
     "role": "Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T02:42:06.212658+00:00"
+  },
+  {
+    "apply_url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Manufacturing-Sciences---Technology--MS-T-_R20250",
+    "company": "Moderna",
+    "role": "2027 Co-Op, Manufacturing Sciences & Technology (MS&T)",
+    "location": "N/A",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T04:22:17.012287+00:00"
   }
 ]

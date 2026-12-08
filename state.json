@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T03:32:20.575957+00:00",
+  "last_checked_utc": "2026-12-08T04:22:17.060152+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16007,6 +16007,7 @@
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Co-Op--Facilities--Plant---Project-Engineering_R19952",
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Co-Op--Process-Engineering--CQV---Manufacturing-Engineering_R19956",
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Maintenance---Operations--M-O--Co-Op---Software-Focus_R20036",
+    "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Manufacturing-Sciences---Technology--MS-T-_R20250",
     "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865",
     "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Norwood-Massachusetts/Intern--Applied-Technologies--Summer-2027-_R19734",
     "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
@@ -39815,6 +39816,7 @@
     "job:workday:modernatx:intern--biometrics_r19865",
     "job:workday:modernatx:maintenance---operations--m-o--co-op---software-focus_r20036",
     "job:workday:modernatx:xmlname-2027-co-op--investigator-site-budgets---contracts-and-data-integration---reporting_r20170",
+    "job:workday:modernatx:xmlname-2027-co-op--manufacturing-sciences---technology--ms-t-_r20250",
     "job:workday:modernatx:xmlname-2027-co-op--mrna-design-engineering_r20125",
     "job:workday:modernatx:xmlname-2027-co-op--mrna-design-engineering_r20128",
     "job:workday:modernatx:xmlname-2027-co-op--mrna-design-engineering_r20129",
@@ -44938,6 +44940,7 @@
     "modal machine learning research intern",
     "modal ml research intern",
     "moderna 2027 coop investigator site budgets contracts and data integration reporting",
+    "moderna 2027 coop manufacturing sciences technology mst",
     "moderna 2027 coop mrna design engineering",
     "moderna 2027 intern data management",
     "moderna 2027 intern tmf systems operations",
