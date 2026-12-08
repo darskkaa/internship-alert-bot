@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T11:42:10.764767+00:00",
+  "last_checked_utc": "2026-12-08T12:22:09.004244+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -11490,6 +11490,7 @@
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003",
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
+    "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
     "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
     "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
     "https://job-boards.greenhouse.io/scaleai/jobs/4730846005",
@@ -30729,6 +30730,7 @@
     "job:greenhouse:8227411",
     "job:greenhouse:8227633",
     "job:greenhouse:8227640",
+    "job:greenhouse:8227801003",
     "job:greenhouse:8230677",
     "job:greenhouse:8230686",
     "job:greenhouse:8230749",
@@ -48642,6 +48644,7 @@
     "samsung intern architecture research engineer agentic ai workload characterization",
     "samsung intern architecture research engineer moe placement for serving at scale",
     "samsung intern compiler engineer",
+    "samsung intern generative ai software engineer",
     "samsung intern ml compiler kernel autotuning",
     "samsung intern powerthermal simulation software engineer",
     "samsung intern ssd firmware development",

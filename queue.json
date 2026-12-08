@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Plastics-Engineering-Intern_J2474282",
-    "company": "Jabil",
-    "role": "Plastics Engineering Intern",
-    "location": "Clinton, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:02:33.956589+00:00"
-  },
-  {
     "apply_url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false",
     "company": "Waters",
     "role": "IT Intern - AI Center of Excellence",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T11:42:10.731261+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+    "company": "Samsung",
+    "role": "Intern, Generative AI Software Engineer",
+    "location": "San Jose, California, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T12:22:08.972826+00:00"
   }
 ]
