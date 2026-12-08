@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false",
-    "company": "Waters",
-    "role": "IT Intern - AI Center of Excellence",
-    "location": "Milford, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
-    "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230",
-    "company": "GlobalFoundries",
-    "role": "Commercial Data & Insights Intern",
-    "location": "Austin, TX, Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
     "apply_url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
     "company": "Blue Cross Blue Shield of Massachusetts",
     "role": "Healthcare Data Analytics & Cost Reporting Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T12:22:08.972826+00:00"
+  },
+  {
+    "apply_url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/IT-Application-Intern_R21061",
+    "company": "ZOLL Medical Corporation",
+    "role": "IT Application Intern",
+    "location": "Pittsburgh, PA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T13:52:13.761434+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Machine-Learning---AI-Intern---Drug-Discovery--Basel--6-months-_202612-131127",
+    "company": "Roche",
+    "role": "Machine Learning & AI Intern \u2013 Drug Discovery (Basel, 6 months)",
+    "location": "Basel",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T13:52:13.761434+00:00"
   }
 ]
