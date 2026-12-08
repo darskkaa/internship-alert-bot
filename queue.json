@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
-    "company": "Blue Cross Blue Shield of Massachusetts",
-    "role": "Healthcare Data Analytics & Cost Reporting Intern",
-    "location": "Hingham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T00:12:31.410042+00:00"
-  },
-  {
     "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170",
     "company": "General Dynamics Information Technology",
     "role": "Technical Writer / Data Analytics Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T13:52:13.761434+00:00"
+  },
+  {
+    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114435",
+    "company": "Arconic",
+    "role": "Electrical Engineer- Former Intern",
+    "location": "Davenport, IA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T14:12:07.944138+00:00"
   }
 ]
