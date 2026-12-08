@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/National-Programming-Group-Intern_Req39806-3",
-    "company": "iHeartMedia",
-    "role": "National Programming Group Intern",
-    "location": "New York, NY (55th St)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T15:51:19.764554+00:00"
-  },
-  {
-    "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174",
-    "company": "Abbott",
-    "role": "Commercial Excellence Intern - Ani",
-    "location": "Maidenhead, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T16:11:32.662707+00:00"
-  },
-  {
     "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149-1",
     "company": "Caterpillar Inc.",
     "role": "Intern Engineering",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T19:22:13.710145+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449",
+    "company": "ASML",
+    "role": "Internship - Proto Operations Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:32:08.426864+00:00"
+  },
+  {
+    "apply_url": "https://richemont.wd3.myworkdayjobs.com/richemont/job/MEYRIN/Int-Client-Analytics-Intern_JR136890-2",
+    "company": "Richemont",
+    "role": "Int. Client Analytics Intern",
+    "location": "MEYRIN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T19:32:08.426864+00:00"
   }
 ]
