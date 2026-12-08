@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Electrical-Engineering-CO-OP_R21024",
-    "company": "ZOLL Medical Corporation",
-    "role": "Electrical Engineering CO-OP",
-    "location": "Pittsburgh, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T18:57:44.349578+00:00"
-  },
-  {
-    "apply_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI---Research-Intern--M-A_R55694",
-    "company": "Jonas Software",
-    "role": "AI & Research Intern, M&A",
-    "location": "Canada - Markham - Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T18:57:44.349578+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
     "company": "ASML",
     "role": "Internship- Repair & Reuse Database",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T22:22:05.562979+00:00"
+  },
+  {
+    "apply_url": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/IT-Helpdesk-Intern_R-2181",
+    "company": "Monolithic Power Systems",
+    "role": "IT Helpdesk Intern",
+    "location": "San Jose, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T22:32:19.764259+00:00"
+  },
+  {
+    "apply_url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/New-York-NY/Equities-Rotational-Internship-Program_R-4903",
+    "company": "Cboe",
+    "role": "Equities Rotational Internship Program",
+    "location": "New York, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T22:32:19.764259+00:00"
   }
 ]
