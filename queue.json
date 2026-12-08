@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328",
-    "company": "Honeywell",
-    "role": "Data Science Engineer (PhD Coop)",
-    "location": "Atlanta, GA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T18:41:13.302460+00:00"
-  },
-  {
     "apply_url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Electrical-Engineering-CO-OP_R21024",
     "company": "ZOLL Medical Corporation",
     "role": "Electrical Engineering CO-OP",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T22:02:15.563240+00:00"
+  },
+  {
+    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114436",
+    "company": "Arconic",
+    "role": "Industrial Engineer- Former Intern",
+    "location": "Davenport, IA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T22:22:05.562979+00:00"
   }
 ]
