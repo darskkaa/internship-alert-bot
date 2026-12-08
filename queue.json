@@ -1,105 +1,5 @@
 [
   {
-    "apply_url": "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149",
-    "company": "Solar Turbines",
-    "role": "Intern Engineering",
-    "location": "Rio de Janeiro, Rio de Janeiro",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:21:13.780921+00:00"
-  },
-  {
-    "apply_url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
-    "company": "iHeartMedia",
-    "role": "Digital Product Management Intern",
-    "location": "New York, NY (55th St)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:21:13.780921+00:00"
-  },
-  {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305",
-    "company": "Intel",
-    "role": "Research PhD Intern - AI Systems",
-    "location": "US, Oregon, Hillsboro",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:41:20.339196+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09",
-    "company": "CHIRP Robotics",
-    "role": "Hardware Intern \u2013 Electrical / Embedded Systems",
-    "location": "Torrance, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": true,
-    "detected_at": "2026-12-04T22:51:19.852942+00:00"
-  },
-  {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100599",
-    "company": "WSP",
-    "role": "Construction Engineering Intern - Summer 2027",
-    "location": "West Palm Beach, FL, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:51:19.852942+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
-    "company": "DLH",
-    "role": "AI & Technology Support Intern (Job 1552)",
-    "location": "United States - Remote",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:51:19.852942+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
-    "company": "Gelber Group",
-    "role": "Infrastructure Internship (Part-Time School Year / 2027 Graduation)",
-    "location": "Chicago, IL",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T22:51:19.852942+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2",
-    "company": "KLA Corporation",
-    "role": "Systems Engineering Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T23:01:30.730271+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643782-1",
-    "company": "KLA",
-    "role": "Systems Engineering Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T23:01:30.730271+00:00"
-  },
-  {
-    "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261",
-    "company": "Rockwell Automation",
-    "role": "Intern, Product Management (Digital)",
-    "location": "Mequon, Wisconsin, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T23:01:30.730271+00:00"
-  },
-  {
     "apply_url": "https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1",
     "company": "Littelfuse",
     "role": "New Product Development Engineering Intern",
@@ -2998,5 +2898,105 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T23:42:04.379100+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/crypticvector/jobs/4529162009",
+    "company": "Cryptic Vector",
+    "role": "Cyber Engineering Intern",
+    "location": "Boston, MA; Cincinnati, OH; Dayton, OH; Fredericksburg, VA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": true,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
+    "company": "Austin Sensing Company",
+    "role": "Software Test Engineer Intern",
+    "location": "Austin, TX",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://generac.wd5.myworkdayjobs.com/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063",
+    "company": "Generac",
+    "role": "Software Engineer co-op",
+    "location": "Toronto, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Illinois-Geneva/Engineering-Intern---Geneva--IL--Summer-2027-_WD51483",
+    "company": "Clarios",
+    "role": "Engineering Intern - Geneva, IL (Summer 2027)",
+    "location": "United States, Illinois, Geneva",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007",
+    "company": "Lucid Motors",
+    "role": "Intern, AI Strategy and Value Realization, Summer 2027",
+    "location": "Newark, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007",
+    "company": "Lucid Motors",
+    "role": "Intern, AI Strategy and Governance, Summer 2027",
+    "location": "Newark, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
+    "company": "Smartsheet",
+    "role": "Software Engineering Internship, Knowledge Graph Team",
+    "location": "Bellevue, WA, USA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+    "company": "Waymo",
+    "role": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+    "location": "Mountain View, California",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249",
+    "company": "LinkedIn",
+    "role": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+    "location": "Sunnyvale, CA, United States (Hybrid)",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
+    "company": "Scout AI",
+    "role": "Embedded Software Engineer Intern (Summer 2027)",
+    "location": "Sunnyvale, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:52:18.426737+00:00"
   }
 ]
