@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T18:42:08.698406+00:00",
+  "last_checked_utc": "2026-12-08T18:52:14.832755+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14087,6 +14087,7 @@
     "https://jobs.smartrecruiters.com/BoschGroup/744000165785707",
     "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
     "https://jobs.smartrecruiters.com/BoschGroup/744000166045809",
+    "https://jobs.smartrecruiters.com/BoschGroup/744000166047202",
     "https://jobs.smartrecruiters.com/CapTechConsulting/744000155019115",
     "https://jobs.smartrecruiters.com/CapTechConsulting/744000155023169",
     "https://jobs.smartrecruiters.com/Carlisle/3743990016774046",
@@ -19421,6 +19422,7 @@
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Product-Engineering-Intern_R58071",
+    "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineer-Intern_R58171",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214",
@@ -33517,6 +33519,7 @@
     "job:smartrecruiters:744000166040699",
     "job:smartrecruiters:744000166045809",
     "job:smartrecruiters:744000166046319",
+    "job:smartrecruiters:744000166047202",
     "job:smartrecruiters:75886593",
     "job:smartrecruiters:80298252",
     "job:smartrecruiters:81353217",
@@ -42836,6 +42839,7 @@
     "job:workday:trimble:software-engineering-intern_r57965",
     "job:workday:trimble:software-engineering-intern_r58120",
     "job:workday:trimble:software-engineering-intern_r58214",
+    "job:workday:trimble:software-engineering-intern_r58745",
     "job:workday:trimble:workplace-experience-data-and-automation-intern_r58488-1",
     "job:workday:trinitylifesciences:data-science-intern_jr100881",
     "job:workday:trinzic:defense---intel--d-i----computer-science-internship_r3001231-1",
