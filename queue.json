@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Edwards-CA/Systems-Safety-Engineering-Intern_R-100871",
-    "company": "Analytical Mechanics Associates",
-    "role": "Systems Safety Engineering Intern",
-    "location": "Edwards, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T19:51:20.814623+00:00"
-  },
-  {
     "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
     "company": "General Motors",
     "role": "2027 Summer Intern - AI Acceleration Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T23:22:18.981237+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Material-Process-Engineer-Intern--Redondo-Beach-CA_R10263434",
+    "company": "Northrop Grumman",
+    "role": "2027 Material Process Engineer Intern- Redondo Beach CA",
+    "location": "United States-California-Redondo Beach",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T23:32:05.051128+00:00"
   }
 ]

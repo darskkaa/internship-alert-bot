@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T23:22:19.011013+00:00",
+  "last_checked_utc": "2026-12-08T23:32:05.083352+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16518,6 +16518,7 @@
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Ground-Software-Engineer-Intern---Redondo-Beach-CA_R10259057",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Guidance-Navigation-and-Control-Engineer-Intern---Redondo-Beach-CA_R10259386",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Intern-Optical-Engineer---Redondo-Beach-CA_R10254063",
+    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Material-Process-Engineer-Intern--Redondo-Beach-CA_R10263434",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Mechanical-Engineer-Intern--Redondo-Beach-CA_R10260186",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Mechanical-Engineer-Intern--Redondo-beach-CA_R10260955-1",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Network-Automation-Intern_R10262921",
@@ -40511,6 +40512,7 @@
     "job:workday:ngc:xmlname-2027-manufacturing-engineering-intern---sunnyvale-ca_r10260394",
     "job:workday:ngc:xmlname-2027-manufacturing-engineering-intern---waynesboro-va_r10260271",
     "job:workday:ngc:xmlname-2027-manufacturing-process-engineering-intern---rolling-meadows-il_r10263213",
+    "job:workday:ngc:xmlname-2027-material-process-engineer-intern--redondo-beach-ca_r10263434",
     "job:workday:ngc:xmlname-2027-materials---process-engineering-intern---northridge-ca_r10260526",
     "job:workday:ngc:xmlname-2027-materials-and-process-engineering-intern---san-diego-ca_r10256955",
     "job:workday:ngc:xmlname-2027-materials-chemical-engineer-intern---baltimore-md_r10256386",
@@ -46073,6 +46075,7 @@
     "northrop grumman 2027 manufacturing engineering intern sunnyvale ca",
     "northrop grumman 2027 manufacturing engineering intern waynesboro va",
     "northrop grumman 2027 manufacturing process engineering intern rolling meadows il",
+    "northrop grumman 2027 material process engineer intern redondo beach ca",
     "northrop grumman 2027 materials and process engineering intern san diego ca",
     "northrop grumman 2027 materials engineer intern sunnyvale ca",
     "northrop grumman 2027 materials process engineering intern northridge ca",
