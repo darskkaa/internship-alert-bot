@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-08T22:32:19.801197+00:00",
+  "last_checked_utc": "2026-12-08T22:42:06.368037+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9491,6 +9491,7 @@
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/157903",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158088",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158336",
+    "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158483",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158532",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159289",
@@ -9528,6 +9529,7 @@
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157903",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158088",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336",
+    "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158483",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158532",
     "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158957",
@@ -27429,6 +27431,7 @@
     "honeywell artificial intelligencemachine learning summer 2027 intern",
     "honeywell chemical engineering intern masters level",
     "honeywell chemistry lab process engineering intern bachelors",
+    "honeywell cyber security intern identity access management iam",
     "honeywell data science coop",
     "honeywell data science coop springsummer 2027",
     "honeywell data science engineer phd coop",
@@ -32810,6 +32813,7 @@
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:157903",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:158088",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:158336",
+    "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:158455",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:158483",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:158532",
     "job:oracle:ibqbjb.fa.ocs.oraclecloud.com:158957",

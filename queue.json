@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
-    "company": "ASML",
-    "role": "Internship- Repair & Reuse Database",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T19:01:26.127819+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Dallas-TX-USA/Internship--Applications-Engineer_J-00359627",
     "company": "ASML",
     "role": "Internship- Applications Engineer",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T22:32:19.764259+00:00"
+  },
+  {
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455",
+    "company": "Honeywell",
+    "role": "Cyber Security Intern \u2013 Identity & Access Management (IAM)",
+    "location": "Phoenix, AZ, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-08T22:42:06.335442+00:00"
   }
 ]
