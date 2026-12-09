@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://kawartha.bamboohr.com/careers/694/",
-    "company": "Kawartha Dairy",
-    "role": "Sales Analytics Student Intern - Sales Strategy & Business Analytics",
-    "location": "Kawartha Lakes, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
-    "apply_url": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423",
-    "company": "Coherent",
-    "role": "Electrical Engineer Intern",
-    "location": "Fremont, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
     "company": "Spotify",
     "role": "Research Scientist Intern - Content Platform",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T04:22:10.571176+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745",
+    "company": "KLA",
+    "role": "Installation OpEx Intern - Systems Modernization & AI Analytics",
+    "location": "Ann Arbor, MI",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T05:42:11.708816+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-IT-Assurance-Analyst-Intern--Undergraduate-_1667727-1",
+    "company": "Centene",
+    "role": "2027 IT Assurance Analyst Intern (Undergraduate)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T05:42:11.708816+00:00"
   }
 ]
