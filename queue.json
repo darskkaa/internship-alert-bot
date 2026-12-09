@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165785707",
-    "company": "Robert Bosch Venture Capital",
-    "role": "Quality Engineering Co-op 2027",
-    "location": "Pineville, NC, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T15:52:13.013179+00:00"
-  },
-  {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666",
-    "company": "State of North Carolina",
-    "role": "Public Science Events Intern",
-    "location": "Wake County, NC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T16:02:38.408966+00:00"
-  },
-  {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Youth-Programming-Intern_JR-129880",
-    "company": "State of North Carolina",
-    "role": "Youth Programming Intern",
-    "location": "Wake County Wake",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T16:02:38.408966+00:00"
-  },
-  {
     "apply_url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Colorado---Loveland/Tooling-Engineering-Intern_REQ52725",
     "company": "Nordson",
     "role": "Tooling Engineering Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T23:42:07.465633+00:00"
+  },
+  {
+    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Product-Development-Engineering_JR-214585-1",
+    "company": "Baxter International",
+    "role": "Intern - Product Development Engineering",
+    "location": "Round Lake, Illinois",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T23:52:16.975956+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
+    "company": "Smartsheet",
+    "role": "Software Engineering Internship - Agent Engineering",
+    "location": "Bellevue, WA, USA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T23:52:16.975956+00:00"
+  },
+  {
+    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+    "company": "Waymo",
+    "role": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+    "location": "Mountain View, California, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T23:52:16.975956+00:00"
   }
 ]
