@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
-    "company": "Seven Research",
-    "role": "Machine Learning Engineer - Summer Intern",
-    "location": "New York",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T11:01:15.243312+00:00"
-  },
-  {
-    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Information-Technology---Oman_RQ118780",
-    "company": "BP",
-    "role": "Intern - Upstream - Information Technology - Oman",
-    "location": "Oman - Muscat",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T20:41:28.033731+00:00"
-  },
-  {
-    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Quality-Engineer---Oman_RQ118787",
-    "company": "BP",
-    "role": "Intern - Upstream - Quality Engineer - Oman",
-    "location": "Oman - Muscat",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T20:41:28.033731+00:00"
-  },
-  {
-    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Data-Scientist---Oman_RQ118791",
-    "company": "BP",
-    "role": "Intern - Upstream - Data Scientist - Oman",
-    "location": "Oman - Muscat",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T21:11:13.512270+00:00"
-  },
-  {
-    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Mechanical-Engineer---Oman_RQ118793",
-    "company": "BP",
-    "role": "Intern - Upstream - Mechanical Engineer - Oman",
-    "location": "Oman - Muscat",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T21:11:13.512270+00:00"
-  },
-  {
-    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786",
-    "company": "BP",
-    "role": "Intern - Upstream - Operations Engineer - Oman",
-    "location": "Oman - Muscat",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T21:11:13.512270+00:00"
-  },
-  {
-    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Electrical--Engineer---Oman_RQ118790",
-    "company": "BP",
-    "role": "Intern - Upstream - Electrical  Engineer - Oman",
-    "location": "Oman - Muscat",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T21:11:13.512270+00:00"
-  },
-  {
     "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Engineer---Oman_RQ118792",
     "company": "BP",
     "role": "Intern - Upstream - Process Engineer - Oman",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T17:32:25.166387+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745-1",
+    "company": "KLA Corporation",
+    "role": "Installation OpEx Intern - Systems Modernization & AI Analytics",
+    "location": "Ann Arbor, MI",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T17:42:10.771140+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750",
+    "company": "RTX",
+    "role": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
+    "location": "US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY BLDG, Tewksbury Tb2 200 Sudbury",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T17:42:10.771140+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Facilities-Industrial-Engineer-Intern---Baltimore-MD_R10263252",
+    "company": "Northrop Grumman",
+    "role": "2027 Facilities Industrial Engineer Intern - Baltimore MD",
+    "location": "United States-Maryland-Baltimore",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T17:42:10.771140+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/System-Engineering-Intern_2642445-1",
+    "company": "KLA Corporation",
+    "role": "System Engineering Intern",
+    "location": "Milpitas, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T17:42:10.771140+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502-1",
+    "company": "KLA Corporation",
+    "role": "Operations Research & Simulation Intern",
+    "location": "Ann Arbor, MI",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T17:42:10.771140+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502",
+    "company": "KLA",
+    "role": "Operations Research & Simulation Intern",
+    "location": "Ann Arbor, MI",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T17:42:10.771140+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445",
+    "company": "KLA",
+    "role": "System Engineering Intern",
+    "location": "Milpitas, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T17:42:10.771140+00:00"
   }
 ]
