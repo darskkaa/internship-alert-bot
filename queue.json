@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Natural-Sciences-Communication-Specialist---Intern_JR-129609",
-    "company": "State of North Carolina",
-    "role": "Natural Sciences Communication Specialist - Intern",
-    "location": "Wake County, NC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T15:22:26.795683+00:00"
-  },
-  {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Digital-Research-and-Exhibits-Intern_JR-129874",
-    "company": "State of North Carolina",
-    "role": "Digital Research and Exhibits Intern",
-    "location": "Wake County, NC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T15:22:26.795683+00:00"
-  },
-  {
     "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687",
     "company": "State of North Carolina",
     "role": "Groundwater Quality Data & Visualization Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T20:32:15.717297+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Morelia/Manufacturing-Engineering-Intern_R5061111-1",
+    "company": "GE Vernova",
+    "role": "Manufacturing Engineering Intern",
+    "location": "Morelia",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T20:52:22.331237+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1",
+    "company": "Marvell",
+    "role": "Legal AI Enablement Intern, BS/BA - Summer 2027",
+    "location": "Santa Clara, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T20:52:22.331237+00:00"
   }
 ]
