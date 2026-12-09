@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://apply.workable.com/pacific-defense/j/C5EDC22A89/",
-    "company": "Pacific Defense",
-    "role": "Software Engineering Intern- Mukilteo, WA",
-    "location": "Mukilteo, Washington, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T04:11:15.953514+00:00"
-  },
-  {
-    "apply_url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/College-Intern---Security-Analyst_R262434",
-    "company": "Frost",
-    "role": "College Intern - Security Analyst",
-    "location": "San Antonio, TX - One Frost",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T04:31:32.410277+00:00"
-  },
-  {
-    "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930",
-    "company": "Hewlett Packard Enterprise",
-    "role": "HPE Labs Research Associate Intern",
-    "location": "Milpitas, California, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T06:11:19.045555+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
     "company": "Preference Model",
     "role": "Research Fellow - Alignment & Safety",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T16:22:07.565292+00:00"
+  },
+  {
+    "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575",
+    "company": "General Motors",
+    "role": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
+    "location": "Warren, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T16:42:20.020020+00:00"
+  },
+  {
+    "apply_url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Student-Engineering-Intern--12-Month-Placement----Summer-2027-Start_R5084-26",
+    "company": "Microchip Technology",
+    "role": "Student Engineering Intern",
+    "location": "Whiteley, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T16:42:20.020020+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1",
+    "company": "Sanofi",
+    "role": "Operational Excellence Digital Analytics Co-op",
+    "location": "Framingham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T16:42:20.020020+00:00"
   }
 ]
