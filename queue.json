@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors",
-    "company": "TE Connectivity",
-    "role": "Product Management Intern",
-    "location": "Middletown, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-06T11:12:06.477413+00:00"
-  },
-  {
     "apply_url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1",
     "company": "Tencent",
     "role": "Game Engineer (Intern)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T18:52:15.945061+00:00"
+  },
+  {
+    "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283408",
+    "company": "Vertiv",
+    "role": "Test Engineering Intern (Summer 2027)",
+    "location": "Huntsville, AL, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T19:12:15.490579+00:00"
   }
 ]
