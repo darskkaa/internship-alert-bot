@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09T21:22:13.148642+00:00",
+  "last_checked_utc": "2026-12-09T21:42:06.268022+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -8359,6 +8359,7 @@
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Mechanical-Engineer-Intern--Summer-2027-_01880852",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Receiver--Exciter---Processing-Architecture-Electrical-Engineer-Intern--Summer-2027----Onsite_01889033",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB1--50-Apple-Hill-Dr--ASSABET-BLDG/Receiver--Exciter---Processing-Architecture-Electrical-Engineer-Intern--Summer-2027-_01873437",
+    "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893757",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Electrical-Engineering-Intern---Test-Solutions_01881321",
@@ -37704,6 +37705,7 @@
     "job:workday:globalfoundries:xmlname-2h-university-intern--ai-driven-process-intern--advanced-process-control-_jr-2502691",
     "job:workday:globalfoundries:yield-and-characterization-engineer-intern--summer-2027-_jr-2604638",
     "job:workday:globalhr:advanced-effector-guidance-systems-electrical-engineer-intern--summer-2027-_01870393-1",
+    "job:workday:globalhr:advanced-integrated-surface-sensors---product-management-intern--summer-2027-_01893751",
     "job:workday:globalhr:advanced-manufacturing-engineering-co-op--spring-summer-2027-_01874253",
     "job:workday:globalhr:advanced-manufacturing-engineering-co-op--spring-summer-2027-_01874254",
     "job:workday:globalhr:advanced-technology-aiss-engineering-intern--summer-2027---onsite-_01893750",
@@ -48813,6 +48815,7 @@
     "rtx 24k customer technical service engineering intern summer 2027onsite",
     "rtx advanced effector guidance systems electrical engineer intern",
     "rtx advanced effector guidance systems electrical engineer intern summer 2027",
+    "rtx advanced integrated surface sensors product management intern summer 2027",
     "rtx advanced manufacturing engineering coop springsummer 2027",
     "rtx advanced technology aiss engineering intern summer 2027 onsite",
     "rtx aero propulsion systems intern summer 2027onsite",
