@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09T19:42:09.982781+00:00",
+  "last_checked_utc": "2026-12-09T19:52:14.117078+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18224,6 +18224,7 @@
     "https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/UX-Intern_JR-043675",
     "https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/UX-Intern_JR-045787",
     "https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080",
+    "https://revvity.wd103.myworkdayjobs.com/External/job/United-Kingdom---Remote/UX---Product-Design-Intern--AI-Enabled-Design-Practice-_JR-046208",
     "https://rfcuny.wd108.myworkdayjobs.com/RFCUNY/job/New-York-NY/Student-Research-Intern_JR109",
     "https://rgare.wd1.myworkdayjobs.com/Careers/job/United-States-Chesterfield-MO-RGA-HQ/Fall-Intern---Data-Science-AI_J28774",
     "https://rgare.wd1.myworkdayjobs.com/Careers/job/United-States-Chesterfield-MO-RGA-HQ/Summer-Intern---Data-Analyst_J29309",
@@ -41990,6 +41991,7 @@
     "job:workday:revvity:full-stack-ai-developer-intern_jr-045795",
     "job:workday:revvity:full-stack-ai-developer-intern_jr-045796",
     "job:workday:revvity:software-engineering-intern--in-vivo-imaging_jr-046080",
+    "job:workday:revvity:ux---product-design-intern--ai-enabled-design-practice-_jr-046208",
     "job:workday:revvity:ux-intern_jr-043675",
     "job:workday:revvity:ux-intern_jr-045787",
     "job:workday:rfcuny:student-research-intern_jr109",
@@ -48297,6 +48299,7 @@
     "revvity fullstack ai developer intern",
     "revvity software engineering intern in vivo imaging",
     "revvity ux intern",
+    "revvity ux product design intern aienabled design practice",
     "reyes cocacola data science intern",
     "rfcuny student research intern",
     "rfsmart accounting internship summer 2027",
