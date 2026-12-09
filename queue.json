@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1",
-    "company": "Littelfuse",
-    "role": "New Product Development Engineering Intern",
-    "location": "Champaign - Oak Street",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-04T23:21:23.602309+00:00"
-  },
-  {
     "apply_url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753",
     "company": "Live Nation Entertainment",
     "role": "Product Management Intern - Festiverse - College Associate",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-08T23:52:18.426737+00:00"
+  },
+  {
+    "apply_url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Operations-Risk---Regulatory--Year-Round-_R20261387-2",
+    "company": "Baird",
+    "role": "Internship - Operations Risk & Regulatory (Year-Round)",
+    "location": "WI-Milwaukee",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T00:02:14.996933+00:00"
   }
 ]
