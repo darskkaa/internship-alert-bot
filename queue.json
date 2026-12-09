@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
-    "company": "TerraPower",
-    "role": "AI Developer Intern - Finance",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:41:22.994111+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
     "company": "TerraPower",
     "role": "Digital Twin Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T15:02:12.285000+00:00"
+  },
+  {
+    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Pricing-Data-Governance-Intern_R16565-1",
+    "company": "Menasha Corporation",
+    "role": "Pricing Data Governance Intern",
+    "location": "Neenah, Wisconsin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:22:11.379988+00:00"
   }
 ]

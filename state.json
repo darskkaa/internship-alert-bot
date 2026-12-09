@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09T15:02:12.314409+00:00",
+  "last_checked_utc": "2026-12-09T15:22:11.416176+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15957,6 +15957,7 @@
     "https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579",
     "https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Risk-Intelligence-Intern--Summer-2027_R000700477",
     "https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Store-Analytics-Intern--Summer-2027_R000698651",
+    "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Pricing-Data-Governance-Intern_R16565-1",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Rexdale-Ontario/Automation---Maintenance-Engineering-Co-op-Student-1_R17137",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Urbana-Ohio/Engineering-Student-Intern_R13573",
     "https://meredith.wd5.myworkdayjobs.com/EXT/job/Edmonton-AB---10160-103-St-NW/Cloud-Platform-Engineering-Intern_JR15684",
@@ -40033,6 +40034,7 @@
     "job:workday:meijer:supply-chain-mcqi-engineering-intern--summer-2027_r000699594",
     "job:workday:menasha:automation---maintenance-engineering-co-op-student-1_r17137",
     "job:workday:menasha:engineering-student-intern_r13573",
+    "job:workday:menasha:pricing-data-governance-intern_r16565-1",
     "job:workday:meredith:cloud-platform-engineering-intern_jr15684",
     "job:workday:mfs:summer-2027-enterprise-data-management-intern--june---august-_mfs-231987",
     "job:workday:mfs:summer-2027-enterprise-risk-management-intern--june-august-_mfs-231965",
@@ -45083,6 +45085,7 @@
     "memx information security intern summer 2027 hybrid nyc",
     "menasha corporation automation maintenance engineering coop student1",
     "menasha corporation engineering student intern",
+    "menasha corporation pricing data governance intern",
     "merchants bank of indiana business technology intern application development",
     "merchants bank of indiana business technology intern summer 2027",
     "merchants bank of indiana capital markets intern singlefamily",
