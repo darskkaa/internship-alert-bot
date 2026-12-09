@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09T20:52:22.362693+00:00",
+  "last_checked_utc": "2026-12-09T21:22:13.148642+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6142,6 +6142,7 @@
     "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10826",
     "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10876",
     "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064",
+    "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11452",
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1941",
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1952",
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1953",
@@ -26066,6 +26067,7 @@
     "fortive electrical engineering intern",
     "fortive mechanical engineering intern",
     "fortive service engineer intern",
+    "fortive verification and validation intern",
     "fortrea aiml rapid development studio intern",
     "fortune brands it infrastructure intern",
     "fortune brands product management intern b2b security",
@@ -32370,6 +32372,7 @@
     "job:oracle:ejta.fa.us6.oraclecloud.com:10826",
     "job:oracle:ejta.fa.us6.oraclecloud.com:10876",
     "job:oracle:ejta.fa.us6.oraclecloud.com:11064",
+    "job:oracle:ejta.fa.us6.oraclecloud.com:11452",
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2021",
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2061",
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2134",
@@ -46526,6 +46529,7 @@
     "northrop grumman opticsphotonic engineering intern",
     "northrop grumman skillbridge internship opportunity seeking enlistedactive military applicants engineering technician 4",
     "northrop grumman skillbridge internship program is seeking our exceptional enlistedmilitary talent to join us as a systems engineer 2",
+    "northrop grumman skillbridge internship systems engineer 2",
     "northrop grumman skillbridge internships active duty or eos applicants only engineering technician 4",
     "northrop grumman software developer intern",
     "northrop grumman software digital intern",
