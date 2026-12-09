@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://lifeattiktok.com/search/7715241627905100037",
-    "company": "TikTok",
-    "role": "Product Operations Project Intern - Search Model Data",
-    "location": "San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
     "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
     "company": "T-Mobile",
     "role": "Software Engineering AI & Data Intelligence Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T07:42:03.025046+00:00"
+  },
+  {
+    "apply_url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+    "company": "Amazon",
+    "role": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+    "location": "Seattle, Washington, USA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T08:22:04.609086+00:00"
   }
 ]
