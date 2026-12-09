@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Safety-and-Risk-Management---Oman_RQ118783",
-    "company": "BP",
-    "role": "Intern - Upstream - Process Safety and Risk Management - Oman",
-    "location": "Oman - Muscat",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-06T05:52:02.844544+00:00"
-  },
-  {
     "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Next-Gen-Systems---Intern-Summer-2027---Onsite_01887587",
     "company": "RTX",
     "role": "Next Gen Systems - Intern Summer 2027 - Onsite",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T18:22:16.404080+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Digital-Design-Operations-Intern--Master-s---Summer-2027-_1667736",
+    "company": "Centene",
+    "role": "UX Digital Design Operations Intern (Master's - Summer 2027)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T18:42:21.703795+00:00"
   }
 ]
