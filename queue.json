@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775",
-    "company": "Hewlett Packard (HP)",
-    "role": "Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling",
-    "location": "Corvallis, Oregon, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T03:11:14.485255+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/pacific-defense/j/C5EDC22A89/",
     "company": "Pacific Defense",
     "role": "Software Engineering Intern- Mukilteo, WA",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T16:12:25.813470+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166268159",
+    "company": "Robert Bosch Venture Capital",
+    "role": "Scalable Firmware Update Systems Intern",
+    "location": "Pittsburgh, PA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T16:22:07.565292+00:00"
   }
 ]
