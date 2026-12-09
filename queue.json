@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply",
-    "company": "Spotify",
-    "role": "Research Scientist Intern - Personalization",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
-    "apply_url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
-    "company": "CIBC",
-    "role": "Payments Associate Intern - Master\u2019s Student - Alternate Solutions Group",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
     "apply_url": "https://lifeattiktok.com/search/7715241627905100037",
     "company": "TikTok",
     "role": "Product Operations Project Intern - Search Model Data",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T06:22:01.385870+00:00"
+  },
+  {
+    "apply_url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+    "company": "EPRI",
+    "role": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+    "location": "Remote in USA, Charlotte, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T07:42:03.025046+00:00"
+  },
+  {
+    "apply_url": "https://acquiredata.bamboohr.com/careers/26/",
+    "company": "Acquired Data Solutions",
+    "role": "Test Integration Engineer Intern",
+    "location": "Rockville, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T07:42:03.025046+00:00"
   }
 ]
