@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
-    "company": "NVIDIA",
-    "role": "Agentic AI Engineer Intern - Summer 2027",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T03:11:14.485255+00:00"
-  },
-  {
     "apply_url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775",
     "company": "Hewlett Packard (HP)",
     "role": "Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T15:52:16.634747+00:00"
+  },
+  {
+    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775-2",
+    "company": "Elevance Health",
+    "role": "Graduate Clinical Analytics Intern",
+    "location": "Richmond, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T16:12:25.813470+00:00"
   }
 ]
