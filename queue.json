@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Supply-Chain-Network-Optimization-Intern_2643708",
-    "company": "KLA",
-    "role": "Supply Chain Network Optimization Intern",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T22:41:52.542994+00:00"
-  },
-  {
     "apply_url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Safety-and-Risk-Management---Oman_RQ118783",
     "company": "BP",
     "role": "Intern - Upstream - Process Safety and Risk Management - Oman",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T17:52:12.322238+00:00"
+  },
+  {
+    "apply_url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
+    "company": "Bose",
+    "role": "Audio Machine Learning Research Intern | Summer 2027",
+    "location": "US, MA - Framingham",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T18:22:16.404080+00:00"
   }
 ]
