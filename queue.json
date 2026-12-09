@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Next-Gen-Systems---Intern-Summer-2027---Onsite_01887587",
-    "company": "RTX",
-    "role": "Next Gen Systems - Intern Summer 2027 - Onsite",
-    "location": "US-IA-CEDAR RAPIDS-112 ~ 400 Collins Rd NE ~ BLDG 112",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-06T06:02:20.800860+00:00"
-  },
-  {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
-    "company": "Intel",
-    "role": "GPU Compiler Engineering Intern",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-06T09:03:30.434176+00:00"
-  },
-  {
-    "apply_url": "https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors",
-    "company": "Skyworks",
-    "role": "Component Engineering Co-op",
-    "location": "Irvine, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-06T11:12:06.477413+00:00"
-  },
-  {
     "apply_url": "https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors",
     "company": "TE Connectivity",
     "role": "Product Management Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T18:42:21.703795+00:00"
+  },
+  {
+    "apply_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
+    "company": "Stryker",
+    "role": "R&D Engineering Intern",
+    "location": "Tempe, Arizona",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T18:52:15.945061+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253",
+    "company": "Roche",
+    "role": "2027 Summer Intern - RDS Sequencing Network - Sequencing Software Chapter",
+    "location": "Santa Clara",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T18:52:15.945061+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017347686",
+    "company": "AbbVie",
+    "role": "2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD)",
+    "location": "South San Francisco, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T18:52:15.945061+00:00"
   }
 ]
