@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
-    "company": "RTX",
-    "role": "Statistics & Data Analytics Intern - Summer 2027",
-    "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T03:12:05.785713+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
-    "company": "RTX",
-    "role": "Engine Diagnostics Analytics and Data Engineer \u2013 Intern Summer 2027 - Onsite/Remote",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T03:12:05.785713+00:00"
-  },
-  {
-    "apply_url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
-    "company": "Solventum",
-    "role": "Data Science Intern",
-    "location": "Eagan, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T07:42:07.681068+00:00"
-  },
-  {
-    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430",
-    "company": "Cadence Design Systems",
-    "role": "Intern Physical Design Engineer",
-    "location": "Nanjing",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T07:52:14.260592+00:00"
-  },
-  {
-    "apply_url": "https://boards.greenhouse.io/ivalua/jobs/8203651?gh_jid=8203651",
-    "company": "Ivalua",
-    "role": "Value Engineering Specialist (3-Month Internship)",
-    "location": "Redwood City, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T08:32:16.835727+00:00"
-  },
-  {
     "apply_url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790",
     "company": "Honeywell Aerospace",
     "role": "Embedded Software Engineer Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T19:32:23.478313+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
+    "company": "Genentech",
+    "role": "2027 Fall Intern - Pharmaceutical Technical Development - Analytical Development \u2013 Digital Sciences",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T19:42:09.956909+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Purification--Microbiology-and-Virology--PMV-_202612-130871",
+    "company": "Genentech",
+    "role": "2027 Fall Intern - Pharma Technical Development - Purification, Microbiology and Virology (PMV)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T19:42:09.956909+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Cell-Culture---Bioprocess-Operations--Cell-Banking_202611-130730",
+    "company": "Genentech",
+    "role": "2027 Fall Intern - Pharma Technical Development - Cell Culture & Bioprocess Operations, Cell Banking",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T19:42:09.956909+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, Wireless Connectivity & AI Incubation Research",
+    "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T19:42:09.956909+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f",
+    "company": "Hypercubic",
+    "role": "Founding Software Engineer (Backend) - Intern",
+    "location": "San Francisco",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T19:42:09.956909+00:00"
   }
 ]
