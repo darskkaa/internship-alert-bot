@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09T12:02:06.781831+00:00",
+  "last_checked_utc": "2026-12-09T12:32:22.940778+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9718,6 +9718,7 @@
     "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Cybersecurity-Intern---3_REQ-10123437",
     "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Cybersecurity-Intern_REQ-10125117",
     "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Data-Scientist-Intern_REQ-10123773",
+    "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Design---Research---Internship_REQ-10125560",
     "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/ESG-Risk-Internship_REQ-10121708",
     "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Intern-IT-Risk---Application-Security-Analyst_REQ-10125288",
     "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Internship-AI-for-ESG_REQ-10124904",
@@ -27930,6 +27931,7 @@
     "ing cybersecurity intern 2",
     "ing cybersecurity intern 3",
     "ing data scientist intern",
+    "ing design research internship",
     "ing esg risk internship",
     "ing intern in risk hub model development department",
     "ing intern it risk application security analyst",
@@ -38840,6 +38842,7 @@
     "job:workday:ing:cybersecurity-intern---3_req-10123437",
     "job:workday:ing:cybersecurity-intern_req-10125117",
     "job:workday:ing:data-scientist-intern_req-10123773",
+    "job:workday:ing:design---research---internship_req-10125560",
     "job:workday:ing:esg-risk-internship_req-10121708",
     "job:workday:ing:intern-in-risk-hub-model-development-department_req-10123138-1",
     "job:workday:ing:intern-it-risk---application-security-analyst_req-10125288",
