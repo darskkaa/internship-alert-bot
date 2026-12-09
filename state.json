@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09T20:12:13.606685+00:00",
+  "last_checked_utc": "2026-12-09T20:22:11.632394+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19275,6 +19275,7 @@
     "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2027-Summer-Associate---Quantitative-Rotation-Program_R_1508352",
     "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2027-Summer-Graduate-Leadership-Internship-Program---Retail-Distribution_R_1508518-1",
     "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2027-Summer-Internship-Graduate-Leadership-Program--Consumer-Deposit-and-Payment-Products_R_1508783",
+    "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772",
     "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Cyber-Security-Co-op-Intern---JEDI-Partnership_R_1512330",
     "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Equity-Research-Intern-Co-op_R_1515835",
     "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Risk-Management---Market-Risk--Interest-Rate-Risk-and-P-L-Attribution---Intern---Co-Op_R_1522539-1",
@@ -42930,6 +42931,7 @@
     "job:workday:tcenergy:intern--predictive-insights---real-time-monitoring---analytics_jr-10912",
     "job:workday:tcenergy:intern--work-management-capabilities---platforms_jr-10951",
     "job:workday:tcenergy:student-intern--engineering_jr-10738",
+    "job:workday:td:ai2-data-science-intern-co-op--summer-2027-_r_1508772",
     "job:workday:td:cyber-security-co-op-intern---jedi-partnership_r_1512330",
     "job:workday:td:equity-research-intern-co-op_r_1515835",
     "job:workday:td:risk-management---market-risk--interest-rate-risk-and-p-l-attribution---intern---co-op_r_1522539-1",
@@ -50564,6 +50566,7 @@
     "td bank 2027 summer internship program global technology solutions quality engineer",
     "td bank 2027 summer internship program global technology solutions software engineer swe",
     "td bank 2027 summer internship program risk",
+    "td bank ai2 data science interncoop summer 2027",
     "td bank cyber security coopintern jedi partnership",
     "td bank data analyst intern global technology solutions",
     "td bank data engineer intern global technology solutions",

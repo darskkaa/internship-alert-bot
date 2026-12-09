@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Melville_NY/PhD-Intern--6G-RAN-Research_REQ26-1179",
-    "company": "Interdigital",
-    "role": "Ph.D. Intern, 6G RAN Research",
-    "location": "3 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T15:12:11.864888+00:00"
-  },
-  {
     "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/R-D-Analytical-Chemistry-Intern---PFAS-Research_JR-129778",
     "company": "State of North Carolina",
     "role": "R&D Analytical Chemistry Intern \u2013 PFAS Research",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T20:12:13.575204+00:00"
+  },
+  {
+    "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772",
+    "company": "TD Bank",
+    "role": "AI2 Data Science Intern/Co-op (SUMMER 2027)",
+    "location": "TD Terrace - 160 Front Street West Corporate, Toronto, Ontario",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T20:22:11.599766+00:00"
   }
 ]
