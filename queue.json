@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1",
-    "company": "University Corporation for Atmospheric Research",
-    "role": "Student Intern",
-    "location": "Remote in USA, Boulder, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
-    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
-    "company": "Applied Materials",
-    "role": "Systems Engineering Intern - Optics",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
     "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
     "company": "Crane Co.",
     "role": "Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T00:12:06.095082+00:00"
+  },
+  {
+    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459",
+    "company": "Amentum",
+    "role": "Intern - Digital & Logic Design Engineer Spring Intern",
+    "location": "US-AL-Huntsville",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T00:22:10.702200+00:00"
+  },
+  {
+    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Mechanical-Engineering-Summer-Intern_R0177443",
+    "company": "Amentum",
+    "role": "Mechanical Engineering Summer Intern",
+    "location": "US-TN-Tullahoma",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T00:22:10.702200+00:00"
   }
 ]
