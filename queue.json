@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165741529",
-    "company": "Robert Bosch Venture Capital",
-    "role": "Logistics Technical Writing Internship",
-    "location": "Pineville, NC, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T12:52:07.888018+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
-    "company": "Nokia",
-    "role": "Passive Optical Network Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T13:52:23.436695+00:00"
-  },
-  {
     "apply_url": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Melville_NY/PhD-Intern--6G-RAN-Research_REQ26-1179",
     "company": "Interdigital",
     "role": "Ph.D. Intern, 6G RAN Research",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T19:52:14.083663+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909",
+    "company": "Renesas Electronics",
+    "role": "Failure Analysis Engineering Intern",
+    "location": "Palm Bay, Florida, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T20:12:13.575204+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017350026",
+    "company": "AbbVie",
+    "role": "2027 Analytical R&D Intern - Peptide Analytical Science (PhD)",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T20:12:13.575204+00:00"
   }
 ]
