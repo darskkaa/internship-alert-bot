@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-09T02:41:20.994855+00:00",
+  "last_checked_utc": "2026-12-09T02:42:29.141692+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16522,6 +16522,7 @@
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Manufacturing-Engineer-Intern--Commerce-CA_R10259976",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Stress-Analysis-and-Tooling-Design-Engineer-Intern---Commerce-CA_R10257184",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Edwards-AFB/XMLNAME-2027-Propulsion-Test-Engineer-Intern---Edwards-AFB-CA_R10261436",
+    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-El-Segundo/XMLNAME-2027-Intern-Industrial-Security_R10263244",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Goleta/XMLNAME-2027-Manufacturing-Engineer-Intern--Goleta-CA_R10262414",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Mgr-Electronics-Engineering-1---Ground-Systems-Intern-Development-Manager_R10256522",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2026-Mechanical-Engineer-Intern---Manhattan-Beach-CA_R10255821",
@@ -40595,6 +40596,7 @@
     "job:workday:ngc:xmlname-2027-intern-engineer---product-support_r10258530",
     "job:workday:ngc:xmlname-2027-intern-engineer---product-support_r10260078",
     "job:workday:ngc:xmlname-2027-intern-industrial-security_r10257954",
+    "job:workday:ngc:xmlname-2027-intern-industrial-security_r10263244",
     "job:workday:ngc:xmlname-2027-intern-optical-engineer---redondo-beach-ca_r10254063",
     "job:workday:ngc:xmlname-2027-intern-product-support---data-scientist_r10258679",
     "job:workday:ngc:xmlname-2027-intern-software-engineer_r10242395",
