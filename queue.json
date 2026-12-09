@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1",
-    "company": "Cadence Design Systems",
-    "role": "Intern Design Engineering",
-    "location": "Nanjing",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-06T17:25:35.218283+00:00"
-  },
-  {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710",
-    "company": "Philips",
-    "role": "Service Operations Intern",
-    "location": "Bedford, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-06T23:35:48.577593+00:00"
-  },
-  {
     "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
     "company": "RTX",
     "role": "Statistics & Data Analytics Intern - Summer 2027",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T19:22:08.977056+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311",
+    "company": "ASML",
+    "role": "Internship - DevOps AI Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T19:32:23.478313+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017349156",
+    "company": "AbbVie",
+    "role": "2027 Computational Chemistry Intern (PhD)",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T19:32:23.478313+00:00"
   }
 ]
