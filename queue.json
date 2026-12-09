@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
-    "company": "Xometry",
-    "role": "Marketing Analytics Intern",
-    "location": "Lexington, KY, North Bethesda, MD",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:41:22.994111+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
-    "company": "TerraPower",
-    "role": "AI Developer Intern - HR Technology & Workforce Intelligence",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:41:22.994111+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
     "company": "TerraPower",
     "role": "AI Developer Intern - Finance",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T12:32:22.908871+00:00"
+  },
+  {
+    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684",
+    "company": "QTS",
+    "role": "Summer 2027 Internship: Software Product Development Team",
+    "location": "US VA Ashburn 3 DC2",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:02:12.285000+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017337926",
+    "company": "AbbVie",
+    "role": "2027 Technical Operations Intern - Drug Product Pilot Plant",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:02:12.285000+00:00"
   }
 ]
