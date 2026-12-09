@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/ACC-Research---Compliance-Intern_JR-129669",
-    "company": "State of North Carolina",
-    "role": "ACC Research & Compliance Intern",
-    "location": "Wake County, NC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T15:32:35.129013+00:00"
-  },
-  {
     "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/DNCR-Risk-and-Resilience-Assessment-Intern_JR-129676",
     "company": "State of North Carolina",
     "role": "DNCR Risk and Resilience Assessment Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T22:22:06.514215+00:00"
+  },
+  {
+    "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Quantitative-Pharmacology---Pharmacometrics---Intern_R412399",
+    "company": "Merck",
+    "role": "2027 Future Talent Program \u2013 Quantitative Pharmacology & Pharmacometrics \u2013 Intern",
+    "location": "3 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T22:42:07.733588+00:00"
   }
 ]
