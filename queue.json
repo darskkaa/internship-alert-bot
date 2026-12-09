@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650",
-    "company": "State of North Carolina",
-    "role": "Environmental Science Intern",
-    "location": "Wake County, NC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T15:32:35.129013+00:00"
-  },
-  {
     "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/ACC-Research---Compliance-Intern_JR-129669",
     "company": "State of North Carolina",
     "role": "ACC Research & Compliance Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T21:42:06.236485+00:00"
+  },
+  {
+    "apply_url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Ciudad-Juarez/EID-Intern---AME-Engineering_R4050536",
+    "company": "GE Healthcare",
+    "role": "EID Intern / AME Engineering",
+    "location": "Ciudad Juarez",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T22:22:06.514215+00:00"
   }
 ]
