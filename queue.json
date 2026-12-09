@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
-    "company": "Crane Co.",
-    "role": "Software Engineer Intern",
-    "location": "Lynnwood, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009",
-    "company": "Ambiq",
-    "role": "Verification Engineer Intern",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009",
-    "company": "Tactile Medical",
-    "role": "Data Analytics Intern - Enablement",
-    "location": "Minneapolis, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:11:22.240020+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
     "company": "Tactile Medical",
     "role": "Digital Firmware Engineer Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T00:22:10.702200+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
+    "company": "NVIDIA",
+    "role": "Research Intern - Monai-Physio",
+    "location": "Durham, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T00:42:15.952524+00:00"
+  },
+  {
+    "apply_url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
+    "company": "FieldPulse",
+    "role": "AI Product Manager Intern",
+    "location": "Dallas, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T00:42:15.952524+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
+    "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T00:42:15.952524+00:00"
   }
 ]
