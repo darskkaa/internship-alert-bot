@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
-    "company": "TerraPower",
-    "role": "Digital Twin Developer Intern",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:41:22.994111+00:00"
-  },
-  {
-    "apply_url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Infrastructure-and-DevOps-Engineer--Intern_R03546",
-    "company": "Altera Corporation",
-    "role": "Infrastructure and DevOps Engineer- Intern",
-    "location": "Toronto, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:51:12.680882+00:00"
-  },
-  {
-    "apply_url": "https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Embedded-Solutions-Intern_R03581",
-    "company": "Altera Corporation",
-    "role": "Embedded Solutions-Intern",
-    "location": "San Jose, California, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T00:51:12.680882+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Electrical-Engineering-Intern--Microgrids_JR-25723",
-    "company": "Bloom Energy",
-    "role": "Electrical Engineering Intern, Microgrids",
-    "location": "Fremont, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T01:21:20.961698+00:00"
-  },
-  {
-    "apply_url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
-    "company": "Tencent",
-    "role": "Large Model Algorithm Researcher Intern",
-    "location": "US-California-Palo Alto",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T01:41:14.178535+00:00"
-  },
-  {
     "apply_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
     "company": "Snap",
     "role": "Research Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T15:22:11.379988+00:00"
+  },
+  {
+    "apply_url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743",
+    "company": "Sallie Mae",
+    "role": "College Intern - Product Management - Student Lending",
+    "location": "Newark, DE",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:34:56.118866+00:00"
+  },
+  {
+    "apply_url": "https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us",
+    "company": "Schneider Electric",
+    "role": "Firmware/Software Engineer Intern",
+    "location": "Cedar Rapids, IA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:34:56.118866+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
+    "company": "iCapital Network",
+    "role": "Post-Investments Technology Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:34:56.118866+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002",
+    "company": "iCapital Network",
+    "role": "Business Solutions Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:34:56.118866+00:00"
+  },
+  {
+    "apply_url": "https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us",
+    "company": "Schneider Electric",
+    "role": "Electrical Engineer Intern",
+    "location": "Cedar Rapids, IA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:34:56.118866+00:00"
   }
 ]
