@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/R-D-Analytical-Chemistry-Intern---PFAS-Research_JR-129778",
-    "company": "State of North Carolina",
-    "role": "R&D Analytical Chemistry Intern \u2013 PFAS Research",
-    "location": "Wake County, NC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T15:22:26.795683+00:00"
-  },
-  {
     "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Natural-Sciences-Communication-Specialist---Intern_JR-129609",
     "company": "State of North Carolina",
     "role": "Natural Sciences Communication Specialist - Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T20:22:11.599766+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190",
+    "company": "Renesas Electronics",
+    "role": "Reliability Stress Lab Engineering Intern",
+    "location": "Palm Bay, Florida, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T20:32:15.717297+00:00"
   }
 ]
