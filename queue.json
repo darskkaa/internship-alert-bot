@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
-    "company": "Tactile Medical",
-    "role": "Payer Relations Intern",
-    "location": "Minneapolis, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T09:41:12.494415+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
     "company": "Seven Research",
     "role": "Machine Learning Engineer - Summer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T17:12:07.454813+00:00"
+  },
+  {
+    "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Supply-Planning---Analytics-Intern_1213085",
+    "company": "Hewlett Packard Enterprise",
+    "role": "Supply Planning & Analytics Intern",
+    "location": "Sunnyvale, California, United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T17:32:25.166387+00:00"
   }
 ]
