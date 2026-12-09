@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
-    "company": "Snap",
-    "role": "Research Intern",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T02:41:16.158962+00:00"
-  },
-  {
-    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
-    "company": "Applied Materials",
-    "role": "Product Line Management Intern",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T02:41:16.158962+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
-    "company": "Starfish Space",
-    "role": "Software Engineer Intern",
-    "location": "Tukwila, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T02:41:16.158962+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
-    "company": "TerraPower",
-    "role": "Operations Technical Data Intern",
-    "location": "Everett, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-05T02:41:16.158962+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
     "company": "NVIDIA",
     "role": "Agentic AI Engineer Intern - Summer 2027",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-09T15:34:56.118866+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5",
+    "company": "Persona AI",
+    "role": "Intern, Data Collection Engineer",
+    "location": "Houston, TX",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:52:16.634747+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38",
+    "company": "Persona AI",
+    "role": "Intern, Perception Engineer",
+    "location": "Pensacola, FL or Houston, TX ",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:52:16.634747+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/persona.ai/c371a67f-7d0e-4249-9ed0-4beb47088369",
+    "company": "Persona AI",
+    "role": "Intern, Mechanical Engineer",
+    "location": "Pensacola, FL or Houston, TX ",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:52:16.634747+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb",
+    "company": "Persona AI",
+    "role": "Intern, Reinforcement Learning Engineer",
+    "location": "Pensacola, FL or Houston, TX ",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-09T15:52:16.634747+00:00"
   }
 ]
