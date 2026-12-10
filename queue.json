@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
-    "company": "KLA",
-    "role": "AI/ML Engineering Intern \u2013 Model Evaluation, Scalability & Agentic AI",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T18:52:20.834531+00:00"
-  },
-  {
-    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/M365-SharePoint-Engineer_JR0000046139-2",
-    "company": "Marmon Holdings",
-    "role": "M365 SharePoint Engineer-Intern",
-    "location": "Chicago, IL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T19:12:24.718126+00:00"
-  },
-  {
     "apply_url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255",
     "company": "Torch Technologies",
     "role": "Electrical Engineering Intern \u2013 Summer 2027 \u2013 Returning Interns Only",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T02:32:08.437520+00:00"
+  },
+  {
+    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
+    "company": "AstraZeneca",
+    "role": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T02:42:09.837356+00:00"
+  },
+  {
+    "apply_url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361",
+    "company": "Standard Aero",
+    "role": "Data Analyst Intern",
+    "location": "Winnipeg, MB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T02:42:09.837356+00:00"
   }
 ]
