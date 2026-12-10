@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026",
-    "company": "3M",
-    "role": "Reliability Engineer Intern (Mechanical Engineering Intern)",
-    "location": "US, Minnesota, Maplewood",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T23:12:13.905058+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
     "company": "XPENG Motors",
     "role": "Research Scientist Intern \u2014 Foundation Models, World Models, and Closed-Loop RL",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T16:12:18.547944+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166486219",
+    "company": "AECOM",
+    "role": "Structural Dam Safety Engineer Intern",
+    "location": "Germantown, MD, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:22:22.058636+00:00"
   }
 ]
