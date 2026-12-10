@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T03:42:10.190774+00:00",
+  "last_checked_utc": "2026-12-10T04:22:13.500959+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2322,6 +2322,7 @@
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Healthcare-Algorithms-Research-Intern_R268370",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Wet-Lab-Sensor-Research-Co-Op_R268534-1",
+    "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R265319-1",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/AI-ML-Engineer-Intern_R265579",
@@ -21957,6 +21958,7 @@
     "analog devices information technology intern",
     "analog devices machine learning for computational sensing research intern",
     "analog devices manufacturing engineer intern",
+    "analog devices manufacturing test engineering intern",
     "analog devices mechanical engineer advanced robotics intern",
     "analog devices mechatronics engineering intern",
     "analog devices mixed signal engineer intern",
@@ -34775,6 +34777,7 @@
     "job:workday:analogdevices:information-technology-intern_r269552",
     "job:workday:analogdevices:machine-learning-for-computational-sensing-research-intern_r268371",
     "job:workday:analogdevices:manufacturing-engineer-intern_r265301",
+    "job:workday:analogdevices:manufacturing-test-engineering-intern_r269924",
     "job:workday:analogdevices:mechanical-engineer---advanced-robotics-intern_r268505",
     "job:workday:analogdevices:mechatronics-engineering-intern_r268831",
     "job:workday:analogdevices:mixed-signal-engineer-intern_r265299",
