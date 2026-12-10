@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T21:32:11.192108+00:00",
+  "last_checked_utc": "2026-12-10T21:42:10.414640+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -10607,6 +10607,7 @@
     "https://job-boards.greenhouse.io/celonis/jobs/8002255003?gh_jid=8002255003",
     "https://job-boards.greenhouse.io/celonis/jobs/8005202003?gh_jid=8005202003",
     "https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003",
+    "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
     "https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4314577009",
     "https://job-boards.greenhouse.io/chaosindustries/jobs/5226632007",
     "https://job-boards.greenhouse.io/chaosindustries/jobs/5226636007",
@@ -31320,6 +31321,7 @@
     "job:greenhouse:8224729",
     "job:greenhouse:8224746",
     "job:greenhouse:8224900",
+    "job:greenhouse:8225282003",
     "job:greenhouse:8226602",
     "job:greenhouse:8226608",
     "job:greenhouse:8227411",
