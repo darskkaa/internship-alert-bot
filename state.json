@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T19:12:23.436376+00:00",
+  "last_checked_utc": "2026-12-10T19:22:16.378293+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -10114,6 +10114,7 @@
     "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512",
     "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Intern-Ugrad-Tech-US-CA_WD30286070",
     "https://jci.wd5.myworkdayjobs.com/JCI/job/Rocky-Hill-Connecticut-United-States-of-America/Best-Sales-Intern---Fire-Systems_WD30285034",
+    "https://jci.wd5.myworkdayjobs.com/JCI/job/Roswell-Georgia-United-States-of-America/Life-Safety-Fire-Systems-Sales-Representative-Intern_WD30287048",
     "https://jci.wd5.myworkdayjobs.com/JCI/job/Salem-Virginia-United-States-of-America/Software-Controls-Engineering-Grad-Intern_WD30278205-1",
     "https://jci.wd5.myworkdayjobs.com/JCI/job/Waynesboro-Pennsylvania-United-States-of-America/Computer-Science-CAD-Intern_WD30285046",
     "https://jci.wd5.myworkdayjobs.com/JCI/job/Waynesboro-Pennsylvania-United-States-of-America/Mechanical-Engineering-Intern---Compressor-Team_WD30285226",
@@ -39502,6 +39503,7 @@
     "job:workday:jci:hvac-control-systems-engineering-intern_wd30282523",
     "job:workday:jci:hvac-controls-systems-intern_wd30282521-1",
     "job:workday:jci:intern-ugrad-tech-us-ca_wd30286070",
+    "job:workday:jci:life-safety-fire-systems-sales-representative-intern_wd30287048",
     "job:workday:jci:manufacturing-engineering-co-op_eb00075406",
     "job:workday:jci:mechanical-engineering-co-op_eb00075405",
     "job:workday:jci:mechanical-engineering-intern---compressor-team_wd30285226",
@@ -44197,6 +44199,7 @@
     "johnson controls digital engineering intern",
     "johnson controls hvac control systems engineering intern",
     "johnson controls hvac controls systems intern",
+    "johnson controls life safety fire systems sales representative intern",
     "johnson controls manufacturing engineering coop",
     "johnson controls mechanical engineering coop",
     "johnson controls mechanical engineering intern",

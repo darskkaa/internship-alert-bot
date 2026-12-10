@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
-    "company": "Smartsheet",
-    "role": "Software Engineering Intern - Table Team",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004",
     "company": "HeartFlow",
     "role": "Software Development Intern - Reporting and Visualization",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T19:02:09.363949+00:00"
+  },
+  {
+    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Roswell-Georgia-United-States-of-America/Life-Safety-Fire-Systems-Sales-Representative-Intern_WD30287048",
+    "company": "Johnson Controls",
+    "role": "Life Safety Fire Systems Sales Representative Intern",
+    "location": "Roswell-Georgia-United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T19:22:16.352281+00:00"
   }
 ]
