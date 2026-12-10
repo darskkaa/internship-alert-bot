@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Year-Round----Engineered-Wood--Roll-to-Roll-Processing--and-Latex-Report-Writing---Chemist-Mechanical-Engineer-Civil-Engineer_R14650",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate Intern (Year-Round) \u2013 Engineered Wood, Roll-to-Roll Processing, and Latex Report Writing \u2013 Chemist/Mechanical Engineer/Civil Engineer",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T21:12:13.082692+00:00"
-  },
-  {
     "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Tewkesbury-GBR/Systems-Engineering-Intern_R-26-21773-1",
     "company": "Moog",
     "role": "Systems Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T10:52:04.802175+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Hyderabad/Power-Systems-Intern_R5049954-1",
+    "company": "GE Vernova",
+    "role": "Power Systems Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T11:12:11.678252+00:00"
   }
 ]
