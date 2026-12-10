@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Rexdale-Ontario/Automation---Maintenance-Engineering-Co-op-Student-1_R17137",
-    "company": "Menasha Corporation",
-    "role": "Automation & Maintenance Engineering Co-op Student-1",
-    "location": "Rexdale, Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T21:42:06.349272+00:00"
-  },
-  {
     "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114434",
     "company": "Arconic",
     "role": "Electrical Engineer Intern- Returning to Davenport Works",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T12:02:10.691138+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166437289",
+    "company": "AECOM",
+    "role": "Engineering Intern - Environment & Sustainability",
+    "location": "Mississauga, ON, Canada",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T12:42:10.407213+00:00"
   }
 ]
