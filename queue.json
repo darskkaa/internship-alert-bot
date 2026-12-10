@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/SkillBridge-Internships--Active-Duty-or-EOS-Applicants-Only----Engineering-Technician---4_R10263181",
-    "company": "Northrop Grumman",
-    "role": "SkillBridge Internships (Active Duty or EOS Applicants Only) - Engineering Technician \u2013 4",
-    "location": "United States-Arizona-Chandler",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T18:32:28.157088+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Manching/intern--d-f-m---AI-Driven-Aerodynamic-Simulations_JR10460263",
-    "company": "Airbus",
-    "role": "intern (d/f/m)  AI-Driven Aerodynamic Simulations",
-    "location": "Manching",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T18:32:28.157088+00:00"
-  },
-  {
     "apply_url": "https://flowserve.wd1.myworkdayjobs.com/applied/job/Kalamazoo-Michigan-US/Product-Development-Engineering-Intern_R-22041",
     "company": "Flowserve",
     "role": "Product Development Engineering Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T01:42:14.854356+00:00"
+  },
+  {
+    "apply_url": "https://masco.wd1.myworkdayjobs.com/Masco/job/US---Indiana---Indianapolis/Mechanical-Engineer-Co-Op_REQ55060",
+    "company": "Masco",
+    "role": "Mechanical Engineer Co-Op",
+    "location": "US - Indiana - Indianapolis",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T02:12:15.915946+00:00"
+  },
+  {
+    "apply_url": "https://masco.wd1.myworkdayjobs.com/deltafaucet/job/US---Indiana---Indianapolis/Mechanical-Engineer-Co-Op_REQ55060-1",
+    "company": "Delta Faucet",
+    "role": "Mechanical Engineer Co-Op",
+    "location": "US - Indiana - Indianapolis",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T02:12:15.915946+00:00"
   }
 ]
