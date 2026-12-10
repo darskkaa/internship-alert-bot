@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T19:32:23.866101+00:00",
+  "last_checked_utc": "2026-12-10T19:42:07.480429+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16102,6 +16102,7 @@
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Alsip-Illinois/Engineering-Intern_R16631",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535",
+    "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Pricing-Data-Governance-Intern_R16565-1",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Rexdale-Ontario/Automation---Maintenance-Engineering-Co-op-Student-1_R17137",
@@ -40436,6 +40437,7 @@
     "job:workday:menasha:data-analytics-intern_r16535",
     "job:workday:menasha:engineering-intern_r16631",
     "job:workday:menasha:engineering-student-intern_r13573",
+    "job:workday:menasha:industrial-engineering-intern_r16684",
     "job:workday:menasha:pricing-data-governance-intern_r16565-1",
     "job:workday:menasha:supply-chain-analytics-intern_r16455-1",
     "job:workday:meredith:cloud-platform-engineering-intern_jr15684",
@@ -45558,6 +45560,7 @@
     "menasha corporation data analytics intern",
     "menasha corporation engineering intern",
     "menasha corporation engineering student intern",
+    "menasha corporation industrial engineering intern",
     "menasha corporation pricing data governance intern",
     "menasha corporation supply chain analytics intern",
     "merchants bank of indiana business technology intern application development",
