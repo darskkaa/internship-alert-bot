@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004",
-    "company": "HeartFlow",
-    "role": "Software Development Intern - Reporting and Visualization",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
-    "company": "MerQube",
-    "role": "Financial Engineering Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
-    "apply_url": "https://uop.avature.net/careers/JobDetail/26100",
-    "company": "University of Phoenix",
-    "role": "Application Engineer Intern",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
-    "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297",
-    "company": "Bristol Myers Squibb",
-    "role": "Deep Learning & Foundation Models for Drug Discovery Intern",
-    "location": "Cambridge, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:42:07.547387+00:00"
-  },
-  {
-    "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
-    "company": "Bristol Myers Squibb",
-    "role": "Data Science Intern - Data Science - Pharmacometric Programming",
-    "location": "Cambridge, MA, Princeton, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:42:07.547387+00:00"
-  },
-  {
     "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
     "company": "Boston Dynamics",
     "role": "Platform Electrical Engineer Co-op",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T19:22:16.352281+00:00"
+  },
+  {
+    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Alsip-Illinois/Engineering-Intern_R16631",
+    "company": "Menasha Corporation",
+    "role": "Engineering Intern",
+    "location": "Alsip, Illinois",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T19:32:23.828603+00:00"
+  },
+  {
+    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500",
+    "company": "Menasha Corporation",
+    "role": "Data Analyst Intern",
+    "location": "Neenah, Wisconsin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T19:32:23.828603+00:00"
+  },
+  {
+    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535",
+    "company": "Menasha Corporation",
+    "role": "Data Analytics Intern",
+    "location": "Neenah, Wisconsin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T19:32:23.828603+00:00"
+  },
+  {
+    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1",
+    "company": "Menasha Corporation",
+    "role": "Supply Chain Analytics Intern",
+    "location": "Neenah, Wisconsin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T19:32:23.828603+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166520178",
+    "company": "AECOM",
+    "role": "Dam Safety Engineering Intern",
+    "location": "Germantown, MD, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T19:32:23.828603+00:00"
   }
 ]
