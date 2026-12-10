@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294",
-    "company": "Roche",
-    "role": "Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz)",
-    "location": "Rotkreuz",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T06:02:11.784703+00:00"
-  },
-  {
     "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1",
     "company": "KLA Corporation",
     "role": "AI/ML Engineering Intern \u2013 Model Evaluation, Scalability & Agentic AI",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T20:52:08.966244+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166534258",
+    "company": "AECOM",
+    "role": "Environmental Science Intern",
+    "location": "Mississauga, ON, Canada",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T21:12:11.036011+00:00"
   }
 ]
