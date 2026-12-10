@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T16:52:13.849652+00:00",
+  "last_checked_utc": "2026-12-10T17:02:24.438842+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16594,6 +16594,7 @@
     "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894",
     "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893",
     "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650",
+    "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736",
     "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/IT-Service-Desk-Intern_JR-125278",
     "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Information-Systems-Audit-Intern_JR-125336",
     "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Natural-Science-Internship_JR-129613",
@@ -40856,6 +40857,7 @@
     "job:workday:nc:geographic-information-system-gis-intern_jr-129706",
     "job:workday:nc:groundwater-quality-data---visualization-intern_jr-129687",
     "job:workday:nc:historical-data-manager-intern_jr-129682",
+    "job:workday:nc:historical-resources-internship_jr-129736",
     "job:workday:nc:information-systems-audit-intern_jr-125336",
     "job:workday:nc:it-service-desk-intern_jr-125278",
     "job:workday:nc:museum-of-natural-science-internship_jr-129613",
@@ -50533,6 +50535,7 @@
     "state of north carolina economic research intern",
     "state of north carolina energy infrastructure intern",
     "state of north carolina environmental science intern",
+    "state of north carolina from pixels to populations using computer vision and camera traps to track mammal reproduction internship",
     "state of north carolina geographic information system gis intern",
     "state of north carolina geographic information system gis technician intern",
     "state of north carolina geographic information system intern",
