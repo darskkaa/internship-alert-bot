@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017282886",
-    "company": "AbbVie",
-    "role": "2027 Drug Product Design and Development Intern (PhD)",
-    "location": "North Chicago, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T17:22:13.364467+00:00"
-  },
-  {
-    "apply_url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/298994",
-    "company": "Dell Technologies",
-    "role": "OEM Solutions Sales Engineering Undergraduate Intern",
-    "location": "TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T17:42:12.031503+00:00"
-  },
-  {
     "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797",
     "company": "Nokia",
     "role": "Bell Labs Platform & ASIC Research Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T00:12:10.187351+00:00"
+  },
+  {
+    "apply_url": "https://careers.viasat.com/jobs/13019?icims=1&lang=en-us",
+    "company": "ViaSat",
+    "role": "Full-Stack Software Engineer Intern",
+    "location": "Carlsbad, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T00:42:08.287866+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315",
+    "company": "Smartsheet",
+    "role": "Product Management Intern - Vsactual Team",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T00:42:08.287866+00:00"
   }
 ]
