@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Alajuela/Manufacturing-Engineering-Support-Intern_596323",
-    "company": "Philips",
-    "role": "Manufacturing Engineering Support Intern",
-    "location": "Alajuela",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:42:20.351018+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
-    "company": "G2",
-    "role": "AI Engineering Intern",
-    "location": "Chicago, IL",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:52:04.809392+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
-    "company": "Nokia",
-    "role": "Optics Mfg Industrial Engineering Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T23:02:07.750602+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262",
-    "company": "Northrop Grumman",
-    "role": "2027 AI and Data Analyst Intern - Falls Church VA",
-    "location": "United States-Virginia-Falls Church",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T23:12:13.905058+00:00"
-  },
-  {
     "apply_url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026",
     "company": "3M",
     "role": "Reliability Engineer Intern (Mechanical Engineering Intern)",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T15:42:24.918640+00:00"
+  },
+  {
+    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196",
+    "company": "Johnson Controls",
+    "role": "Software Engineer Intern",
+    "location": "Glendale, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:12:18.547944+00:00"
+  },
+  {
+    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
+    "company": "Draper",
+    "role": "Software Engineering Intern",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:12:18.547944+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752",
+    "company": "Royal Bank of Canada",
+    "role": "Wealth Management Technology/Developer Intern",
+    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:12:18.547944+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply",
+    "company": "ClearEdge",
+    "role": "Software Engineer Intern - Artificial Intelligence/Machine Learning",
+    "location": "Annapolis Junction, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:12:18.547944+00:00"
   }
 ]
