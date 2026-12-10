@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017292445",
-    "company": "AbbVie",
-    "role": "RDQA External Partner Oversight Intern",
-    "location": "North Chicago, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T23:42:05.493669+00:00"
-  },
-  {
-    "apply_url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
-    "company": "Firefly Aerospace",
-    "role": "Electrical Engineer Intern",
-    "location": "Cedar Park, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
-    "apply_url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-    "company": "Firefly Aerospace",
-    "role": "Software Engineering Intern",
-    "location": "Cedar Park, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true",
-    "company": "Austin Sensing Company",
-    "role": "R&D Special Projects Engineer Intern",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true",
     "company": "Austin Sensing Company",
     "role": "Electrical Engineer Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T17:42:12.180356+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/Factory-Enablement-Engineering-Intern--Summer-2027-_01893911",
+    "company": "RTX",
+    "role": "Factory Enablement Engineering Intern (Summer 2027)",
+    "location": "US-IA-CEDAR RAPIDS-108 ~ 400 Collins Rd NE ~ BLDG 108",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T17:52:10.354571+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Padappai/Intern-1-Materials-Management-Engineer_R5058337-1",
+    "company": "GE Vernova",
+    "role": "Intern-1 Materials Management Engineer",
+    "location": "Padappai",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T17:52:10.354571+00:00"
+  },
+  {
+    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794",
+    "company": "Micron Technology",
+    "role": "Intern - DRAM Product Engineer",
+    "location": "Boise, ID - Main Site",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T17:52:10.354571+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645",
+    "company": "Contoro",
+    "role": "Robotics Engineer Intern, Mechanical",
+    "location": "Austin, TX",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T17:52:10.354571+00:00"
   }
 ]
