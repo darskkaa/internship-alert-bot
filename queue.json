@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Reliability-Intern_2604618",
-    "company": "Marvell",
-    "role": "Optical Reliability Engineering Intern",
-    "location": "Hsinchu City",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T09:42:07.708928+00:00"
-  },
-  {
     "apply_url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
     "company": "Nestle",
     "role": "Ecommerce Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T23:22:12.528107+00:00"
+  },
+  {
+    "apply_url": "https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Atlanta-GA/XMLNAME-2027-Summer-Intern--Digital---AI-Transformation-Intern_R-116556",
+    "company": "Assurant",
+    "role": "2027 Summer Intern: Digital & AI Transformation Intern",
+    "location": "Atlanta, GA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:32:09.798865+00:00"
   }
 ]

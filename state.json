@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T23:22:12.559974+00:00",
+  "last_checked_utc": "2026-12-10T23:32:09.832763+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2736,6 +2736,7 @@
     "https://associatedbank.wd1.myworkdayjobs.com/en-US/external_careers/job/Milwaukee-111-Kilbourn/XMLNAME-2027-Corporate-Intern---Product-Development_JR106518",
     "https://associatedbank.wd1.myworkdayjobs.com/en-US/external_careers/job/Minneapolis-80-8th-43rd-Floor/XMLNAME-2027-Corporate-Internship---Artificial-Intelligence--Corp---Commercial-Banking-_JR106672",
     "https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Atlanta-GA/Summer-2027-Intern--Software-Engineering-Intern_R-115727-1",
+    "https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Atlanta-GA/XMLNAME-2027-Summer-Intern--Digital---AI-Transformation-Intern_R-116556",
     "https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Illinois-Virtual/Summer-2027-Intern--Data-Support-Analyst_R-115717",
     "https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/United-States-Virtual/Summer-2027-Intern--Product-Analyst-Intern---Housing_R-115659",
     "https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/Atlanta-GA/Digital---AI-Transformation-Intern-1_R-115202",
@@ -22557,6 +22558,7 @@
     "associated bank corporate intern digital delivery artificial intelligence",
     "associated bank corporate intern product development",
     "associated bank corporate internship artificial intelligence corp commercial banking",
+    "assurant 2027 summer intern digital ai transformation intern",
     "assurant ai and data science intern",
     "assurant data support analyst intern",
     "assurant digital ai transformation intern1",
@@ -35209,6 +35211,7 @@
     "job:workday:assurant:summer-2027-intern--product-analyst-intern---housing_r-115659",
     "job:workday:assurant:summer-2027-intern--software-engineering-intern_r-115727",
     "job:workday:assurant:summer-2027-intern--software-engineering-intern_r-115727-1",
+    "job:workday:assurant:xmlname-2027-summer-intern--digital---ai-transformation-intern_r-116556",
     "job:workday:astrazeneca:ai-business-support-specialist-intern_r-261993",
     "job:workday:astrazeneca:analytical-science-intern_r-263548",
     "job:workday:astrazeneca:biologics-engineering--computational-and-experimental-design-of-multispecific-antibodies-intern_r-264042",
