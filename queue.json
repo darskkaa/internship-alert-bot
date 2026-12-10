@@ -1,95 +1,5 @@
 [
   {
-    "apply_url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
-    "company": "Nestle",
-    "role": "Ecommerce Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T10:12:24.637341+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
-    "company": "Thorlabs",
-    "role": "Graduate Software Engineering Scholarship Programme Intern",
-    "location": "Ely, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T10:12:24.637341+00:00"
-  },
-  {
-    "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/User-Experience-Research-Intern_367193",
-    "company": "Signify",
-    "role": "User Experience Research Intern",
-    "location": "Eindhoven",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T10:32:04.711802+00:00"
-  },
-  {
-    "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Pune-India/Engineering-Intern_R26-9241",
-    "company": "Rockwell Automation",
-    "role": "Engineering Intern",
-    "location": "4 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T11:42:10.731261+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
-    "company": "Samsung",
-    "role": "Intern, Generative AI Software Engineer",
-    "location": "San Jose, California, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T12:22:08.972826+00:00"
-  },
-  {
-    "apply_url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/IT-Application-Intern_R21061",
-    "company": "ZOLL Medical Corporation",
-    "role": "IT Application Intern",
-    "location": "Pittsburgh, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T13:52:13.761434+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Machine-Learning---AI-Intern---Drug-Discovery--Basel--6-months-_202612-131127",
-    "company": "Roche",
-    "role": "Machine Learning & AI Intern \u2013 Drug Discovery (Basel, 6 months)",
-    "location": "Basel",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T13:52:13.761434+00:00"
-  },
-  {
-    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114435",
-    "company": "Arconic",
-    "role": "Electrical Engineer- Former Intern",
-    "location": "Davenport, IA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T14:12:07.944138+00:00"
-  },
-  {
-    "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland---Longford/Internship-Science_31155782",
-    "company": "Abbott",
-    "role": "Internship Science",
-    "location": "6 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T15:02:17.617330+00:00"
-  },
-  {
     "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
     "company": "Marmon Holdings",
     "role": "ERP Data Reporting Intern",
@@ -2998,5 +2908,95 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T23:32:09.798865+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546",
+    "company": "RTX",
+    "role": "Networking Research Engineer Intern",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
+  },
+  {
+    "apply_url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286",
+    "company": "Ciena",
+    "role": "Software Engineer Intern - Summer 2027",
+    "location": "Edinburgh, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
+  },
+  {
+    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
+    "company": "AstraZeneca",
+    "role": "Process Development AI & Data Science Engineer Intern",
+    "location": "Santa Monica, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
+  },
+  {
+    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1",
+    "company": "State of North Carolina",
+    "role": "Advancing GIS-Based Natural Resource Management for NC State Parks Intern",
+    "location": "North Carolina",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
+  },
+  {
+    "apply_url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883",
+    "company": "ABB",
+    "role": "Computer Engineering Intern",
+    "location": "Greenville, SC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
+    "company": "Smartsheet",
+    "role": "Software Engineer Intern - Resource Management Team",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
+  },
+  {
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+    "company": "Microsoft",
+    "role": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+    "location": "Redmond, WA, Mountain View, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
+  },
+  {
+    "apply_url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132",
+    "company": "Atlantic Health System",
+    "role": "Data Management Intern - Clinical Education",
+    "location": "Morristown, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0",
+    "company": "Southwest Power Pool",
+    "role": "IT Corporate Applications Internship - Programmer/Developer",
+    "location": "Little Rock, AR",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:42:07.958432+00:00"
   }
 ]
