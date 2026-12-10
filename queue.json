@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
-    "company": "NVIDIA",
-    "role": "Product Management MBA Intern",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T02:42:06.212658+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
-    "company": "Smartsheet",
-    "role": "Software Engineer Intern - Find Team",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T02:42:06.212658+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
-    "company": "Smartsheet",
-    "role": "Software Engineering Intern - Vsactual",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T02:42:06.212658+00:00"
-  },
-  {
-    "apply_url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Manufacturing-Sciences---Technology--MS-T-_R20250",
-    "company": "Moderna",
-    "role": "2027 Co-Op, Manufacturing Sciences & Technology (MS&T)",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T04:22:17.012287+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294",
     "company": "Roche",
     "role": "Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz)",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T20:42:08.949435+00:00"
+  },
+  {
+    "apply_url": "https://etyy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11913",
+    "company": "Kulicke & Soffa",
+    "role": "Intern, Electrical",
+    "location": "Fort Washington, PA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:52:08.966244+00:00"
+  },
+  {
+    "apply_url": "https://etyy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11893",
+    "company": "Kulicke & Soffa",
+    "role": "Intern, BB Process Engineering",
+    "location": "Fort Washington, PA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:52:08.966244+00:00"
+  },
+  {
+    "apply_url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1",
+    "company": "UMB",
+    "role": "Data Product Management Intern",
+    "location": "Kansas City MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:52:08.966244+00:00"
+  },
+  {
+    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326",
+    "company": "AstraZeneca",
+    "role": "Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization",
+    "location": "US - Gaithersburg - MD",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:52:08.966244+00:00"
   }
 ]
