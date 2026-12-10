@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269",
-    "company": "Veolia",
-    "role": "Quality Engineering Intern",
-    "location": "Boulder, CO, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T18:12:14.106985+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/SkillBridge-Internships--Active-Duty-or-EOS-Applicants-Only----Engineering-Technician---4_R10263181",
     "company": "Northrop Grumman",
     "role": "SkillBridge Internships (Active Duty or EOS Applicants Only) - Engineering Technician \u2013 4",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T01:32:18.384197+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/IT-Communications-Specialist-Intern--Undergraduate-Summer-2027-_1667726-1",
+    "company": "Centene",
+    "role": "IT Communications Specialist Intern (Undergraduate Summer 2027)",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T01:42:14.854356+00:00"
   }
 ]
