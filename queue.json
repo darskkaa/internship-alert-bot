@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
-    "company": "Smartsheet",
-    "role": "Product Management Intern - AI Experiences Team",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
     "company": "Smartsheet",
     "role": "Software Engineering Intern - Table Team",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T18:52:19.884061+00:00"
+  },
+  {
+    "apply_url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/PT-Research-Intern---Cantor-Lab--Spg--27-_REQ_0000084951-1",
+    "company": "PennState University",
+    "role": "PT Research Intern - Cantor Lab (Spg '27)",
+    "location": "Penn State University Park",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T19:02:09.363949+00:00"
   }
 ]
