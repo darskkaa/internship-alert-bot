@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Manufacturing-Engineering-Intern---San-Diego-CA_R10263238",
-    "company": "Northrop Grumman",
-    "role": "2027 Manufacturing Engineering Intern - San Diego CA",
-    "location": "United States-California-San Diego",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T21:12:13.082692+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Manufacturing-Process-Engineering-Intern---Rolling-Meadows-IL_R10263213",
     "company": "Northrop Grumman",
     "role": "2027 Manufacturing Process Engineering Intern - Rolling Meadows IL",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T08:02:17.925674+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688",
+    "company": "Nokia",
+    "role": "Quantum Information Research Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T10:22:02.875284+00:00"
   }
 ]
