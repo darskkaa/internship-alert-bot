@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T18:12:09.133262+00:00",
+  "last_checked_utc": "2026-12-10T18:22:17.439479+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20095,6 +20095,7 @@
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Product-Management-Intern--Data-and-AI-Team---Summer-2027_REF089881W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Software-Engineer--Intern---Foster-City-2027_REF088587W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Software-Engineer--Intern---Foster-City-2027_REF089875W-1",
+    "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF088591W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF089919W-1",
     "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W",
@@ -43809,6 +43810,7 @@
     "job:workday:visa:software-engineer-intern_ref090467w-1",
     "job:workday:visa:software-engineer-intern_ref090469w",
     "job:workday:visa:software-engineer-intern_ref090469w-1",
+    "job:workday:visa:staff-research-scientist--intern---phd-quantum-security--communications--and-or-networking_ref091614w-1",
     "job:workday:visa:systems-engineer-intern---summer-2027--austin--tx_ref091124w-1",
     "job:workday:visa:technical-product-project-management-intern---2027--highlands-ranch--co_ref089905w-2",
     "job:workday:visa:vca-intern--ids-_ref086121w",
@@ -52574,6 +52576,7 @@
     "visa software engineer intern foster city 2027",
     "visa software engineer intern highlands ranch co 2027",
     "visa software engineer intern sophomore internship program",
+    "visa staff research scientist intern phd quantum security communications andor networking",
     "visa systems engineer intern summer 2027 austin tx",
     "visa technical productproject management intern 2027 highlands ranch co",
     "vishay intertechnology interncoop engineering",
