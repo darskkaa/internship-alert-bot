@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267",
-    "company": "Royal Bank of Canada",
-    "role": "2027 PH&N Institutional, Summer Data Team Co-Op (4 months)",
-    "location": "VANCOUVER, British Columbia, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:22:14.813540+00:00"
-  },
-  {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MI-Detroit/Controls-and-Instrumentation-Engineer-Intern_R0177315",
-    "company": "Amentum",
-    "role": "Controls and Instrumentation Engineer Intern",
-    "location": "US-MI-Detroit",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:32:07.488798+00:00"
-  },
-  {
-    "apply_url": "https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Waltham-MA---10-CityPoint/Investment-Banking---AI-Product-Intern_R48292",
-    "company": "SS&C",
-    "role": "Investment Banking & AI Product Intern",
-    "location": "Waltham MA - 10 CityPoint",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:32:07.488798+00:00"
-  },
-  {
     "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Alajuela/Manufacturing-Engineering-Support-Intern_596323",
     "company": "Philips",
     "role": "Manufacturing Engineering Support Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T15:22:18.202853+00:00"
+  },
+  {
+    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Strategic-Risk---Summer-Internship-2027_R-802124",
+    "company": "State Street",
+    "role": "State Street Enterprise Risk Management - Strategic Risk - Summer Internship 2027",
+    "location": "Boston, Massachusetts",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T15:42:24.918640+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
+    "company": "KLA",
+    "role": "Edge AI / Smart Sensors Intern",
+    "location": "Ann Arbor, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T15:42:24.918640+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship-in-the-Cardiometabolic-International-Business-Team---Core-Lab--as-of-1st-March-2026-for-12-months-in-Rotkreuz--as-an-International-Product-Manager--IPM-_202611-130660",
+    "company": "Roche",
+    "role": "Internship in the Cardiometabolic International Business Team - Core Lab (as of 1st March 2026 for 12 months in Rotkreuz) as an International Product Manager (IPM)",
+    "location": "Rotkreuz",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T15:42:24.918640+00:00"
   }
 ]
