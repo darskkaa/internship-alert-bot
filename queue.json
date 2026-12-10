@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
-    "company": "Zebra Technologies",
-    "role": "Firmware / Software Engineer Intern",
-    "location": "Lincolnshire, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:42:07.547387+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20005",
-    "company": "Synopsys",
-    "role": "R&D Intern - AI-Driven FPGA",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:42:07.547387+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004",
-    "company": "HeartFlow",
-    "role": "Information Security Analyst Intern (Summer 2027)",
-    "location": "San Francisco, California",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T01:12:14.747687+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
-    "company": "GRVTY",
-    "role": "AI Scientist Intern",
-    "location": "Cambridge, Massachusetts, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T01:12:14.747687+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
-    "company": "iCapital Network",
-    "role": "Platform Infrastructure - Summer 2027 Intern",
-    "location": "New York, New York, United States",
-    "source": "Zshah",
-    "sponsorship_flag": true,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T01:12:14.747687+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690",
     "company": "Trace3",
     "role": "Software Engineer Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T19:52:07.275702+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Research-Oncology_202612-130866",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Research Oncology",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:32:06.078160+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-131178",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - AI for Biology and Translation (AIBT)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:32:06.078160+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Clinical AI | AI for Biology & Translation (AIBT)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:32:06.078160+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Multimodal AI - Lab Automation",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:32:06.078160+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---Site-Engineering-and-Technical-Support_202611-130173",
+    "company": "Roche",
+    "role": "2027 Summer Intern - Site Engineering and Technical Support",
+    "location": "Branchburg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:32:06.078160+00:00"
   }
 ]
