@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255",
-    "company": "Torch Technologies",
-    "role": "Electrical Engineering Intern \u2013 Summer 2027 \u2013 Returning Interns Only",
-    "location": "Huntsville, AL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T19:34:39.074126+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017287546",
-    "company": "AbbVie",
-    "role": "2027 R&D Process Engineering Intern (PhD)",
-    "location": "North Chicago, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T19:34:39.074126+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
     "company": "Robert Bosch Venture Capital",
     "role": "AI for Embedded System Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T02:42:09.837356+00:00"
+  },
+  {
+    "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024",
+    "company": "Crane Co.",
+    "role": "Test Engineer Intern",
+    "location": "Lynnwood, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T03:12:14.648132+00:00"
+  },
+  {
+    "apply_url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Mechanical-Engineer--Summer-2027-Internship----New-York--NY_REQ551311",
+    "company": "Jones Lang LaSalle",
+    "role": "Mechanical Engineer, Summer 2027 Internship -  New York, NY",
+    "location": "New York, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T03:12:14.648132+00:00"
   }
 ]
