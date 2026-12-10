@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884",
-    "company": "ASML",
-    "role": "Internship \u2013 Production Data Analyst",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T08:42:06.872549+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Optical-Alignment---Metrology-Competency-Engineer_J-00358865",
-    "company": "ASML",
-    "role": "Internship -  Optical Alignment & Metrology Competency Engineer",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T08:42:06.872549+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics---Test-Competency-Engineer_J-00358877",
     "company": "ASML",
     "role": "Internship \u2013 Mechatronics & Test Competency Engineer",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T22:32:15.145293+00:00"
+  },
+  {
+    "apply_url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR--Stansted/Applications-Engineer-Internship--University-Placement-Year-2027-_REQ3744",
+    "company": "Semtech",
+    "role": "Applications Engineer Internship (University Placement Year 2027)",
+    "location": "GBR -Stansted",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:12:08.590944+00:00"
+  },
+  {
+    "apply_url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR--Stansted/Signal-Integrity-Validation-Internship--University-Placement-Year-2027-_REQ3745",
+    "company": "Semtech",
+    "role": "Signal Integrity Validation Internship (University Placement Year 2027)",
+    "location": "GBR -Stansted",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T23:12:08.590944+00:00"
   }
 ]
