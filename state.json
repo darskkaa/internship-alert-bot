@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T01:22:06.374923+00:00",
+  "last_checked_utc": "2026-12-10T01:32:18.414523+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18335,6 +18335,7 @@
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Intern_202609-124125",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Cell-Culture---Bioprocess-Operations--Cell-Banking_202611-130730",
+    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Cell-and-Gene-Therapy_202612-131646-1",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Purification--Microbiology-and-Virology--PMV-_202612-130871",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Analytical-Method-Validation-and-Tech-Transfer_202609-124354",
@@ -26419,6 +26420,7 @@
     "gelber group infrastructure internship parttime school year 2027 graduation",
     "genbio ai research scientist intern ai molecular design",
     "genentech 2027 fall intern multiple teams",
+    "genentech 2027 fall intern pharma technical development cell and gene therapy",
     "genentech 2027 fall intern pharma technical development cell culture bioprocess operations cell banking",
     "genentech 2027 fall intern pharma technical development purification microbiology and virology pmv",
     "genentech 2027 fall intern pharmaceutical technical development analytical development digital sciences",
@@ -42210,6 +42212,7 @@
     "job:workday:roche:workforce-optimization---strategies--data-science--intern_202609-124186",
     "job:workday:roche:workforce-optimization---strategies--data-science--intern_202610-125516",
     "job:workday:roche:xmlname-2027-fall-intern---cell-culture---bioprocess-operations--cell-banking_202611-130730",
+    "job:workday:roche:xmlname-2027-fall-intern---pharma-technical-development---cell-and-gene-therapy_202612-131646-1",
     "job:workday:roche:xmlname-2027-fall-intern---pharma-technical-development---purification--microbiology-and-virology--pmv-_202612-130871",
     "job:workday:roche:xmlname-2027-fall-intern---pharmaceutical-technical-development---analytical-development---digital-sciences_202612-131225",
     "job:workday:roche:xmlname-2027-spring-intern---analytical-method-validation-and-tech-transfer_202609-124354",
