@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T23:12:08.616511+00:00",
+  "last_checked_utc": "2026-12-10T23:22:12.559974+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5729,6 +5729,7 @@
     "https://ebi.wd5.myworkdayjobs.com/ebadcareers/job/Simsbury-CT/Product-Engineer-Intern_REQ107697",
     "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Aurora-MO/Engineering-Intern_REQ107706",
     "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Aurora-MO/Engineering-Intern_REQ107707",
+    "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687",
     "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Development-Engineer-Intern_REQ107694-1",
     "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Electronics-Manufacturing-Engineer-Intern_REQ107696",
     "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Product-Engineer-Intern_REQ107697-1",
@@ -25632,6 +25633,7 @@
     "ensignbickford aerospace defense company development engineer intern",
     "ensignbickford aerospace defense company electronics manufacturing engineer intern",
     "ensignbickford aerospace defense company product engineer intern",
+    "ensignbickford industries data and analytics intern",
     "ensignbickford industries development engineer intern",
     "ensignbickford industries electronics manufacturing engineer intern",
     "ensignbickford industries engineering intern",
@@ -36899,6 +36901,7 @@
     "job:workday:dxctechnology:technical-intern_51589633",
     "job:workday:dxctechnology:technical-intern_51589634",
     "job:workday:ebi:analytical-engineer-intern_req107843",
+    "job:workday:ebi:data-and-analytics-intern_req107687",
     "job:workday:ebi:development-engineer-intern_req107694",
     "job:workday:ebi:development-engineer-intern_req107694-1",
     "job:workday:ebi:electronics-manufacturing-engineer-intern_req107696",
