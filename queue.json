@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
-    "company": "Samsung Research America",
-    "role": "2027 Spring/Summer Intern - Memory and Personalization",
-    "location": "Mountain View, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
     "company": "Smartsheet",
     "role": "Product Management Intern - AI Experiences Team",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T18:42:22.442047+00:00"
+  },
+  {
+    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3",
+    "company": "General Dynamics Information Technology",
+    "role": "Summer 2027 Cloud Developer Intern",
+    "location": "USA VA Falls Church",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T18:52:19.884061+00:00"
   }
 ]
