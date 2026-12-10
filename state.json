@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T07:12:10.230444+00:00",
+  "last_checked_utc": "2026-12-10T08:02:17.957826+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19895,6 +19895,7 @@
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Product-Technical-Engineer-Internship_REQ2026077555",
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Quality-Engineer-Internship_REQ2026073346",
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/Maintenance-Engineering-Trainee-Intern_REQ2026082014",
+    "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/Process-Engineering-Intern_REQ2026083077",
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/VPS-Intern--Year-Round-_REQ2026082013",
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Skawina/R-D-Simulation-Engeenering-Intern---FEM-FEA--M-F-D-_REQ2026082440",
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Skawina/Sta-w-Dziale-IT--IS-IT-Intern---M-K-N-_REQ2026082064",
@@ -43575,6 +43576,7 @@
     "job:workday:valeo:norms---regulation-engineer-internship_req2026077560",
     "job:workday:valeo:optic-engineer-internship_req2026072451",
     "job:workday:valeo:process-engineer-ptm-internship_req2026069244",
+    "job:workday:valeo:process-engineering-intern_req2026083077",
     "job:workday:valeo:product-technical-engineer-internship_req2026077555",
     "job:workday:valeo:project-engineer-intern_req2025067303",
     "job:workday:valeo:quality-engineer-internship_req2026073346",
@@ -52072,6 +52074,7 @@
     "valeo norms regulation engineer internship",
     "valeo optic engineer internship",
     "valeo process engineer ptm internship",
+    "valeo process engineering intern",
     "valeo product technical engineer internship",
     "valeo project engineer intern",
     "valeo quality engineer internship",

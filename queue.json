@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer_J-00359472",
-    "company": "ASML",
-    "role": "Internship - Process Engineer",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T20:42:12.627741+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Manufacturing-Engineering-Intern---San-Diego-CA_R10263238",
     "company": "Northrop Grumman",
     "role": "2027 Manufacturing Engineering Intern - San Diego CA",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T07:12:10.204494+00:00"
+  },
+  {
+    "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/Process-Engineering-Intern_REQ2026083077",
+    "company": "Valeo",
+    "role": "Process Engineering Intern",
+    "location": "Reno, NV",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T08:02:17.925674+00:00"
   }
 ]
