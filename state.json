@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T03:12:14.677124+00:00",
+  "last_checked_utc": "2026-12-10T03:22:12.519361+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18417,6 +18417,7 @@
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Software-Applications-and-Pipelines--R-D-Internal-Solutions--Computational-Science-and-Informatics-_202611-128312",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Mechanical-Engineer---Systems-and-Hardware-Development_202611-128383",
+    "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Process-Engineering_202611-130697",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127540",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems-Engineer---Instrument-Development_202610-127766",
@@ -42261,6 +42262,7 @@
     "job:workday:roche:xmlname-2027-summer-intern---mechanical-engineer---systems-and-hardware-development_202611-128383",
     "job:workday:roche:xmlname-2027-summer-intern---microfluidic-systems-integration-research_202611-129392",
     "job:workday:roche:xmlname-2027-summer-intern---molecular-lab-research-and-early-development--mlred---oncology-and-genomics-molecular-personalize-healthcare-solutions--o-g-mphcs--subchapter_202611-130082",
+    "job:workday:roche:xmlname-2027-summer-intern---process-engineering_202611-130697",
     "job:workday:roche:xmlname-2027-summer-intern---product-definition----roche-diagnostic-solution--rds---computational-science-and-informatics--csi----pathology-lab-solution_202611-130687",
     "job:workday:roche:xmlname-2027-summer-intern---product-development-data-sciences_202611-128802",
     "job:workday:roche:xmlname-2027-summer-intern---product-technical-development---digital-sciences-focus_202610-126833",
@@ -48698,6 +48700,7 @@
     "roche 2027 summer intern mechanical engineer systems and hardware development",
     "roche 2027 summer intern microfluidic systems integration research",
     "roche 2027 summer intern molecular lab research and early development mlred oncology and genomics molecular personalize healthcare solutions og mphcs subchapter",
+    "roche 2027 summer intern process engineering",
     "roche 2027 summer intern product definition roche diagnostic solution rds computational science and informatics csi pathology lab solution",
     "roche 2027 summer intern rds sequencing network sequencing software chapter",
     "roche 2027 summer intern roche diagnostic solution rds computational science and informatics csi pathology lab solution",

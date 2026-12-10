@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
-    "company": "Robert Bosch Venture Capital",
-    "role": "AI for Embedded System Intern",
-    "location": "Pittsburgh, PA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T19:34:39.074126+00:00"
-  },
-  {
     "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Structured-Finance-Credit-Risk-Summer-Intern_Req1641042",
     "company": "Santander",
     "role": "2027 Structured Finance Credit Risk Summer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T03:12:14.648132+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Process-Engineering_202611-130697",
+    "company": "Roche",
+    "role": "2027 Summer Intern - Process Engineering",
+    "location": "Tucson",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T03:22:12.489952+00:00"
   }
 ]
