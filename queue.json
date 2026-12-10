@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Industrial-Engineering-Intern---San-Diego-CA_R10263245",
-    "company": "Northrop Grumman",
-    "role": "2027 Industrial Engineering Intern - San Diego CA",
-    "location": "United States-California-San Diego",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:02:17.991965+00:00"
-  },
-  {
-    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/AI-Program-Intern_R15095-1",
-    "company": "Proofpoint",
-    "role": "AI Program Intern",
-    "location": "Draper, UT",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:02:17.991965+00:00"
-  },
-  {
-    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
-    "company": "Proofpoint",
-    "role": "AI Engineer Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:02:17.991965+00:00"
-  },
-  {
-    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092",
-    "company": "Proofpoint",
-    "role": "AI Platform Engineer Intern - Enterprise AI Enablement",
-    "location": "Sunnyvale, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:02:17.991965+00:00"
-  },
-  {
     "apply_url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394",
     "company": "GM financial",
     "role": "Intern - Robotic Process Automation",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T15:02:16.677851+00:00"
+  },
+  {
+    "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/DE-CELLE-BAKER-HUGHES-STRASSE-1/Intern---System-Engineering---2027--M-F-D-_R174771",
+    "company": "Baker Hughes",
+    "role": "Intern \u2013 System Engineering \u2013 2027 (M/F/D)",
+    "location": "DE-CELLE-BAKER-HUGHES-STRASSE 1",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T15:12:09.760948+00:00"
+  },
+  {
+    "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/DE-CELLE-BAKER-HUGHES-STRASSE-1/Intern---Mechanical-Engineering---Mechatronics---2027--M-F-D-_R174666",
+    "company": "Baker Hughes",
+    "role": "Intern \u2013 Mechanical Engineering & Mechatronics \u2013 2027 (M/F/D)",
+    "location": "DE-CELLE-BAKER-HUGHES-STRASSE 1",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T15:12:09.760948+00:00"
+  },
+  {
+    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Engineering-Technician-Intern_R0177464",
+    "company": "Amentum",
+    "role": "Engineering Technician Intern",
+    "location": "US-TN-Tullahoma",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T15:12:09.760948+00:00"
+  },
+  {
+    "apply_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213",
+    "company": "Walmart",
+    "role": "Summer 2027 Corporate Intern: APD Automation Engineer - Masters",
+    "location": "Bentonville, AR",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T15:12:09.760948+00:00"
   }
 ]
