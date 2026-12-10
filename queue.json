@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---G2M---Mechanical-Competency-Engineer_J-00358876",
-    "company": "ASML",
-    "role": "Internship - G2M & Mechanical Competency Engineer",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T08:42:06.872549+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884",
     "company": "ASML",
     "role": "Internship \u2013 Production Data Analyst",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T22:22:08.075344+00:00"
+  },
+  {
+    "apply_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
+    "company": "Crowdstrike",
+    "role": "IT Launch Intern (Summer 2027)",
+    "location": "3 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T22:32:15.145293+00:00"
   }
 ]
