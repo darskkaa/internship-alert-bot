@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
-    "company": "XPENG Motors",
-    "role": "Research Scientist Intern \u2014 Foundation Models, World Models, and Closed-Loop RL",
-    "location": "Santa Clara, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T23:12:13.905058+00:00"
-  },
-  {
-    "apply_url": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411",
-    "company": "Vertex Pharmaceuticals",
-    "role": "Statistical Programming Intern - Statistical Programming",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T23:42:05.493669+00:00"
-  },
-  {
-    "apply_url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992",
-    "company": "OCLC",
-    "role": "Security Engineer Intern",
-    "location": "Dublin, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T23:42:05.493669+00:00"
-  },
-  {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1",
-    "company": "Marvell",
-    "role": "RTL Design Intern",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T23:42:05.493669+00:00"
-  },
-  {
     "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005",
     "company": "Marvell",
     "role": "Synthesis and STA Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T16:22:22.058636+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553",
+    "company": "Motorola Solutions",
+    "role": "Embedded Software Intern",
+    "location": "Schaumburg, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:42:14.649227+00:00"
+  },
+  {
+    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/AZ---Chandler/Intern-Engineering--Power-Electronics-_R4971-26",
+    "company": "Microchip Technology",
+    "role": "Intern-Engineering (Power Electronics)",
+    "location": "AZ - Chandler",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:42:14.649227+00:00"
+  },
+  {
+    "apply_url": "https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us",
+    "company": "Universal Health Services",
+    "role": "Software Engineer Intern",
+    "location": "King of Prussia, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:42:14.649227+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Summer Intern - Regional Planning",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T16:42:14.649227+00:00"
   }
 ]
