@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://flowserve.wd1.myworkdayjobs.com/applied/job/Kalamazoo-Michigan-US/Product-Development-Engineering-Intern_R-22041",
-    "company": "Flowserve",
-    "role": "Product Development Engineering Intern",
-    "location": "Kalamazoo, Michigan US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T18:42:30.057867+00:00"
-  },
-  {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Office-of-Governor-Josh-Stein---Research-Intern_JR-129829",
-    "company": "State of North Carolina",
-    "role": "Office of Governor Josh Stein - Research Intern",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T18:42:30.057867+00:00"
-  },
-  {
     "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
     "company": "KLA",
     "role": "AI/ML Engineering Intern \u2013 Model Evaluation, Scalability & Agentic AI",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T02:12:15.915946+00:00"
+  },
+  {
+    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Engineering---Facilities-Operations-Project-Support-Intern_R-266233",
+    "company": "AstraZeneca",
+    "role": "Summer 2027 Engineering & Facilities Operations Project Support Intern",
+    "location": "US - Cambridge Kendall SQ - MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T02:32:08.437520+00:00"
+  },
+  {
+    "apply_url": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607803",
+    "company": "WTW",
+    "role": "Early Careers: Corporate Risk and Broking (CRB)- Natural Resources -Internship - Houston - 2027",
+    "location": "Houston, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T02:32:08.437520+00:00"
   }
 ]
