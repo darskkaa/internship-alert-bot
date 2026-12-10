@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394",
-    "company": "GM financial",
-    "role": "Intern - Robotic Process Automation",
-    "location": "Irving, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T22:02:17.991965+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267",
     "company": "Royal Bank of Canada",
     "role": "2027 PH&N Institutional, Summer Data Team Co-Op (4 months)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T15:12:09.760948+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437604",
+    "company": "Cummins",
+    "role": "Chemical Systems Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T15:22:18.202853+00:00"
   }
 ]
