@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Manufacturing-Process-Engineering-Intern---Rolling-Meadows-IL_R10263213",
-    "company": "Northrop Grumman",
-    "role": "2027 Manufacturing Process Engineering Intern - Rolling Meadows IL",
-    "location": "United States-Illinois-Rolling Meadows",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T21:12:13.082692+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate Year Round Intern \u2013 Data Center Dynamic Modeling and Bulk Power System Impact Assessment",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T21:12:13.082692+00:00"
-  },
-  {
     "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Year-Round----Engineered-Wood--Roll-to-Roll-Processing--and-Latex-Report-Writing---Chemist-Mechanical-Engineer-Civil-Engineer_R14650",
     "company": "National Laboratory of the Rockies",
     "role": "Graduate Intern (Year-Round) \u2013 Engineered Wood, Roll-to-Roll Processing, and Latex Report Writing \u2013 Chemist/Mechanical Engineer/Civil Engineer",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T10:22:02.875284+00:00"
+  },
+  {
+    "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270",
+    "company": "Magna",
+    "role": "AI & Business Process Improvement Intern",
+    "location": "Highland Park, Michigan, US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T10:52:04.802175+00:00"
+  },
+  {
+    "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Highland-Park-Michigan-US/Quality-Engineer-Internship_R00272326",
+    "company": "Magna",
+    "role": "Quality Engineer Internship",
+    "location": "Highland Park, Michigan, US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T10:52:04.802175+00:00"
   }
 ]
