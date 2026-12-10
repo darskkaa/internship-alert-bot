@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690",
-    "company": "Trace3",
-    "role": "Software Engineer Intern",
-    "location": "Colorado Springs, CO",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": true,
-    "detected_at": "2026-12-08T01:12:14.747687+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-    "company": "Woven",
-    "role": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
-    "location": "Palo Alto, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T01:12:14.747687+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
     "company": "NVIDIA",
     "role": "Product Management MBA Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T20:32:06.078160+00:00"
+  },
+  {
+    "apply_url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Round-Rock-TX/IT-Digital-Ops---Supply-Chain-Data-Co-Op_REQ-14413",
+    "company": "Entegris",
+    "role": "IT Digital Ops & Supply Chain Data Co-Op",
+    "location": "Round Rock, TX",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:42:08.949435+00:00"
+  },
+  {
+    "apply_url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15115",
+    "company": "Blue Cross Blue Shield of Michigan",
+    "role": "Full Year Intern-IT Application Management",
+    "location": "Detroit, MI, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T20:42:08.949435+00:00"
   }
 ]
