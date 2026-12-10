@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
-    "company": "AeroVironment",
-    "role": "Data Analytics and Generative AI Intern",
-    "location": "Simi Valley, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
-    "apply_url": "https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594",
-    "company": "Cooper Standard",
-    "role": "AI & Digital Tools Intern - Fluids Product Development",
-    "location": "Northville, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T00:12:09.188512+00:00"
-  },
-  {
     "apply_url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501",
     "company": "Ally Financial",
     "role": "Technology Intern - Software Engineering",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T18:02:11.002109+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---High-Performance-Computing-Engineer_J-00360732",
+    "company": "ASML",
+    "role": "Internship - High Performance Computing Engineer",
+    "location": "San Jose, CA, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T18:12:09.102420+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Fishkill-NY-USA/Internship--Customer-Support-Engineer_J-00359019",
+    "company": "ASML",
+    "role": "Internship- Customer Support Engineer",
+    "location": "Fishkill NY, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T18:12:09.102420+00:00"
   }
 ]
