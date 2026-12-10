@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
-    "company": "Draper",
-    "role": "Systems Integration & Test Intern (Summer 2027)",
-    "location": "Cambridge, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T20:22:16.010001+00:00"
-  },
-  {
-    "apply_url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---CPSO-AI-Enabled-Staff-Allocation--Summer-2027-_R-261851",
-    "company": "Amgen",
-    "role": "Undergrad Intern \u2013 CPSO AI-Enabled Staff Allocation (Summer 2027)",
-    "location": "United States - Remote",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T20:32:14.260084+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Long-term-Internship---Cabin-Engineering_JR10458415",
-    "company": "Airbus",
-    "role": "Long-term Internship - Cabin Engineering",
-    "location": "Mobile Area, AL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T20:32:14.260084+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer_J-00359472",
     "company": "ASML",
     "role": "Internship - Process Engineer",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T05:12:03.287655+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120",
+    "company": "Northrop Grumman",
+    "role": "2027 H/W Electronics Engineering Intern \u2013 Apopka FL",
+    "location": "United States-Florida-Apopka",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T07:12:10.204494+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Mechanical-Engineering-Intern---Apopka-FL_R10263114",
+    "company": "Northrop Grumman",
+    "role": "2027 H/W Mechanical Engineering Intern \u2013 Apopka FL",
+    "location": "United States-Florida-Apopka",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T07:12:10.204494+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-Systems-Engineering-Intern---Apopka-FL_R10263128-1",
+    "company": "Northrop Grumman",
+    "role": "2027 Systems Engineering Intern \u2013 Apopka FL",
+    "location": "United States-Florida-Apopka",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T07:12:10.204494+00:00"
   }
 ]
