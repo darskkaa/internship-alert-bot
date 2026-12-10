@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-US-Coop-Analytical-Chemistry-AI-in-NMR-Cambridge_R2865706",
-    "company": "Sanofi",
-    "role": "2027 US Coop Analytical Chemistry AI in NMR Cambridge",
-    "location": "Cambridge, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-07T21:52:09.912098+00:00"
-  },
-  {
     "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Large-Molecule-Analytical-Sciences-Co-op_R413293",
     "company": "Merck",
     "role": "2027 Future Talent Program \u2013 Large Molecule Analytical Sciences Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-10T14:02:35.855527+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871",
+    "company": "RTX",
+    "role": "Trident General Engineering Intern",
+    "location": "US-MA-PITTSFIELD-540-CUST ~ 540 Merrill Rd ~ MERRILL (External Site)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-10T14:52:11.514104+00:00"
   }
 ]
