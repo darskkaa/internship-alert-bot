@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-10T22:32:15.172163+00:00",
+  "last_checked_utc": "2026-12-10T22:52:02.787792+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15128,6 +15128,9 @@
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193767",
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193769",
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193770",
+    "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000",
+    "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199001",
+    "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199002",
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199004",
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Chief-Engineer-Intern_R-00196859",
     "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Cloud-Engineering-Intern_R-00194668",
@@ -39914,6 +39917,9 @@
     "job:workday:leidos:business-systems-ai-intern_r-00193767",
     "job:workday:leidos:business-systems-ai-intern_r-00193769",
     "job:workday:leidos:business-systems-ai-intern_r-00193770",
+    "job:workday:leidos:business-systems-ai-intern_r-00199000",
+    "job:workday:leidos:business-systems-ai-intern_r-00199001",
+    "job:workday:leidos:business-systems-ai-intern_r-00199002",
     "job:workday:leidos:business-systems-ai-intern_r-00199004",
     "job:workday:leidos:chief-engineer-intern_r-00196859",
     "job:workday:leidos:civil-engineer-intern_r-00191578",
