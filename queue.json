@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743",
-    "company": "Sallie Mae",
-    "role": "College Intern - Product Management - Student Lending",
-    "location": "Newark, DE",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:34:56.118866+00:00"
-  },
-  {
     "apply_url": "https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us",
     "company": "Schneider Electric",
     "role": "Firmware/Software Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T21:22:15.773155+00:00"
+  },
+  {
+    "apply_url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/USA-GPC-Windy-Hill/Technology-Intern---Cybersecurity---Summer-2027_R26_0000040766",
+    "company": "Genuine Parts Company",
+    "role": "Technology Intern \u2013 Cybersecurity - Summer 2027",
+    "location": "USA GPC Windy Hill",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T21:32:14.984303+00:00"
   }
 ]
