@@ -1,105 +1,5 @@
 [
   {
-    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775-2",
-    "company": "Elevance Health",
-    "role": "Graduate Clinical Analytics Intern",
-    "location": "Richmond, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T16:12:25.813470+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166268159",
-    "company": "Robert Bosch Venture Capital",
-    "role": "Scalable Firmware Update Systems Intern",
-    "location": "Pittsburgh, PA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T16:22:07.565292+00:00"
-  },
-  {
-    "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575",
-    "company": "General Motors",
-    "role": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
-    "location": "Warren, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T16:42:20.020020+00:00"
-  },
-  {
-    "apply_url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Student-Engineering-Intern--12-Month-Placement----Summer-2027-Start_R5084-26",
-    "company": "Microchip Technology",
-    "role": "Student Engineering Intern",
-    "location": "Whiteley, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T16:42:20.020020+00:00"
-  },
-  {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1",
-    "company": "Sanofi",
-    "role": "Operational Excellence Digital Analytics Co-op",
-    "location": "Framingham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T16:42:20.020020+00:00"
-  },
-  {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Lyon/internship-6-months-data-science-and-AI-content_R2881600",
-    "company": "Sanofi",
-    "role": "internship 6 months data science and AI content",
-    "location": "Lyon",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:12:07.454813+00:00"
-  },
-  {
-    "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1",
-    "company": "Caterpillar Inc.",
-    "role": "2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering (AISE)",
-    "location": "4 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:12:07.454813+00:00"
-  },
-  {
-    "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Supply-Planning---Analytics-Intern_1213085",
-    "company": "Hewlett Packard Enterprise",
-    "role": "Supply Planning & Analytics Intern",
-    "location": "Sunnyvale, California, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:32:25.166387+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745-1",
-    "company": "KLA Corporation",
-    "role": "Installation OpEx Intern - Systems Modernization & AI Analytics",
-    "location": "Ann Arbor, MI",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:42:10.771140+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750",
-    "company": "RTX",
-    "role": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
-    "location": "US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY BLDG, Tewksbury Tb2 200 Sudbury",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:42:10.771140+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Facilities-Industrial-Engineer-Intern---Baltimore-MD_R10263252",
     "company": "Northrop Grumman",
     "role": "2027 Facilities Industrial Engineer Intern - Baltimore MD",
@@ -2998,5 +2898,105 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T22:42:09.023523+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185",
+    "company": "Genentech",
+    "role": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT_202612-131320",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - AIBT",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594",
+    "company": "T-Mobile",
+    "role": "Fintech Platforms Software Engineer Intern",
+    "location": "Frisco, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false",
+    "company": "Philadelphia Gas Works",
+    "role": "Data Science Intern - Engineering Services",
+    "location": "Philadelphia, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://zayo.wd1.myworkdayjobs.com/zayo_careers/job/CO---Denver/Summer-2027-Internship---Engineering--Technology---Operations_R0017870-1",
+    "company": "Zayo",
+    "role": "Summer 2027 Internship \u2013 Engineering, Technology & Operations",
+    "location": "CO - Denver",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Montgomery-County-PA/Cybersecurity-Intern_REQ-0041970-1",
+    "company": "Jefferson Health",
+    "role": "Cybersecurity Intern",
+    "location": "Montgomery County, PA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
+    "company": "APEX Analytix",
+    "role": "Application Developer Intern",
+    "location": "Greensboro, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20082",
+    "company": "Synopsys",
+    "role": "Agentic AI Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20084",
+    "company": "Synopsys",
+    "role": "GPU-Accelerated Design Analysis & Verification Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://lifeattiktok.com/search/7717548092419442949",
+    "company": "TikTok",
+    "role": "AI Product Manager Intern",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T23:42:06.390207+00:00"
   }
 ]
