@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166066373",
-    "company": "Veolia",
-    "role": "Engineering Intern",
-    "location": "West Orange, TX, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T21:22:07.526668+00:00"
-  },
-  {
-    "apply_url": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46513",
-    "company": "Arcadis",
-    "role": "Environmental Risk Assessment Intern",
-    "location": "Knoxville, TN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T21:32:18.053329+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166070590",
-    "company": "AECOM",
-    "role": "Electrical Intern",
-    "location": "Houston, TX, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T21:52:06.687806+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166072299",
     "company": "Veolia",
     "role": "Process Engineering Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T04:52:03.235726+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
+    "company": "Legend Biotech",
+    "role": "Data Science, Omics Intern",
+    "location": "Somerset, New Jersey, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T05:12:12.417903+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762580005",
+    "company": "Legend Biotech",
+    "role": "Translational Data Science Intern",
+    "location": "Somerset, New Jersey, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T05:12:12.417903+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762662005",
+    "company": "Legend Biotech",
+    "role": "Process Data Analyst Intern",
+    "location": "Somerset, New Jersey, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T05:12:12.417903+00:00"
   }
 ]
