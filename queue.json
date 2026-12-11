@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5",
-    "company": "Williams International",
-    "role": "Full Stack Developer Intern",
-    "location": "Pontiac, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:42:04.379100+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/crypticvector/jobs/4529162009",
     "company": "Cryptic Vector",
     "role": "Cyber Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T14:52:19.479992+00:00"
+  },
+  {
+    "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008",
+    "company": "GlobalFoundries",
+    "role": "Intern - AI Runtime Software",
+    "location": "NLD - North Brabant - Eindhoven",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T15:02:24.471093+00:00"
   }
 ]
