@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T05:12:12.450530+00:00",
+  "last_checked_utc": "2026-12-11T07:52:09.034578+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16369,6 +16369,7 @@
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/New-York---1166/Summer-Intern--Undergraduate-Finance-Innovation---Technology--FIT---New-York--2027_R_369579",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Summer-Internship-2027---Newcastle_R_364984-1",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/Raleigh---Sugar-Bush/Actuarial-Science-Intern_R_368596",
+    "https://mmc.wd1.myworkdayjobs.com/mmc/job/Santiago---Titanium/Digital-AI-Intern_R_372370",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/Scottsdale---Raintree/Risk-Management-and-Insurance-Summer-Internship_R_363436",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/Spokane---Riverpoint/XMLNAME-2027-Summer-Internship-Program---Crop-Risk-Management_R_371097",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/Yakima---16th-Avenue/XMLNAME-2027-Summer-Internship-Program---Crop-Risk-Management_R_371098",
@@ -40839,6 +40840,7 @@
     "job:workday:mlse:business-analytics-intern_jr0000893-2",
     "job:workday:mlse:business-strategy---product-management--ai--intern_jr0000887-2",
     "job:workday:mmc:actuarial-science-intern_r_368596",
+    "job:workday:mmc:digital-ai-intern_r_372370",
     "job:workday:mmc:environmental-consulting-and-risk-management-intern_r_368602",
     "job:workday:mmc:intern---risk-management--penang-_r_369110-1",
     "job:workday:mmc:marsh-risk-early-career-program--summer-intern-2027---actuarial-analytics--nyc-and-chicago_r_370673",
@@ -45566,6 +45568,7 @@
     "marsh 2027 summer internship program crop risk management",
     "marsh 2027 summer internship program cyber risk management",
     "marsh actuarial science intern",
+    "marsh digital ai intern",
     "marsh environmental consulting and risk management intern",
     "marsh finance innovation technology intern masters finance innovation technology",
     "marsh government health consulting informatics intern college program",
