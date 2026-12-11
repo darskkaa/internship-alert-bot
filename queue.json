@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319524",
-    "company": "AbbVie",
-    "role": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
-    "location": "North Chicago, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:52:06.156001+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Technical-Author-Knowledge-Management_J-00359009",
     "company": "ASML",
     "role": "Internship - Technical Author/Knowledge Management",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T01:32:18.324205+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Design-Engineer_J-00358233",
+    "company": "ASML",
+    "role": "Internship - Optical Design Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T01:42:09.255618+00:00"
   }
 ]
