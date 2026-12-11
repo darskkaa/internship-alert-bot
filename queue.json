@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/MA---Lawrence/Intern---Technician--Yield-and-Product-Engineering-_R5093-26",
-    "company": "Microchip Technology",
-    "role": "Intern \u2013 Technician (Yield and Product Engineering)",
-    "location": "MA - Lawrence",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:22:13.710145+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002",
-    "company": "Samsung Research America",
-    "role": "2027 Summer Intern, Computational Designer",
-    "location": "201 Spear Street, San Francisco, CA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:22:13.710145+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002",
-    "company": "Samsung Research America",
-    "role": "2027 Summer Intern, Computational Designer, 3D Specialist",
-    "location": "201 Spear Street, San Francisco, CA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:22:13.710145+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449",
     "company": "ASML",
     "role": "Internship - Proto Operations Engineer",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/USA---Mississippi---Pascagoula/Downstream-Engineering-Technical-Sales-Intern_R00312660-1",
+    "company": "Ecolab",
+    "role": "Downstream Engineering Technical Sales Intern",
+    "location": "USA - Mississippi - Pascagoula",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:52:13.354415+00:00"
+  },
+  {
+    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855",
+    "company": "General Dynamics Information Technology",
+    "role": "Summer 2027 Cloud Services Internship",
+    "location": "USA VA Chantilly",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:52:13.354415+00:00"
+  },
+  {
+    "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957",
+    "company": "Hologic",
+    "role": "Co-op, Software Engineer",
+    "location": "Marlborough, MA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:52:13.354415+00:00"
   }
 ]
