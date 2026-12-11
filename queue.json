@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d",
-    "company": "Kepler Communications",
-    "role": "IT Intern (May 2027) (4 - 8 months)",
-    "location": "Toronto, Ontario",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T20:22:21.413319+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
-    "company": "Mercury",
-    "role": "Software Engineering Intern - Summer 2027",
-    "location": "New York, NY or San Francisco, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T20:32:17.063560+00:00"
-  },
-  {
-    "apply_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475",
-    "company": "BlackRock",
-    "role": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago",
-    "location": "Chicago, IL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T20:42:08.267438+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42523",
-    "company": "Nokia",
-    "role": "Technical Documentation Writer Summer Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T21:02:24.583410+00:00"
-  },
-  {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879",
-    "company": "Intel",
-    "role": "SCPO Supply Chain Planning and AI Intern",
-    "location": "4 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T21:12:10.231508+00:00"
-  },
-  {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857",
-    "company": "Intel",
-    "role": "Data Science and Analytics Graduate Intern New 2027",
-    "location": "US, Oregon, Hillsboro",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T21:12:10.231508+00:00"
-  },
-  {
     "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219",
     "company": "Draper",
     "role": "Systems Concepts and Design Intern (Summer 2027)",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T02:12:08.519956+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956",
+    "company": "NVIDIA",
+    "role": "Research Intern - AI Agent Evaluation and Generation",
+    "location": "Canada, Santa Clara, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T02:42:07.738675+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine---AI-for-Drug-Response-Modeling_202612-131035",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Computational Biology and Medicine / AI for Drug Response Modeling",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T02:42:07.738675+00:00"
+  },
+  {
+    "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistical-Programmer-Internship---Year-in-industry-placement---start-mid-2027_31168429",
+    "company": "Abbott",
+    "role": "Statistical Programmer Intern - Year in industry placement",
+    "location": "Witney, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T02:42:07.738675+00:00"
+  },
+  {
+    "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistician-Internship---Year-in-industry-placement---start-mid-2027_31169596",
+    "company": "Abbott",
+    "role": "Statistician Intern",
+    "location": "Witney, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T02:42:07.738675+00:00"
+  },
+  {
+    "apply_url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+    "company": "Lucid Motors",
+    "role": "ADAS Product Benchmarking & Analytics Intern",
+    "location": "Newark, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T02:42:07.738675+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+    "company": "Planet Labs",
+    "role": "Software Engineer Intern - Enterprise AI",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T02:42:07.738675+00:00"
   }
 ]
