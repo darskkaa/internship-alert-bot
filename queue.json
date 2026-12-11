@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
-    "company": "Austin Sensing Company",
-    "role": "Software Test Engineer Intern",
-    "location": "Austin, TX",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
-    "apply_url": "https://generac.wd5.myworkdayjobs.com/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063",
-    "company": "Generac",
-    "role": "Software Engineer co-op",
-    "location": "Toronto, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
-    "apply_url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Illinois-Geneva/Engineering-Intern---Geneva--IL--Summer-2027-_WD51483",
-    "company": "Clarios",
-    "role": "Engineering Intern - Geneva, IL (Summer 2027)",
-    "location": "United States, Illinois, Geneva",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
-    "apply_url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007",
-    "company": "Lucid Motors",
-    "role": "Intern, AI Strategy and Value Realization, Summer 2027",
-    "location": "Newark, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
     "apply_url": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007",
     "company": "Lucid Motors",
     "role": "Intern, AI Strategy and Governance, Summer 2027",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T15:22:09.038471+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Rugby-UK-ZUK107/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829",
+    "company": "Motorola Solutions",
+    "role": "SES Support Operations Analyst Intern",
+    "location": "Rugby, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T15:42:15.318300+00:00"
+  },
+  {
+    "apply_url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606",
+    "company": "Haleon",
+    "role": "Supply Chain & Logistics Industrial Placement Intern",
+    "location": "Weybridge, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T15:42:15.318300+00:00"
+  },
+  {
+    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Manufacturing-Industrial_R-26-21965",
+    "company": "Moog",
+    "role": "Intern, Manufacturing/Industrial Engineering",
+    "location": "Buffalo, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T15:42:15.318300+00:00"
+  },
+  {
+    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Salt-Lake-City-UT/Intern--Facilities-Engineering_R-26-21781",
+    "company": "Moog",
+    "role": "Intern, Facilities Engineering",
+    "location": "Salt Lake City, UT",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T15:42:15.318300+00:00"
   }
 ]
