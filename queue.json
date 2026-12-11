@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Fulfillment-and-Automation-Intern_R-2725223",
-    "company": "Walmart",
-    "role": "(USA) Summer 2027 Corporate Intern:  Fulfillment and Automation Intern",
-    "location": "(USA) Together Building AR Bentonville Home Office",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T21:12:10.231508+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166066373",
     "company": "Veolia",
     "role": "Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T03:12:07.017843+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360676",
+    "company": "ASML",
+    "role": "Internship - Manufacturing Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T04:52:03.235726+00:00"
   }
 ]

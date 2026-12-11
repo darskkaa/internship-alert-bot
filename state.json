@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T04:12:09.015891+00:00",
+  "last_checked_utc": "2026-12-11T04:52:03.260094+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2698,6 +2698,8 @@
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Factory-Quality-Engineer_J-00358879",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---G2M---Mechanical-Competency-Engineer_J-00358876",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Industrial-Mechanical-Engineer--Co-op-_J-00359203",
+    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360676",
+    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360678",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechanical-Analysis-Engineer_J-00356966",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechanical-Design-Engineer_J-00356215",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00355216",
@@ -22575,6 +22577,7 @@
     "asml internship imaging product engineer",
     "asml internship industrialmechanical engineer coop",
     "asml internship machine learning and imagebased euv system setup",
+    "asml internship manufacturing engineer",
     "asml internship material science sd foundation",
     "asml internship mechanical analysis engineer",
     "asml internship mechanical design engineer",
@@ -35244,6 +35247,8 @@
     "job:workday:asml:internship---g2m---mechanical-competency-engineer_j-00358876",
     "job:workday:asml:internship---high-performance-computing-engineer_j-00360732",
     "job:workday:asml:internship---industrial-mechanical-engineer--co-op-_j-00359203",
+    "job:workday:asml:internship---manufacturing-engineer_j-00360676",
+    "job:workday:asml:internship---manufacturing-engineer_j-00360678",
     "job:workday:asml:internship---material-science--sd-foundation_j-00351298",
     "job:workday:asml:internship---mechanical-analysis-engineer_j-00356966",
     "job:workday:asml:internship---mechanical-design-engineer_j-00356215",
