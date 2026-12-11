@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Mechanical-Engineering-Summer-Intern_R0177443",
-    "company": "Amentum",
-    "role": "Mechanical Engineering Summer Intern",
-    "location": "US-TN-Tullahoma",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:22:10.702200+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
     "company": "NVIDIA",
     "role": "Research Intern - Monai-Physio",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T18:22:13.638461+00:00"
+  },
+  {
+    "apply_url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Orrville-Ohio-United-States/Test---Development-Engineering-Intern_R49472",
+    "company": "Oshkosh",
+    "role": "Test & Development Engineering Intern",
+    "location": "Orrville, Ohio, United States",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T18:32:16.111691+00:00"
   }
 ]
