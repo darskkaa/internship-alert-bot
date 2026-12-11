@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false",
-    "company": "Kentucky Farm Bureau",
-    "role": "Business Research Assistant Intern",
-    "location": "Louisville, KY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:42:04.379100+00:00"
-  },
-  {
     "apply_url": "https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false",
     "company": "Kentucky Farm Bureau",
     "role": "Application Programmer Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T11:12:23.510779+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140",
+    "company": "Motorola",
+    "role": "Test Engineering Summer Internship 2027",
+    "location": "Greater Chicago Area",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:22:09.219255+00:00"
   }
 ]
