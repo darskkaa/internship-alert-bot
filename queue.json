@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537613009",
-    "company": "Nasdaq",
-    "role": "Product Strategy Intern",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009",
     "company": "Ambiq",
     "role": "Physical Design Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T16:42:14.386018+00:00"
+  },
+  {
+    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/Research-and-Development-Co-op_JR-212689-2",
+    "company": "Baxter International",
+    "role": "Research and Development Co-op",
+    "location": "Batesville, Indiana",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:52:24.899218+00:00"
   }
 ]

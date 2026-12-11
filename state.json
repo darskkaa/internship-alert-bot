@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T16:42:14.450208+00:00",
+  "last_checked_utc": "2026-12-11T16:52:24.929452+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3254,6 +3254,7 @@
     "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1",
     "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Tracker-Marine-Base-Camp/Product-Engineer-Co-Op_R267071",
     "https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Tracker-Marine-Base-Camp/Product-Validation-Engineer-Co-Op_R267057",
+    "https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/Research-and-Development-Co-op_JR-212689-2",
     "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1",
     "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1",
     "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Product-Development-Engineering_JR-214585-1",
@@ -23304,6 +23305,7 @@
     "baxter international intern data science",
     "baxter international intern digital applications swsystems",
     "baxter international intern product development engineering",
+    "baxter international research and development coop",
     "bayesian health data science intern",
     "bc pensions junior infrastructure specialist coop",
     "bc pensions junior security analyst coop",
@@ -35874,6 +35876,7 @@
     "job:workday:baxter:intern---data-science_jr-214618-1",
     "job:workday:baxter:intern---product-development-engineering_jr-214585-1",
     "job:workday:baxter:intern--digital-applications-sw-systems_jr-214575-1",
+    "job:workday:baxter:research-and-development-co-op_jr-212689-2",
     "job:workday:bbh:xmlname-2027-internal-audit---information-technology---cybersecurity-summer-internship_72899",
     "job:workday:bbh:xmlname-2027-investment-research-group-summer-internship_72881",
     "job:workday:bbh:xmlname-2027-technology-summer-internship---cybersecurity---technology-risk_73016",
