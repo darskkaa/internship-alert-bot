@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
-    "company": "NVIDIA",
-    "role": "Research Intern - Monai-Physio",
-    "location": "Durham, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:42:15.952524+00:00"
-  },
-  {
-    "apply_url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
-    "company": "FieldPulse",
-    "role": "AI Product Manager Intern",
-    "location": "Dallas, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:42:15.952524+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
     "company": "Samsung Research America",
     "role": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T18:32:16.111691+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840",
+    "company": "Trimble",
+    "role": "AI Quality Assurance Intern",
+    "location": "US - OR, Lake Oswego",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T18:42:09.273907+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077",
+    "company": "Trimble",
+    "role": "Software Testing Engineer Intern",
+    "location": "US - CO, Westminster",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T18:42:09.273907+00:00"
   }
 ]
