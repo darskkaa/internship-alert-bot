@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us",
-    "company": "Schneider Electric",
-    "role": "Firmware/Software Engineer Intern",
-    "location": "Cedar Rapids, IA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:34:56.118866+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
     "company": "iCapital Network",
     "role": "Post-Investments Technology Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T21:32:14.984303+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Corporate-Treasury--Summer-Risk-Initiatives---Infrastructure--Intern--4-Months-_R-0000194988",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Corporate Treasury, Summer Risk Initiatives & Infrastructure, Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T21:52:06.086591+00:00"
   }
 ]
