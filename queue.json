@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605",
-    "company": "T-Mobile",
-    "role": "Product Owner Intern",
-    "location": "Bellevue, WA, Overland Park, KS",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
-    "apply_url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375",
-    "company": "Amgen",
-    "role": "R&D Business Insights & Performance Intern",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true",
-    "company": "Absci",
-    "role": "AI Research Intern - Antibody Design",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537613009",
     "company": "Nasdaq",
     "role": "Product Strategy Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T16:32:11.075902+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Power-Systems-Intern---Summer-2027_R5050148-1",
+    "company": "GE Vernova",
+    "role": "GE Vernova - Power Systems Intern - Summer 2027",
+    "location": "Bellevue",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:42:14.386018+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
+    "company": "Nokia",
+    "role": "Optical Sensing Hardware Dev Co-Op",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:42:14.386018+00:00"
+  },
+  {
+    "apply_url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+    "company": "Amazon",
+    "role": "Software Development Engineer Intern",
+    "location": "Edinburgh, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:42:14.386018+00:00"
   }
 ]
