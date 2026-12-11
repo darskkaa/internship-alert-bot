@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/19985",
-    "company": "Synopsys",
-    "role": "DME Intern",
-    "location": "Exton, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/291563",
     "company": "Tesla",
     "role": "Audio Electronic Design Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T17:42:10.291528+00:00"
+  },
+  {
+    "apply_url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Intern-Manufacturing-Engineer-Production-_R0155078",
+    "company": "Hitachi",
+    "role": "Intern Manufacturing Engineer(Production)",
+    "location": "Hagerstown, Maryland, United States",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T17:52:10.580132+00:00"
   }
 ]
