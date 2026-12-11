@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/persona.ai/c371a67f-7d0e-4249-9ed0-4beb47088369",
-    "company": "Persona AI",
-    "role": "Intern, Mechanical Engineer",
-    "location": "Pensacola, FL or Houston, TX ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:52:16.634747+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb",
-    "company": "Persona AI",
-    "role": "Intern, Reinforcement Learning Engineer",
-    "location": "Pensacola, FL or Houston, TX ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:52:16.634747+00:00"
-  },
-  {
     "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775-2",
     "company": "Elevance Health",
     "role": "Graduate Clinical Analytics Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T22:32:15.733127+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Center-Operations-Intern--Business-Operations-and-Strategy-_JR-25478",
+    "company": "Bloom Energy",
+    "role": "Data Center Operations Intern (Business Operations and Strategy)",
+    "location": "San Jose, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T22:42:09.023523+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2",
+    "company": "Vital Lyfe",
+    "role": "Membrane Science Internship - Summer 2027",
+    "location": "Los Angeles - Greater Area",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T22:42:09.023523+00:00"
   }
 ]
