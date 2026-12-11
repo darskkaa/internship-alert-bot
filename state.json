@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T11:22:09.254441+00:00",
+  "last_checked_utc": "2026-12-11T11:32:10.630617+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6861,6 +6861,7 @@
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41694",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42004",
+    "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42146",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42523",
@@ -33156,6 +33157,7 @@
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41694",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:41797",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42004",
+    "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42065",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42146",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42179",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42523",
@@ -46936,6 +46938,7 @@
     "nokia optoelectronics test development coop",
     "nokia optoelectronics test mech development intern",
     "nokia passive optical network intern",
+    "nokia photonic integrated circuits test coop",
     "nokia photonic test coop",
     "nokia quantum information research intern",
     "nokia silicon photonics packaging engineer coop",
