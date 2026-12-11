@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
-    "company": "Scout AI",
-    "role": "Embedded Software Engineer Intern (Summer 2027)",
-    "location": "Sunnyvale, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
-    "apply_url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Operations-Risk---Regulatory--Year-Round-_R20261387-2",
-    "company": "Baird",
-    "role": "Internship - Operations Risk & Regulatory (Year-Round)",
-    "location": "WI-Milwaukee",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:02:14.996933+00:00"
-  },
-  {
     "apply_url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1",
     "company": "Baxter International",
     "role": "Data Science Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T16:12:21.231731+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689",
+    "company": "Nokia",
+    "role": "Mobile Network System Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:22:24.424865+00:00"
+  },
+  {
+    "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12917",
+    "company": "Hologic",
+    "role": "Electrical Engineering Co-op",
+    "location": "Marlborough, MA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:22:24.424865+00:00"
   }
 ]
