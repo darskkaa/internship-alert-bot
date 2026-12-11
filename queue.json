@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://acquiredata.bamboohr.com/careers/26/",
-    "company": "Acquired Data Solutions",
-    "role": "Test Integration Engineer Intern",
-    "location": "Rockville, MD",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T07:42:03.025046+00:00"
-  },
-  {
     "apply_url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
     "company": "Amazon",
     "role": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T20:02:34.266386+00:00"
+  },
+  {
+    "apply_url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAI26-ALC---Chicago-2400-Ogden-Avenue-Lisle-IL-60532-USA/Building-Automation-Systems-Engineer-Intern---Summer_30222065",
+    "company": "Carrier Global",
+    "role": "Building Automation Systems Engineer Intern - Summer",
+    "location": "CAI26: ALC - Chicago, 2400 Ogden Avenue, Lisle, IL, 60532 USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T20:22:11.199166+00:00"
   }
 ]
