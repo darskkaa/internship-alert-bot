@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/291573",
-    "company": "Tesla",
-    "role": "Systems Architecture Engineer Intern - LV Architecture",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/291577",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering",
-    "location": "Palo Alto, CA, Fremont, CA, California",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459",
-    "company": "Amentum",
-    "role": "Intern - Digital & Logic Design Engineer Spring Intern",
-    "location": "US-AL-Huntsville",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:22:10.702200+00:00"
-  },
-  {
     "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Mechanical-Engineering-Summer-Intern_R0177443",
     "company": "Amentum",
     "role": "Mechanical Engineering Summer Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T18:02:23.180016+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Texas-Austin/RTL-Design-Engineer-Intern_JR0286697",
+    "company": "Intel",
+    "role": "RTL Design Engineer Intern",
+    "location": "US, Texas, Austin",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T18:22:13.638461+00:00"
+  },
+  {
+    "apply_url": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192",
+    "company": "Monolithic Power Systems",
+    "role": "Field Applications Engineer Intern",
+    "location": "San Jose, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T18:22:13.638461+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RESPECInc/744000166718589",
+    "company": "RESPEC",
+    "role": "Student Geology/Engineering Intern",
+    "location": "Cheyenne, WY, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T18:22:13.638461+00:00"
   }
 ]
