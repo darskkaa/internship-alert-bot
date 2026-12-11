@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002",
-    "company": "iCapital Network",
-    "role": "Business Solutions Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:34:56.118866+00:00"
-  },
-  {
-    "apply_url": "https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us",
-    "company": "Schneider Electric",
-    "role": "Electrical Engineer Intern",
-    "location": "Cedar Rapids, IA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:34:56.118866+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5",
-    "company": "Persona AI",
-    "role": "Intern, Data Collection Engineer",
-    "location": "Houston, TX",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:52:16.634747+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38",
     "company": "Persona AI",
     "role": "Intern, Perception Engineer",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T22:02:11.999697+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
+    "company": "Rescale",
+    "role": "Intern - Software Engineer, Agent Platform",
+    "location": "Remote (United States)",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T22:22:10.898861+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
+    "company": "Smartsheet",
+    "role": "Software Engineering Internship - AI Experience Team",
+    "location": "Bellevue, WA, USA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T22:22:10.898861+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008",
+    "company": "Blue Sky Innovators",
+    "role": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
+    "location": "Reston, VA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": true,
+    "detected_at": "2026-12-11T22:22:10.898861+00:00"
   }
 ]
