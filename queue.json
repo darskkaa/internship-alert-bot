@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017329316",
-    "company": "AbbVie",
-    "role": "2027 Health Economics and Outcomes Research (HEOR) Intern (PhD)",
-    "location": "Mettawa, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:52:06.680936+00:00"
-  },
-  {
-    "apply_url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
-    "company": "The Aerospace Corporation",
-    "role": "2027 Computer Science/Data Engineering Grad Intern",
-    "location": "El Segundo, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T04:22:10.571176+00:00"
-  },
-  {
     "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745",
     "company": "KLA",
     "role": "Installation OpEx Intern - Systems Modernization & AI Analytics",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T19:12:19.167221+00:00"
+  },
+  {
+    "apply_url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Electrical-Engineer-Co-Op_JR15436",
+    "company": "Chemours",
+    "role": "Electrical Engineer Co-Op",
+    "location": "US - WV - Parkersburg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T19:32:13.240639+00:00"
+  },
+  {
+    "apply_url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Mechanical-Engineer-Co-op_JR15439",
+    "company": "Chemours",
+    "role": "Mechanical Engineer Co-op",
+    "location": "US - WV - Parkersburg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T19:32:13.240639+00:00"
   }
 ]
