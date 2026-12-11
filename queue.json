@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455",
-    "company": "Honeywell",
-    "role": "Cyber Security Intern \u2013 Identity & Access Management (IAM)",
-    "location": "Phoenix, AZ, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T22:42:06.335442+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Tool-Design-Engineering-Intern--Summer-2027-_01893061",
-    "company": "RTX",
-    "role": "Tool Design Engineering Intern (Summer 2027)",
-    "location": "US-CT-WINDSOR LOCKS-B1 ~ 1 Hamilton Rd ~ BLDG 1",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:12:07.211338+00:00"
-  },
-  {
-    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Intelligent-Infrastructure-Services_R00380382",
-    "company": "Accenture",
-    "role": "Internship - Intelligent Infrastructure Services",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:12:07.211338+00:00"
-  },
-  {
-    "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291",
-    "company": "Barclays",
-    "role": "2027 Customer and Digital - Data Science Summer Internship Programme Glasgow",
-    "location": "Glasgow Campus",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:12:07.211338+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
-    "company": "Zoox",
-    "role": "UX Researcher Intern, Rider Experience [Summer 2027]",
-    "location": "Foster City, CA",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:12:07.211338+00:00"
-  },
-  {
-    "apply_url": "https://rockwoolgroup.wd3.myworkdayjobs.com/ROCKWOOL/job/Ranson-West-Virginia/Engineering-Internship_R0037195",
-    "company": "ROCKWOOL Group",
-    "role": "Engineering Internship",
-    "location": "Ranson, West Virginia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:22:18.981237+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Material-Process-Engineer-Intern--Redondo-Beach-CA_R10263434",
-    "company": "Northrop Grumman",
-    "role": "2027 Material Process Engineer Intern- Redondo Beach CA",
-    "location": "United States-California-Redondo Beach",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:32:05.051128+00:00"
-  },
-  {
     "apply_url": "https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false",
     "company": "Kentucky Farm Bureau",
     "role": "Business Research Assistant Intern",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T08:42:15.278316+00:00"
+  },
+  {
+    "apply_url": "https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors",
+    "company": "Allianz",
+    "role": "Data Science Intern",
+    "location": "Richmond, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:12:23.510779+00:00"
+  },
+  {
+    "apply_url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors",
+    "company": "Allianz",
+    "role": "Graduate Data Science Intern",
+    "location": "Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:12:23.510779+00:00"
+  },
+  {
+    "apply_url": "https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors",
+    "company": "Allianz",
+    "role": "Digital Platforms Intern",
+    "location": "Richmond, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:12:23.510779+00:00"
+  },
+  {
+    "apply_url": "https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors",
+    "company": "Allianz",
+    "role": "Business Analyst Intern",
+    "location": "Richmond, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:12:23.510779+00:00"
+  },
+  {
+    "apply_url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors",
+    "company": "Allianz",
+    "role": "AIM Investment Systems Analyst Intern",
+    "location": "Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:12:23.510779+00:00"
+  },
+  {
+    "apply_url": "https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors",
+    "company": "Allianz",
+    "role": "Performance Analyst Intern",
+    "location": "Richmond, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:12:23.510779+00:00"
+  },
+  {
+    "apply_url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors",
+    "company": "Allianz",
+    "role": "AIM Hedging Analyst Intern",
+    "location": "Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:12:23.510779+00:00"
   }
 ]
