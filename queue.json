@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Design---Research---Internship_REQ-10125560",
-    "company": "ING",
-    "role": "Design & Research - Internship",
-    "location": "Bruxelles Avenue Marnix (ING)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T12:32:22.908871+00:00"
-  },
-  {
     "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684",
     "company": "QTS",
     "role": "Summer 2027 Internship: Software Product Development Team",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T20:42:19.323043+00:00"
+  },
+  {
+    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern---Multispecific-Antibody-Design-and-Characterization_R-266439",
+    "company": "AstraZeneca",
+    "role": "Biologics Engineering Intern \u2013 Multispecific Antibody Design and Characterization",
+    "location": "US - Gaithersburg - MD",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T20:52:19.848463+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T20:42:19.354711+00:00",
+  "last_checked_utc": "2026-12-11T20:52:19.876391+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2774,6 +2774,7 @@
     "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Engineering---Facilities-Operations-Project-Support-Intern_R-266233",
     "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Analytical-Science-Intern_R-263548",
     "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering--Computational-and-Experimental-Design-of-Multispecific-Antibodies-Intern_R-264042",
+    "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern---Multispecific-Antibody-Design-and-Characterization_R-266439",
     "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326",
     "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Summer-Intern---Multispecific-Antibody-Engineering_R-266307",
     "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Global-Engineering-Capital-Projects-Intern--Undergraduate_R-263950",
@@ -22831,6 +22832,7 @@
     "astrazeneca analytical science intern",
     "astrazeneca biologics engineering computational and experimental design of multispecific antibodies intern",
     "astrazeneca biologics engineering intern benchmarking aiguided bispecific antibody design and characterization",
+    "astrazeneca biologics engineering intern multispecific antibody design and characterization",
     "astrazeneca biologics engineering summer intern multispecific antibody engineering",
     "astrazeneca commercial it intern undergraduate",
     "astrazeneca facilities engineering safety intern",
@@ -35525,6 +35527,7 @@
     "job:workday:astrazeneca:ai-business-support-specialist-intern_r-261993",
     "job:workday:astrazeneca:analytical-science-intern_r-263548",
     "job:workday:astrazeneca:biologics-engineering--computational-and-experimental-design-of-multispecific-antibodies-intern_r-264042",
+    "job:workday:astrazeneca:biologics-engineering-intern---multispecific-antibody-design-and-characterization_r-266439",
     "job:workday:astrazeneca:biologics-engineering-intern--benchmarking-ai-guided-bispecific-antibody-design-and-characterization_r-266326",
     "job:workday:astrazeneca:biologics-engineering-summer-intern---multispecific-antibody-engineering_r-266307",
     "job:workday:astrazeneca:co-op--development-operations-ai---automation-enablement-intern_r-260415",
