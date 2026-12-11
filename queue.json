@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
-    "company": "EPRI",
-    "role": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
-    "location": "Remote in USA, Charlotte, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T07:42:03.025046+00:00"
-  },
-  {
     "apply_url": "https://acquiredata.bamboohr.com/careers/26/",
     "company": "Acquired Data Solutions",
     "role": "Test Integration Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T19:42:10.600786+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/eulerity/jobs/4735861006",
+    "company": "Eulerity",
+    "role": "Web Development Engineer Intern",
+    "location": "New York, New York",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T20:02:34.266386+00:00"
   }
 ]
