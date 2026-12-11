@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true",
-    "company": "The American Housing Corporation",
-    "role": "Software Engineering Intern",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:42:04.379100+00:00"
-  },
-  {
     "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
     "company": "Boston Dynamics",
     "role": "Compute Electrical Engineer Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T11:32:10.601426+00:00"
+  },
+  {
+    "apply_url": "https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors",
+    "company": "Mott MacDonald",
+    "role": "GIS Intern",
+    "location": "Charleston, WV",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T11:42:03.287999+00:00"
   }
 ]
