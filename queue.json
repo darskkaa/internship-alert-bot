@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply",
-    "company": "Virginia Green",
-    "role": "Applications & Analytics Intern",
-    "location": "Richmond, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:42:04.379100+00:00"
-  },
-  {
     "apply_url": "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5",
     "company": "Williams International",
     "role": "Full Stack Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T14:12:10.971499+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844",
+    "company": "Trimble",
+    "role": "DevOps Engineering Intern",
+    "location": "US - OR, Lake Oswego",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T14:52:19.479992+00:00"
   }
 ]
