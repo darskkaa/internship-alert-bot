@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219",
-    "company": "Draper",
-    "role": "Systems Concepts and Design Intern (Summer 2027)",
-    "location": "Cambridge, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T21:12:10.231508+00:00"
-  },
-  {
     "apply_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Fulfillment-and-Automation-Intern_R-2725223",
     "company": "Walmart",
     "role": "(USA) Summer 2027 Corporate Intern:  Fulfillment and Automation Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T02:42:07.738675+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
+    "company": "BioMarin",
+    "role": "Data Management Science Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T03:12:07.017843+00:00"
   }
 ]
