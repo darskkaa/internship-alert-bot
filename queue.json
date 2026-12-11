@@ -1,135 +1,5 @@
 [
   {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/AI-Ecosystem-Sales-Associate-Intern_JR-25455",
-    "company": "Bloom Energy",
-    "role": "AI Ecosystem Sales Associate Intern",
-    "location": "San Jose, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T17:22:16.229658+00:00"
-  },
-  {
-    "apply_url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Technology-Risk-Metrics---Analytics---Insights-Co-op-Intern_JR26100761",
-    "company": "Manulife Financial",
-    "role": "Technology Risk Metrics \u2013 Analytics & Insights Co-op/Intern",
-    "location": "Toronto, Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T17:32:23.390054+00:00"
-  },
-  {
-    "apply_url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464",
-    "company": "Viavi Solutions",
-    "role": "Summer Intern, Software Engineer (Full-Time)",
-    "location": "Indianapolis, IN USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T17:42:10.133043+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4",
-    "company": "HRL Laboratories",
-    "role": "GNC Embedded Software engineer Co-Op/Intern",
-    "location": "Malibu, CA",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T17:52:12.380106+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000166040699",
-    "company": "Intuitive Surgical",
-    "role": "Mechanical Engineering Intern \u2013 Intuitive Foundation",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T18:12:06.554449+00:00"
-  },
-  {
-    "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911",
-    "company": "Booz Allen",
-    "role": "Corporate Growth AI & Data Intelligence Intern",
-    "location": "McLean, VA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T18:22:13.442659+00:00"
-  },
-  {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Sr-Co-op--Research---Development_R-01366614",
-    "company": "Thermo Fisher Scientific",
-    "role": "Sr. Co-op, Research & Development",
-    "location": "Hillsboro, Oregon, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T18:32:13.966797+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166045809",
-    "company": "Robert Bosch Venture Capital",
-    "role": "Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools",
-    "location": "Atlanta, GA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T18:42:08.668041+00:00"
-  },
-  {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Market-Technology-Intern--Undergraduate-_1667732-1",
-    "company": "Centene",
-    "role": "2027 Market Technology Intern (Undergraduate)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:12:19.845854+00:00"
-  },
-  {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Audit-Analytics-Intern--Undergraduate---Summer-_1660341-1",
-    "company": "Centene",
-    "role": "Audit Analytics Intern (Undergraduate - Summer)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:12:19.845854+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa",
-    "company": "Kepler Communications",
-    "role": "Systems Engineering Intern (May 2027) (8-16 months)",
-    "location": "Toronto, Ontario",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:12:19.845854+00:00"
-  },
-  {
-    "apply_url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956",
-    "company": "ZOLL Medical Corporation",
-    "role": "Test Development Engineering Co-Op",
-    "location": "Chelmsford, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:22:13.710145+00:00"
-  },
-  {
-    "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/NLD---North-Brabant---Boxmeer/Intern--Bachelors-or-Master-Data-Science-Chemometrics--Biopharmaceutical-Engineering--Automation-Engineering---Biotechnology-Services_R430912-1",
-    "company": "Merck",
-    "role": "Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services",
-    "location": "NLD - North Brabant - Boxmeer",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:22:13.710145+00:00"
-  },
-  {
     "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/MA---Lawrence/Intern---Technician--Yield-and-Product-Engineering-_R5093-26",
     "company": "Microchip Technology",
     "role": "Intern \u2013 Technician (Yield and Product Engineering)",
@@ -2998,5 +2868,135 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T00:12:13.283175+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131",
+    "company": "Proofpoint",
+    "role": "AI Integration Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
+    "company": "Genentech",
+    "role": "Agentic AI Intern - AI for Drug Discovery",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837",
+    "company": "Royal Bank of Canada",
+    "role": "Machine Learning Software Engineer Co-op",
+    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
+    "company": "Royal Bank of Canada",
+    "role": "Software Developer Co-op",
+    "location": "Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588",
+    "company": "FormFactor",
+    "role": "Automation Software Engineer Intern",
+    "location": "Livermore, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
+    "company": "Royal Bank of Canada",
+    "role": "Technology & Operations Co-op - Technical Systems Analyst",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187/application?embed=true",
+    "company": "Etched",
+    "role": "Datapath Architecture Intern",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759",
+    "company": "Royal Bank of Canada",
+    "role": "Wealth Management Data Analyst Intern",
+    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
+    "company": "Royal Bank of Canada",
+    "role": "Technology & Operations Intern",
+    "location": "Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852",
+    "company": "General Dynamics Information Technology",
+    "role": "Artificial Intelligence/Machine Learning Associate Intern",
+    "location": "Chantilly, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857",
+    "company": "General Dynamics Information Technology",
+    "role": "Data Analytics Associate Internship",
+    "location": "Chantilly, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12916",
+    "company": "Hologic",
+    "role": "Co-Op, New Product Development Engineer",
+    "location": "Marlborough, MA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
+    "company": "Galaxy",
+    "role": "Risk Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T00:42:06.282697+00:00"
   }
 ]
