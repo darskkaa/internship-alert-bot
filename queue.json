@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007",
-    "company": "Lucid Motors",
-    "role": "Intern, AI Strategy and Governance, Summer 2027",
-    "location": "Newark, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
-    "company": "Smartsheet",
-    "role": "Software Engineering Internship, Knowledge Graph Team",
-    "location": "Bellevue, WA, USA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
-    "company": "Waymo",
-    "role": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
-    "location": "Mountain View, California",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249",
-    "company": "LinkedIn",
-    "role": "Information Security Engineering Intern (Detection & Response), Summer 2027",
-    "location": "Sunnyvale, CA, United States (Hybrid)",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
     "company": "Scout AI",
     "role": "Embedded Software Engineer Intern (Summer 2027)",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T15:42:15.318300+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027",
+    "company": "Genentech",
+    "role": "Scientific Reasoning & Agents Intern",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:12:21.231731+00:00"
+  },
+  {
+    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994",
+    "company": "Elevance Health",
+    "role": "Commercial Product Development Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:12:21.231731+00:00"
+  },
+  {
+    "apply_url": "https://alayacare.com/open-positions?gh_jid=8982651002",
+    "company": "Alayacare",
+    "role": "Fullstack Developer Intern",
+    "location": "Montreal, QC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:12:21.231731+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/geniussports/jobs/7988854003",
+    "company": "Genius Sports",
+    "role": "Engineering Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T16:12:21.231731+00:00"
   }
 ]
