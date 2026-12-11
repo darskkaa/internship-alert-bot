@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T13:22:19.908207+00:00",
+  "last_checked_utc": "2026-12-11T13:32:23.100639+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5743,6 +5743,7 @@
     "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45632",
     "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45986",
     "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46513",
+    "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46550",
     "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/252684",
     "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/252714",
     "https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253136",
@@ -22481,6 +22482,7 @@
     "arcadis electrical engineer intern",
     "arcadis electrical engineering intern coop",
     "arcadis environmental engineer intern",
+    "arcadis environmental engineering intern",
     "arcadis environmental risk assessment intern",
     "arcadis structural engineer intern",
     "arcadis water engineer coopintern",
@@ -32480,6 +32482,7 @@
     "job:oracle:ebcs.fa.em2.oraclecloud.com:45632",
     "job:oracle:ebcs.fa.em2.oraclecloud.com:45986",
     "job:oracle:ebcs.fa.em2.oraclecloud.com:46513",
+    "job:oracle:ebcs.fa.em2.oraclecloud.com:46550",
     "job:oracle:ebgj.fa.us2.oraclecloud.com:252684",
     "job:oracle:ebgj.fa.us2.oraclecloud.com:252714",
     "job:oracle:ebgj.fa.us2.oraclecloud.com:253136",
