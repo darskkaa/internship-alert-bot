@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Technical-Author-Knowledge-Management_J-00359009",
-    "company": "ASML",
-    "role": "Internship - Technical Author/Knowledge Management",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T20:12:09.111210+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d",
     "company": "Kepler Communications",
     "role": "IT Intern (May 2027) (4 - 8 months)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T01:42:09.255618+00:00"
+  },
+  {
+    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626",
+    "company": "Oracle",
+    "role": "Intern Conversion - Applied Scientist",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T02:12:08.519956+00:00"
   }
 ]

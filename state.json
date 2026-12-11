@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T01:42:09.289862+00:00",
+  "last_checked_utc": "2026-12-11T02:12:08.552637+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5931,6 +5931,7 @@
     "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350821",
     "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
     "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352731",
+    "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626",
     "https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263091",
     "https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027455",
     "https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027469",
@@ -32531,6 +32532,7 @@
     "job:oracle:eeho.fa.us2.oraclecloud.com:350821",
     "job:oracle:eeho.fa.us2.oraclecloud.com:352642",
     "job:oracle:eeho.fa.us2.oraclecloud.com:352731",
+    "job:oracle:eeho.fa.us2.oraclecloud.com:353626",
     "job:oracle:eeik.fa.us2.oraclecloud.com:263091",
     "job:oracle:eevd.fa.us6.oraclecloud.com:2027455",
     "job:oracle:eevd.fa.us6.oraclecloud.com:2027469",
@@ -47615,6 +47617,7 @@
     "opusclip customer experience test automation intern",
     "oracle ai agent intern logistics focus",
     "oracle data strategy intern",
+    "oracle intern conversion applied scientist",
     "oracle oci intern conversion undergrad software engineer fulltime nashville tn february 2027",
     "oracle oci intern conversion undergrad software engineer fulltime nashville tn summer 2027",
     "oracle oci undergrad technical intern return internship summer 2027",
