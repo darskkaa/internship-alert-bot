@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
-    "company": "Boston Dynamics",
-    "role": "Compute Electrical Engineer Co-op",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:42:04.379100+00:00"
-  },
-  {
     "apply_url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
     "company": "Lucid Motors",
     "role": "IT AI Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T11:42:03.287999+00:00"
+  },
+  {
+    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/HsinchuTWN/College-Intern---Supplier-Engineer---Part-Time--_R2627572",
+    "company": "Applied Materials",
+    "role": "College Intern: (Supplier Engineer : Part Time )",
+    "location": "Hsinchu,TWN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T12:32:17.191847+00:00"
   }
 ]
