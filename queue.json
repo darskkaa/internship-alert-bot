@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
-    "company": "Amazon",
-    "role": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
-    "location": "Seattle, Washington, USA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T08:22:04.609086+00:00"
-  },
-  {
     "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bruxelles-Avenue-Marnix-ING/Design---Research---Internship_REQ-10125560",
     "company": "ING",
     "role": "Design & Research - Internship",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T20:22:11.199166+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Findlay-Township/Engineering-Intern---Power-Conversion-and-Storage-Summer-2027_R5061655-1",
+    "company": "GE Vernova",
+    "role": "Engineering Intern - Power Conversion and Storage Summer 2027",
+    "location": "Findlay Township",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T20:42:19.323043+00:00"
   }
 ]
