@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38",
-    "company": "Persona AI",
-    "role": "Intern, Perception Engineer",
-    "location": "Pensacola, FL or Houston, TX ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:52:16.634747+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/persona.ai/c371a67f-7d0e-4249-9ed0-4beb47088369",
     "company": "Persona AI",
     "role": "Intern, Mechanical Engineer",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": true,
     "detected_at": "2026-12-11T22:22:10.898861+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a",
+    "company": "Vital Lyfe",
+    "role": "Mechanical Engineering Internship - Summer 2027",
+    "location": "Los Angeles - Greater Area",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T22:32:15.733127+00:00"
   }
 ]
