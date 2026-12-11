@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449",
-    "company": "ASML",
-    "role": "Internship - Proto Operations Engineer",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:32:08.426864+00:00"
-  },
-  {
-    "apply_url": "https://richemont.wd3.myworkdayjobs.com/richemont/job/MEYRIN/Int-Client-Analytics-Intern_JR136890-2",
-    "company": "Richemont",
-    "role": "Int. Client Analytics Intern",
-    "location": "MEYRIN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T19:32:08.426864+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
     "company": "AbbVie",
     "role": "2027 RDQA AI Tools Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T00:52:13.354415+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/AI-Intern---Education_R15115",
+    "company": "Proofpoint",
+    "role": "AI Intern \u2014 Education",
+    "location": "3 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T01:12:15.301673+00:00"
+  },
+  {
+    "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116",
+    "company": "Proofpoint",
+    "role": "Technical Program Manager Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T01:12:15.301673+00:00"
   }
 ]
