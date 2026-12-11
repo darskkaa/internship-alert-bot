@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/292511",
-    "company": "Tesla",
-    "role": "Automated Diagnostics Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/291785",
-    "company": "Tesla",
-    "role": "Firmware Engineer Intern - New Programs Engineering",
-    "location": "Fremont, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/292388",
     "company": "Tesla",
     "role": "Product Support Engineer Intern - Service Engineering",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T17:22:18.485826+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522",
+    "company": "Genentech",
+    "role": "2027 Fall Intern - Pharma Technical Development - Engineering and Computer Science Focus",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T17:32:09.672171+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Cell-and-Gene-Therapy-Process-Development_202612-131874-1",
+    "company": "Genentech",
+    "role": "2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy Process Development",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T17:32:09.672171+00:00"
   }
 ]
