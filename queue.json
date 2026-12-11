@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
-    "company": "Lucid Motors",
-    "role": "IT AI Engineering Intern",
-    "location": "Newark, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:42:04.379100+00:00"
-  },
-  {
     "apply_url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891",
     "company": "Boston Scientific",
     "role": "Software Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T12:32:17.191847+00:00"
+  },
+  {
+    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204",
+    "company": "Stantec",
+    "role": "Structural Engineering Intern - Mining (Summer 2027)",
+    "location": "Chandler, AZ, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T13:22:19.870751+00:00"
   }
 ]

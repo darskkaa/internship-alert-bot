@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T12:32:17.224500+00:00",
+  "last_checked_utc": "2026-12-11T13:22:19.908207+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -8959,6 +8959,7 @@
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009139",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009156",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009203",
+    "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26007510",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008230",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008442",
@@ -33409,6 +33410,7 @@
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009139",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009156",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009203",
+    "job:oracle:hdhl.fa.us6.oraclecloud.com:1009204",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26007510",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26008230",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26008442",
@@ -50938,6 +50940,7 @@
     "stantec structural engineering intern",
     "stantec structural engineering intern buildings summer 2027",
     "stantec structural engineering intern infrastructure summer 2027",
+    "stantec structural engineering intern mining summer 2027",
     "stantec structural engineering interncoop infrastructure summer 2027",
     "stantec structural engineering interncoop transportation summer 2027",
     "stantec structural engineering internship summer 2027",
