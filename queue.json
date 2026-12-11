@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07",
-    "company": "Shamrock Foods Company",
-    "role": "Business Analytics Intern - Commercial Sales",
-    "location": "Phoenix, AZ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T23:42:04.379100+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply",
     "company": "Virginia Green",
     "role": "Applications & Analytics Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T13:32:23.063957+00:00"
+  },
+  {
+    "apply_url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Biomedical-Research-Intern_RQ4088247-1",
+    "company": "Mass General Brigham",
+    "role": "Biomedical Research Intern",
+    "location": "Boston-MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T14:12:10.971499+00:00"
   }
 ]

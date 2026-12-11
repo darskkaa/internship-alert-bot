@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T13:52:12.621084+00:00",
+  "last_checked_utc": "2026-12-11T14:12:11.008618+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16120,6 +16120,7 @@
     "https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Mary-Free-Bed-Rehabilitation-Hospital/IT-Intern---Summer-2027_JB103360",
     "https://masco.wd1.myworkdayjobs.com/Masco/job/US---Indiana---Indianapolis/Mechanical-Engineer-Co-Op_REQ55060",
     "https://masco.wd1.myworkdayjobs.com/deltafaucet/job/US---Indiana---Indianapolis/Mechanical-Engineer-Co-Op_REQ55060-1",
+    "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Biomedical-Research-Intern_RQ4088247-1",
     "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Co-op-Security_RQ4085104",
     "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Postdoctoral-Fellow-in-AI-ML-for-Maternal-and-Perioperative-Care_RQ4082480",
     "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Security-Co-op_RQ4086284",
@@ -40668,6 +40669,7 @@
     "job:workday:masco:mechanical-engineer-co-op_req55060",
     "job:workday:masco:mechanical-engineer-co-op_req55060-1",
     "job:workday:massgeneralbrigham:bft-ccm-bft-summer-undergraduate-internship--research-animal-specialist_rq4052643",
+    "job:workday:massgeneralbrigham:biomedical-research-intern_rq4088247-1",
     "job:workday:massgeneralbrigham:co-op-security_rq4085104",
     "job:workday:massgeneralbrigham:information-security-intern_rq4078693",
     "job:workday:massgeneralbrigham:postdoctoral-fellow-in-ai-ml-for-maternal-and-perioperative-care_rq4082480",
@@ -45770,6 +45772,7 @@
     "mary free bed rehabilitation hospital it intern summer 2027",
     "masco mechanical engineer coop",
     "mass general brigham bft ccm bft summer undergraduate internship research animal specialist",
+    "mass general brigham biomedical research intern",
     "mass general brigham coop security",
     "mass general brigham information security intern",
     "mass general brigham postdoctoral fellow in artificial intelligencemachine learning for maternal and perioperative care",
