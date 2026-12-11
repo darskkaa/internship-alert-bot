@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/crypticvector/jobs/4529162009",
-    "company": "Cryptic Vector",
-    "role": "Cyber Engineering Intern",
-    "location": "Boston, MA; Cincinnati, OH; Dayton, OH; Fredericksburg, VA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": true,
-    "detected_at": "2026-12-08T23:52:18.426737+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
     "company": "Austin Sensing Company",
     "role": "Software Test Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T15:02:24.471093+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e",
+    "company": "Toyota Research Institute",
+    "role": "Human-Centered AI Research Intern, Human Computer Interaction",
+    "location": "Los Altos, CA",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T15:22:09.038471+00:00"
   }
 ]
