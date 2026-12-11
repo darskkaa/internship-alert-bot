@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114436",
-    "company": "Arconic",
-    "role": "Industrial Engineer- Former Intern",
-    "location": "Davenport, IA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T22:22:05.562979+00:00"
-  },
-  {
-    "apply_url": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/IT-Helpdesk-Intern_R-2181",
-    "company": "Monolithic Power Systems",
-    "role": "IT Helpdesk Intern",
-    "location": "San Jose, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T22:32:19.764259+00:00"
-  },
-  {
-    "apply_url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/New-York-NY/Equities-Rotational-Internship-Program_R-4903",
-    "company": "Cboe",
-    "role": "Equities Rotational Internship Program",
-    "location": "New York, NY",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-08T22:32:19.764259+00:00"
-  },
-  {
     "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455",
     "company": "Honeywell",
     "role": "Cyber Security Intern \u2013 Identity & Access Management (IAM)",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T08:12:05.867562+00:00"
+  },
+  {
+    "apply_url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors",
+    "company": "BNSF Railway",
+    "role": "Tech Intern",
+    "location": "Remote in USA, Fort Worth, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T08:42:15.278316+00:00"
+  },
+  {
+    "apply_url": "https://lifeattiktok.com/search/7717552744619428101",
+    "company": "TikTok",
+    "role": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T08:42:15.278316+00:00"
+  },
+  {
+    "apply_url": "https://lifeattiktok.com/search/7716921021072296245",
+    "company": "TikTok",
+    "role": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T08:42:15.278316+00:00"
   }
 ]
