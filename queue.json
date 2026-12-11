@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684",
-    "company": "QTS",
-    "role": "Summer 2027 Internship: Software Product Development Team",
-    "location": "US VA Ashburn 3 DC2",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:02:12.285000+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017337926",
     "company": "AbbVie",
     "role": "2027 Technical Operations Intern - Drug Product Pilot Plant",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T20:52:19.848463+00:00"
+  },
+  {
+    "apply_url": "https://generac.wd5.myworkdayjobs.com/external/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046",
+    "company": "Generac",
+    "role": "Operations Engineering Intern",
+    "location": "Trenton, SC - USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T21:12:07.239309+00:00"
   }
 ]
