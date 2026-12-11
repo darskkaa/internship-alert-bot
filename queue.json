@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
-    "company": "iCapital Network",
-    "role": "Post-Investments Technology Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T15:34:56.118866+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002",
     "company": "iCapital Network",
     "role": "Business Solutions Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T21:52:06.086591+00:00"
+  },
+  {
+    "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12860",
+    "company": "Hologic",
+    "role": "IT Project Communications & AI Video Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T22:02:11.999697+00:00"
   }
 ]
