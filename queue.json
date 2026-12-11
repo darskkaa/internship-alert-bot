@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern",
-    "company": "Viking Forest Products",
-    "role": "Business Analytics Intern - Trading Operations",
-    "location": "Eden Prairie, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/292511",
     "company": "Tesla",
     "role": "Automated Diagnostics Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T17:12:08.117242+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1",
+    "company": "GE Aerospace",
+    "role": "GE Aerospace Research - 2027 Internship:  Power Controls & Systems",
+    "location": "Niskayuna",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T17:22:18.485826+00:00"
   }
 ]
