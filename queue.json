@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/291563",
-    "company": "Tesla",
-    "role": "Audio Electronic Design Engineer Intern",
-    "location": "Palo Alto, CA, Fremont, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T00:12:06.095082+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/291573",
     "company": "Tesla",
     "role": "Systems Architecture Engineer Intern - LV Architecture",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T17:52:10.580132+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004",
+    "company": "Redwood Materials",
+    "role": "Power Systems Intern",
+    "location": "San Francisco, California, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-11T18:02:23.180016+00:00"
   }
 ]

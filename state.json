@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T17:52:10.618988+00:00",
+  "last_checked_utc": "2026-12-11T18:02:23.214453+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3637,6 +3637,7 @@
     "https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002",
     "https://boards.greenhouse.io/redwoodmaterials/jobs/6126784004?gh_jid=6126784004",
     "https://boards.greenhouse.io/redwoodmaterials/jobs/6199677004?gh_jid=6199677004",
+    "https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004",
     "https://boards.greenhouse.io/ridgeline/jobs/7990742003",
     "https://boards.greenhouse.io/robinhood/jobs/8123225",
     "https://boards.greenhouse.io/robinhood/jobs/8123225?t=gh_src%3D&gh_jid=8123225",
@@ -30934,6 +30935,7 @@
     "job:greenhouse:6282222004",
     "job:greenhouse:6283663003",
     "job:greenhouse:6284031004",
+    "job:greenhouse:6285969004",
     "job:greenhouse:6329460002",
     "job:greenhouse:6514169003",
     "job:greenhouse:6545426003",
@@ -48968,6 +48970,7 @@
     "redapt artificial intelligence intern ai",
     "redgate software engineer intern",
     "redwood materials embedded software engineer intern fall 2026",
+    "redwood materials power systems intern",
     "redwood materials staff recruiter early career and interns",
     "reflect orbital embedded firmware engineering intern",
     "reflect orbital flight software engineering intern",
