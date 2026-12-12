@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Data-Reporting-Intern_R-01374075",
-    "company": "Thermo Fisher Scientific",
-    "role": "Data Reporting Intern",
-    "location": "Brno, Czechia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:52:12.322238+00:00"
-  },
-  {
     "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Learning-Experience-Design-UX-UI_R-01374076",
     "company": "Thermo Fisher Scientific",
     "role": "Intern - Learning Experience Design UX/UI",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-12T00:12:13.281996+00:00"
+  },
+  {
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+    "company": "Pinterest",
+    "role": "Product Manager Intern 2027 (USA)",
+    "location": "San Francisco, CA, US",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:22:10.793850+00:00"
   }
 ]
