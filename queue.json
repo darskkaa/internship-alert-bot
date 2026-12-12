@@ -1,85 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Facilities-Industrial-Engineer-Intern---Baltimore-MD_R10263252",
-    "company": "Northrop Grumman",
-    "role": "2027 Facilities Industrial Engineer Intern - Baltimore MD",
-    "location": "United States-Maryland-Baltimore",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:42:10.771140+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/System-Engineering-Intern_2642445-1",
-    "company": "KLA Corporation",
-    "role": "System Engineering Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:42:10.771140+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502-1",
-    "company": "KLA Corporation",
-    "role": "Operations Research & Simulation Intern",
-    "location": "Ann Arbor, MI",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:42:10.771140+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502",
-    "company": "KLA",
-    "role": "Operations Research & Simulation Intern",
-    "location": "Ann Arbor, MI",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:42:10.771140+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445",
-    "company": "KLA",
-    "role": "System Engineering Intern",
-    "location": "Milpitas, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:42:10.771140+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Sensor-Researcher_J-00358405",
-    "company": "ASML",
-    "role": "Internship - Optical Sensor Researcher",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:52:12.322238+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
-    "company": "ASML",
-    "role": "Internship-Algorithm/Deep Learning",
-    "location": "San Jose, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:52:12.322238+00:00"
-  },
-  {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Data-Reporting_R-01374074",
-    "company": "Thermo Fisher Scientific",
-    "role": "Intern - Data Reporting",
-    "location": "Brno, Czechia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:52:12.322238+00:00"
-  },
-  {
     "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Data-Reporting-Intern_R-01374075",
     "company": "Thermo Fisher Scientific",
     "role": "Data Reporting Intern",
@@ -2998,5 +2918,85 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-11T23:42:06.390207+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006",
+    "company": "Echodyne",
+    "role": "Radar Verification & Flight Test Intern",
+    "location": "Kirkland, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:12:13.281996+00:00"
+  },
+  {
+    "apply_url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+    "company": "Asana",
+    "role": "Software Engineer Intern",
+    "location": "Vancouver, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:12:13.281996+00:00"
+  },
+  {
+    "apply_url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467",
+    "company": "Barr",
+    "role": "GIS Intern - GIS",
+    "location": "Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:12:13.281996+00:00"
+  },
+  {
+    "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664",
+    "company": "Bristol Myers Squibb",
+    "role": "Data Science Intern - MS/PhD",
+    "location": "Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:12:13.281996+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008",
+    "company": "Space Kinetic",
+    "role": "Software Engineering Development Program Intern - 3 Months - Path to Hire",
+    "location": "El Segundo, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:12:13.281996+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
+    "company": "Space Kinetic",
+    "role": "Software Engineer Intern - Firmware - Engineering Development Program",
+    "location": "El Segundo, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:12:13.281996+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Summer Intern - Data Analysis & Performance Reporting",
+    "location": "Jersey City, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:12:13.281996+00:00"
+  },
+  {
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
+    "company": "Microsoft",
+    "role": "Research Intern - OneDrive - SharePoint",
+    "location": "Redmond, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:12:13.281996+00:00"
   }
 ]
