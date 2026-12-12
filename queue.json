@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Vancouver-Washington-United-States-of-America/Manufacturing-Engineering-Intern_UNI4603",
-    "company": "Hewlett Packard (HP)",
-    "role": "Manufacturing Engineering Intern",
-    "location": "Vancouver, Washington, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T19:22:08.977056+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311",
     "company": "ASML",
     "role": "Internship - DevOps AI Engineer",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-12T00:42:07.895671+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/292724",
+    "company": "Tesla",
+    "role": "Product Engineer Intern - Applications Engineering",
+    "location": "Fremont, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T03:12:14.215556+00:00"
   }
 ]
