@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
-    "company": "Samsung Research America",
-    "role": "2027 Summer Intern, Wireless Connectivity & AI Incubation Research",
-    "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T19:42:09.956909+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f",
     "company": "Hypercubic",
     "role": "Founding Software Engineer (Backend) - Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-12T06:42:04.997111+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006",
+    "company": "Echodyne",
+    "role": "Summer Intern - Software Test Engineering",
+    "location": "Kirkland, WA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": true,
+    "detected_at": "2026-12-12T12:12:20.905172+00:00"
   }
 ]
