@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-12T12:12:20.936803+00:00",
+  "last_checked_utc": "2026-12-12T13:02:13.488044+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19110,7 +19110,9 @@
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Illinois---Fairview-Heights/Electrical-Engineering-Intern_2026-22442",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Electrical-Engineering-Intern_2026-23753",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Electrical-Engineering-Intern_2026-23755",
+    "https://selinc.wd1.myworkdayjobs.com/SEL/job/Minnesota---Cloquet/Electrical-Engineering-Intern_2026-25911",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mississippi---Jackson/Application-Engineering-Intern_2026-24309",
+    "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Electrical-Engineering-Intern_2026-22773",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Electrical-Engineering-Intern_2026-25502",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Engineering-Intern_2026-23468",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Pennsylvania---King-of-Prussia/Power-Engineer-Intern_2026-21156",
@@ -43413,6 +43415,7 @@
     "job:workday:selinc:electrical-engineering-intern---automation_2026-22932",
     "job:workday:selinc:electrical-engineering-intern_2026-22442",
     "job:workday:selinc:electrical-engineering-intern_2026-22684",
+    "job:workday:selinc:electrical-engineering-intern_2026-22773",
     "job:workday:selinc:electrical-engineering-intern_2026-22931-1",
     "job:workday:selinc:electrical-engineering-intern_2026-22955",
     "job:workday:selinc:electrical-engineering-intern_2026-23433",
@@ -43422,6 +43425,7 @@
     "job:workday:selinc:electrical-engineering-intern_2026-24188",
     "job:workday:selinc:electrical-engineering-intern_2026-24990-1",
     "job:workday:selinc:electrical-engineering-intern_2026-25502",
+    "job:workday:selinc:electrical-engineering-intern_2026-25911",
     "job:workday:selinc:electrical-engineering-specialist-intern_2026-23259",
     "job:workday:selinc:engineering-intern_2025-18137",
     "job:workday:selinc:engineering-intern_2026-20169",
