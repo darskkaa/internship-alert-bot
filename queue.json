@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
-    "company": "Genentech",
-    "role": "2027 Fall Intern - Pharmaceutical Technical Development - Analytical Development \u2013 Digital Sciences",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T19:42:09.956909+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Purification--Microbiology-and-Virology--PMV-_202612-130871",
     "company": "Genentech",
     "role": "2027 Fall Intern - Pharma Technical Development - Purification, Microbiology and Virology (PMV)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-12T03:42:04.635955+00:00"
+  },
+  {
+    "apply_url": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Technical-Business-Analyst-Intern_DT-21076-1",
+    "company": "Daimler Truck",
+    "role": "Technical Business Analyst Intern",
+    "location": "Portland, OR US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T04:32:04.549089+00:00"
   }
 ]
