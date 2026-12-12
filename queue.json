@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f",
-    "company": "Hypercubic",
-    "role": "Founding Software Engineer (Backend) - Intern",
-    "location": "San Francisco",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T19:42:09.956909+00:00"
-  },
-  {
     "apply_url": "https://revvity.wd103.myworkdayjobs.com/External/job/United-Kingdom---Remote/UX---Product-Design-Intern--AI-Enabled-Design-Practice-_JR-046208",
     "company": "Revvity",
     "role": "UX & Product Design Intern (AI-Enabled Design Practice)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": true,
     "detected_at": "2026-12-12T12:12:20.905172+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/Terranova/9839405f-c1f8-4a98-8801-0ec5bf603ccf",
+    "company": "Terranova",
+    "role": "Mechanical/Test Engineering Intern \u2013 Summer 2027",
+    "location": "Berkeley",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T17:22:08.200188+00:00"
   }
 ]
