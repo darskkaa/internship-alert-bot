@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-12T10:02:04.355787+00:00",
+  "last_checked_utc": "2026-12-12T10:42:22.124185+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9074,6 +9074,7 @@
     "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114436",
     "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114456",
     "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250537",
+    "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
     "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250630",
     "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250631",
     "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250648",
@@ -24274,6 +24275,7 @@
     "canadian solar technical writer intern",
     "cantor fitzgerald bgcs 2027 us technology summer internship infrastructure",
     "cantor fitzgerald cantor 2027 technology infrastructure automation internship",
+    "cantor fitzgerald fpga technology intern",
     "cantor fitzgerald technology summer intern development",
     "cantor fitzgerald technology summer internship development",
     "capital de recherche tower software developer intern",
@@ -33708,6 +33710,7 @@
     "job:oracle:hdnn.fa.us6.oraclecloud.com:114436",
     "job:oracle:hdnn.fa.us6.oraclecloud.com:114456",
     "job:oracle:hdow.fa.us6.oraclecloud.com:250537",
+    "job:oracle:hdow.fa.us6.oraclecloud.com:250628",
     "job:oracle:hdow.fa.us6.oraclecloud.com:250630",
     "job:oracle:hdow.fa.us6.oraclecloud.com:250631",
     "job:oracle:hdow.fa.us6.oraclecloud.com:250648",
