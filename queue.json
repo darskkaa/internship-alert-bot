@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Learning-Experience-Design-UX-UI_R-01374076",
-    "company": "Thermo Fisher Scientific",
-    "role": "Intern - Learning Experience Design UX/UI",
-    "location": "Brno, Czechia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T17:52:12.322238+00:00"
-  },
-  {
-    "apply_url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446",
-    "company": "Bose",
-    "role": "Audio Machine Learning Research Intern | Summer 2027",
-    "location": "US, MA - Framingham",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T18:22:16.404080+00:00"
-  },
-  {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Digital-Design-Operations-Intern--Master-s---Summer-2027-_1667736",
-    "company": "Centene",
-    "role": "UX Digital Design Operations Intern (Master's - Summer 2027)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T18:42:21.703795+00:00"
-  },
-  {
-    "apply_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-    "company": "Stryker",
-    "role": "R&D Engineering Intern",
-    "location": "Tempe, Arizona",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T18:52:15.945061+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253",
-    "company": "Roche",
-    "role": "2027 Summer Intern - RDS Sequencing Network - Sequencing Software Chapter",
-    "location": "Santa Clara",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T18:52:15.945061+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017347686",
-    "company": "AbbVie",
-    "role": "2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD)",
-    "location": "South San Francisco, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T18:52:15.945061+00:00"
-  },
-  {
-    "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283408",
-    "company": "Vertiv",
-    "role": "Test Engineering Intern (Summer 2027)",
-    "location": "Huntsville, AL, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T19:12:15.490579+00:00"
-  },
-  {
     "apply_url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Vancouver-Washington-United-States-of-America/Manufacturing-Engineering-Intern_UNI4603",
     "company": "Hewlett Packard (HP)",
     "role": "Manufacturing Engineering Intern",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-12T00:22:10.793850+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819",
+    "company": "Royal Bank of Canada",
+    "role": "Creditor Insurance Product Analyst Intern",
+    "location": "Mississauga, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:42:07.895671+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028",
+    "company": "Royal Bank of Canada",
+    "role": "Product Manager Intern - Product Delivery and Growth - Commercial Banking",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:42:07.895671+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
+    "company": "Royal Bank of Canada",
+    "role": "Data Analyst Intern - Commercial Banking",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:42:07.895671+00:00"
+  },
+  {
+    "apply_url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960",
+    "company": "McGill University",
+    "role": "IT Assistant C \u2013 Web Development Intern",
+    "location": "Montreal, QC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:42:07.895671+00:00"
+  },
+  {
+    "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+    "company": "The Clearing House",
+    "role": "Data & AI Intern",
+    "location": "Winston-Salem, NC, NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:42:07.895671+00:00"
+  },
+  {
+    "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259",
+    "company": "The Clearing House",
+    "role": "Real-Time Payments Intern",
+    "location": "Winston-Salem, NC, NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:42:07.895671+00:00"
+  },
+  {
+    "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252",
+    "company": "The Clearing House",
+    "role": "Chips Tech Intern",
+    "location": "Winston-Salem, NC, NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-12T00:42:07.895671+00:00"
   }
 ]
