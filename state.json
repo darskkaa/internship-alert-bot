@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-13T15:42:10.589845+00:00",
+  "last_checked_utc": "2026-12-13T22:32:10.570203+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2909,8 +2909,10 @@
     "https://availity.wd1.myworkdayjobs.com/availity_careers_us/job/Remote---United-States/Data-Science-Intern_R0008483",
     "https://availity.wd1.myworkdayjobs.com/availity_careers_us/job/Remote---United-States/Data-Science-Intern_R0008485",
     "https://availity.wd1.myworkdayjobs.com/availity_careers_us/job/Remote---United-States/Software-Engineering-Intern_R0008436",
+    "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Electrical-Engineering-Intern---Space-Technologies_9256",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Mechanical-Engineering-Intern---Space-Technologies_9247",
+    "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Mechanical-Engineering-Intern_9587",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Systems-Engineering-Intern---Space-Technologies_9250",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Test-Engineering-Intern---Space-Technologies_9253",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Centreville-VA/Machine-Learning-Engineering-Intern_8941",
@@ -2941,6 +2943,7 @@
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Electrical-Engineering-Intern_9143",
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201",
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Software-Engineering-Intern_8828",
+    "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Finance-Systems-Intern_8899",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/GNC---Autonomy-Engineering-Intern_9222",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Product-Engineering-Intern_8815",
@@ -35799,6 +35802,7 @@
     "job:workday:avav:mechanical-engineering-intern--titan_9201",
     "job:workday:avav:mechanical-engineering-intern_8627",
     "job:workday:avav:mechanical-engineering-intern_9038",
+    "job:workday:avav:mechanical-engineering-intern_9587",
     "job:workday:avav:product-engineering-intern_8815",
     "job:workday:avav:production-engineering-intern_8887",
     "job:workday:avav:quality-engineer-intern_9073",
