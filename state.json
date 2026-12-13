@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-13T02:12:04.117400+00:00",
+  "last_checked_utc": "2026-12-13T03:22:10.506527+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16519,6 +16519,7 @@
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Co-Op--Process-Engineering--CQV---Manufacturing-Engineering_R19956",
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Maintenance---Operations--M-O--Co-Op---Software-Focus_R20036",
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Manufacturing-Sciences---Technology--MS-T-_R20250",
+    "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Technical-Development_R20391",
     "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865",
     "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Norwood-Massachusetts/Intern--Applied-Technologies--Summer-2027-_R19734",
     "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
@@ -41231,6 +41232,7 @@
     "job:workday:modernatx:xmlname-2027-co-op--mrna-design-engineering_r20125",
     "job:workday:modernatx:xmlname-2027-co-op--mrna-design-engineering_r20128",
     "job:workday:modernatx:xmlname-2027-co-op--mrna-design-engineering_r20129",
+    "job:workday:modernatx:xmlname-2027-co-op--technical-development_r20391",
     "job:workday:modernatx:xmlname-2027-intern--data-management_r20100",
     "job:workday:modernatx:xmlname-2027-intern--tmf-systems---operations_r20220",
     "job:workday:modmed:software-engineering-intern_r5148",
@@ -46576,6 +46578,7 @@
     "moderna 2027 coop investigator site budgets contracts and data integration reporting",
     "moderna 2027 coop manufacturing sciences technology mst",
     "moderna 2027 coop mrna design engineering",
+    "moderna 2027 coop technical development",
     "moderna 2027 intern data management",
     "moderna 2027 intern tmf systems operations",
     "moderna applied technologies intern",
