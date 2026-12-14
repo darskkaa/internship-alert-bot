@@ -1,85 +1,5 @@
 [
   {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437604",
-    "company": "Cummins",
-    "role": "Chemical Systems Summer Internship Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:22:18.202853+00:00"
-  },
-  {
-    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Strategic-Risk---Summer-Internship-2027_R-802124",
-    "company": "State Street",
-    "role": "State Street Enterprise Risk Management - Strategic Risk - Summer Internship 2027",
-    "location": "Boston, Massachusetts",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:42:24.918640+00:00"
-  },
-  {
-    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
-    "company": "KLA",
-    "role": "Edge AI / Smart Sensors Intern",
-    "location": "Ann Arbor, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:42:24.918640+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship-in-the-Cardiometabolic-International-Business-Team---Core-Lab--as-of-1st-March-2026-for-12-months-in-Rotkreuz--as-an-International-Product-Manager--IPM-_202611-130660",
-    "company": "Roche",
-    "role": "Internship in the Cardiometabolic International Business Team - Core Lab (as of 1st March 2026 for 12 months in Rotkreuz) as an International Product Manager (IPM)",
-    "location": "Rotkreuz",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:42:24.918640+00:00"
-  },
-  {
-    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196",
-    "company": "Johnson Controls",
-    "role": "Software Engineer Intern",
-    "location": "Glendale, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T16:12:18.547944+00:00"
-  },
-  {
-    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
-    "company": "Draper",
-    "role": "Software Engineering Intern",
-    "location": "Cambridge, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T16:12:18.547944+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752",
-    "company": "Royal Bank of Canada",
-    "role": "Wealth Management Technology/Developer Intern",
-    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T16:12:18.547944+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply",
-    "company": "ClearEdge",
-    "role": "Software Engineer Intern - Artificial Intelligence/Machine Learning",
-    "location": "Annapolis Junction, MD",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T16:12:18.547944+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166486219",
     "company": "AECOM",
     "role": "Structural Dam Safety Engineer Intern",
@@ -2998,5 +2918,85 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T18:42:09.764211+00:00"
+  },
+  {
+    "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864",
+    "company": "Samsung",
+    "role": "Mobile Networks Marketing & Strategy Intern",
+    "location": "6625 Excellence Way, Plano, TX, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:12:10.052636+00:00"
+  },
+  {
+    "apply_url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors",
+    "company": "Scotiabank",
+    "role": "Wealth Management Data Analytics Internship/Co-op",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:12:10.052636+00:00"
+  },
+  {
+    "apply_url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors",
+    "company": "Scotiabank",
+    "role": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:12:10.052636+00:00"
+  },
+  {
+    "apply_url": "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors",
+    "company": "Ascend Learning",
+    "role": "Software Engineer Intern",
+    "location": "Leawood, KS",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:12:10.052636+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6",
+    "company": "Investment Company Institute",
+    "role": "Statistical Research Intern",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:12:10.052636+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+    "company": "Illinois Housing Development Authority",
+    "role": "Software Engineer Intern",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:12:10.052636+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
+    "company": "Skydio",
+    "role": "Wireless Software Engineer Intern - Summer 2027",
+    "location": "San Mateo, California, United States",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:12:10.052636+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+    "company": "Figure",
+    "role": "Systems Integration Engineer Intern",
+    "location": "San Jose, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:12:10.052636+00:00"
   }
 ]
