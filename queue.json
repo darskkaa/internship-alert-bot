@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---High-Performance-Computing-Engineer_J-00360732",
-    "company": "ASML",
-    "role": "Internship - High Performance Computing Engineer",
-    "location": "San Jose, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T18:12:09.102420+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Fishkill-NY-USA/Internship--Customer-Support-Engineer_J-00359019",
     "company": "ASML",
     "role": "Internship- Customer Support Engineer",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T20:22:29.680829+00:00"
+  },
+  {
+    "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35253",
+    "company": "Navy Federal",
+    "role": "Intern - Year Round (HR Data Risk Governance)",
+    "location": "Vienna, VA, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:32:20.228367+00:00"
   }
 ]

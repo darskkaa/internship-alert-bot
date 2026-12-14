@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-14T20:22:29.709549+00:00",
+  "last_checked_utc": "2026-12-14T20:32:20.259802+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6848,6 +6848,7 @@
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/33089",
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/33208",
     "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/33339",
+    "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35253",
     "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41879",
     "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42181",
     "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42182",
@@ -33561,6 +33562,7 @@
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:33089",
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:33208",
     "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:33339",
+    "job:oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:35253",
     "job:oracle:fa-etum-saasfaprod1.fa.ocs.oraclecloud.com:41879",
     "job:oracle:fa-etum-saasfaprod1.fa.ocs.oraclecloud.com:42181",
     "job:oracle:fa-etum-saasfaprod1.fa.ocs.oraclecloud.com:42182",
@@ -47302,6 +47304,7 @@
     "navy federal intern year round ai engineering",
     "navy federal intern year round application and portfolio management",
     "navy federal intern year round data analytics",
+    "navy federal intern year round hr data risk governance",
     "navy federal intern year round it reporting analytics",
     "navy federal intern year round systems support",
     "navy federal intern year round workplace infrastructure analytics data analyst",
