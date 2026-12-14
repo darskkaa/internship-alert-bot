@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://apply.workable.com/geoprobe/j/C17B5D6E69/",
-    "company": "Geoprobe Systems",
-    "role": "Software Development Intern",
-    "location": "Salina, Kansas, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T12:02:10.691138+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166437289",
-    "company": "AECOM",
-    "role": "Engineering Intern - Environment & Sustainability",
-    "location": "Mississauga, ON, Canada",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T12:42:10.407213+00:00"
-  },
-  {
-    "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1",
-    "company": "Capital One",
-    "role": "Intern, Data Analytics Engineering - Summer 2027",
-    "location": "Toronto, ON",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T14:02:35.855527+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871",
-    "company": "RTX",
-    "role": "Trident General Engineering Intern",
-    "location": "US-MA-PITTSFIELD-540-CUST ~ 540 Merrill Rd ~ MERRILL (External Site)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T14:52:11.514104+00:00"
-  },
-  {
-    "apply_url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114456",
-    "company": "Arconic",
-    "role": "Business Systems Analyst Intern",
-    "location": "Massena, NY, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:02:16.677851+00:00"
-  },
-  {
     "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/DE-CELLE-BAKER-HUGHES-STRASSE-1/Intern---System-Engineering---2027--M-F-D-_R174771",
     "company": "Baker Hughes",
     "role": "Intern \u2013 System Engineering \u2013 2027 (M/F/D)",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T18:12:23.302370+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Summer - CLAO, Data Analyst Intern (8 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:22:18.791190+00:00"
+  },
+  {
+    "apply_url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124",
+    "company": "CIBC",
+    "role": "2027 Summer Intern  Data Science and Reporting",
+    "location": "Chicago, IL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:22:18.791190+00:00"
+  },
+  {
+    "apply_url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern-Regulatory-Science--Summer-2027-_R-263714",
+    "company": "Amgen",
+    "role": "Grad Intern Regulatory Science (Summer 2027)",
+    "location": "United States - Remote",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:22:18.791190+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167013696",
+    "company": "Eurofins",
+    "role": "Chemistry Method Development & Validation Intern",
+    "location": "Lancaster, PA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:22:18.791190+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/skydio/39c4238e-4f2d-4c38-8fae-0dde7a014561",
+    "company": "Skydio",
+    "role": "Computational Photography Intern",
+    "location": "FI Tampere",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:22:18.791190+00:00"
   }
 ]
