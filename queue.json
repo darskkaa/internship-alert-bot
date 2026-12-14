@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-Systems-Engineering-Intern---Apopka-FL_R10263128-1",
-    "company": "Northrop Grumman",
-    "role": "2027 Systems Engineering Intern \u2013 Apopka FL",
-    "location": "United States-Florida-Apopka",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T07:12:10.204494+00:00"
-  },
-  {
-    "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/Process-Engineering-Intern_REQ2026083077",
-    "company": "Valeo",
-    "role": "Process Engineering Intern",
-    "location": "Reno, NV",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T08:02:17.925674+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688",
-    "company": "Nokia",
-    "role": "Quantum Information Research Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T10:22:02.875284+00:00"
-  },
-  {
-    "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270",
-    "company": "Magna",
-    "role": "AI & Business Process Improvement Intern",
-    "location": "Highland Park, Michigan, US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T10:52:04.802175+00:00"
-  },
-  {
     "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Highland-Park-Michigan-US/Quality-Engineer-Internship_R00272326",
     "company": "Magna",
     "role": "Quality Engineer Internship",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T17:52:19.725430+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:02:07.845586+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Translation---AI-for-Biology-Translation--AIBT-_202612-131456",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - AI Biology & Translation (AIBT)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:02:07.845586+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine_202612-132113",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Computational Biology & Medicine",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:02:07.845586+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
+    "company": "Genentech",
+    "role": "2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:02:07.845586+00:00"
   }
 ]
