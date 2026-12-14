@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2",
-    "company": "Baird",
-    "role": "Finance Data & Analytics Intern",
-    "location": "Milwaukee, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T00:12:10.187351+00:00"
-  },
-  {
-    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568",
-    "company": "Motorola Solutions",
-    "role": "Edge AI Engineer Intern",
-    "location": "Plantation, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T00:12:10.187351+00:00"
-  },
-  {
     "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567",
     "company": "Motorola Solutions",
     "role": "Audio Software Engineering Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T14:42:18.340458+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine_202612-131498",
+    "company": "Genentech",
+    "role": "2027 Summer Intern \u2013 Computational Biology and Medicine",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T15:22:13.199332+00:00"
+  },
+  {
+    "apply_url": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892",
+    "company": "Freddie Mac",
+    "role": "Software Engineering and Data Intern - Summer 2027",
+    "location": "McLean, VA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T15:22:13.199332+00:00"
   }
 ]
