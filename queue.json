@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Process-Engineering_202611-130697",
-    "company": "Roche",
-    "role": "2027 Summer Intern - Process Engineering",
-    "location": "Tucson",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T03:22:12.489952+00:00"
-  },
-  {
-    "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924",
-    "company": "Analog Devices",
-    "role": "Manufacturing Test Engineering Intern",
-    "location": "US, MA, Chelmsford, Alpha",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T04:22:13.471166+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-Quality-Engineering-Intern---Apopka-FL_R10263621",
-    "company": "Northrop Grumman",
-    "role": "2027 Quality Engineering Intern - Apopka FL",
-    "location": "United States-Florida-Apopka",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T05:12:03.287655+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Supplier-Quality-Engineering-Intern---San-Diego-CA_R10263613",
     "company": "Northrop Grumman",
     "role": "2027 Supplier Quality Engineering Intern - San Diego CA",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T16:52:09.410031+00:00"
+  },
+  {
+    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
+    "company": "T-Mobile",
+    "role": "AI Engineer Intern",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T17:12:18.773711+00:00"
+  },
+  {
+    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639",
+    "company": "T-Mobile",
+    "role": "AI Engineering Intern - IntentCX AI Agents Team",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T17:12:18.773711+00:00"
+  },
+  {
+    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Cadiz-Area/XMLNAME--Discover-I-2027-2028-Airbus-Cadiz-Programme-Management--VSM--Internship_JR10462846",
+    "company": "Airbus",
+    "role": "#Discover I 2027-2028 Airbus Cadiz Programme Management (VSM) Internship",
+    "location": "Cadiz Area",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T17:12:18.773711+00:00"
   }
 ]
