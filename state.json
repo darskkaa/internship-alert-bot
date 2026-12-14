@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-14T20:32:20.259802+00:00",
+  "last_checked_utc": "2026-12-14T20:42:10.843160+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15435,6 +15435,7 @@
     "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Computer-Engineering-Co-op_R-00190756",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Cybersecurity-Engineer-Co-op_R-00190764",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Developer-Co-op_R-00190766",
+    "https://leidos.wd5.myworkdayjobs.com/External/job/Camp-Springs-MD/Cybersecurity-Intern_R-00199155-1",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Charlotte-NC/Power-Delivery-Engineering-Intern_R-00193282",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Charlotte-NC/Power-Delivery-Engineering-Intern_R-00195881",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Chesapeake-VA/Naval-Architecture-and-Marine-Engineering-Intern_R-00194266",
@@ -40729,6 +40730,7 @@
     "job:workday:leidos:cybersecurity-engineer-co-op_r-00190764",
     "job:workday:leidos:cybersecurity-intern_r-00195531",
     "job:workday:leidos:cybersecurity-intern_r-00197087",
+    "job:workday:leidos:cybersecurity-intern_r-00199155-1",
     "job:workday:leidos:data-center-design-intern_r-00193261",
     "job:workday:leidos:data-engineer-intern_r-00195576",
     "job:workday:leidos:data-engineer-intern_r-00196994",
