@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://careers.viasat.com/jobs/13019?icims=1&lang=en-us",
-    "company": "ViaSat",
-    "role": "Full-Stack Software Engineer Intern",
-    "location": "Carlsbad, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T00:42:08.287866+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315",
-    "company": "Smartsheet",
-    "role": "Product Management Intern - Vsactual Team",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T00:42:08.287866+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Cell-and-Gene-Therapy_202612-131646-1",
-    "company": "Genentech",
-    "role": "2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T01:32:18.384197+00:00"
-  },
-  {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/IT-Communications-Specialist-Intern--Undergraduate-Summer-2027-_1667726-1",
-    "company": "Centene",
-    "role": "IT Communications Specialist Intern (Undergraduate Summer 2027)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T01:42:14.854356+00:00"
-  },
-  {
-    "apply_url": "https://masco.wd1.myworkdayjobs.com/Masco/job/US---Indiana---Indianapolis/Mechanical-Engineer-Co-Op_REQ55060",
-    "company": "Masco",
-    "role": "Mechanical Engineer Co-Op",
-    "location": "US - Indiana - Indianapolis",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T02:12:15.915946+00:00"
-  },
-  {
-    "apply_url": "https://masco.wd1.myworkdayjobs.com/deltafaucet/job/US---Indiana---Indianapolis/Mechanical-Engineer-Co-Op_REQ55060-1",
-    "company": "Delta Faucet",
-    "role": "Mechanical Engineer Co-Op",
-    "location": "US - Indiana - Indianapolis",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T02:12:15.915946+00:00"
-  },
-  {
     "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Engineering---Facilities-Operations-Project-Support-Intern_R-266233",
     "company": "AstraZeneca",
     "role": "Summer 2027 Engineering & Facilities Operations Project Support Intern",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T15:42:16.676867+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607",
+    "company": "Royal Bank of Canada",
+    "role": "AI Engineer Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:12:22.717899+00:00"
+  },
+  {
+    "apply_url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
+    "company": "Global Partners",
+    "role": "Data Science Intern",
+    "location": "Newton, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:12:22.717899+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
+    "company": "Genentech",
+    "role": "Computational Sciences Intern - Center of Excellence",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:12:22.717899+00:00"
+  },
+  {
+    "apply_url": "https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us",
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "role": "Quantum Computing Research Intern",
+    "location": "Laurel, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:12:22.717899+00:00"
+  },
+  {
+    "apply_url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
+    "company": "City of Woodstock",
+    "role": "GIS Co-op",
+    "location": "Woodstock, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:12:22.717899+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false",
+    "company": "BioMarin",
+    "role": "AI Data Scientist Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:12:22.717899+00:00"
   }
 ]
