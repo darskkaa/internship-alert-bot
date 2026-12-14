@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us",
-    "company": "Universal Health Services",
-    "role": "Software Engineer Intern",
-    "location": "King of Prussia, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T16:42:14.649227+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false",
-    "company": "Port Authority NY NJ",
-    "role": "Summer Intern - Regional Planning",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T16:42:14.649227+00:00"
-  },
-  {
     "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
     "company": "Salesforce",
     "role": "Summer 2027 Intern - DevOps Engineer - Security & Government",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T19:32:21.661451+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158",
+    "company": "Propio Language Services",
+    "role": "Data Analytics Intern",
+    "location": "Overland Park, KS",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:42:17.902125+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662",
+    "company": "Aptima",
+    "role": "Software Engineer Intern",
+    "location": "Fairborn, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T19:42:17.902125+00:00"
   }
 ]
