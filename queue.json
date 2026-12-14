@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Highland-Park-Michigan-US/Quality-Engineer-Internship_R00272326",
-    "company": "Magna",
-    "role": "Quality Engineer Internship",
-    "location": "Highland Park, Michigan, US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T10:52:04.802175+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Hyderabad/Power-Systems-Intern_R5049954-1",
-    "company": "GE Vernova",
-    "role": "Power Systems Intern",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T11:12:11.678252+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/geoprobe/j/C17B5D6E69/",
     "company": "Geoprobe Systems",
     "role": "Software Development Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T18:02:07.845586+00:00"
+  },
+  {
+    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biochemistry---Protein-Science-Summer-Intern_R-266434",
+    "company": "AstraZeneca",
+    "role": "Biochemistry & Protein Science Summer Intern",
+    "location": "US - Gaithersburg - MD",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:12:23.302370+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84",
+    "company": "Xcimer Energy",
+    "role": "Summer 2027 Internship - Systems Engineering",
+    "location": "Denver, CO",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:12:23.302370+00:00"
   }
 ]
