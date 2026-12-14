@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645",
-    "company": "Contoro",
-    "role": "Robotics Engineer Intern, Mechanical",
-    "location": "Austin, TX",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T17:52:10.354571+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-UX-Designer-Intern--4-8-months-_R-0000194779",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Wealth Management, Summer UX Designer Intern (4-8 months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T18:02:11.002109+00:00"
-  },
-  {
-    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316",
-    "company": "Ralliant",
-    "role": "Quantum Sensing Engineering Intern (Summer 2027)",
-    "location": "Boulder, CO, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T18:02:11.002109+00:00"
-  },
-  {
-    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317",
-    "company": "Ralliant",
-    "role": "Silicon Photonics Engineering Intern (Summer 2027)",
-    "location": "Beaverton, OR, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T18:02:11.002109+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---High-Performance-Computing-Engineer_J-00360732",
     "company": "ASML",
     "role": "Internship - High Performance Computing Engineer",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T20:12:08.831052+00:00"
+  },
+  {
+    "apply_url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Networking-Intern_R0032297",
+    "company": "Global Partners",
+    "role": "IT Networking Intern",
+    "location": "Newton Office\u00a0",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:22:29.680829+00:00"
+  },
+  {
+    "apply_url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Service-Desk-Intern_R0032296",
+    "company": "Global Partners",
+    "role": "IT Service Desk Intern",
+    "location": "Newton Office\u00a0",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:22:29.680829+00:00"
+  },
+  {
+    "apply_url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1",
+    "company": "Global Partners",
+    "role": "IT Retail L2 Support Intern",
+    "location": "Newton Office\u00a0",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:22:29.680829+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763",
+    "company": "Trimble",
+    "role": "Hardware/Software Test Engineer Intern",
+    "location": "US - OH, Dayton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:22:29.680829+00:00"
   }
 ]
