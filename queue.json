@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002",
-    "company": "iCapital Network",
-    "role": "AI Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T23:42:07.465633+00:00"
-  },
-  {
     "apply_url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors",
     "company": "Westinghouse Electric Company",
     "role": "Summer Intern - Reporting & Analytics",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T11:42:07.596223+00:00"
+  },
+  {
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rubano/Business---Technology-Junior-Consultant---Rubano---INTERNSHIP_608949WD",
+    "company": "PricewaterhouseCoopers (PwC)",
+    "role": "Business & Technology Junior Consultant - Rubano - INTERNSHIP",
+    "location": "Rubano",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T12:22:21.502016+00:00"
   }
 ]
