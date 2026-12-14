@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/DE-CELLE-BAKER-HUGHES-STRASSE-1/Intern---System-Engineering---2027--M-F-D-_R174771",
-    "company": "Baker Hughes",
-    "role": "Intern \u2013 System Engineering \u2013 2027 (M/F/D)",
-    "location": "DE-CELLE-BAKER-HUGHES-STRASSE 1",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:12:09.760948+00:00"
-  },
-  {
-    "apply_url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/DE-CELLE-BAKER-HUGHES-STRASSE-1/Intern---Mechanical-Engineering---Mechatronics---2027--M-F-D-_R174666",
-    "company": "Baker Hughes",
-    "role": "Intern \u2013 Mechanical Engineering & Mechatronics \u2013 2027 (M/F/D)",
-    "location": "DE-CELLE-BAKER-HUGHES-STRASSE 1",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:12:09.760948+00:00"
-  },
-  {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Engineering-Technician-Intern_R0177464",
-    "company": "Amentum",
-    "role": "Engineering Technician Intern",
-    "location": "US-TN-Tullahoma",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:12:09.760948+00:00"
-  },
-  {
-    "apply_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213",
-    "company": "Walmart",
-    "role": "Summer 2027 Corporate Intern: APD Automation Engineer - Masters",
-    "location": "Bentonville, AR",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T15:12:09.760948+00:00"
-  },
-  {
     "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437604",
     "company": "Cummins",
     "role": "Chemical Systems Summer Internship Positions",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T18:22:18.791190+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382",
+    "company": "Landmark Credit Union",
+    "role": "Data Analytics Intern",
+    "location": "Brookfield, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:42:09.764211+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987",
+    "company": "Vontier",
+    "role": "Product Owner Intern",
+    "location": "Raleigh, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:42:09.764211+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009",
+    "company": "Intel",
+    "role": "Software Engineer Undergraduate Intern",
+    "location": "US, Oregon, Hillsboro",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:42:09.764211+00:00"
+  },
+  {
+    "apply_url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors",
+    "company": "NetJets",
+    "role": "Software Engineer Intern",
+    "location": "Columbus, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T18:42:09.764211+00:00"
   }
 ]
