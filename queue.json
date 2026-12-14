@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Engineering---Facilities-Operations-Project-Support-Intern_R-266233",
-    "company": "AstraZeneca",
-    "role": "Summer 2027 Engineering & Facilities Operations Project Support Intern",
-    "location": "US - Cambridge Kendall SQ - MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T02:32:08.437520+00:00"
-  },
-  {
-    "apply_url": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607803",
-    "company": "WTW",
-    "role": "Early Careers: Corporate Risk and Broking (CRB)- Natural Resources -Internship - Houston - 2027",
-    "location": "Houston, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T02:32:08.437520+00:00"
-  },
-  {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
-    "company": "AstraZeneca",
-    "role": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
-    "location": "Cambridge, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T02:42:09.837356+00:00"
-  },
-  {
-    "apply_url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361",
-    "company": "Standard Aero",
-    "role": "Data Analyst Intern",
-    "location": "Winnipeg, MB, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T02:42:09.837356+00:00"
-  },
-  {
-    "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024",
-    "company": "Crane Co.",
-    "role": "Test Engineer Intern",
-    "location": "Lynnwood, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T03:12:14.648132+00:00"
-  },
-  {
     "apply_url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/Mechanical-Engineer--Summer-2027-Internship----New-York--NY_REQ551311",
     "company": "Jones Lang LaSalle",
     "role": "Mechanical Engineer, Summer 2027 Internship -  New York, NY",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T16:12:22.717899+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-6-months-ai-and-content-creation_R2882426",
+    "company": "Sanofi",
+    "role": "internship 6 months ai and content creation",
+    "location": "Gentilly",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:22:11.570327+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-3-to-4-months-data-science-and-ai_R2880666",
+    "company": "Sanofi",
+    "role": "internship 3 to 4 months data science and ai",
+    "location": "Gentilly",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:22:11.570327+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-Large-Molecule-Research--Cambridge--MA_R2865357",
+    "company": "Sanofi",
+    "role": "2027 Summer Co-op Large Molecule Research, Cambridge, MA",
+    "location": "Cambridge, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:22:11.570327+00:00"
+  },
+  {
+    "apply_url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/AI-for-Strategic-Communications-Intern_423853",
+    "company": "Argonne National Laboratory",
+    "role": "AI for Strategic Communications Intern",
+    "location": "Lemont, IL USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:22:11.570327+00:00"
+  },
+  {
+    "apply_url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Photon-Sciences-Communications-Content-Enhancement-Intern_423852",
+    "company": "Argonne National Laboratory",
+    "role": "Photon Sciences Communications Content Enhancement Intern",
+    "location": "Lemont, IL USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T16:22:11.570327+00:00"
   }
 ]
