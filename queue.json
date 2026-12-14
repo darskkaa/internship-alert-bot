@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772",
-    "company": "TD Bank",
-    "role": "AI2 Data Science Intern/Co-op (SUMMER 2027)",
-    "location": "TD Terrace - 160 Front Street West Corporate, Toronto, Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T20:22:11.599766+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190",
     "company": "Renesas Electronics",
     "role": "Reliability Stress Lab Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T05:42:16.299270+00:00"
+  },
+  {
+    "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28934",
+    "company": "DP World",
+    "role": "Business Analytics & PMO Intern",
+    "location": "United Arab Emirates",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T07:22:15.516453+00:00"
   }
 ]

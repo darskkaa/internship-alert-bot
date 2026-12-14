@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-14T05:42:16.329534+00:00",
+  "last_checked_utc": "2026-12-14T07:22:15.551639+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6187,6 +6187,7 @@
     "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27404",
     "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27444",
     "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27855",
+    "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28934",
     "https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19812",
     "https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19813",
     "https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19814",
@@ -25593,6 +25594,7 @@
     "dp world ai analytics intern talent management",
     "dp world ai analytics talent management intern",
     "dp world application analyst intern",
+    "dp world business analytics pmo intern",
     "dp world information security intern",
     "dp world network engineering intern",
     "draftkings analytics intern",
@@ -33036,6 +33038,7 @@
     "job:oracle:ehpv.fa.em2.oraclecloud.com:27404",
     "job:oracle:ehpv.fa.em2.oraclecloud.com:27444",
     "job:oracle:ehpv.fa.em2.oraclecloud.com:27855",
+    "job:oracle:ehpv.fa.em2.oraclecloud.com:28934",
     "job:oracle:ehtl.fa.us6.oraclecloud.com:19812",
     "job:oracle:ehtl.fa.us6.oraclecloud.com:19813",
     "job:oracle:ehtl.fa.us6.oraclecloud.com:19814",
