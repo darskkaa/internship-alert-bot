@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736",
-    "company": "State of North Carolina",
-    "role": "From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship",
-    "location": "Wake County, NC",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T17:02:24.409009+00:00"
-  },
-  {
-    "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/FGPA-Engineer-Intern_R-00198750",
-    "company": "Leidos",
-    "role": "FGPA Engineer Intern",
-    "location": "Arlington, VA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T17:12:08.686263+00:00"
-  },
-  {
-    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Wolverhampton-GBR/Test-Systems-Intern_R-26-21797",
-    "company": "Moog",
-    "role": "Test Systems Intern",
-    "location": "Wolverhampton, GBR",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T17:42:12.180356+00:00"
-  },
-  {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Summer-Intern---Multispecific-Antibody-Engineering_R-266307",
-    "company": "AstraZeneca",
-    "role": "Biologics Engineering Summer Intern - Multispecific Antibody Engineering",
-    "location": "US - Gaithersburg - MD",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T17:42:12.180356+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/Factory-Enablement-Engineering-Intern--Summer-2027-_01893911",
-    "company": "RTX",
-    "role": "Factory Enablement Engineering Intern (Summer 2027)",
-    "location": "US-IA-CEDAR RAPIDS-108 ~ 400 Collins Rd NE ~ BLDG 108",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T17:52:10.354571+00:00"
-  },
-  {
     "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Padappai/Intern-1-Materials-Management-Engineer_R5058337-1",
     "company": "GE Vernova",
     "role": "Intern-1 Materials Management Engineer",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T19:52:07.345785+00:00"
+  },
+  {
+    "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271",
+    "company": "Capital One",
+    "role": "Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027",
+    "location": "Toronto, ON",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:02:30.615701+00:00"
+  },
+  {
+    "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
+    "company": "Capital One",
+    "role": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
+    "location": "Toronto, ON",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:02:30.615701+00:00"
+  },
+  {
+    "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+    "company": "Capital One",
+    "role": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+    "location": "Toronto, ON",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:02:30.615701+00:00"
+  },
+  {
+    "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+    "company": "Capital One",
+    "role": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+    "location": "Toronto, ON",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:02:30.615701+00:00"
+  },
+  {
+    "apply_url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Intern---MS-Level_260005459",
+    "company": "Viavi Solutions",
+    "role": "Engineering Intern - MS Level",
+    "location": "Bothell, WA USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:02:30.615701+00:00"
   }
 ]
