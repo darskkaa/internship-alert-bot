@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Padappai/Intern-1-Materials-Management-Engineer_R5058337-1",
-    "company": "GE Vernova",
-    "role": "Intern-1 Materials Management Engineer",
-    "location": "Padappai",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T17:52:10.354571+00:00"
-  },
-  {
-    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794",
-    "company": "Micron Technology",
-    "role": "Intern - DRAM Product Engineer",
-    "location": "Boise, ID - Main Site",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T17:52:10.354571+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645",
     "company": "Contoro",
     "role": "Robotics Engineer Intern, Mechanical",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T20:02:30.615701+00:00"
+  },
+  {
+    "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
+    "company": "Capital One",
+    "role": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
+    "location": "Toronto, ON",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:12:08.831052+00:00"
+  },
+  {
+    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Summer-P-C-Engineering-Intern--CT-_R-032773",
+    "company": "Eversource Energy",
+    "role": "2027 Summer P&C Engineering Intern (CT)",
+    "location": "Berlin, CT",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T20:12:08.831052+00:00"
   }
 ]
