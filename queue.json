@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190",
-    "company": "Renesas Electronics",
-    "role": "Reliability Stress Lab Engineering Intern",
-    "location": "Palm Bay, Florida, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T20:32:15.717297+00:00"
-  },
-  {
     "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Morelia/Manufacturing-Engineering-Intern_R5061111-1",
     "company": "GE Vernova",
     "role": "Manufacturing Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T07:22:15.516453+00:00"
+  },
+  {
+    "apply_url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174",
+    "company": "Tiffany & Co.",
+    "role": "Global Retail Client Experience Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T07:42:09.330226+00:00"
   }
 ]
