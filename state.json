@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-14T01:32:04.507146+00:00",
+  "last_checked_utc": "2026-12-14T02:42:06.234985+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9931,6 +9931,7 @@
     "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bridgewater-NJ/Digital-Innovation-Intern_Req-40180-1",
     "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bridgewater-NJ/Functional-Fiber-Research-Intern_Req-40204-1",
     "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bridgewater-NJ/Technical-Account--Sales--Representative-Intern_Req-39966-1",
+    "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Cardinal-ON/Engineering-Co-op_Req-41081",
     "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Cedar-Rapids-IA/Process-Engineering-Intern--Summer-2027----Cedar-Rapids--IA_Req-40429-1",
     "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Indianapolis-IN/Global-Supply-Chain-Systems-Intern_Req-40125-1",
     "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Indianapolis-IN/Process-Engineering-Co-Op--January---May-2027-_Req-40234-1",
@@ -28671,6 +28672,7 @@
     "ingredion customer innovation food science intern differentiated services",
     "ingredion customer innovation technical service intern texture healthful solutions",
     "ingredion digital innovation intern",
+    "ingredion engineering coop",
     "ingredion engineering intern",
     "ingredion engineering knowledge management intern",
     "ingredion functional fiber research intern",
@@ -39849,6 +39851,7 @@
     "job:workday:ingredion:customer-innovation-food-science-intern--differentiated-services_req-40200",
     "job:workday:ingredion:customer-innovation-technical-service-intern--texture---healthful-solutions_req-40198-1",
     "job:workday:ingredion:digital-innovation-intern_req-40180-1",
+    "job:workday:ingredion:engineering-co-op_req-41081",
     "job:workday:ingredion:engineering-intern_req-40339-1",
     "job:workday:ingredion:engineering-knowledge-management-intern_req-39935-1",
     "job:workday:ingredion:functional-fiber-research-intern_req-40204-1",
