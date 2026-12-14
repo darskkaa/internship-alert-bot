@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-14T23:42:05.828306+00:00",
+  "last_checked_utc": "2026-12-14T23:52:19.688425+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15229,6 +15229,7 @@
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern---AI_2641817-2",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014",
+    "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821-2",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Tax---Data-Analytics-Intern_2642280",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Application-Engineer-Intern_2643260",
@@ -40691,6 +40692,7 @@
     "job:workday:kla:software-engineer-intern_2643014-2",
     "job:workday:kla:software-engineering-intern---ai-ml-for-diagnostics---calibration_2642129",
     "job:workday:kla:software-engineering-intern---ai-ml-for-diagnostics---calibration_2642129-1",
+    "job:workday:kla:software-engineering-intern---tooling-analytics---automation_2643517",
     "job:workday:kla:software-engineering-intern--c----unix-_2641325",
     "job:workday:kla:software-engineering-intern--c----unix-_2641325-1",
     "job:workday:kla:software-engineering-intern_2531653",
@@ -45670,6 +45672,7 @@
     "kla software engineering intern",
     "kla software engineering intern aiml for diagnostics calibration",
     "kla software engineering intern c unix",
+    "kla software engineering intern tooling analytics automation",
     "kla software intern",
     "kla software quality engineering intern",
     "kla supply chain network optimization intern",
