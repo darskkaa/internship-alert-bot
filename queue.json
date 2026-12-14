@@ -1,165 +1,5 @@
 [
   {
-    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Alsip-Illinois/Engineering-Intern_R16631",
-    "company": "Menasha Corporation",
-    "role": "Engineering Intern",
-    "location": "Alsip, Illinois",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T19:32:23.828603+00:00"
-  },
-  {
-    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500",
-    "company": "Menasha Corporation",
-    "role": "Data Analyst Intern",
-    "location": "Neenah, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T19:32:23.828603+00:00"
-  },
-  {
-    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535",
-    "company": "Menasha Corporation",
-    "role": "Data Analytics Intern",
-    "location": "Neenah, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T19:32:23.828603+00:00"
-  },
-  {
-    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1",
-    "company": "Menasha Corporation",
-    "role": "Supply Chain Analytics Intern",
-    "location": "Neenah, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T19:32:23.828603+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166520178",
-    "company": "AECOM",
-    "role": "Dam Safety Engineering Intern",
-    "location": "Germantown, MD, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T19:32:23.828603+00:00"
-  },
-  {
-    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684",
-    "company": "Menasha Corporation",
-    "role": "Industrial Engineering Intern",
-    "location": "Neenah, Wisconsin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T19:42:07.449460+00:00"
-  },
-  {
-    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Visa-Consulting---Analytics--Customer-Experience-Practice---MBA-Intern---Summer-2027_REF091625W-1",
-    "company": "Visa",
-    "role": "Visa Consulting & Analytics (Customer Experience Practice), MBA Intern - Summer 2027",
-    "location": "US - Atlanta, GA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T19:52:07.275702+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Research-Oncology_202612-130866",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Research Oncology",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:32:06.078160+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-131178",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - AI for Biology and Translation (AIBT)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:32:06.078160+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Clinical AI | AI for Biology & Translation (AIBT)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:32:06.078160+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Multimodal AI - Lab Automation",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:32:06.078160+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---Site-Engineering-and-Technical-Support_202611-130173",
-    "company": "Roche",
-    "role": "2027 Summer Intern - Site Engineering and Technical Support",
-    "location": "Branchburg",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:32:06.078160+00:00"
-  },
-  {
-    "apply_url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Round-Rock-TX/IT-Digital-Ops---Supply-Chain-Data-Co-Op_REQ-14413",
-    "company": "Entegris",
-    "role": "IT Digital Ops & Supply Chain Data Co-Op",
-    "location": "Round Rock, TX",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:42:08.949435+00:00"
-  },
-  {
-    "apply_url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15115",
-    "company": "Blue Cross Blue Shield of Michigan",
-    "role": "Full Year Intern-IT Application Management",
-    "location": "Detroit, MI, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:42:08.949435+00:00"
-  },
-  {
-    "apply_url": "https://etyy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11913",
-    "company": "Kulicke & Soffa",
-    "role": "Intern, Electrical",
-    "location": "Fort Washington, PA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:52:08.966244+00:00"
-  },
-  {
-    "apply_url": "https://etyy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11893",
-    "company": "Kulicke & Soffa",
-    "role": "Intern, BB Process Engineering",
-    "location": "Fort Washington, PA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T20:52:08.966244+00:00"
-  },
-  {
     "apply_url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1",
     "company": "UMB",
     "role": "Data Product Management Intern",
@@ -2998,5 +2838,165 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T22:52:15.657039+00:00"
+  },
+  {
+    "apply_url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510",
+    "company": "7-Eleven",
+    "role": "Software Engineer Intern",
+    "location": "Irving, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false",
+    "company": "General Dynamics Mission Systems",
+    "role": "Digital Engineering Intern",
+    "location": "Canonsburg, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false",
+    "company": "Toll Brothers",
+    "role": "Software Engineer Intern",
+    "location": "Fort Washington, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637",
+    "company": "Parsons",
+    "role": "Computer Engineer Intern",
+    "location": "Huntsville, AL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359",
+    "company": "Genentech",
+    "role": "Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053",
+    "company": "Costco",
+    "role": "Costco Digital Services Intern - Payment Services",
+    "location": "Issaquah, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us",
+    "company": "Foot Locker",
+    "role": "GenAI & Automation Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us",
+    "company": "Foot Locker",
+    "role": "Technology Intern - Merchandising",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us",
+    "company": "Foot Locker",
+    "role": "Technology Intern - iOS Mobile Engineering",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
+    "company": "Microsoft",
+    "role": "Research Intern - Data Accelerator Pathfinding",
+    "location": "Hillsboro, OR, Mountain View, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b",
+    "company": "CoServ",
+    "role": "Software Engineer Intern",
+    "location": "Corinth, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/292993",
+    "company": "Tesla",
+    "role": "Content Integration Engineer Intern - Vehicle Firmware",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/283996",
+    "company": "Tesla",
+    "role": "Embedded Software Engineer Intern - High Voltage Systems",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors",
+    "company": "Scotiabank",
+    "role": "Canadian Banking \u2013 Technology & Analysis Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977",
+    "company": "7-Eleven",
+    "role": "Robotics Engineer Intern",
+    "location": "Irving, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
+  },
+  {
+    "apply_url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159",
+    "company": "The State Bar of California",
+    "role": "Office of Research & Statistics Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T23:42:05.794829+00:00"
   }
 ]
