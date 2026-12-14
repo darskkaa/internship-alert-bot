@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Product-Development-Engineering_JR-214585-1",
-    "company": "Baxter International",
-    "role": "Intern - Product Development Engineering",
-    "location": "Round Lake, Illinois",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T23:52:16.975956+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
-    "company": "Smartsheet",
-    "role": "Software Engineering Internship - Agent Engineering",
-    "location": "Bellevue, WA, USA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T23:52:16.975956+00:00"
-  },
-  {
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-    "company": "Waymo",
-    "role": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-    "location": "Mountain View, California, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T23:52:16.975956+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713",
-    "company": "Royal Bank of Canada",
-    "role": "Data Analyst Intern - Personal Banking",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T00:12:10.187351+00:00"
-  },
-  {
-    "apply_url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991",
-    "company": "Callaway Golf",
-    "role": "Business Data Reporting and Analytics Intern",
-    "location": "Carlsbad, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T00:12:10.187351+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
-    "company": "Bayesian Health",
-    "role": "Data Science Intern",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T00:12:10.187351+00:00"
-  },
-  {
     "apply_url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2",
     "company": "Baird",
     "role": "Finance Data & Analytics Intern",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T14:12:21.628978+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T14:42:18.340458+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Summer - CDO, Product Management Analyst Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T14:42:18.340458+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Data-Analyst-Intern--4-Months-_R-0000194806",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Summer - CDO, Data Analyst Intern (4 Months)",
+    "location": "HALIFAX, Nova Scotia, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T14:42:18.340458+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Summer - ECCO, Data Scientist Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T14:42:18.340458+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Summer - ECCO, Data Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T14:42:18.340458+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Process-Risk-COE-Intern--4-Months-_R-0000194379",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Summer - ECCO, Process Risk COE Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T14:42:18.340458+00:00"
   }
 ]
