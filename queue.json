@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Roswell-Georgia-United-States-of-America/Life-Safety-Fire-Systems-Sales-Representative-Intern_WD30287048",
-    "company": "Johnson Controls",
-    "role": "Life Safety Fire Systems Sales Representative Intern",
-    "location": "Roswell-Georgia-United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T19:22:16.352281+00:00"
-  },
-  {
     "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Alsip-Illinois/Engineering-Intern_R16631",
     "company": "Menasha Corporation",
     "role": "Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T21:52:22.816948+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---AI-ML-for-Single-Cell-Cancer-Biology--AIBT-_202612-131211-1",
+    "company": "Genentech",
+    "role": "2027 Summer Intern \u2013 AI Biology and Translation (AIBT)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T22:52:15.657039+00:00"
   }
 ]
