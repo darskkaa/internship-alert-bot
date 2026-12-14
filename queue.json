@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---Ultrasound-Acoustics-Engineering---Bothell--WA---Summer-2027_596983",
-    "company": "Philips",
-    "role": "Intern \u2013 Ultrasound Acoustics Engineering \u2013 Bothell, WA \u2013 Summer 2027",
-    "location": "Bothell, Washington, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T18:42:22.442047+00:00"
-  },
-  {
     "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3",
     "company": "General Dynamics Information Technology",
     "role": "Summer 2027 Cloud Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T21:02:17.892837+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994",
+    "company": "Royal Bank of Canada",
+    "role": "2027 Summer - CDO, Reference Data Analyst Intern (4 Months)",
+    "location": "HALIFAX, Nova Scotia, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T21:32:09.493456+00:00"
   }
 ]
