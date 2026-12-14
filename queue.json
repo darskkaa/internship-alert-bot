@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors",
-    "company": "Westinghouse Electric Company",
-    "role": "Summer Intern - Reporting & Analytics",
-    "location": "Cranberry Township, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-09T23:42:07.465633+00:00"
-  },
-  {
     "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Product-Development-Engineering_JR-214585-1",
     "company": "Baxter International",
     "role": "Intern - Product Development Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-14T12:22:21.502016+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply",
+    "company": "Frazer-Nash Consultancy",
+    "role": "Data Science & Software Engineer Intern",
+    "location": "Leatherhead, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-14T14:12:21.628978+00:00"
   }
 ]
