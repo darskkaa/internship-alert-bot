@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-13T22:32:10.570203+00:00",
+  "last_checked_utc": "2026-12-14T01:32:04.507146+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9964,6 +9964,7 @@
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--Supplier-Development-Engineering---Mechanical--January-June-2027--Onsite-_REQ-2026-18209",
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--Supplier-Engineering---Global-Technical-Excellence--January---June-2027--Onsite-_REQ-2026-18213",
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--Supplier-Engineering---Project-Management-Excellence--January---June-2027--Onsite-_REQ-2026-18211",
+    "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--Supplier-Quality-Engineering_REQ-2026-19298",
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--Systems-Engineering--January-June-2027--Hybrid-_REQ-2026-18061",
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Intern--Internal-Audit---Enterprise-Risk-Management--June---August-2027--Hybrid-_REQ-2026-17994",
     "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/San-Diego-California/Intern--DevOps-Engineer--June-August-2027--Onsite-_REQ-2026-18202",
@@ -28715,6 +28716,7 @@
     "insulet coop supplier development engineering mechanical januaryjune 2027 onsite",
     "insulet coop supplier engineering global technical excellence january june 2027 onsite",
     "insulet coop supplier engineering project management excellence january june 2027 onsite",
+    "insulet coop supplier quality engineering",
     "insulet coop supplier quality engineering january june 2027 onsite",
     "insulet coop systems engineering januaryjune 2027 hybrid",
     "insulet corporation intern devops engineer juneaugust 2027 onsite",
@@ -39883,6 +39885,7 @@
     "job:workday:insulet:co-op--supplier-development-engineering---mechanical--january-june-2027--onsite-_req-2026-18209",
     "job:workday:insulet:co-op--supplier-engineering---global-technical-excellence--january---june-2027--onsite-_req-2026-18213",
     "job:workday:insulet:co-op--supplier-engineering---project-management-excellence--january---june-2027--onsite-_req-2026-18211",
+    "job:workday:insulet:co-op--supplier-quality-engineering_req-2026-19298",
     "job:workday:insulet:co-op--systems-engineering--january-june-2027--hybrid-_req-2026-18061",
     "job:workday:insulet:intern--devops-engineer--june-august-2027--onsite-_req-2026-18202",
     "job:workday:insulet:intern--internal-audit---enterprise-risk-management--june---august-2027--hybrid-_req-2026-17994",
