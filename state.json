@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-14T21:32:09.532499+00:00",
+  "last_checked_utc": "2026-12-14T21:42:14.061992+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1490,6 +1490,7 @@
     "https://abb.wd3.myworkdayjobs.com/external_career_page/job/New-Berlin-Wisconsin-United-States-of-America/Product-Management-Intern-Drive-Products---Summer-2027_JR00047254",
     "https://abb.wd3.myworkdayjobs.com/external_career_page/job/New-Berlin-Wisconsin-United-States-of-America/Quality-Engineering-Intern---Summer-2027_JR00047273",
     "https://abb.wd3.myworkdayjobs.com/external_career_page/job/New-Berlin-Wisconsin-United-States-of-America/Supplier-Quality-Engineer-Intern_JR00048713-1",
+    "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-AR-Jonesboro/Manufacturing-Engineering-Intern_JR00052686",
     "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-MA-Quincy/Engineering-Sales-Intern---Summer-2027_JR00051359",
     "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
     "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
@@ -21413,6 +21414,7 @@
     "abb inside sales engineer intern summer 27",
     "abb inside technical sales intern summer 2027",
     "abb is common infrastructure intern summer 2027",
+    "abb manufacturing engineering intern",
     "abb manufacturing engineering intern summer 2027",
     "abb manufacturing process engineering intern summer 2027",
     "abb manufacturing quality engineer intern spring summer 2027",
@@ -34891,6 +34893,7 @@
     "job:workday:abb:is-common-infrastructure-intern--summer-2027_jr00047125",
     "job:workday:abb:manufacturing-engineering-intern---summer-2027_jr00044977",
     "job:workday:abb:manufacturing-engineering-intern---summer-2027_jr00047568",
+    "job:workday:abb:manufacturing-engineering-intern_jr00052686",
     "job:workday:abb:manufacturing-process-engineering-intern--summer-2027_jr00051490",
     "job:workday:abb:manufacturing-quality-engineer-intern---spring---summer-2027_jr00050507",
     "job:workday:abb:market-research---analysis-intern---summer-2027_jr00045583",
