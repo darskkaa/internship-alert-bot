@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
-    "company": "BioMarin",
-    "role": "Data Management Science Intern",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T03:12:07.017843+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360676",
-    "company": "ASML",
-    "role": "Internship - Manufacturing Engineer",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T04:52:03.235726+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
     "company": "Legend Biotech",
     "role": "Data Science, Omics Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T16:12:23.546832+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2",
+    "company": "GE Vernova",
+    "role": "Product Management Leadership Program - Summer Internship",
+    "location": "Schenectady",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:22:22.012495+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:22:22.012495+00:00"
   }
 ]
