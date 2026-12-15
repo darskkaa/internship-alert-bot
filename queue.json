@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12916",
-    "company": "Hologic",
-    "role": "Co-Op, New Product Development Engineer",
-    "location": "Marlborough, MA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
     "company": "Galaxy",
     "role": "Risk Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T11:32:14.961041+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Associate-Scientist-Lab-Sciences-Intern_R2882944",
+    "company": "Sanofi",
+    "role": "Associate Scientist Lab Sciences Intern",
+    "location": "Gent",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T13:52:20.770408+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T12:42:02.861193+00:00",
+  "last_checked_utc": "2026-12-15T13:52:20.808380+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19241,6 +19241,7 @@
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Spring-Co-op-Data-Science---Digital-Transformation--Framingham--MA_R2854091",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Manufacturing-Science--Analytics--and-Technology--Framingham--MA_R2865211",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1",
+    "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Associate-Scientist-Lab-Sciences-Intern_R2882944",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Data-Visualization---Process-Tooling-Intern_R2880422",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Junior-Associate-Scientist--Intern-Host-Creation-_R2879993",
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Junior-Associate-Scientist--Intern-USP-_R2879991",
@@ -43854,6 +43855,7 @@
     "job:workday:sallie-mae:software-engineering-intern_r26_000688",
     "job:workday:sanofi:analytical-science-intern---msat_r2873804",
     "job:workday:sanofi:analytics-and-powerbi-development-intern_r2868855",
+    "job:workday:sanofi:associate-scientist-lab-sciences-intern_r2882944",
     "job:workday:sanofi:data-visualization---process-tooling-intern_r2880422",
     "job:workday:sanofi:engineering-intern_r2873345",
     "job:workday:sanofi:integrated-manufacturing-systems-intern_r2873923",
@@ -51042,6 +51044,7 @@
     "sanofi 2027 us coop analytical chemistry ai in nmr cambridge",
     "sanofi analytical science intern msat",
     "sanofi analytics and powerbi development intern",
+    "sanofi associate scientist lab sciences intern",
     "sanofi data visualization process tooling intern",
     "sanofi engineering intern",
     "sanofi integrated manufacturing systems intern",
