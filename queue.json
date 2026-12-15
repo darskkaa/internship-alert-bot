@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762567005",
-    "company": "Legend Biotech",
-    "role": "Data Science, Omics Intern",
-    "location": "Somerset, New Jersey, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T05:12:12.417903+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762580005",
     "company": "Legend Biotech",
     "role": "Translational Data Science Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T16:22:22.012495+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/olsson/jobs/5511437008",
+    "company": "Olsson",
+    "role": "Civil Engineering Internship - Rail Traffic",
+    "location": "Irvine, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:32:21.864606+00:00"
   }
 ]
