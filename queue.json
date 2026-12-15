@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
-    "company": "Galaxy",
-    "role": "Risk Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
     "apply_url": "https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/USA---Mississippi---Pascagoula/Downstream-Engineering-Technical-Sales-Intern_R00312660-1",
     "company": "Ecolab",
     "role": "Downstream Engineering Technical Sales Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T13:52:20.770408+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009",
+    "company": "Cartesian",
+    "role": "Applied ML/CS PhD Internship (3-6 months)",
+    "location": "Cambridge, MA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T14:42:14.856453+00:00"
   }
 ]
