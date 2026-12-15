@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Intern-Virology-Platform-Waltham-MA_R2863438",
-    "company": "Sanofi",
-    "role": "2027 Summer Intern Virology Platform Waltham MA",
-    "location": "Waltham, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T17:42:10.291528+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-HQLA-Portfolio-Management-Intern---Co-op--4-Months-_R-0000194573",
     "company": "Royal Bank of Canada",
     "role": "2027 CFO, Summer HQLA Portfolio Management Intern \u2013 Co-op (4 Months)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T22:52:19.650173+00:00"
+  },
+  {
+    "apply_url": "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310299",
+    "company": "Michael Baker International",
+    "role": "Civil Engineering Intern, Water/Wastewater",
+    "location": "Phoenix, AZ, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T23:02:14.723434+00:00"
   }
 ]
