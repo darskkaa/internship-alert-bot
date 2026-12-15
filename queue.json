@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/USA---Mississippi---Pascagoula/Downstream-Engineering-Technical-Sales-Intern_R00312660-1",
-    "company": "Ecolab",
-    "role": "Downstream Engineering Technical Sales Intern",
-    "location": "USA - Mississippi - Pascagoula",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:52:13.354415+00:00"
-  },
-  {
     "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855",
     "company": "General Dynamics Information Technology",
     "role": "Summer 2027 Cloud Services Internship",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T14:42:14.856453+00:00"
+  },
+  {
+    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017537",
+    "company": "Texas Instruments",
+    "role": "Applications Engineering Intern",
+    "location": "Dallas, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T14:52:11.103220+00:00"
   }
 ]
