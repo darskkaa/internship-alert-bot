@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762580005",
-    "company": "Legend Biotech",
-    "role": "Translational Data Science Intern",
-    "location": "Somerset, New Jersey, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T05:12:12.417903+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/legendcareers/jobs/4762662005",
-    "company": "Legend Biotech",
-    "role": "Process Data Analyst Intern",
-    "location": "Somerset, New Jersey, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T05:12:12.417903+00:00"
-  },
-  {
-    "apply_url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Santiago---Titanium/Digital-AI-Intern_R_372370",
-    "company": "Marsh",
-    "role": "Digital AI Intern",
-    "location": "Santiago - Titanium",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T07:52:09.002101+00:00"
-  },
-  {
     "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
     "company": "Adobe",
     "role": "Design Engineer Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T16:32:21.864606+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e",
+    "company": "Lands' End",
+    "role": "Master's Level Intern - Data Science & AI",
+    "location": "Dodgeville, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:42:22.089426+00:00"
+  },
+  {
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
+    "company": "Microsoft",
+    "role": "Applied Scientist Intern - Robust Multi-Person Detection",
+    "location": "Cambridge, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:42:22.089426+00:00"
+  },
+  {
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
+    "company": "Microsoft",
+    "role": "Applied Scientist Intern - Spoken-Language Text Generation",
+    "location": "Cambridge, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:42:22.089426+00:00"
   }
 ]
