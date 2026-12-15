@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://lifeattiktok.com/search/7717552744619428101",
-    "company": "TikTok",
-    "role": "Machine Learning Engineer Intern - TikTok Privacy and Security",
-    "location": "San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T08:42:15.278316+00:00"
-  },
-  {
-    "apply_url": "https://lifeattiktok.com/search/7716921021072296245",
-    "company": "TikTok",
-    "role": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
-    "location": "San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T08:42:15.278316+00:00"
-  },
-  {
-    "apply_url": "https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors",
-    "company": "Allianz",
-    "role": "Data Science Intern",
-    "location": "Richmond, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T11:12:23.510779+00:00"
-  },
-  {
     "apply_url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors",
     "company": "Allianz",
     "role": "Graduate Data Science Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T17:12:23.070648+00:00"
+  },
+  {
+    "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859",
+    "company": "Samsung",
+    "role": "Product Management Intern",
+    "location": "6625 Excellence Way, Plano, TX, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T17:22:18.913449+00:00"
+  },
+  {
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
+    "company": "PricewaterhouseCoopers (PwC)",
+    "role": "May 2027 - Tax Technology Enabled Delivery (Non-CPA) - 4 month Co-op - Toronto",
+    "location": "Toronto",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T17:22:18.913449+00:00"
+  },
+  {
+    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140",
+    "company": "Johnson Controls",
+    "role": "Air Handling Product Management & Engineering Intern",
+    "location": "York-Pennsylvania-United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T17:22:18.913449+00:00"
   }
 ]
