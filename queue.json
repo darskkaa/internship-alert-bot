@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/RESPECInc/744000166718589",
-    "company": "RESPEC",
-    "role": "Student Geology/Engineering Intern",
-    "location": "Cheyenne, WY, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T18:22:13.638461+00:00"
-  },
-  {
-    "apply_url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Orrville-Ohio-United-States/Test---Development-Engineering-Intern_R49472",
-    "company": "Oshkosh",
-    "role": "Test & Development Engineering Intern",
-    "location": "Orrville, Ohio, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T18:32:16.111691+00:00"
-  },
-  {
     "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840",
     "company": "Trimble",
     "role": "AI Quality Assurance Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T23:42:10.318636+00:00"
+  },
+  {
+    "apply_url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913",
+    "company": "BorgWarner",
+    "role": "Manufacturing Process Engineering Intern (Year-Round)",
+    "location": "Kokomo Technical Center - Indiana - USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T23:52:09.895409+00:00"
+  },
+  {
+    "apply_url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874",
+    "company": "BorgWarner",
+    "role": "Engineering Intern - Powdered Metal Manfacturing",
+    "location": "Livonia - Michigan - USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T23:52:09.895409+00:00"
   }
 ]
