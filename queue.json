@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626",
-    "company": "Oracle",
-    "role": "Intern Conversion - Applied Scientist",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T02:12:08.519956+00:00"
-  },
-  {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956",
-    "company": "NVIDIA",
-    "role": "Research Intern - AI Agent Evaluation and Generation",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T02:42:07.738675+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine---AI-for-Drug-Response-Modeling_202612-131035",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Computational Biology and Medicine / AI for Drug Response Modeling",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T02:42:07.738675+00:00"
-  },
-  {
-    "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistical-Programmer-Internship---Year-in-industry-placement---start-mid-2027_31168429",
-    "company": "Abbott",
-    "role": "Statistical Programmer Intern - Year in industry placement",
-    "location": "Witney, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T02:42:07.738675+00:00"
-  },
-  {
-    "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistician-Internship---Year-in-industry-placement---start-mid-2027_31169596",
-    "company": "Abbott",
-    "role": "Statistician Intern",
-    "location": "Witney, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T02:42:07.738675+00:00"
-  },
-  {
-    "apply_url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
-    "company": "Lucid Motors",
-    "role": "ADAS Product Benchmarking & Analytics Intern",
-    "location": "Newark, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T02:42:07.738675+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-    "company": "Planet Labs",
-    "role": "Software Engineer Intern - Enterprise AI",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T02:42:07.738675+00:00"
-  },
-  {
     "apply_url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
     "company": "BioMarin",
     "role": "Data Management Science Intern",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T15:42:08.014031+00:00"
+  },
+  {
+    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
+    "company": "Mackenzie Investments",
+    "role": "Investment Management Intern - AI Fixed Income",
+    "location": "Montreal, QC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:12:23.546832+00:00"
+  },
+  {
+    "apply_url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1",
+    "company": "Avis Budget Group",
+    "role": "Ecommerce Intern",
+    "location": "Parsippany-Troy Hills, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:12:23.546832+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
+    "company": "Motorola Solutions",
+    "role": "Software Developer Intern",
+    "location": "Utah",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:12:23.546832+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615",
+    "company": "Marvell",
+    "role": "Technical Sales Intern - Account Management",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:12:23.546832+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Systems-Development---Systems-Engineer_202611-130726-1",
+    "company": "Roche",
+    "role": "2027 Summer Intern - Systems Development / Systems Engineer",
+    "location": "Pleasanton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:12:23.546832+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Software-Engineering-Intern---12-Months_202612-131429",
+    "company": "Roche",
+    "role": "Internship in Software Engineering (in Basel for 9-12 months)",
+    "location": "Basel",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:12:23.546832+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530",
+    "company": "Renesas Electronics",
+    "role": "Embedded Electronics Intern",
+    "location": "Bourne End, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T16:12:23.546832+00:00"
   }
 ]
