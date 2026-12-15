@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
-    "company": "Adobe",
-    "role": "Design Engineer Intern",
-    "location": "SF, San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T08:12:05.867562+00:00"
-  },
-  {
     "apply_url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors",
     "company": "BNSF Railway",
     "role": "Tech Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T16:42:22.089426+00:00"
+  },
+  {
+    "apply_url": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMinnesotaMankato-MN/Electrical-Engineering-Intern_R0018875",
+    "company": "Nidec",
+    "role": "Electrical Engineering Intern",
+    "location": "North America/USA/Minnesota/Mankato, MN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T17:02:22.319944+00:00"
   }
 ]
