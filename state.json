@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T17:42:17.396312+00:00",
+  "last_checked_utc": "2026-12-15T18:02:16.762468+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16797,6 +16797,7 @@
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Systems-Engineering_R-26-19820-1",
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Test-Equipment-Sustainment_R-26-19821",
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Wolverhampton-GBR/Test-Systems-Intern_R-26-21797",
+    "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Wolverhampton-GBR/Undergraduate-Engineering-Internships-2027---Wolverhampton_R-26-22081",
     "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/CA---Esterhazy-SK/Electrical-Engineer-Technologist-Co-op-Student---Summer-2027_64714",
     "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/CA---Esterhazy-SK/Mining-Engineer-or-Geoscience-Co-Op-Intern---Summer-2027_64576",
     "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/CA---Esterhazy-SK/Process-Control-Engineer-Co-op-Intern---Summer-2027_65160",
@@ -41852,6 +41853,7 @@
     "job:workday:moog:product-and-quality-engineering-intern_r-26-20939",
     "job:workday:moog:systems-engineering-intern_r-26-21773-1",
     "job:workday:moog:test-systems-intern_r-26-21797",
+    "job:workday:moog:undergraduate-engineering-internships-2027---wolverhampton_r-26-22081",
     "job:workday:moog:undergraduate-engineering-internships-2027_r-26-21228",
     "job:workday:mosaic:applied-process-technology--apt--engineer-co-op--intern----summer-2027_64573-1",
     "job:workday:mosaic:artificial-intelligence-co-op-intern---summer-2027_65420",
@@ -47340,6 +47342,7 @@
     "moog test engineer intern",
     "moog test systems intern",
     "moog undergraduate engineering internships 2027",
+    "moog undergraduate engineering internships 2027 wolverhampton",
     "mosaic applied process technology apt engineer coop intern summer 2027",
     "mosaic artificial intelligence coop intern",
     "mosaic artificial intelligence coopintern summer 2027",

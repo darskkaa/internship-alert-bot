@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors",
-    "company": "Allianz",
-    "role": "Digital Platforms Intern",
-    "location": "Richmond, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T11:12:23.510779+00:00"
-  },
-  {
     "apply_url": "https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors",
     "company": "Allianz",
     "role": "Business Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T17:42:17.366247+00:00"
+  },
+  {
+    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Wolverhampton-GBR/Undergraduate-Engineering-Internships-2027---Wolverhampton_R-26-22081",
+    "company": "Moog",
+    "role": "Undergraduate Engineering Internships 2027 - Wolverhampton",
+    "location": "Wolverhampton, GBR",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T18:02:16.722435+00:00"
   }
 ]
