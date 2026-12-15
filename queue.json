@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
-    "company": "Genentech",
-    "role": "Agentic AI Intern - AI for Drug Discovery",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837",
-    "company": "Royal Bank of Canada",
-    "role": "Machine Learning Software Engineer Co-op",
-    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
-    "company": "Royal Bank of Canada",
-    "role": "Software Developer Co-op",
-    "location": "Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
     "apply_url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588",
     "company": "FormFactor",
     "role": "Automation Software Engineer Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T06:12:06.791856+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910",
+    "company": "Trimble",
+    "role": "Mechanical Engineering Co-Op",
+    "location": "US - OH, Dayton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T06:32:11.767212+00:00"
+  },
+  {
+    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Process-Development-Engineering_JR-213711-1",
+    "company": "Baxter International",
+    "role": "Intern - Process Development Engineering",
+    "location": "Round Lake, Illinois",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T06:32:11.767212+00:00"
+  },
+  {
+    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2",
+    "company": "Baxter International",
+    "role": "UI/UX Industrial Design Co-op",
+    "location": "Batesville, Indiana",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T06:32:11.767212+00:00"
   }
 ]
