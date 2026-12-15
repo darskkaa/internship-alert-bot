@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T14:52:11.134673+00:00",
+  "last_checked_utc": "2026-12-15T15:22:20.801713+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14534,6 +14534,7 @@
     "https://jobs.smartrecruiters.com/Acumatica/744000146749696",
     "https://jobs.smartrecruiters.com/Acumatica/744000159911799",
     "https://jobs.smartrecruiters.com/Acumatica/744000161353959",
+    "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
     "https://jobs.smartrecruiters.com/AeroVect/743999725988642",
     "https://jobs.smartrecruiters.com/AristaNetworks/744000111461585",
     "https://jobs.smartrecruiters.com/AristaNetworks/744000149101159",
@@ -14948,6 +14949,7 @@
     "https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909",
     "https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190",
     "https://jobs.smartrecruiters.com/RenesasElectronics/744000166683439",
+    "https://jobs.smartrecruiters.com/RenesasElectronics/744000167244609",
     "https://jobs.smartrecruiters.com/Resultant/744000150785390",
     "https://jobs.smartrecruiters.com/Resultant/744000150787255",
     "https://jobs.smartrecruiters.com/Resultant/744000151474719",
@@ -34995,6 +34997,8 @@
     "job:smartrecruiters:744000167039749",
     "job:smartrecruiters:744000167041749",
     "job:smartrecruiters:744000167090889",
+    "job:smartrecruiters:744000167242234",
+    "job:smartrecruiters:744000167244609",
     "job:smartrecruiters:75886593",
     "job:smartrecruiters:80298252",
     "job:smartrecruiters:81353217",
