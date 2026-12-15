@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
-    "company": "Waymo",
-    "role": "Vehicle Dynamics Modeling and Simulation Intern - MS/PhD",
-    "location": "Mountain View, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009",
-    "company": "Tactile Medical",
-    "role": "Integration Engineer Intern",
-    "location": "Minneapolis, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
     "apply_url": "https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false",
     "company": "IDEMIA",
     "role": "Full Stack Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T03:12:11.186573+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207",
+    "company": "Seaman Corporation",
+    "role": "Product Management & Pricing Intern",
+    "location": "Wooster, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T04:12:13.940071+00:00"
+  },
+  {
+    "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228",
+    "company": "Magna",
+    "role": "Intern, IT Infrastructure & Engineering",
+    "location": "Bangalore, IN",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T04:12:13.940071+00:00"
   }
 ]
