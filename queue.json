@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004",
-    "company": "Redwood Materials",
-    "role": "Power Systems Intern",
-    "location": "San Francisco, California, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T18:02:23.180016+00:00"
-  },
-  {
     "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Texas-Austin/RTL-Design-Engineer-Intern_JR0286697",
     "company": "Intel",
     "role": "RTL Design Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T23:12:09.848464+00:00"
+  },
+  {
+    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713",
+    "company": "QTS",
+    "role": "Summer 2027 Internship: Associate Product Owner",
+    "location": "US GA Duluth",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T23:22:07.702757+00:00"
   }
 ]
