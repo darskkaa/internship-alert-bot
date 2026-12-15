@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-14T23:52:19.688425+00:00",
+  "last_checked_utc": "2026-12-15T00:02:15.967539+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6953,6 +6953,7 @@
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42628",
+    "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42685",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689",
     "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38335",
@@ -33708,6 +33709,7 @@
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42544",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42619",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42628",
+    "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42685",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42688",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689",
     "job:oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com:38335",
