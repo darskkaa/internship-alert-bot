@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
-    "company": "Rockwell Automation",
-    "role": "Robotics Research Co-op - Computer Vision",
-    "location": "Waterloo, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true",
     "company": "Basecamp Research",
     "role": "AI for Biology Fellow",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T01:02:12.827594+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/windborne-systems/c75120d7-ff69-4492-9666-58365d6d083a",
+    "company": "WindBorne Systems",
+    "role": "Electrical Engineering Intern (Sourcing/Manufacturing)",
+    "location": "Redwood City, CA",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T02:12:05.743953+00:00"
   }
 ]
