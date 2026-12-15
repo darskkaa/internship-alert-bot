@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-    "company": "Microsoft",
-    "role": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
-    "location": "Redmond, WA, Mountain View, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T23:42:07.958432+00:00"
-  },
-  {
-    "apply_url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132",
-    "company": "Atlantic Health System",
-    "role": "Data Management Intern - Clinical Education",
-    "location": "Morristown, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T23:42:07.958432+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0",
-    "company": "Southwest Power Pool",
-    "role": "IT Corporate Applications Internship - Programmer/Developer",
-    "location": "Little Rock, AR",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T23:42:07.958432+00:00"
-  },
-  {
     "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
     "company": "Zebra Technologies",
     "role": "Product Management Intern - Advanced Data Capture",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T00:22:14.424954+00:00"
+  },
+  {
+    "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541",
+    "company": "Workday",
+    "role": "Data Scientist Intern",
+    "location": "Pleasanton, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T00:42:05.022631+00:00"
+  },
+  {
+    "apply_url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1",
+    "company": "Commonwealth of Massachusetts",
+    "role": "AI Engineering Co-op Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T00:42:05.022631+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
+    "company": "Skydio",
+    "role": "Camera Systems Engineering Intern - Summer 2027",
+    "location": "San Mateo, California, United States",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T00:42:05.022631+00:00"
   }
 ]
