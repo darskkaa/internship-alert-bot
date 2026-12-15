@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false",
-    "company": "Mackenzie Investments",
-    "role": "Global Macro Research Analyst Intern",
-    "location": "Ontario, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false",
-    "company": "Mackenzie Investments",
-    "role": "Data Science Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false",
-    "company": "Mackenzie Investments",
-    "role": "Data Engineer Intern - Pod Data Enablement",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false",
-    "company": "Mackenzie Investments",
-    "role": "Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering",
-    "location": "Ontario, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true",
-    "company": "Winklevoss Capital",
-    "role": "Software Engineer Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
-    "company": "Rockwell Automation",
-    "role": "Co-op, Robotics Integration & Development (May - Aug 2027)",
-    "location": "Waterloo, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007",
-    "company": "Sphere Entertainment Co.",
-    "role": "Technology Operations Graduate Student Associate Intern",
-    "location": "Burbank, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
     "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
     "company": "Waymo",
     "role": "Vehicle Dynamics Modeling and Simulation Intern - MS/PhD",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T03:02:16.664804+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
+    "company": "Tahoe Therapeutics",
+    "role": "Machine Learning Research Intern",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T03:12:11.186573+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors",
+    "company": "AMETEK",
+    "role": "Engineering Automation and AI Intern",
+    "location": "San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T03:12:11.186573+00:00"
+  },
+  {
+    "apply_url": "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors",
+    "company": "Celestica",
+    "role": "AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence",
+    "location": "Ontario, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T03:12:11.186573+00:00"
+  },
+  {
+    "apply_url": "https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors",
+    "company": "Celestica",
+    "role": "Student Intern - Software & Hardware Engineer",
+    "location": "Austin, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T03:12:11.186573+00:00"
+  },
+  {
+    "apply_url": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
+    "company": "Celestica",
+    "role": "Supply Chain Management Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T03:12:11.186573+00:00"
+  },
+  {
+    "apply_url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors",
+    "company": "Celestica",
+    "role": "Student Intern - Analytics Centre of Excellence",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T03:12:11.186573+00:00"
+  },
+  {
+    "apply_url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors",
+    "company": "Celestica",
+    "role": "Engineering Data Analytics Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T03:12:11.186573+00:00"
   }
 ]
