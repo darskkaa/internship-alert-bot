@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204",
-    "company": "Stantec",
-    "role": "Structural Engineering Intern - Mining (Summer 2027)",
-    "location": "Chandler, AZ, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T13:22:19.870751+00:00"
-  },
-  {
-    "apply_url": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46550",
-    "company": "Arcadis",
-    "role": "Environmental Engineering Intern",
-    "location": "Tampa, FL, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T13:32:23.063957+00:00"
-  },
-  {
-    "apply_url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Biomedical-Research-Intern_RQ4088247-1",
-    "company": "Mass General Brigham",
-    "role": "Biomedical Research Intern",
-    "location": "Boston-MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T14:12:10.971499+00:00"
-  },
-  {
-    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844",
-    "company": "Trimble",
-    "role": "DevOps Engineering Intern",
-    "location": "US - OR, Lake Oswego",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T14:52:19.479992+00:00"
-  },
-  {
     "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008",
     "company": "GlobalFoundries",
     "role": "Intern - AI Runtime Software",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T19:22:07.423271+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
+    "company": "Silna Health",
+    "role": "Applied AI Engineer Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T19:42:11.717206+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3",
+    "company": "GE Vernova",
+    "role": "Product Management Leadership Program Intern",
+    "location": "Schenectady, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T19:42:11.717206+00:00"
+  },
+  {
+    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333",
+    "company": "Ralliant",
+    "role": "AI Product Quality & Innovation Intern (Summer 2027)",
+    "location": "Beaverton, OR, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T19:42:11.717206+00:00"
+  },
+  {
+    "apply_url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
+    "company": "Scotiabank",
+    "role": "GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T19:42:11.717206+00:00"
   }
 ]
