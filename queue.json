@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors",
-    "company": "Allianz",
-    "role": "Performance Analyst Intern",
-    "location": "Richmond, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T11:12:23.510779+00:00"
-  },
-  {
     "apply_url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors",
     "company": "Allianz",
     "role": "AIM Hedging Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T18:32:17.848842+00:00"
+  },
+  {
+    "apply_url": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1",
+    "company": "Daimler Truck",
+    "role": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
+    "location": "Portland, OR US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T18:42:08.716893+00:00"
   }
 ]

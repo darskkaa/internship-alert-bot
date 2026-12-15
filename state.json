@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T18:32:17.887733+00:00",
+  "last_checked_utc": "2026-12-15T18:42:08.749919+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5793,6 +5793,7 @@
     "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/PE-Design-Engineer-Intern_DT-20028",
     "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Powertrain-Vehicle-Software-and-Efficiency-Intern_DT-20105",
     "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Procurement-for-Steering-Systems-Intern_DT-20318-1",
+    "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1",
     "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Systems-Digitalization-Intern_DT-20680",
     "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Systems-Engineering-Intern_DT-20027",
     "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Technical-Business-Analyst-Intern_DT-21076-1",
@@ -25705,6 +25706,7 @@
     "daimler truck reliability engineering support intern",
     "daimler truck reman product engineering intern",
     "daimler truck software release management intern",
+    "daimler truck supply chain artificial intelligence digital transformation intern",
     "daimler truck supply chain systems digitalization intern",
     "daimler truck systems engineering intern",
     "daimler truck technical business analyst intern",
@@ -37841,6 +37843,7 @@
     "job:workday:dtna:reliability-engineering-support-intern_dt-20046-1",
     "job:workday:dtna:reman-product-engineering-intern_dt-20342-1",
     "job:workday:dtna:software-release-management-intern_dt-20432",
+    "job:workday:dtna:supply-chain-artificial-intelligence---digital-transformation-intern_dt-21054-1",
     "job:workday:dtna:supply-chain-systems-digitalization-intern_dt-20680",
     "job:workday:dtna:systems-engineering-intern_dt-20027",
     "job:workday:dtna:technical-business-analyst-intern_dt-21076-1",
