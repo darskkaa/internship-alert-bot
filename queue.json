@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false",
-    "company": "IDEMIA",
-    "role": "Full Stack Software Engineer Intern",
-    "location": "Eden Prairie, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply",
-    "company": "Elk Valley Resources",
-    "role": "Business Administration Co-op - Maintenance Excellence",
-    "location": "Sparwood, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20029",
-    "company": "Synopsys",
-    "role": "Hardware-Assisted Verification & Agentic AI Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb/apply",
     "company": "Humble Robotics",
     "role": "Autonomy Engineer Intern - Data",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T04:12:13.940071+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
+    "company": "Infleqtion",
+    "role": "Embedded Systems Intern - Time-Sensitive Networks",
+    "location": "Madison, WI, Chicago, IL, Louisville, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T05:12:15.650747+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/apply",
+    "company": "Infleqtion",
+    "role": "Embedded Systems Intern - Hardware Acceleration for QEC",
+    "location": "Madison, WI, Chicago, IL, Louisville, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T05:12:15.650747+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply",
+    "company": "Infleqtion",
+    "role": "Embedded Systems Intern - Distributed Online Decoders",
+    "location": "Madison, WI, Chicago, IL, Louisville, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T05:12:15.650747+00:00"
   }
 ]
