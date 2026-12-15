@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Texas-Austin/RTL-Design-Engineer-Intern_JR0286697",
-    "company": "Intel",
-    "role": "RTL Design Engineer Intern",
-    "location": "US, Texas, Austin",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T18:22:13.638461+00:00"
-  },
-  {
-    "apply_url": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192",
-    "company": "Monolithic Power Systems",
-    "role": "Field Applications Engineer Intern",
-    "location": "San Jose, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T18:22:13.638461+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/RESPECInc/744000166718589",
     "company": "RESPEC",
     "role": "Student Geology/Engineering Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T23:22:07.702757+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422",
+    "company": "Marvell",
+    "role": "Switch Architecture Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T23:42:10.318636+00:00"
+  },
+  {
+    "apply_url": "https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us",
+    "company": "Pacific Northwest National Laboratory",
+    "role": "NSIP Undergraduate Intern - Physical Detection Systems & Deployment",
+    "location": "Seattle, WA, Richland, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T23:42:10.318636+00:00"
   }
 ]
