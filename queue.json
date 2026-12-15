@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-HQLA-Portfolio-Management-Intern---Co-op--4-Months-_R-0000194573",
-    "company": "Royal Bank of Canada",
-    "role": "2027 CFO, Summer HQLA Portfolio Management Intern \u2013 Co-op (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T17:42:10.291528+00:00"
-  },
-  {
-    "apply_url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Intern-Manufacturing-Engineer-Production-_R0155078",
-    "company": "Hitachi",
-    "role": "Intern Manufacturing Engineer(Production)",
-    "location": "Hagerstown, Maryland, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T17:52:10.580132+00:00"
-  },
-  {
     "apply_url": "https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004",
     "company": "Redwood Materials",
     "role": "Power Systems Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T23:02:14.723434+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Intern----Computational-Chemistry_202612-131520",
+    "company": "Genentech",
+    "role": "Summer Intern -- Computational Chemistry",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T23:12:09.848464+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T23:12:09.848464+00:00"
   }
 ]
