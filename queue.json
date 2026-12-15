@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
-    "company": "Nokia",
-    "role": "Optical Sensing Hardware Dev Co-Op",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T16:42:14.386018+00:00"
-  },
-  {
-    "apply_url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
-    "company": "Amazon",
-    "role": "Software Development Engineer Intern",
-    "location": "Edinburgh, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T16:42:14.386018+00:00"
-  },
-  {
-    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/Research-and-Development-Co-op_JR-212689-2",
-    "company": "Baxter International",
-    "role": "Research and Development Co-op",
-    "location": "Batesville, Indiana",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T16:52:24.899218+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Indianapolis/XMLNAME-2027-Summer-Intern---Quality-Control-Processes-and-Technology-_202612-131275",
-    "company": "Roche",
-    "role": "2027 Summer Intern - Quality Control Processes and Technology",
-    "location": "Indianapolis",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T17:12:08.117242+00:00"
-  },
-  {
-    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1",
-    "company": "GE Aerospace",
-    "role": "GE Aerospace Research - 2027 Internship:  Power Controls & Systems",
-    "location": "Niskayuna",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T17:22:18.485826+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522",
     "company": "Genentech",
     "role": "2027 Fall Intern - Pharma Technical Development - Engineering and Computer Science Focus",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T21:32:21.488287+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1",
+    "company": "Intel",
+    "role": "Graduate Technical Intern - Foundry Construction Engineering",
+    "location": "US, Arizona, Phoenix",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T22:42:07.482381+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044",
+    "company": "Intel",
+    "role": "Agentic AI - Data Science & Analytics (Graduate Intern)",
+    "location": "US, Oregon, Hillsboro",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T22:42:07.482381+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-2027-Intern_R71544-1",
+    "company": "Motorola",
+    "role": "Upgrade Operations Engineering 2027 Intern",
+    "location": "Greater Chicago Area, More...",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T22:42:07.482381+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Communications-Systems-Engineering-Intern--2027-Internship----In-Office_R70065",
+    "company": "Motorola",
+    "role": "Communications Systems Engineering Intern (2027 Internship) - In Office",
+    "location": "Allen, TX (TX139)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T22:42:07.482381+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-Intern---Summer-2027_R71548",
+    "company": "Motorola",
+    "role": "Upgrade Operations Engineering Intern - Summer 2027",
+    "location": "Greater Chicago Area, More...",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T22:42:07.482381+00:00"
   }
 ]
