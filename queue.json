@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855",
-    "company": "General Dynamics Information Technology",
-    "role": "Summer 2027 Cloud Services Internship",
-    "location": "USA VA Chantilly",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:52:13.354415+00:00"
-  },
-  {
     "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957",
     "company": "Hologic",
     "role": "Co-op, Software Engineer",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T14:52:11.103220+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Sequence-Engineer_J-00360399",
+    "company": "ASML",
+    "role": "Internship - Sequence Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T15:32:23.086865+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T15:22:20.801713+00:00",
+  "last_checked_utc": "2026-12-15T15:32:23.117016+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2764,6 +2764,7 @@
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer_J-00359472",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449",
+    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Sequence-Engineer_J-00360399",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Supplier-Quality-Engineer_J-00357508",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Tool-Center-Engineer--Co-op-_J-00358223",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Mechatronics-Engineer_J-00356535",
@@ -23077,6 +23078,7 @@
     "asml internship production data analyst",
     "asml internship proto operations engineer",
     "asml internship repair reuse database",
+    "asml internship sequence engineer",
     "asml internship software development engineer in test",
     "asml internship software engineer",
     "asml internship software engineer in test mod",
@@ -36031,6 +36033,7 @@
     "job:workday:asml:internship---process-engineer_j-00359472",
     "job:workday:asml:internship---production-data-analyst_j-00358884",
     "job:workday:asml:internship---proto-operations-engineer_j-00359449",
+    "job:workday:asml:internship---sequence-engineer_j-00360399",
     "job:workday:asml:internship---software-engineer-in-test--mod-_j-00354568",
     "job:workday:asml:internship---software-engineer_j-00357859",
     "job:workday:asml:internship---software-engineer_j-00359214",
