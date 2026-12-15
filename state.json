@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T18:22:15.476245+00:00",
+  "last_checked_utc": "2026-12-15T18:32:17.887733+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3757,6 +3757,7 @@
     "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Boeing-Engineering---Technology-Innovation-Graduate-Researcher-Program--Applied-Mathematician-Intern_JR2026523704",
     "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Boeing-Summer-2027-Internship-Program--Paid----Quality-Engineering-Intern_JR2026520439-1",
     "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Boeing-Engineering---Technology-Innovation-Graduate-Researcher-Program--Software-Engineering-Artificial-Intelligence-Intern_JR2026523687",
+    "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-ALVA-Summer-2027-Engineering-Internship-Program--Paid-_JR2026531081",
     "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-Summer-2027-Internship-Program--Paid----Data-Analytics-Intern_JR2026520976",
     "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-Summer-2027-Internship-Program--Paid----Data-Analytics-Intern_JR2026520976?utm_source=Simplify&ref=Simplify",
     "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-Summer-2027-Internship-Program--Paid----Facilities-Engineering_JR2026521015",
@@ -36710,6 +36711,7 @@
     "job:workday:boeing:analytics-business-operations-intern--commercial-services-_jr2026526157-1",
     "job:workday:boeing:analytics-business-operations-intern--government-services-_jr2026526163",
     "job:workday:boeing:analytics-business-operations-intern--government-services-_jr2026526163-1",
+    "job:workday:boeing:boeing-alva-summer-2027-engineering-internship-program--paid-_jr2026531081",
     "job:workday:boeing:boeing-engineering---technology-innovation--graduate-researcher-program----computational-fluid-dynamics-intern_jr2026523774",
     "job:workday:boeing:boeing-engineering---technology-innovation-graduate-researcher-program--aerodynamics-intern_jr2026523782",
     "job:workday:boeing:boeing-engineering---technology-innovation-graduate-researcher-program--applied-mathematician-intern_jr2026523704",
@@ -52801,6 +52803,7 @@
     "the andersons data analytics intern information services",
     "the boeing company analytics business operations intern commercial services",
     "the boeing company analytics business operations intern government services",
+    "the boeing company boeing alva summer 2027 engineering internship program paid",
     "the boeing company boeing engineering technology innovation graduate researcher program aerodynamics intern",
     "the boeing company boeing engineering technology innovation graduate researcher program applied mathematician intern",
     "the boeing company boeing engineering technology innovation graduate researcher program computational fluid dynamics cfd intern",
