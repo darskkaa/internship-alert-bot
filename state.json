@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T17:02:22.355776+00:00",
+  "last_checked_utc": "2026-12-15T17:12:23.100696+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17101,6 +17101,7 @@
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Camarillo/XMLNAME-2027-Embedded-Software-Engineer-Intern---Camarillo-CA_R10251835",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Manufacturing-Engineer-Intern---Commerce-CA_R10255136",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Manufacturing-Engineer-Intern--Commerce-CA_R10259976",
+    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Mechanical-or-Facilities-Engineering-Intern--Commerce-CA_R10264189",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Stress-Analysis-and-Tooling-Design-Engineer-Intern---Commerce-CA_R10257184",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Edwards-AFB/XMLNAME-2027-Propulsion-Test-Engineer-Intern---Edwards-AFB-CA_R10261436",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-El-Segundo/XMLNAME-2027-Intern-Industrial-Security_R10263244",
@@ -42242,6 +42243,7 @@
     "job:workday:ngc:xmlname-2027-mechanical-engineering-intern---chandler-az_r10254534",
     "job:workday:ngc:xmlname-2027-mechanical-engineering-intern---clearfield-ut_r10257639-1",
     "job:workday:ngc:xmlname-2027-mechanical-engineering-intern---roy-ut_r10256223",
+    "job:workday:ngc:xmlname-2027-mechanical-or-facilities-engineering-intern--commerce-ca_r10264189",
     "job:workday:ngc:xmlname-2027-mechanical-propulsion-engineer-internship---dulles-va_r10256657",
     "job:workday:ngc:xmlname-2027-modeling-simulation-and-analysis-engineering-intern--roy-ut_r10257776-1",
     "job:workday:ngc:xmlname-2027-network-automation-intern_r10262921",
@@ -48099,6 +48101,7 @@
     "northrop grumman 2027 mechanical engineering intern chandler az",
     "northrop grumman 2027 mechanical engineering intern clearfield ut",
     "northrop grumman 2027 mechanical engineering intern roy ut",
+    "northrop grumman 2027 mechanical or facilities engineering intern commerce ca",
     "northrop grumman 2027 mechanical propulsion engineer internship dulles va",
     "northrop grumman 2027 mechanicalaerospace engineer intern baltimore md",
     "northrop grumman 2027 modeling simulation and analysis engineering intern roy ut",

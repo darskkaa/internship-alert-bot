@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors",
-    "company": "BNSF Railway",
-    "role": "Tech Intern",
-    "location": "Remote in USA, Fort Worth, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T08:42:15.278316+00:00"
-  },
-  {
     "apply_url": "https://lifeattiktok.com/search/7717552744619428101",
     "company": "TikTok",
     "role": "Machine Learning Engineer Intern - TikTok Privacy and Security",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T17:02:22.319944+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Mechanical-or-Facilities-Engineering-Intern--Commerce-CA_R10264189",
+    "company": "Northrop Grumman",
+    "role": "2027 Mechanical or Facilities Engineering Intern- Commerce CA",
+    "location": "United States-California-Commerce",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T17:12:23.070648+00:00"
   }
 ]
