@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true",
-    "company": "Basecamp Research",
-    "role": "AI for Biology Fellow",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
-    "apply_url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586",
-    "company": "AeroVironment",
-    "role": "Software Quality Assurance Engineering Intern",
-    "location": "Melbourne, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
     "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false",
     "company": "Mackenzie Investments",
     "role": "Summer Intern - Multiple Teams",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T02:12:05.743953+00:00"
+  },
+  {
+    "apply_url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624",
+    "company": "Carnival Corporation",
+    "role": "Casino Marketing Analytics & AI Automation Intern",
+    "location": "Seattle, WA, Miami, FL, Doral, FL, Fort Lauderdale, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T02:42:07.915494+00:00"
+  },
+  {
+    "apply_url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404",
+    "company": "Carnival Corporation",
+    "role": "Ecommerce Product Intern",
+    "location": "Fort Lauderdale, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T02:42:07.915494+00:00"
   }
 ]
