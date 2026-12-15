@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
-    "company": "Zebra Technologies",
-    "role": "Product Management Intern - Advanced Data Capture",
-    "location": "Holtsville, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
     "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
     "company": "Rockwell Automation",
     "role": "Robotics Research Co-op - Computer Vision",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T00:42:05.022631+00:00"
+  },
+  {
+    "apply_url": "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Mississauga/Jr-Engineering-Specialist--Co-op----Testing---Winter-Term--8-Months-_R00031818",
+    "company": "Johnson Electric",
+    "role": "Jr. Engineering Specialist (Co-op) \u2013 Testing | Winter Term (8 Months)",
+    "location": "Canada, Mississauga",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T01:02:12.827594+00:00"
   }
 ]
