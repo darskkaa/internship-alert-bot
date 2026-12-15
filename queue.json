@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140",
-    "company": "Motorola",
-    "role": "Test Engineering Summer Internship 2027",
-    "location": "Greater Chicago Area",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T11:22:09.219255+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065",
-    "company": "Nokia",
-    "role": "Photonic Integrated Circuits Test Coop",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T11:32:10.601426+00:00"
-  },
-  {
     "apply_url": "https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors",
     "company": "Mott MacDonald",
     "role": "GIS Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T18:52:26.629613+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017461776",
+    "company": "AbbVie",
+    "role": "2027 Combination Product Development Lab and Verification Intern",
+    "location": "North Chicago, IL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T19:12:13.349291+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000167290089",
+    "company": "AECOM",
+    "role": "Risk Management Intern",
+    "location": "New York, NY, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T19:12:13.349291+00:00"
   }
 ]
