@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T20:12:08.665558+00:00",
+  "last_checked_utc": "2026-12-15T20:32:05.740137+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16592,6 +16592,7 @@
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Test-Structure-Design-and-Layout-Engineering_JR110341",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Data-Science--SMAI_JR117444",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Dry-Etch-Equipment-Development-Engineering_JR109987",
+    "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR111582",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941",
@@ -41707,6 +41708,7 @@
     "job:workday:micron:intern---equipment-engineer_jr114818",
     "job:workday:micron:intern---firmware-engineer_jr111584",
     "job:workday:micron:intern---hbm-data-scientist_jr115127",
+    "job:workday:micron:intern---hig-pse-component-validation_jr119814",
     "job:workday:micron:intern---hvm-area-manufacturing-engineer--ame-_jr116168",
     "job:workday:micron:intern---id1-ate-pi-engineer_jr114304",
     "job:workday:micron:intern---id1-manufacturing-engineer_jr113287",
@@ -47163,6 +47165,7 @@
     "micron technology intern equipment engineer",
     "micron technology intern firmware engineer",
     "micron technology intern hbm data scientist",
+    "micron technology intern hig pse component validation",
     "micron technology intern hvm area manufacturing engineer ame",
     "micron technology intern id1 ate pi engineer",
     "micron technology intern id1 manufacturing engineer",
