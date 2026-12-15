@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T16:42:22.118528+00:00",
+  "last_checked_utc": "2026-12-15T16:52:12.465151+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -15578,6 +15578,7 @@
     "https://leidos.wd5.myworkdayjobs.com/External/job/Tucson-AZ/Jr-Software-Engineer-Intern_R-00192184",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Tucson-AZ/Junior-Software-Engineer---Data-Scientist-Intern_R-00196510",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Walled-Lake-MI/Controls-Engineer-Intern_R-00193953",
+    "https://leidos.wd5.myworkdayjobs.com/External/job/Washington-DC/Helpdesk-IT-Support-Intern_R-00199072",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Whitehall-OH/Cybersecurity-Analyst-Intern_R-00190669",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Whitehall-OH/Cybersecurity-Analyst-Intern_R-00195523",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Whitehall-OH/Cybersecurity-Analyst-Intern_R-00195529",
@@ -40981,6 +40982,7 @@
     "job:workday:leidos:fpga-engineer-intern_r-00197304",
     "job:workday:leidos:graduate-engineer_r-00196094",
     "job:workday:leidos:helpdesk-it-support-intern_r-00196247-1",
+    "job:workday:leidos:helpdesk-it-support-intern_r-00199072",
     "job:workday:leidos:integration-and-test-engineer-intern_r-00196657",
     "job:workday:leidos:it-desktop-engineering-intern_r-00194524",
     "job:workday:leidos:jr-software-engineer-intern_r-00192184",
