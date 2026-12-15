@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors",
-    "company": "Allianz",
-    "role": "Graduate Data Science Intern",
-    "location": "Minneapolis, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T11:12:23.510779+00:00"
-  },
-  {
     "apply_url": "https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors",
     "company": "Allianz",
     "role": "Digital Platforms Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T17:22:18.913449+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2",
+    "company": "GE Aerospace",
+    "role": "R5041604 Data Science and AI Digital Technology Intern",
+    "location": "Queretaro",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T17:42:17.366247+00:00"
   }
 ]
