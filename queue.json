@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false",
-    "company": "Mackenzie Investments",
-    "role": "Summer Intern - Multiple Teams",
-    "location": "Winnipeg, MB, Canada, Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:12:13.283175+00:00"
-  },
-  {
     "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false",
     "company": "Mackenzie Investments",
     "role": "Global Macro Research Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T02:42:07.915494+00:00"
+  },
+  {
+    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
+    "company": "Airbus",
+    "role": "Long-term Internship - Engineering Applications Developer",
+    "location": "Wichita, KS",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T03:02:16.664804+00:00"
   }
 ]

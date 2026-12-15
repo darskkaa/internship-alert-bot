@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T02:52:08.523029+00:00",
+  "last_checked_utc": "2026-12-15T03:02:16.693525+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1787,6 +1787,7 @@
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/Internship---Flight-Test-Anomaly-Report--RAEV--management-process_JR10452016",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/JR10440295-Internship-2027--Data-Analyst-in-Supply-Chain--F-H-_JR10440295",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-Term---Engineering_JR10411965",
+    "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Society-of-Women-Engineers-Conference-Summer-Internship---Engineering-2027_JR10433021",
     "https://aig.wd1.myworkdayjobs.com/aig/job/GA-Atlanta/XMLNAME-2027-Early-Careers--Summer-Intern--Data-Office---United-States--Atlanta--GA--Charlotte--NC--Parsippany--NJ--Jersey-City--NJ---New-York--NY_JR2603655-1",
     "https://aig.wd1.myworkdayjobs.com/early_careers/job/GA-Atlanta/XMLNAME-2027-Early-Careers--Summer-Intern--Data-Office---United-States--Atlanta--GA--Charlotte--NC--Parsippany--NJ--Jersey-City--NJ---New-York--NY_JR2603655",
@@ -21928,6 +21929,7 @@
     "airbus jr10440295 internship 2027_ data analyst in supply chain fh",
     "airbus longterm internship cabin engineering",
     "airbus longterm internship engineering",
+    "airbus longterm internship engineering applications developer",
     "airbus longterm internship quality engineering",
     "airbus master in airframe technology 2027 mair2027 internship",
     "airbus operational excellence analyst intern data analytics operational excellence",
@@ -35247,6 +35249,7 @@
     "job:workday:ag:jr10440295-internship-2027--data-analyst-in-supply-chain--f-h-_jr10440295",
     "job:workday:ag:long-term---engineering_jr10411965",
     "job:workday:ag:long-term-internship---cabin-engineering_jr10458415",
+    "job:workday:ag:long-term-internship---engineering-applications-developer_jr10458337",
     "job:workday:ag:long-term-internship---quality-engineering_jr10446781",
     "job:workday:ag:master-in-airframe-technology-2027--mair2027--internship-_jr10448000",
     "job:workday:ag:operations-analyst-placement--125-months-_jr10426757",
