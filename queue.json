@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588",
-    "company": "FormFactor",
-    "role": "Automation Software Engineer Intern",
-    "location": "Livermore, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
-    "company": "Royal Bank of Canada",
-    "role": "Technology & Operations Co-op - Technical Systems Analyst",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187/application?embed=true",
-    "company": "Etched",
-    "role": "Datapath Architecture Intern",
-    "location": "San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759",
-    "company": "Royal Bank of Canada",
-    "role": "Wealth Management Data Analyst Intern",
-    "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
     "company": "Royal Bank of Canada",
     "role": "Technology & Operations Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T06:32:11.767212+00:00"
+  },
+  {
+    "apply_url": "https://guardify.recruitee.com/o/software-engineering-intern-1",
+    "company": "Guardify",
+    "role": "Software Engineering Intern",
+    "location": "Omaha, Nebraska, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T06:52:19.187516+00:00"
+  },
+  {
+    "apply_url": "https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857",
+    "company": "City of Greeley",
+    "role": "Intern (II-III) - AI Development and Testing",
+    "location": "Greeley, CO, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T06:52:19.187516+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009",
+    "company": "Farm Credit Bank of Texas",
+    "role": "Data Engineer Intern - Cloud Data Platform, ML & AI",
+    "location": "Austin, TX",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T06:52:19.187516+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RedBull/744000167090889",
+    "company": "Red Bull",
+    "role": "2027 Internship, Summer - Data Science",
+    "location": "Morristown, NJ, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T06:52:19.187516+00:00"
   }
 ]
