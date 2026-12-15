@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857",
-    "company": "General Dynamics Information Technology",
-    "role": "Data Analytics Associate Internship",
-    "location": "Chantilly, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T00:42:06.282697+00:00"
-  },
-  {
     "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12916",
     "company": "Hologic",
     "role": "Co-Op, New Product Development Engineer",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T10:52:11.852444+00:00"
+  },
+  {
+    "apply_url": "https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Laem-Chabang/Automation-Engineering-Internship-2027--Michelin-Talent-_R-2026046324",
+    "company": "Michelin",
+    "role": "Automation Engineering Internship 2027 (Michelin Talent)",
+    "location": "5 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T11:32:14.961041+00:00"
   }
 ]
