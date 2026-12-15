@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
-    "company": "Smartsheet",
-    "role": "Software Engineer Intern - Resource Management Team",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-10T23:42:07.958432+00:00"
-  },
-  {
     "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
     "company": "Microsoft",
     "role": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T00:12:16.295865+00:00"
+  },
+  {
+    "apply_url": "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Wireless-Systems-Deployment-Technician-Internship--Student-Wage-_R0089761",
+    "company": "University of Virginia",
+    "role": "Wireless Systems Deployment Technician Internship (Student Wage)",
+    "location": "Charlottesville, VA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T00:22:14.424954+00:00"
   }
 ]

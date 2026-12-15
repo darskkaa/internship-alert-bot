@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-15T00:12:16.326960+00:00",
+  "last_checked_utc": "2026-12-15T00:22:14.452361+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20437,6 +20437,7 @@
     "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/FWS-Internship-Program--Civil-and-Environmental-Engineering-Department-Lab-Assistant--Student-Wage-_R0088007",
     "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Global-Networks-and-Programs-Intern---Federal-Work-Study-Position--Student-Wage-_R0086858",
     "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Network-Engineering-Intern--Student-Wage-_R0087677",
+    "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Wireless-Systems-Deployment-Technician-Internship--Student-Wage-_R0089761",
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Enfidha/Project-Engineer-Intern_REQ2025067303",
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Greensburg-IN/Valeo-Production-Systems-Engineering-Intern-Trainee_REQ2026083925",
     "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Electronic-Productivity-Buyer-Internship_REQ2026073299",
@@ -21403,7 +21404,8 @@
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Mechanical-Engineering-Coop_R20996",
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Operations-Engineering-Co-Op---Spring-Summer_R20411",
     "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R20618",
-    "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R20619"
+    "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R20619",
+    "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CA-San-Jose/Manufacturing-Engineering-Intern_R21122"
   ],
   "seen_keys": [
     "1x ai residency intern",
@@ -44821,6 +44823,7 @@
     "job:workday:uva:fws-internship-program--civil-and-environmental-engineering-department-lab-assistant--student-wage-_r0088007",
     "job:workday:uva:global-networks-and-programs-intern---federal-work-study-position--student-wage-_r0086858",
     "job:workday:uva:network-engineering-intern--student-wage-_r0087677",
+    "job:workday:uva:wireless-systems-deployment-technician-internship--student-wage-_r0089761",
     "job:workday:valeo:application-engineering-intern--year-round-_req2026080234",
     "job:workday:valeo:electronic-productivity-buyer-internship_req2026073299",
     "job:workday:valeo:environmental-test---validation-intern--year-round-_req2026080833",
@@ -45259,6 +45262,7 @@
     "job:workday:zoll:manufacturing-engineering-co-op_r20367",
     "job:workday:zoll:manufacturing-engineering-intern_r20618",
     "job:workday:zoll:manufacturing-engineering-intern_r20619",
+    "job:workday:zoll:manufacturing-engineering-intern_r21122",
     "job:workday:zoll:mechanical-engineering-co-op_r20707",
     "job:workday:zoll:mechanical-engineering-coop_r20996",
     "job:workday:zoll:mechanical-engineering-intern_r20310",
@@ -53500,6 +53504,7 @@
     "university of virginia global networks and programs intern federal workstudy position student wage",
     "university of virginia investment management company uvimco investment analyst intern",
     "university of virginia network engineering intern student wage",
+    "university of virginia wireless systems deployment technician internship student wage",
     "university of wyoming research scientist associate wyoming coop unit",
     "university system of new hampshire robotics intern",
     "unum group it intern",
