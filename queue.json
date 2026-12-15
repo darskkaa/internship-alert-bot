@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994",
-    "company": "Elevance Health",
-    "role": "Commercial Product Development Intern",
-    "location": "Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T16:12:21.231731+00:00"
-  },
-  {
-    "apply_url": "https://alayacare.com/open-positions?gh_jid=8982651002",
-    "company": "Alayacare",
-    "role": "Fullstack Developer Intern",
-    "location": "Montreal, QC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T16:12:21.231731+00:00"
-  },
-  {
-    "apply_url": "https://boards.greenhouse.io/geniussports/jobs/7988854003",
-    "company": "Genius Sports",
-    "role": "Engineering Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T16:12:21.231731+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689",
-    "company": "Nokia",
-    "role": "Mobile Network System Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T16:22:24.424865+00:00"
-  },
-  {
     "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12917",
     "company": "Hologic",
     "role": "Electrical Engineering Co-op",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T20:32:05.703685+00:00"
+  },
+  {
+    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149",
+    "company": "CACI",
+    "role": "Application Developer Intern",
+    "location": "King George, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T20:42:17.059768+00:00"
+  },
+  {
+    "apply_url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291",
+    "company": "onsemi",
+    "role": "Summer 2027 - Device and Layout Engineering Intern",
+    "location": "Scottsdale, AZ, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T20:42:17.059768+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/293013",
+    "company": "Tesla",
+    "role": "Software Engineer Intern - SI Infrastructure",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T20:42:17.059768+00:00"
+  },
+  {
+    "apply_url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888",
+    "company": "Akamai Technologies",
+    "role": "Product Management Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T20:42:17.059768+00:00"
   }
 ]
