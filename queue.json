@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors",
-    "company": "Allianz",
-    "role": "Business Analyst Intern",
-    "location": "Richmond, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T11:12:23.510779+00:00"
-  },
-  {
     "apply_url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors",
     "company": "Allianz",
     "role": "AIM Investment Systems Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T18:02:16.722435+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007",
+    "company": "Clarity Innovations",
+    "role": "VR/RE Engineer Intern",
+    "location": "Herndon, VA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-15T18:22:15.443008+00:00"
   }
 ]
