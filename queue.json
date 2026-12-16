@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28934",
-    "company": "DP World",
-    "role": "Business Analytics & PMO Intern",
-    "location": "United Arab Emirates",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T07:22:15.516453+00:00"
-  },
-  {
     "apply_url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174",
     "company": "Tiffany & Co.",
     "role": "Global Retail Client Experience Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T19:12:33.396199+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, Speech Research (ASR Interpretability)",
+    "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T19:22:17.600744+00:00"
   }
 ]
