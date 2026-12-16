@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T14:42:18.340458+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Summer - CDO, Product Management Analyst Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T14:42:18.340458+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Data-Analyst-Intern--4-Months-_R-0000194806",
     "company": "Royal Bank of Canada",
     "role": "2027 Summer - CDO, Data Analyst Intern (4 Months)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T20:12:19.158817+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Lab-Research---Early-Development_202612-132334-1",
+    "company": "Roche",
+    "role": "2027 Summer Intern - Molecular Lab Research & Early Development",
+    "location": "Pleasanton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T20:32:15.570225+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009",
+    "company": "National Life",
+    "role": "Actuarial Systems Intern - Summer 2027",
+    "location": "Addison, TX; Montpelier, VT",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T20:32:15.570225+00:00"
   }
 ]
