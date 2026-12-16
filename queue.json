@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/Terranova/9839405f-c1f8-4a98-8801-0ec5bf603ccf",
-    "company": "Terranova",
-    "role": "Mechanical/Test Engineering Intern \u2013 Summer 2027",
-    "location": "Berkeley",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T17:22:08.200188+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f",
     "company": "Terranova",
     "role": "Embedded Systems Intern \u2013 Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T18:42:18.803035+00:00"
+  },
+  {
+    "apply_url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Jacksonville-Florida-United-States-of-America/Materials-Engineering-Co-Op-Summer-2027_R-101488-1",
+    "company": "Johnson & Johnson",
+    "role": "Materials Engineering Co-Op Summer 2027",
+    "location": "Jacksonville, Florida, United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T18:52:12.394630+00:00"
   }
 ]
