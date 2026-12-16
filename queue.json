@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20084",
-    "company": "Synopsys",
-    "role": "GPU-Accelerated Design Analysis & Verification Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T23:42:06.390207+00:00"
-  },
-  {
     "apply_url": "https://lifeattiktok.com/search/7717548092419442949",
     "company": "TikTok",
     "role": "AI Product Manager Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T13:12:08.786574+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Mechanical-Components-and-Systems-Internship--2027_R5044741-2",
+    "company": "GE Aerospace",
+    "role": "GE Aerospace Research - Mechanical Components and Systems Internship, 2027",
+    "location": "Niskayuna",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T13:22:18.687880+00:00"
   }
 ]
