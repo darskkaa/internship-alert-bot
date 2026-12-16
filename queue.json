@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
-    "company": "Genentech",
-    "role": "Computational Sciences Intern - Center of Excellence",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:12:22.717899+00:00"
-  },
-  {
-    "apply_url": "https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us",
-    "company": "Johns Hopkins Applied Physics Laboratory",
-    "role": "Quantum Computing Research Intern",
-    "location": "Laurel, MD",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:12:22.717899+00:00"
-  },
-  {
-    "apply_url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
-    "company": "City of Woodstock",
-    "role": "GIS Co-op",
-    "location": "Woodstock, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:12:22.717899+00:00"
-  },
-  {
     "apply_url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false",
     "company": "BioMarin",
     "role": "AI Data Scientist Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T22:42:09.605532+00:00"
+  },
+  {
+    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/Engineering-Intern_J2472167",
+    "company": "Jabil",
+    "role": "Engineering Intern",
+    "location": "Claremont, NH",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T22:52:18.999787+00:00"
+  },
+  {
+    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/IT-Business-Engagement-Intern_J2473438",
+    "company": "Jabil",
+    "role": "IT Business Engagement Intern",
+    "location": "St. Petersburg/Tampa, FL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T22:52:18.999787+00:00"
+  },
+  {
+    "apply_url": "https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234882",
+    "company": "BGIS",
+    "role": "Summer Intern, Power Engineer - 4th Class",
+    "location": "Edmonton, AB, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T22:52:18.999787+00:00"
   }
 ]
