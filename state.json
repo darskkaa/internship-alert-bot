@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T13:22:18.725443+00:00",
+  "last_checked_utc": "2026-12-16T13:32:15.939219+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19091,6 +19091,7 @@
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/Internship---Data-and-Digital-Enablement--PRLABD-_202610-126742-3",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/Internship---Nucleic-Acid-Sciences-for-Gene-Therapy-Technical-Development--m-f-d-_202611-130745-1",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Enterprise-Master-Data-Management---Intern_202609-124194",
+    "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Gen-AI---Knowledge-Systems-Intern--Lab-Digitalization-_202612-132355",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/IT-Training---Transition-Intern_202610-127551-1",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Intern---Data---Analytics-Specialist_202610-127835",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Site-IT-Experience-Intern_202611-130097",
@@ -43848,6 +43849,7 @@
     "job:workday:roche:enterprise-master-data-management---intern_202609-124194",
     "job:workday:roche:field-service-assistant-engineer-intern_202610-126627",
     "job:workday:roche:field-service-engineer-internship-for-electrical-or-mechanical-engineering-students_202611-128362-1",
+    "job:workday:roche:gen-ai---knowledge-systems-intern--lab-digitalization-_202612-132355",
     "job:workday:roche:industrial-placement-student---data-expert--compliance-by-design--data-capability--ddc--computational-sciences-center-of-excellence_202610-127533",
     "job:workday:roche:industrial-placement-student-cs-coe-ddc-data-capability_202610-124915",
     "job:workday:roche:intern---data---analytics-specialist_202610-127835",
@@ -50641,6 +50643,7 @@
     "roche enterprise master data management intern",
     "roche field service assistant engineer intern",
     "roche field service engineer internship for electrical or mechanical engineering students",
+    "roche gen ai knowledge systems intern lab digitalization",
     "roche intern data analytics specialist",
     "roche intern near patient care research and early development",
     "roche internship agentic ai for environmental regulatory compliance",
