@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T07:02:17.716215+00:00",
+  "last_checked_utc": "2026-12-16T07:42:08.261056+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -10404,6 +10404,7 @@
     "https://jj.wd5.myworkdayjobs.com/JJ/job/Danvers-Massachusetts-United-States-of-America/Data-Science-Co-op_R-100341",
     "https://jj.wd5.myworkdayjobs.com/JJ/job/Danvers-Massachusetts-United-States-of-America/Medical-Device-Cybersecurity-Co-Op_R-099388",
     "https://jj.wd5.myworkdayjobs.com/JJ/job/Danvers-Massachusetts-United-States-of-America/Production-Data-Analyst-Co-Op_R-098904",
+    "https://jj.wd5.myworkdayjobs.com/JJ/job/Danvers-Massachusetts-United-States-of-America/Production-Engineering-Co-op_R-099226",
     "https://jj.wd5.myworkdayjobs.com/JJ/job/Danvers-Massachusetts-United-States-of-America/Software-Engineering-Co-Op_R-098277",
     "https://jj.wd5.myworkdayjobs.com/JJ/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--Beatbox-_R-098707",
     "https://jj.wd5.myworkdayjobs.com/JJ/job/Danvers-Massachusetts-United-States-of-America/Software-Test-Engineering-Co-op--RLM-_R-098669",
@@ -40849,6 +40850,7 @@
     "job:workday:jj:process-excellence---ai-co-op_r-099367",
     "job:workday:jj:product-analyst-co-op_r-101018",
     "job:workday:jj:production-data-analyst-co-op_r-098904",
+    "job:workday:jj:production-engineering-co-op_r-099226",
     "job:workday:jj:project-delivery-digital-engineering---property-services-co-op_r-096717",
     "job:workday:jj:prostate-cancer-scientific-publications-co-op_r-105233",
     "job:workday:jj:quality-data-science-co-op---summer-2027_r-103629",
@@ -45796,6 +45798,7 @@
     "johnson johnson process excellence ai coop",
     "johnson johnson product analyst coop",
     "johnson johnson production data analyst coop",
+    "johnson johnson production engineering coop",
     "johnson johnson project delivery digital engineering property services coop",
     "johnson johnson prostate cancer scientific publications coop",
     "johnson johnson quality data science coop",
