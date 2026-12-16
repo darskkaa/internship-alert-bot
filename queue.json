@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-6-months-ai-and-content-creation_R2882426",
-    "company": "Sanofi",
-    "role": "internship 6 months ai and content creation",
-    "location": "Gentilly",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:22:11.570327+00:00"
-  },
-  {
     "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-3-to-4-months-data-science-and-ai_R2880666",
     "company": "Sanofi",
     "role": "internship 3 to 4 months data science and ai",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T23:12:05.889554+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Internship_01895101",
+    "company": "RTX",
+    "role": "Systems Engineering Internship",
+    "location": "US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T23:13:51.939452+00:00"
   }
 ]
