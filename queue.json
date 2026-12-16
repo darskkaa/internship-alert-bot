@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/Terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656",
-    "company": "Terranova",
-    "role": "Controls/Robotics Intern \u2013 Summer 2027",
-    "location": "Berkeley",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T20:12:09.952525+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship--CS-DUV-Field-Service-Engineer_J-00359936",
-    "company": "ASML",
-    "role": "Internship- CS DUV Field Service Engineer",
-    "location": "Austin, TX, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T05:42:16.299270+00:00"
-  },
-  {
     "apply_url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28934",
     "company": "DP World",
     "role": "Business Analytics & PMO Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T19:02:13.298996+00:00"
+  },
+  {
+    "apply_url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1",
+    "company": "Equinix",
+    "role": "Forward Deployment Engineering Intern",
+    "location": "Redwood City +2 more",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T19:12:33.396199+00:00"
+  },
+  {
+    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Hardware-Lab-Engineering-Intern_WD30287969",
+    "company": "Johnson Controls",
+    "role": "Hardware Lab Engineering Intern",
+    "location": "Glendale-Wisconsin-United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T19:12:33.396199+00:00"
   }
 ]
