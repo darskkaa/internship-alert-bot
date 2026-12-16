@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply",
-    "company": "Quest Analytics",
-    "role": "Data Engineer Intern - Summer 2027",
-    "location": "Overland Park, KS",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T15:42:16.676867+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607",
-    "company": "Royal Bank of Canada",
-    "role": "AI Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:12:22.717899+00:00"
-  },
-  {
-    "apply_url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
-    "company": "Global Partners",
-    "role": "Data Science Intern",
-    "location": "Newton, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:12:22.717899+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
     "company": "Genentech",
     "role": "Computational Sciences Intern - Center of Excellence",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T22:22:21.714742+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+    "company": "Keyfactor",
+    "role": "Software Development Intern, Analytics & AI",
+    "location": "United States (Remote)",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T22:42:09.605532+00:00"
+  },
+  {
+    "apply_url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+    "company": "Amazon",
+    "role": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+    "location": "Boston, Massachusetts, USA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T22:42:09.605532+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+    "company": "TerraPower",
+    "role": "AI Developer Intern",
+    "location": "Bellevue, WA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T22:42:09.605532+00:00"
   }
 ]
