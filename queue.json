@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008",
-    "company": "Blue Sky Innovators",
-    "role": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
-    "location": "Reston, VA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": true,
-    "detected_at": "2026-12-11T22:22:10.898861+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a",
     "company": "Vital Lyfe",
     "role": "Mechanical Engineering Internship - Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T03:02:06.231615+00:00"
+  },
+  {
+    "apply_url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Boston-Massachusetts/Summer-Intern-2027---Fixed-Income-Intern_JR26120326",
+    "company": "Manulife Financial",
+    "role": "Summer Intern 2027 - Fixed Income Intern",
+    "location": "Boston, Massachusetts",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T03:12:14.121917+00:00"
   }
 ]
