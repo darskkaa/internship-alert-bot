@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594",
-    "company": "T-Mobile",
-    "role": "Fintech Platforms Software Engineer Intern",
-    "location": "Frisco, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T23:42:06.390207+00:00"
-  },
-  {
     "apply_url": "https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false",
     "company": "Philadelphia Gas Works",
     "role": "Data Science Intern - Engineering Services",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T07:42:08.228502+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875",
+    "company": "Nokia",
+    "role": "Summer Research Intern",
+    "location": "United Kingdom",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T10:42:16.591253+00:00"
   }
 ]
