@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f",
-    "company": "Terranova",
-    "role": "Embedded Systems Intern \u2013 Summer 2027",
-    "location": "Berkeley",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T20:12:09.952525+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/Terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656",
     "company": "Terranova",
     "role": "Controls/Robotics Intern \u2013 Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T18:52:12.394630+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99809",
+    "company": "WSP",
+    "role": "Intern, Engineering Project Management - Summer 2027 - 4 Months",
+    "location": "Toronto, ON, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T19:02:13.298996+00:00"
   }
 ]
