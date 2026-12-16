@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a",
-    "company": "Vital Lyfe",
-    "role": "Mechanical Engineering Internship - Summer 2027",
-    "location": "Los Angeles - Greater Area",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T22:32:15.733127+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Center-Operations-Intern--Business-Operations-and-Strategy-_JR-25478",
-    "company": "Bloom Energy",
-    "role": "Data Center Operations Intern (Business Operations and Strategy)",
-    "location": "San Jose, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T22:42:09.023523+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2",
     "company": "Vital Lyfe",
     "role": "Membrane Science Internship - Summer 2027",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T03:12:14.121917+00:00"
+  },
+  {
+    "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-Kingdom-London/Research-Engineering-Intern_JREQ206472",
+    "company": "Thomson Reuters",
+    "role": "Research Engineering Intern",
+    "location": "N/A",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T03:32:14.607693+00:00"
+  },
+  {
+    "apply_url": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1",
+    "company": "Invesco",
+    "role": "Early Career Intern \u2013 Offensive Security",
+    "location": "Houston, Texas",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T03:32:14.607693+00:00"
   }
 ]
