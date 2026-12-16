@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439",
-    "company": "ASML",
-    "role": "Internship-EUV Software Engineer",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T03:42:04.635955+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893",
-    "company": "ASML",
-    "role": "Internship - AI Supply Planning Intern",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T03:42:04.635955+00:00"
-  },
-  {
-    "apply_url": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Technical-Business-Analyst-Intern_DT-21076-1",
-    "company": "Daimler Truck",
-    "role": "Technical Business Analyst Intern",
-    "location": "Portland, OR US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T04:32:04.549089+00:00"
-  },
-  {
     "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
     "company": "Oracle",
     "role": "Intern Conversion - Platform Software Engineer",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T17:32:32.473214+00:00"
+  },
+  {
+    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern-TSE-KEG-Engineer_JR119358",
+    "company": "Micron Technology",
+    "role": "Intern - TSE KEG Engineer",
+    "location": "Boise, ID - Main Site",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T17:52:14.871429+00:00"
+  },
+  {
+    "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Risk-Management-Intern-Co-op--Summer-2027-_R_1506858",
+    "company": "TD Bank",
+    "role": "Risk Management Intern/Co-op (Summer 2027)",
+    "location": "Toronto, Ontario",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T17:52:14.871429+00:00"
+  },
+  {
+    "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Luxembourg-Sige-Lux-House/INTERNSHIP---IT-Infrastructure--Cybersecurity---Project-Management_REQ-10125009",
+    "company": "ING",
+    "role": "INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management",
+    "location": "Luxembourg (Si\u00e8ge Lux House)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T17:52:14.871429+00:00"
   }
 ]
