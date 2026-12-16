@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T02:12:14.911062+00:00",
+  "last_checked_utc": "2026-12-16T02:32:05.635848+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16989,6 +16989,7 @@
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---International-Pricing-Analytics---Intern_R420041",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---QA-Research-Clinical-Quality--Analytics---AI---Co-Op_R414840",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Quantitative-Pharmacology---Pharmacometrics---Intern_R412399",
+    "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Value-and-Implementation-Outcomes-Research-Oncology---Co-op_R426937",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---North-Carolina---Wilson/XMLNAME-2027-Future-Talent-Program---Device-Development---Technology---Device-Technical-Operations---Co-op_R422540",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Business-Intelligence---Intern_R412411",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Medical-Data-Scientist---Intern_R412403",
@@ -42159,6 +42160,7 @@
     "job:workday:msd:xmlname-2027-future-talent-program---translational-sciences-and-outsourcing---intern_r413062",
     "job:workday:msd:xmlname-2027-future-talent-program---vaccine-manufacturing-automation-co-op_r422480",
     "job:workday:msd:xmlname-2027-future-talent-program---vaccines-process-research---development-upstream---co-op_r413130",
+    "job:workday:msd:xmlname-2027-future-talent-program---value-and-implementation-outcomes-research-oncology---co-op_r426937",
     "job:workday:mtb:technology-intern---summer-2027_r92627",
     "job:workday:mtb:xmlname-2027-corporate-summer-internship-program--mortgage-servicing-analytics_r92326",
     "job:workday:mufgub:xmlname-2027-mufg-uk-summer-analyst-programme--global-markets---markets-engineering_10080069-wd",
@@ -47111,6 +47113,7 @@
     "merck 2027 future talent program translational sciences and outsourcing intern",
     "merck 2027 future talent program vaccine manufacturing automation coop",
     "merck 2027 future talent program vaccines process research development upstream coop",
+    "merck 2027 future talent program value and implementation outcomes research oncology coop",
     "merck business intelligence intern research lab",
     "merck clinical research intern",
     "merck computational toxicology intern aiml computational toxicology",

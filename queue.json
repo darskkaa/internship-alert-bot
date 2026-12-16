@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Findlay-Township/Engineering-Intern---Power-Conversion-and-Storage-Summer-2027_R5061655-1",
-    "company": "GE Vernova",
-    "role": "Engineering Intern - Power Conversion and Storage Summer 2027",
-    "location": "Findlay Township",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T20:42:19.323043+00:00"
-  },
-  {
     "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern---Multispecific-Antibody-Design-and-Characterization_R-266439",
     "company": "AstraZeneca",
     "role": "Biologics Engineering Intern \u2013 Multispecific Antibody Design and Characterization",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T02:12:14.881912+00:00"
+  },
+  {
+    "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Value-and-Implementation-Outcomes-Research-Oncology---Co-op_R426937",
+    "company": "Merck",
+    "role": "2027 Future Talent Program - Value and Implementation Outcomes Research Oncology - Co-op",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T02:32:05.600465+00:00"
   }
 ]
