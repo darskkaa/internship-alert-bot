@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T03:32:14.640979+00:00",
+  "last_checked_utc": "2026-12-16T04:32:07.789252+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16460,6 +16460,7 @@
     "https://masco.wd1.myworkdayjobs.com/Masco/job/US---Indiana---Indianapolis/Mechanical-Engineer-Co-Op_REQ55060",
     "https://masco.wd1.myworkdayjobs.com/deltafaucet/job/US---Indiana---Indianapolis/Mechanical-Engineer-Co-Op_REQ55060-1",
     "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1",
+    "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/20-Shattuck-Street--Boston-Thorn-Research-Building/Student-Intern-Per-Diem-RESEARCH-NEUROLOGY-dl_RQ4087446",
     "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Biomedical-Research-Intern_RQ4088247-1",
     "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Co-op-Security_RQ4085104",
     "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Postdoctoral-Fellow-in-AI-ML-for-Maternal-and-Perioperative-Care_RQ4082480",
@@ -41691,6 +41692,7 @@
     "job:workday:massgeneralbrigham:science-writing-intern_rq4086146",
     "job:workday:massgeneralbrigham:security-co-op_rq4086284",
     "job:workday:massgeneralbrigham:security-co-op_rq4086602",
+    "job:workday:massgeneralbrigham:student-intern-per-diem-research-neurology-dl_rq4087446",
     "job:workday:mastercard:corporate-security-operations-intern--summer-2027---st-louis--mo--us_r-284925",
     "job:workday:mastercard:data-engineering-intern--summer-2027---san-franscisco--ca--us_r-285993",
     "job:workday:mastercard:data-scientist-intern--summer-2027---st-louis--mo--us_r-284877",
@@ -46980,6 +46982,7 @@
     "mass general brigham postdoctoral fellow in artificial intelligencemachine learning for maternal and perioperative care",
     "mass general brigham science writing intern",
     "mass general brigham security coop",
+    "mass general brigham student intern per diem research neurology dl",
     "mastercard corporate security operations intern summer 2027 st louis mo us",
     "mastercard data engineer intern",
     "mastercard data engineering intern summer 2027 san franscisco ca us",
