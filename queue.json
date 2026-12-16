@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Florida-Tampa/Manufacturing-Engineering-Intern---Tampa--FL--Summer-2027-_WD51689",
-    "company": "Clarios",
-    "role": "Manufacturing Engineering Intern - Tampa, FL (Summer 2027)",
-    "location": "United States, Florida, Tampa",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T19:12:19.167221+00:00"
-  },
-  {
-    "apply_url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Electrical-Engineer-Co-Op_JR15436",
-    "company": "Chemours",
-    "role": "Electrical Engineer Co-Op",
-    "location": "US - WV - Parkersburg",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T19:32:13.240639+00:00"
-  },
-  {
-    "apply_url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Mechanical-Engineer-Co-op_JR15439",
-    "company": "Chemours",
-    "role": "Mechanical Engineer Co-op",
-    "location": "US - WV - Parkersburg",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T19:32:13.240639+00:00"
-  },
-  {
     "apply_url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770",
     "company": "Hewlett Packard (HP)",
     "role": "Intern - Personal Systems Trends & CMF",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T00:12:11.219379+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
+    "company": "NVIDIA",
+    "role": "Applied Physics ML Research Intern - Summer 2027",
+    "location": "Canada, Santa Clara, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T00:42:13.797229+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply",
+    "company": "Empire State Realty Trust",
+    "role": "AI Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T00:42:13.797229+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
+    "company": "WPS Health Solutions",
+    "role": "Data Analyst Intern",
+    "location": "Madison, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T00:42:13.797229+00:00"
   }
 ]
