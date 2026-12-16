@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T17:02:22.023460+00:00",
+  "last_checked_utc": "2026-12-16T17:12:10.709268+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -10215,6 +10215,7 @@
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Technology-Research-2D-Transistor-Engineer-Intern_JR0287001",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Thin-Films-Module-Engineering---PhD-Intern_JR0288074",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/XMLNAME--Epi----Module-Development-Engineer----PhD-Intern-_JR0287820",
+    "https://intel.wd1.myworkdayjobs.com/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Texas-Austin/RTL-Design-Engineer-Intern_JR0286697",
     "https://intel.wd1.myworkdayjobs.com/external/job/Virtual-Canada/Firmware-Development-Undergraduate-Engineering-Co-op_JR0286862",
     "https://intel.wd1.myworkdayjobs.com/external/job/Virtual-Canada/System-Simulation-Engineering-CO-OP_JR0287122",
@@ -29356,6 +29357,7 @@
     "intel compiler engineering intern",
     "intel compiler engineering undergraduate intern sycl runtime",
     "intel cpu core physical design technical graduate intern spring",
+    "intel cpu physical design engineering intern",
     "intel data science and analytics graduate intern new 2027",
     "intel data science and analytics phd intern",
     "intel data science software engineering phd intern",
@@ -40670,6 +40672,7 @@
     "job:workday:intel:compiler-engineering-intern_jr0287934",
     "job:workday:intel:compiler-engineering-undergraduate-intern---sycl-runtime_jr0286849",
     "job:workday:intel:cpu-core-physical-design-technical-graduate-intern--spring_jr0287613",
+    "job:workday:intel:cpu-physical-design-engineering-intern_jr0287135",
     "job:workday:intel:data-science-and-analytics---phd-intern_jr0287859",
     "job:workday:intel:data-science-and-analytics-graduate-intern-new-2027_jr0287857",
     "job:workday:intel:design-verification-graduate-intern-2027_jr0287645",

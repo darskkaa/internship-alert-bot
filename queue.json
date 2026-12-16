@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259",
-    "company": "The Clearing House",
-    "role": "Real-Time Payments Intern",
-    "location": "Winston-Salem, NC, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:42:07.895671+00:00"
-  },
-  {
     "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252",
     "company": "The Clearing House",
     "role": "Chips Tech Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T16:42:20.925178+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135",
+    "company": "Intel",
+    "role": "CPU Physical Design Engineering Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T17:12:10.684377+00:00"
   }
 ]
