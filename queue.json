@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
-    "company": "Oracle",
-    "role": "Intern Conversion - Application Software Engineer",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T06:42:04.997111+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006",
-    "company": "Echodyne",
-    "role": "Summer Intern - Software Test Engineering",
-    "location": "Kirkland, WA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": true,
-    "detected_at": "2026-12-12T12:12:20.905172+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/Terranova/9839405f-c1f8-4a98-8801-0ec5bf603ccf",
     "company": "Terranova",
     "role": "Mechanical/Test Engineering Intern \u2013 Summer 2027",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T18:32:07.598698+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1",
+    "company": "GE Aerospace",
+    "role": "GE Aerospace Research - Advanced Manufacturing Lab - Inspection Technologies, 2027 Internship",
+    "location": "Niskayuna",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T18:42:18.803035+00:00"
+  },
+  {
+    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Ultrasonic-Inspection-and-Signal-Processing--2027-Internship_R5044766-1",
+    "company": "GE Aerospace",
+    "role": "GE Aerospace Research - Advanced Manufacturing Lab - Ultrasonic Inspection and Signal Processing, 2027 Internship",
+    "location": "Niskayuna",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T18:42:18.803035+00:00"
   }
 ]

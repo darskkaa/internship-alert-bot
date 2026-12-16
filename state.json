@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T18:32:07.631448+00:00",
+  "last_checked_utc": "2026-12-16T18:42:18.836302+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7438,6 +7438,8 @@
     "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1",
     "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1",
     "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1",
+    "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Inspection-Technologies--2027-Internship_R5044764-1",
+    "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Ultrasonic-Inspection-and-Signal-Processing--2027-Internship_R5044766-1",
     "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Coatings-Internship_R5043479-1",
     "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Composites-Internship--2027_R5043408",
     "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Controls---Optimization-Internship--2027_R5043004-1",
@@ -27345,6 +27347,8 @@
     "ge aerospace ge aerospace research 2027 internship electric machines and systems",
     "ge aerospace ge aerospace research 2027 internship enterprise optimization",
     "ge aerospace ge aerospace research 2027 internship power controls systems",
+    "ge aerospace ge aerospace research advanced manufacturing lab inspection technologies 2027 internship",
+    "ge aerospace ge aerospace research advanced manufacturing lab ultrasonic inspection and signal processing 2027 internship",
     "ge aerospace ge aerospace research coatings internship",
     "ge aerospace ge aerospace research composites internship 2027",
     "ge aerospace ge aerospace research controls optimization internship 2027",
@@ -38706,6 +38710,8 @@
     "job:workday:geaerospace:ge-aerospace-research---2027-internship---electric-machines-and-systems_r5044049-1",
     "job:workday:geaerospace:ge-aerospace-research---2027-internship---power-controls---systems_r5044534-1",
     "job:workday:geaerospace:ge-aerospace-research---2027-internship--enterprise-optimization_r5044005-1",
+    "job:workday:geaerospace:ge-aerospace-research---advanced-manufacturing-lab---inspection-technologies--2027-internship_r5044764-1",
+    "job:workday:geaerospace:ge-aerospace-research---advanced-manufacturing-lab---ultrasonic-inspection-and-signal-processing--2027-internship_r5044766-1",
     "job:workday:geaerospace:ge-aerospace-research---coatings-internship_r5043479-1",
     "job:workday:geaerospace:ge-aerospace-research---composites-internship--2027_r5043408",
     "job:workday:geaerospace:ge-aerospace-research---controls---optimization-internship--2027_r5043004-1",
