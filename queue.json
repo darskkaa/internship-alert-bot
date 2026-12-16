@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1",
-    "company": "Royal Bank of Canada",
-    "role": "Business Intelligence Developer/Engineer Intern - Cdo",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T15:42:16.676867+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1",
-    "company": "Royal Bank of Canada",
-    "role": "Product Management Analyst Intern - CDO",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T15:42:16.676867+00:00"
-  },
-  {
-    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1",
-    "company": "Baxter International",
-    "role": "Intern - Software Systems Engineer",
-    "location": "Raleigh, North Carolina",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T15:42:16.676867+00:00"
-  },
-  {
     "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1",
     "company": "Baxter International",
     "role": "Intern - Commercial Analytics",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T21:12:16.651905+00:00"
+  },
+  {
+    "apply_url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CR---Alajuela-Coyol/Intern-Industrial-Engineering--Coyol-_R92366",
+    "company": "Smith+Nephew",
+    "role": "Intern Industrial Engineering (Coyol)",
+    "location": "CR - Alajuela, Coyol",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T21:22:06.620034+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RedBull/744000167524309",
+    "company": "Red Bull",
+    "role": "2027 Internship, Summer - Data Analytics & CRM",
+    "location": "Harrison, NJ, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T21:22:06.620034+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+    "company": "Anduril",
+    "role": "2027 Software Engineer Intern - Connected Warfare",
+    "location": "Washington, District of Columbia, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T21:22:06.620034+00:00"
   }
 ]
