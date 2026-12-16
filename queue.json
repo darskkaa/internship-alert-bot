@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
-    "company": "Space Kinetic",
-    "role": "Software Engineer Intern - Firmware - Engineering Development Program",
-    "location": "El Segundo, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:12:13.281996+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false",
-    "company": "Port Authority NY NJ",
-    "role": "Summer Intern - Data Analysis & Performance Reporting",
-    "location": "Jersey City, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:12:13.281996+00:00"
-  },
-  {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
-    "company": "Microsoft",
-    "role": "Research Intern - OneDrive - SharePoint",
-    "location": "Redmond, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:12:13.281996+00:00"
-  },
-  {
-    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
-    "company": "Pinterest",
-    "role": "Product Manager Intern 2027 (USA)",
-    "location": "San Francisco, CA, US",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:22:10.793850+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819",
-    "company": "Royal Bank of Canada",
-    "role": "Creditor Insurance Product Analyst Intern",
-    "location": "Mississauga, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:42:07.895671+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028",
-    "company": "Royal Bank of Canada",
-    "role": "Product Manager Intern - Product Delivery and Growth - Commercial Banking",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:42:07.895671+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
     "company": "Royal Bank of Canada",
     "role": "Data Analyst Intern - Commercial Banking",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T15:22:19.959171+00:00"
+  },
+  {
+    "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673",
+    "company": "Caterpillar",
+    "role": "Product Management Intern",
+    "location": "Peterborough, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T16:12:16.747298+00:00"
+  },
+  {
+    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
+    "company": "T-Mobile",
+    "role": "AI Product Innovation Intern",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T16:12:16.747298+00:00"
+  },
+  {
+    "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160",
+    "company": "TD Bank",
+    "role": "Technology Industry Placement Intern",
+    "location": "Belfast, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T16:12:16.747298+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20043",
+    "company": "Synopsys",
+    "role": "AI Engineering Intern",
+    "location": "Mississauga, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T16:12:16.747298+00:00"
+  },
+  {
+    "apply_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937",
+    "company": "Cantor Fitzgerald",
+    "role": "UK Technology Intern - FMX",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T16:12:16.747298+00:00"
+  },
+  {
+    "apply_url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+    "company": "CareSource",
+    "role": "AI Healthcare Operations Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T16:12:16.747298+00:00"
   }
 ]
