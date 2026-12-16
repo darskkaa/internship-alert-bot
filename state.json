@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T11:12:04.226382+00:00",
+  "last_checked_utc": "2026-12-16T11:32:13.312926+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7016,6 +7016,7 @@
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42685",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689",
+    "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42719",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875",
     "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38335",
     "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213",
@@ -34038,6 +34039,7 @@
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42685",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42688",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689",
+    "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42719",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42875",
     "job:oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com:38335",
     "job:oracle:fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com:4213",
@@ -48185,6 +48187,7 @@
     "noblis data science and innovation intern",
     "nokia ai agent development coop",
     "nokia ai assisted software development coop",
+    "nokia ai driven networks pfe internship morocco",
     "nokia ai engineering coop",
     "nokia ai rd engineer coop",
     "nokia ai rd engineering coop",

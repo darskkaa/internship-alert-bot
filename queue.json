@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false",
-    "company": "Philadelphia Gas Works",
-    "role": "Data Science Intern - Engineering Services",
-    "location": "Philadelphia, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T23:42:06.390207+00:00"
-  },
-  {
     "apply_url": "https://zayo.wd1.myworkdayjobs.com/zayo_careers/job/CO---Denver/Summer-2027-Internship---Engineering--Technology---Operations_R0017870-1",
     "company": "Zayo",
     "role": "Summer 2027 Internship \u2013 Engineering, Technology & Operations",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T10:42:16.591253+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42719",
+    "company": "Nokia",
+    "role": "AI Driven Networks - PFE Internship Morocco",
+    "location": "Morocco",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T11:32:13.234140+00:00"
   }
 ]
