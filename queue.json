@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840",
-    "company": "Trimble",
-    "role": "AI Quality Assurance Intern",
-    "location": "US - OR, Lake Oswego",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T18:42:09.273907+00:00"
-  },
-  {
-    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077",
-    "company": "Trimble",
-    "role": "Software Testing Engineer Intern",
-    "location": "US - CO, Westminster",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T18:42:09.273907+00:00"
-  },
-  {
     "apply_url": "https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Florida-Tampa/Manufacturing-Engineering-Intern---Tampa--FL--Summer-2027-_WD51689",
     "company": "Clarios",
     "role": "Manufacturing Engineering Intern - Tampa, FL (Summer 2027)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-15T23:52:09.895409+00:00"
+  },
+  {
+    "apply_url": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Mt-Sterling/EHS-Internship---EHS-Risk-Mgt---Compliance-Support-for-Lexington-Operations_REQ-11231",
+    "company": "Neogen",
+    "role": "EHS Internship - EHS Risk Mgt. & Compliance Support for Lexington Operations",
+    "location": "Mt. Sterling",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T00:12:11.219379+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false",
+    "company": "nLIGHT",
+    "role": "Electrical Engineering Intern",
+    "location": "Camas, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T00:12:11.219379+00:00"
   }
 ]
