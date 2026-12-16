@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770",
-    "company": "Hewlett Packard (HP)",
-    "role": "Intern - Personal Systems Trends & CMF",
-    "location": "Palo Alto, California, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T19:42:10.600786+00:00"
-  },
-  {
     "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
     "company": "CME Group",
     "role": "Applied AI Research Internship - Year Round",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T00:42:13.797229+00:00"
+  },
+  {
+    "apply_url": "https://liveoakbancshares.wd1.myworkdayjobs.com/Live_Oak/job/Wilmington-NC/Intern---Exercise-Science---Training_R-002746",
+    "company": "Live Oak Bank",
+    "role": "Intern - Exercise Science & Training",
+    "location": "Wilmington, NC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T01:42:13.926000+00:00"
   }
 ]
