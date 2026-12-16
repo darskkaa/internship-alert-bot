@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern---Multispecific-Antibody-Design-and-Characterization_R-266439",
-    "company": "AstraZeneca",
-    "role": "Biologics Engineering Intern \u2013 Multispecific Antibody Design and Characterization",
-    "location": "US - Gaithersburg - MD",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T20:52:19.848463+00:00"
-  },
-  {
-    "apply_url": "https://generac.wd5.myworkdayjobs.com/external/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046",
-    "company": "Generac",
-    "role": "Operations Engineering Intern",
-    "location": "Trenton, SC - USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T21:12:07.239309+00:00"
-  },
-  {
-    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Test-Structure-Design-and-Layout-Engineering_JR110341",
-    "company": "Micron Technology",
-    "role": "Intern - DRAM Test Structure Design and Layout Engineering",
-    "location": "Boise, ID - Main Site",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T21:22:15.773155+00:00"
-  },
-  {
-    "apply_url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378",
-    "company": "WGU",
-    "role": "Technical Intern",
-    "location": "Salt Lake City, UT",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T21:22:15.773155+00:00"
-  },
-  {
-    "apply_url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/USA-GPC-Windy-Hill/Technology-Intern---Cybersecurity---Summer-2027_R26_0000040766",
-    "company": "Genuine Parts Company",
-    "role": "Technology Intern \u2013 Cybersecurity - Summer 2027",
-    "location": "USA GPC Windy Hill",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T21:32:14.984303+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Corporate-Treasury--Summer-Risk-Initiatives---Infrastructure--Intern--4-Months-_R-0000194988",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Corporate Treasury, Summer Risk Initiatives & Infrastructure, Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T21:52:06.086591+00:00"
-  },
-  {
     "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12860",
     "company": "Hologic",
     "role": "IT Project Communications & AI Video Intern",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T02:32:05.600465+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
+    "company": "NVIDIA",
+    "role": "Industrial Automation and Simulation Intern - Omniverse Product Management",
+    "location": "Canada, Santa Clara, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T02:42:13.839855+00:00"
+  },
+  {
+    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Oak-Ridge/Mechanical-Engineering-Intern---Summer-2027_R0178240-1",
+    "company": "Amentum",
+    "role": "Mechanical Engineering Intern - Summer 2027",
+    "location": "US-TN-Oak Ridge",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T02:42:13.839855+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true",
+    "company": "Collaborative Robotics",
+    "role": "Software Engineer Intern - Agentic Robotics",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T02:42:13.839855+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true",
+    "company": "Collaborative Robotics",
+    "role": "AI Research Engineer Intern",
+    "location": "Seattle, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T02:42:13.839855+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true",
+    "company": "Collaborative Robotics",
+    "role": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T02:42:13.839855+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true",
+    "company": "Collaborative Robotics",
+    "role": "Software Engineer Intern - Autonomy",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T02:42:13.839855+00:00"
   }
 ]
