@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960",
-    "company": "McGill University",
-    "role": "IT Assistant C \u2013 Web Development Intern",
-    "location": "Montreal, QC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:42:07.895671+00:00"
-  },
-  {
-    "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
-    "company": "The Clearing House",
-    "role": "Data & AI Intern",
-    "location": "Winston-Salem, NC, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:42:07.895671+00:00"
-  },
-  {
     "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259",
     "company": "The Clearing House",
     "role": "Real-Time Payments Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T16:16:40.829135+00:00"
+  },
+  {
+    "apply_url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482",
+    "company": "The Aerospace Corporation",
+    "role": "2027 Sensor Modeling and Simulation Engineer Grad Intern",
+    "location": "Chantilly, VA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T16:42:20.925178+00:00"
+  },
+  {
+    "apply_url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors",
+    "company": "Arthrex",
+    "role": "3D Application Developer Intern",
+    "location": "Naples, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T16:42:20.925178+00:00"
   }
 ]
