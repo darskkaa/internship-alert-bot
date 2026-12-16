@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false",
-    "company": "BioMarin",
-    "role": "AI Data Scientist Intern",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:12:22.717899+00:00"
-  },
-  {
     "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-6-months-ai-and-content-creation_R2882426",
     "company": "Sanofi",
     "role": "internship 6 months ai and content creation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T22:52:18.999787+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+    "company": "Figure",
+    "role": "Developer Productivity Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T23:12:05.889554+00:00"
   }
 ]
