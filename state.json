@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T10:42:16.620969+00:00",
+  "last_checked_utc": "2026-12-16T11:12:04.226382+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -13175,6 +13175,7 @@
     "https://jobs.ashbyhq.com/persona/a50a3137-1c9a-4947-9f4e-1a4ef26c2bec",
     "https://jobs.ashbyhq.com/persona/eb77c97c-fa9d-4bf0-9566-e5ba4453b7d3",
     "https://jobs.ashbyhq.com/persona/eb77c97c-fa9d-4bf0-9566-e5ba4453b7d3/application?embed=true",
+    "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true",
     "https://jobs.ashbyhq.com/phlair/8021960b-1e19-406b-99c2-bac26fbe2c86",
     "https://jobs.ashbyhq.com/phlair/b4149809-8c80-4373-a3f9-2765bda1223c",
     "https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca",
@@ -29735,6 +29736,7 @@
     "job:ashby:1a92048c-60e0-445b-a84e-8f008f1cf47b",
     "job:ashby:1ac972b1-8094-4765-8869-63e1c4d50dea",
     "job:ashby:1b275bc7-7ea3-49f2-a41a-209431458d36",
+    "job:ashby:1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8",
     "job:ashby:1b927aa4-abf0-4a15-ae4a-7711925b3c10",
     "job:ashby:1bc230b1-5ad2-44b8-ad61-e80a730e5026",
     "job:ashby:1cd2b432-9a01-4ae0-8eb2-6ebd9c278b94",
@@ -49492,6 +49494,7 @@
     "philips upstream product management intern",
     "phillips 66 digital ai analyst placement intern",
     "phillips 66 university intern eri analytical solutions",
+    "philo labs member of technical staff intern",
     "phlair growth operations intern mfd",
     "phlair working student intern control team systems data infrastructure fmd",
     "phoebe software engineer intern",
