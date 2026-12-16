@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T15:12:13.194994+00:00",
+  "last_checked_utc": "2026-12-16T15:22:19.992611+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16278,6 +16278,7 @@
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Project-Management-Intern_JR0000045089-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+    "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/Fleet-Engineering-Intern_JR0000047571-1",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/Intern---AI-Technology-Solutions_JR0000046903",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/M365-SharePoint-Engineer_JR0000046139-2",
     "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/East-Granby-CT/Process-Engineering-Intern_JR0000047398-1",
@@ -41563,6 +41564,7 @@
     "job:workday:marmon:erp-data-reporting-intern_jr0000047462",
     "job:workday:marmon:erp-data-reporting-intern_jr0000047462-1",
     "job:workday:marmon:finance-systems---accounts-payable-automation-intern_jr0000047372",
+    "job:workday:marmon:fleet-engineering-intern_jr0000047571-1",
     "job:workday:marmon:forward-deployment-engineer-intern_jr0000045825",
     "job:workday:marmon:forward-deployment-engineer-intern_jr0000045825-5",
     "job:workday:marmon:intern---ai-technology-solutions_jr0000046903",
@@ -46874,6 +46876,7 @@
     "marmon holdings engineering internlssu students only",
     "marmon holdings erp data reporting intern",
     "marmon holdings finance systems accounts payable automation intern",
+    "marmon holdings fleet engineering intern",
     "marmon holdings forward deployed engineer intern",
     "marmon holdings intern ai technology solutions",
     "marmon holdings intern manufacturing engineer",
