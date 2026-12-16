@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-Large-Molecule-Research--Cambridge--MA_R2865357",
-    "company": "Sanofi",
-    "role": "2027 Summer Co-op Large Molecule Research, Cambridge, MA",
-    "location": "Cambridge, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:22:11.570327+00:00"
-  },
-  {
-    "apply_url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/AI-for-Strategic-Communications-Intern_423853",
-    "company": "Argonne National Laboratory",
-    "role": "AI for Strategic Communications Intern",
-    "location": "Lemont, IL USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:22:11.570327+00:00"
-  },
-  {
-    "apply_url": "https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Photon-Sciences-Communications-Content-Enhancement-Intern_423852",
-    "company": "Argonne National Laboratory",
-    "role": "Photon Sciences Communications Content Enhancement Intern",
-    "location": "Lemont, IL USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:22:11.570327+00:00"
-  },
-  {
-    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Product-Analyst-Intern--Quality-Data-Hub--Undergraduate-_1667719-1",
-    "company": "Centene",
-    "role": "2027 Product Analyst Intern, Quality Data Hub (Undergraduate)",
-    "location": "Remote-MO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T16:52:09.410031+00:00"
-  },
-  {
     "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
     "company": "T-Mobile",
     "role": "AI Engineer Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T23:32:24.169219+00:00"
+  },
+  {
+    "apply_url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730",
+    "company": "Hewlett Packard Enterprise",
+    "role": "Quantum Computing Research Associate Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T23:42:04.366489+00:00"
+  },
+  {
+    "apply_url": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us",
+    "company": "Schneider Electric",
+    "role": "Software Engineer Intern",
+    "location": "Irvine, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T23:42:04.366489+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
+    "company": "Planet Labs",
+    "role": "Machine Learning & AI Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T23:42:04.366489+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+    "company": "Figure",
+    "role": "Embedded Software Engineering Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T23:42:04.366489+00:00"
   }
 ]
