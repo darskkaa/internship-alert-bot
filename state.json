@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T21:52:16.355292+00:00",
+  "last_checked_utc": "2026-12-16T22:12:14.130222+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3315,6 +3315,7 @@
     "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1",
     "https://bbh.wd5.myworkdayjobs.com/BBH/job/Boston/XMLNAME-2027-Technology-Summer-Internship---Cybersecurity---Technology-Risk_73016",
     "https://bbh.wd5.myworkdayjobs.com/BBH/job/Boston/XMLNAME-2027-Technology-Summer-Internship---Infrastructure-Engineering_73018",
+    "https://bbh.wd5.myworkdayjobs.com/BBH/job/Boston/XMLNAME-2027-Technology-Summer-Internship---Infrastructure-Engineering_73878",
     "https://bbh.wd5.myworkdayjobs.com/BBH/job/Boston/XMLNAME-2027-Technology-Summer-Internship_72896",
     "https://bbh.wd5.myworkdayjobs.com/BBH/job/New-York/XMLNAME-2027-Internal-Audit---Information-Technology---Cybersecurity-Summer-Internship_72899",
     "https://bbh.wd5.myworkdayjobs.com/BBH/job/New-York/XMLNAME-2027-Investment-Research-Group-Summer-Internship_72881",
@@ -36918,6 +36919,7 @@
     "job:workday:bbh:xmlname-2027-investment-research-group-summer-internship_72881",
     "job:workday:bbh:xmlname-2027-technology-summer-internship---cybersecurity---technology-risk_73016",
     "job:workday:bbh:xmlname-2027-technology-summer-internship---infrastructure-engineering_73018",
+    "job:workday:bbh:xmlname-2027-technology-summer-internship---infrastructure-engineering_73878",
     "job:workday:bbh:xmlname-2027-technology-summer-internship_72896",
     "job:workday:bbinsurance:technology-solutions-intern_r26_0000003183",
     "job:workday:bbinsurance:wholesale-risk-management---insurance-intern_r26_0000004070",
