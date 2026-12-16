@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T17:12:10.709268+00:00",
+  "last_checked_utc": "2026-12-16T17:22:13.316145+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7023,6 +7023,7 @@
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42718",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42719",
+    "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879",
@@ -34096,6 +34097,7 @@
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42689",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42718",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42719",
+    "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42821",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42875",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42879",
@@ -48284,6 +48286,7 @@
     "nokia asic physical design coop",
     "nokia automation engineer coopintern",
     "nokia automationdriven ip networking internship morocco pfe",
+    "nokia bell labs machine learning ai intern",
     "nokia bell labs platform asic research intern",
     "nokia bell labs radio systems 6g intern",
     "nokia customer engineering coop",

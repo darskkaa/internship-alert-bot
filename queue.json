@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252",
-    "company": "The Clearing House",
-    "role": "Chips Tech Intern",
-    "location": "Winston-Salem, NC, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:42:07.895671+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/292724",
     "company": "Tesla",
     "role": "Product Engineer Intern - Applications Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T17:12:10.684377+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+    "company": "Nokia",
+    "role": "Bell Labs Machine Learning & AI Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T17:22:13.283098+00:00"
   }
 ]
