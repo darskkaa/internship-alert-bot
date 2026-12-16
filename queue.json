@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.medpace.com/jobs/14444?icims=1&lang=en-us",
-    "company": "Medpace",
-    "role": "Data Engineer Intern",
-    "location": "Cincinnati, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T15:42:16.676867+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply",
     "company": "Quest Analytics",
     "role": "Data Engineer Intern - Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T21:52:16.324958+00:00"
+  },
+  {
+    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376",
+    "company": "Airbus",
+    "role": "Short-term Internship - Support & Services Data Analyst",
+    "location": "Grand Prairie, TX",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T22:22:21.714742+00:00"
   }
 ]
