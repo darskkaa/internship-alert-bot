@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://zayo.wd1.myworkdayjobs.com/zayo_careers/job/CO---Denver/Summer-2027-Internship---Engineering--Technology---Operations_R0017870-1",
-    "company": "Zayo",
-    "role": "Summer 2027 Internship \u2013 Engineering, Technology & Operations",
-    "location": "CO - Denver",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T23:42:06.390207+00:00"
-  },
-  {
-    "apply_url": "https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Montgomery-County-PA/Cybersecurity-Intern_REQ-0041970-1",
-    "company": "Jefferson Health",
-    "role": "Cybersecurity Intern",
-    "location": "Montgomery County, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T23:42:06.390207+00:00"
-  },
-  {
-    "apply_url": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
-    "company": "APEX Analytix",
-    "role": "Application Developer Intern",
-    "location": "Greensboro, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T23:42:06.390207+00:00"
-  },
-  {
     "apply_url": "https://synopsys.avature.net/careers/JobDetail/20082",
     "company": "Synopsys",
     "role": "Agentic AI Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T11:32:13.234140+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753",
+    "company": "Twenty-Six Defense",
+    "role": "Electrical Engineer Intern",
+    "location": "Roanoke, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T11:42:18.825700+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true",
+    "company": "HUD",
+    "role": "Research Engineer Intern",
+    "location": "SF, Singapore",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T11:42:18.825700+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42718",
+    "company": "Nokia",
+    "role": "Automation-Driven IP Networking - Internship Morocco PFE",
+    "location": "Morocco",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T11:42:18.825700+00:00"
   }
 ]
