@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-    "company": "Asana",
-    "role": "Software Engineer Intern",
-    "location": "Vancouver, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:12:13.281996+00:00"
-  },
-  {
-    "apply_url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467",
-    "company": "Barr",
-    "role": "GIS Intern - GIS",
-    "location": "Minneapolis, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:12:13.281996+00:00"
-  },
-  {
-    "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664",
-    "company": "Bristol Myers Squibb",
-    "role": "Data Science Intern - MS/PhD",
-    "location": "Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-12T00:12:13.281996+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008",
     "company": "Space Kinetic",
     "role": "Software Engineering Development Program Intern - 3 Months - Path to Hire",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T14:42:12.770412+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821",
+    "company": "Nokia",
+    "role": "Nokia Bell Labs Thermal Research Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T14:52:18.039881+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879",
+    "company": "Nokia",
+    "role": "Nokia Bell Labs RFIC Research Co-op",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T14:52:18.039881+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000167449799",
+    "company": "AECOM",
+    "role": "Traffic Engineer Intern",
+    "location": "Birmingham, AL, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T14:52:18.039881+00:00"
   }
 ]
