@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Summer - ECCO, Data Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T14:42:18.340458+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Process-Risk-COE-Intern--4-Months-_R-0000194379",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Summer - ECCO, Process Risk COE Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T14:42:18.340458+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine_202612-131498",
-    "company": "Genentech",
-    "role": "2027 Summer Intern \u2013 Computational Biology and Medicine",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T15:22:13.199332+00:00"
-  },
-  {
     "apply_url": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892",
     "company": "Freddie Mac",
     "role": "Software Engineering and Data Intern - Summer 2027",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T20:42:11.316183+00:00"
+  },
+  {
+    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
+    "company": "Salesforce",
+    "role": "Summer 2027 Intern - Slack Research, PhD",
+    "location": "California - San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T20:52:19.246098+00:00"
+  },
+  {
+    "apply_url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---North-Charleston-SC/Boeing-BSC-Graduate-Student-Internship-Program--Paid----Engineering_JR2026531980",
+    "company": "The Boeing Company",
+    "role": "Boeing BSC Graduate Student Internship Program (Paid) \u2013 Engineering",
+    "location": "USA - North Charleston, SC",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T20:52:19.246098+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, Speech Research (Voice Isolation)",
+    "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T20:52:19.246098+00:00"
   }
 ]
