@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12860",
-    "company": "Hologic",
-    "role": "IT Project Communications & AI Video Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T22:02:11.999697+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
-    "company": "Rescale",
-    "role": "Intern - Software Engineer, Agent Platform",
-    "location": "Remote (United States)",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T22:22:10.898861+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
-    "company": "Smartsheet",
-    "role": "Software Engineering Internship - AI Experience Team",
-    "location": "Bellevue, WA, USA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-11T22:22:10.898861+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008",
     "company": "Blue Sky Innovators",
     "role": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T02:42:13.839855+00:00"
+  },
+  {
+    "apply_url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164",
+    "company": "Savannah River National Laboratory",
+    "role": "ASPIRE Software Developer Undergraduate Intern",
+    "location": "Aiken, SC, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": true,
+    "detected_at": "2026-12-16T03:02:06.231615+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c",
+    "company": "Woven",
+    "role": "Machine Learning Platform Engineer (Internship)",
+    "location": "Palo Alto, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T03:02:06.231615+00:00"
+  },
+  {
+    "apply_url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004",
+    "company": "Corcept Therapeutics",
+    "role": "Oncology Data Strategy, Digital & Infrastructure Intern",
+    "location": "Redwood City, California, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T03:02:06.231615+00:00"
   }
 ]
