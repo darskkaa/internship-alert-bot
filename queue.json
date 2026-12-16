@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1",
-    "company": "Baxter International",
-    "role": "Intern - Commercial Analytics",
-    "location": "Deerfield, Illinois",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T15:42:16.676867+00:00"
-  },
-  {
-    "apply_url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1",
-    "company": "Baxter International",
-    "role": "Intern, R&D Software",
-    "location": "Raleigh, North Carolina",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T15:42:16.676867+00:00"
-  },
-  {
     "apply_url": "https://boards.greenhouse.io/point72/jobs/8985097002",
     "company": "Point72",
     "role": "Macro Data Analyst Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T21:22:06.620034+00:00"
+  },
+  {
+    "apply_url": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/EHS-Internship---EHS-Risk-Mgt---Compliance-Support_REQ-11226",
+    "company": "Neogen",
+    "role": "EHS Internship - EHS Risk Mgt. & Compliance Support",
+    "location": "Lansing, MI",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T21:42:12.838935+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab",
+    "company": "Toyota Research Institute",
+    "role": "Robotics Intern, Interactive Robot Policy Learning",
+    "location": "Cambridge, MA",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-16T21:42:12.838935+00:00"
   }
 ]
