@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-16T15:22:19.992611+00:00",
+  "last_checked_utc": "2026-12-16T15:52:18.717814+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18359,6 +18359,7 @@
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-Erie-The-Behrend-College/Pennsylvania-Sea-Grant-2027-Summer-Undergraduate-Internship-Program---Science-Communications_REQ_0000085011-1",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/AI-ML-Research-Support-Intern_REQ_0000080506-1",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Antennas--Computational-Electromagnetics--and-Propagation-Intern_REQ_0000070627-1",
+    "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Antennas--Computational-Electromagnetics--and-Propagation-Intern_REQ_0000084759-2",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Autonomous-Processing-Research---Development-Internship_REQ_0000084114-1",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electoral-Reform-Research-Assistant-Part-Time_REQ_0000083798-1",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512",
@@ -43415,6 +43416,7 @@
     "job:workday:prysmiangroup:risk-and-compliance-intern_r-37129",
     "job:workday:psu:ai-ml-research-support-intern_req_0000080506-1",
     "job:workday:psu:antennas--computational-electromagnetics--and-propagation-intern_req_0000070627-1",
+    "job:workday:psu:antennas--computational-electromagnetics--and-propagation-intern_req_0000084759-2",
     "job:workday:psu:autonomous-processing-research---development-internship_req_0000084114-1",
     "job:workday:psu:electoral-reform-research-assistant-part-time_req_0000083798-1",
     "job:workday:psu:electrical-engineering-designer-intern_req_0000084512",
