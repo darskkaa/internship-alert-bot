@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359",
-    "company": "Genentech",
-    "role": "Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
-    "apply_url": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053",
-    "company": "Costco",
-    "role": "Costco Digital Services Intern - Payment Services",
-    "location": "Issaquah, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
     "apply_url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us",
     "company": "Foot Locker",
     "role": "GenAI & Automation Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T16:32:38.284051+00:00"
+  },
+  {
+    "apply_url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+    "company": "G-Research",
+    "role": "Architecture and Innovation Software Engineer Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T16:42:11.159015+00:00"
+  },
+  {
+    "apply_url": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
+    "company": "Skyworks",
+    "role": "Analog Mixed-Signal Integrated Circuit Design Intern",
+    "location": "Hillsboro, OR",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T16:42:11.159015+00:00"
   }
 ]
