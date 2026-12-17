@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T18:42:47.295069+00:00",
+  "last_checked_utc": "2026-12-17T18:52:09.935039+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7998,6 +7998,7 @@
     "https://gilead.wd1.myworkdayjobs.com/kitepharmacareers/job/United-States---California---Santa-Monica/Intern---Kite-Research---Project-Management_R0054737",
     "https://gilead.wd1.myworkdayjobs.com/kitepharmacareers/job/United-States---California---Santa-Monica/Intern---Kite-Research---Viral-Vector-Core_R0054552",
     "https://gilead.wd1.myworkdayjobs.com/kitepharmacareers/job/United-States---New-Jersey---Parsippany/Intern---Kite-Development---Quality-Systems--Compliance---Audits-and-Vendor-Quality_R0054685",
+    "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318",
     "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
     "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Networking-Intern_R0032297",
     "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1",
@@ -28201,6 +28202,7 @@
     "global infrastructure mechanical engineering intern fire protection",
     "global infrastructure transportation engineering intern",
     "global infrastructure transportationtraffic engineering intern",
+    "global partners data engineering intern",
     "global partners data science intern",
     "global partners it networking intern",
     "global partners it retail l2 support intern",
@@ -39485,6 +39487,7 @@
     "job:workday:gilead:intern---research---protein-therapeutics--computational-biologics-engineering_r0054739",
     "job:workday:gilead:intern---research---protein-therapeutics_r0054512",
     "job:workday:gilead:intern---research---strategy--innovation---portfolio_r0054502",
+    "job:workday:global:data-engineering-intern_r0032318",
     "job:workday:global:data-science-intern_r0032284",
     "job:workday:global:it-networking-intern_r0032297",
     "job:workday:global:it-retail-l2-support-intern_r0032295-1",

@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers-kyowa-kirin.icims.com/jobs/3801/job?mobile=true&needsRedirect=false",
-    "company": "Kyowa Kirin",
-    "role": "Data & AI Intern",
-    "location": "Marlow, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2",
     "company": "Royal Bank of Canada",
     "role": "Data Specialist Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T18:42:47.264502+00:00"
+  },
+  {
+    "apply_url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318",
+    "company": "Global Partners",
+    "role": "Data Engineering Intern",
+    "location": "Newton Office\u00a0",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T18:52:09.902441+00:00"
   }
 ]
