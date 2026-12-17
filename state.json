@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T13:52:11.306029+00:00",
+  "last_checked_utc": "2026-12-17T14:42:12.176528+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6303,6 +6303,7 @@
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621",
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286643",
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087",
+    "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
     "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20062",
     "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27400",
     "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27403",
@@ -33921,6 +33922,7 @@
     "job:oracle:egup.fa.us2.oraclecloud.com:20286621",
     "job:oracle:egup.fa.us2.oraclecloud.com:20286643",
     "job:oracle:egup.fa.us2.oraclecloud.com:20290087",
+    "job:oracle:egup.fa.us2.oraclecloud.com:20293061",
     "job:oracle:ehac.fa.us6.oraclecloud.com:20062",
     "job:oracle:ehpv.fa.em2.oraclecloud.com:27400",
     "job:oracle:ehpv.fa.em2.oraclecloud.com:27403",
@@ -54832,6 +54834,7 @@
     "vertex pharmaceuticals summer intern 2027 osd process data analytics",
     "vertex pharmaceuticals vertex spring coop process engineering data analytics",
     "vertiv ai intern",
+    "vertiv ai intern january 2027",
     "vertiv ai intern summer 2027",
     "vertiv business analytics intern summer 2027",
     "vertiv data analytics intern",

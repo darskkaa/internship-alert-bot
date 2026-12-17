@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-AR-Jonesboro/Manufacturing-Engineering-Intern_JR00052686",
-    "company": "ABB",
-    "role": "Manufacturing Engineering Intern",
-    "location": "USA, AR, Jonesboro",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T21:42:14.028356+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f",
     "company": "Heron Power",
     "role": "Intern, Software Engineering, Connected Systems",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T13:52:11.272668+00:00"
+  },
+  {
+    "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
+    "company": "Vertiv",
+    "role": "AI Intern (January 2027)",
+    "location": "Huntsville, AL, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T14:42:12.145467+00:00"
   }
 ]
