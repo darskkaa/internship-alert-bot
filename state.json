@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T01:22:04.838836+00:00",
+  "last_checked_utc": "2026-12-17T01:32:53.583016+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6795,6 +6795,7 @@
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Waltham-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Waltham--MA-Hybrid-Schedule-_R-032412",
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/Engineering-Intern--Distribution-System-Modeling-and-Automation--MA-CT-NH--Hybrid-Schedule-_R-032434",
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Co-op--Substation-Design-Engineering_R-031701",
+    "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer--Engineering-Intern--Reliability---Resiliency-Planning_R-032768",
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer--Transmission-System-Planning-Interns_R-032377",
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer--Transmission-and-Distribution-Standards-Engineering-Intern--MA--Hybrid-Schedule-_R-032409",
     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer-Intern--IT-Security---Artificial-Intelligence_R-032197",
@@ -26868,6 +26869,7 @@
     "eversource energy 2027 summer distribution engineering intern tilton nhhybrid schedule",
     "eversource energy 2027 summer distribution engineering intern waltham mahybrid schedule",
     "eversource energy 2027 summer distribution engineering internnh",
+    "eversource energy 2027 summer engineering intern reliability resiliency planning",
     "eversource energy 2027 summer gis engineering intern",
     "eversource energy 2027 summer grid operations technology intern",
     "eversource energy 2027 summer grid ops technology intern nh",
@@ -38534,6 +38536,7 @@
     "job:workday:eversource:xmlname-2027-summer--distribution-engineering-intern--waltham--ma-hybrid-schedule-_r-032412",
     "job:workday:eversource:xmlname-2027-summer--distribution-engineering-intern-nh_r-032406",
     "job:workday:eversource:xmlname-2027-summer--electric-operations-intern--ma-_r-032507",
+    "job:workday:eversource:xmlname-2027-summer--engineering-intern--reliability---resiliency-planning_r-032768",
     "job:workday:eversource:xmlname-2027-summer--gis-engineering-intern_r-032643",
     "job:workday:eversource:xmlname-2027-summer--gis-intern--ma-_r-032519",
     "job:workday:eversource:xmlname-2027-summer--gis-intern--nh-_r-032537",

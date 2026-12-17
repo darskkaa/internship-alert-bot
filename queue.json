@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987",
-    "company": "Vontier",
-    "role": "Product Owner Intern",
-    "location": "Raleigh, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:42:09.764211+00:00"
-  },
-  {
     "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009",
     "company": "Intel",
     "role": "Software Engineer Undergraduate Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T01:12:16.374356+00:00"
+  },
+  {
+    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer--Engineering-Intern--Reliability---Resiliency-Planning_R-032768",
+    "company": "Eversource Energy",
+    "role": "2027 Summer: Engineering Intern, Reliability & Resiliency Planning",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T01:32:53.557135+00:00"
   }
 ]
