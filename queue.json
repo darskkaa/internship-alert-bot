@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false",
-    "company": "Toll Brothers",
-    "role": "Software Engineer Intern",
-    "location": "Fort Washington, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
-    "apply_url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637",
-    "company": "Parsons",
-    "role": "Computer Engineer Intern",
-    "location": "Huntsville, AL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359",
     "company": "Genentech",
     "role": "Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T15:42:11.094492+00:00"
+  },
+  {
+    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Vitry-sur-Seine/internship-6-months-biomarker-data-sciences-_R2883538",
+    "company": "Sanofi",
+    "role": "internship 6 months biomarker data sciences",
+    "location": "Vitry-sur-Seine",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T16:32:38.284051+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Research-Intern---AAV-engineering--Basel--9-12-month-_202612-132253",
+    "company": "Roche",
+    "role": "Research Intern - AAV engineering (Basel, 9-12 month)",
+    "location": "Basel",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T16:32:38.284051+00:00"
   }
 ]
