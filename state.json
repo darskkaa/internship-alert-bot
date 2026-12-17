@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T13:32:31.458072+00:00",
+  "last_checked_utc": "2026-12-17T13:52:11.306029+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7515,6 +7515,8 @@
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Salt-Lake-City/Summer-2027-Systems-Engineering-Internship_R4046627-1",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Edison-Engineering-Development-Program-Intern---Software_R4043933-2",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Edison-Engineering-Development-Program-Internship---Hardware_R4043923-1",
+    "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineer_R4050795-1",
+    "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineering_R4050564-1",
     "https://geico.wd1.myworkdayjobs.com/External/job/Bethesda-MD/Insurance-Product---Pricing-Internship-Program---Analytics-Track_R0066582",
     "https://geico.wd1.myworkdayjobs.com/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
     "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
@@ -27586,6 +27588,8 @@
     "ge healthcare engineering development program intern software",
     "ge healthcare information technology development program internship",
     "ge healthcare intern advanced manufacturing engineering",
+    "ge healthcare internship software engineer",
+    "ge healthcare internship software engineer testautomatisierung",
     "ge healthcare latam technical training intern",
     "ge healthcare software engineer intern",
     "ge healthcare summer 2027 data analytics intern",
@@ -39008,6 +39012,8 @@
     "job:workday:gehc:eid-intern--engineering_r4050362-1",
     "job:workday:gehc:information-technology-development-program---internship_r4043927-1",
     "job:workday:gehc:intern-advanced-manufacturing-engineering_r4050326-1",
+    "job:workday:gehc:internship-software-engineer_r4050795-1",
+    "job:workday:gehc:internship-software-engineering_r4050564-1",
     "job:workday:gehc:latam-technical-training-intern_r4049054-1",
     "job:workday:gehc:software-engineer-intern_r4040613",
     "job:workday:gehc:software-engineering-summer-intern-2027_r4046481-1",

@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293-1",
-    "company": "Salesforce",
-    "role": "Summer 2027 Intern - AI Builder",
-    "location": "New York - New York",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T21:02:17.892837+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Summer - CDO, Reference Data Analyst Intern (4 Months)",
-    "location": "HALIFAX, Nova Scotia, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T21:32:09.493456+00:00"
-  },
-  {
     "apply_url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-AR-Jonesboro/Manufacturing-Engineering-Intern_JR00052686",
     "company": "ABB",
     "role": "Manufacturing Engineering Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T13:32:31.418137+00:00"
+  },
+  {
+    "apply_url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineering_R4050564-1",
+    "company": "GE Healthcare",
+    "role": "Internship Software Engineer - Testautomatisierung",
+    "location": "Zipf",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T13:52:11.272668+00:00"
+  },
+  {
+    "apply_url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineer_R4050795-1",
+    "company": "GE Healthcare",
+    "role": "Internship Software Engineer",
+    "location": "Zipf",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T13:52:11.272668+00:00"
   }
 ]
