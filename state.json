@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T03:12:08.453913+00:00",
+  "last_checked_utc": "2026-12-17T03:20:08.465195+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17109,6 +17109,8 @@
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Discovery-Chemistry---Process-Research---Intern_R414395",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Communications-Intern--AI-focus----Intern_R422423",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Data-Management-and-Standards--GDMS----Intern_R412060",
+    "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Security---Aviation-Group-Advocacy---Awareness---Intern_R431524",
+    "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Security-and-Enterprise-Resilience---Intern_R431528",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Supplier-Management-Group-Digital-Strategy---Insights--DS-I----Intern_R416016",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Workplace---Enterprise-Services-Global-Real-Estate--GRES--Co-op_R415296",
     "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Information-Science---Intern_R413651",
@@ -42491,6 +42493,8 @@
     "job:workday:msd:xmlname-2027-future-talent-program---engineering---co-op_r412906",
     "job:workday:msd:xmlname-2027-future-talent-program---global-communications-intern--ai-focus----intern_r422423",
     "job:workday:msd:xmlname-2027-future-talent-program---global-data-management-and-standards--gdms----intern_r412060",
+    "job:workday:msd:xmlname-2027-future-talent-program---global-security---aviation-group-advocacy---awareness---intern_r431524",
+    "job:workday:msd:xmlname-2027-future-talent-program---global-security-and-enterprise-resilience---intern_r431528",
     "job:workday:msd:xmlname-2027-future-talent-program---global-supplier-management-group-digital-strategy---insights--ds-i----intern_r416016",
     "job:workday:msd:xmlname-2027-future-talent-program---global-supplier-management-group-research---development-sourcing---procurement-co-op_r415231",
     "job:workday:msd:xmlname-2027-future-talent-program---global-workplace---enterprise-services---west-point-engineering---co-op_r417059",
@@ -47502,6 +47506,8 @@
     "merck 2027 future talent program engineering coop",
     "merck 2027 future talent program global communications intern ai focus intern",
     "merck 2027 future talent program global data management and standards gdms intern",
+    "merck 2027 future talent program global security and enterprise resilience intern",
+    "merck 2027 future talent program global security aviation group advocacy awareness intern",
     "merck 2027 future talent program global supplier management group research development sourcing procurement coop",
     "merck 2027 future talent program global workplace enterprise services west point engineering coop",
     "merck 2027 future talent program international pricing analytics intern",
