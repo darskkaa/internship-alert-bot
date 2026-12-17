@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T05:32:15.915135+00:00",
+  "last_checked_utc": "2026-12-17T05:42:08.943457+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19221,6 +19221,7 @@
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Intern---Data---Analytics-Specialist_202610-127835",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Site-IT-Experience-Intern_202611-130097",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Technology-Support-Intern---Mandarin-Speaker--Open-to-All-Majors-_202610-125573",
+    "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Infectious-Diseases---Donor-Screening-Department-within-Research---Early-Development-_202612-130851",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Lab-Research---Early-Development_202612-132334-1",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Lab-Research-and-Early-Development--MLRED---Oncology-and-Genomics-Molecular-Personalize-Healthcare-Solutions--O-G-mPHCS--Subchapter_202611-130082",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Systems-Development---Systems-Engineer_202611-130726-1",
@@ -44226,6 +44227,7 @@
     "job:workday:roche:xmlname-2027-summer-intern---logistics-engineering_202611-128366",
     "job:workday:roche:xmlname-2027-summer-intern---mechanical-engineer---systems-and-hardware-development_202611-128383",
     "job:workday:roche:xmlname-2027-summer-intern---microfluidic-systems-integration-research_202611-129392",
+    "job:workday:roche:xmlname-2027-summer-intern---molecular-infectious-diseases---donor-screening-department-within-research---early-development-_202612-130851",
     "job:workday:roche:xmlname-2027-summer-intern---molecular-lab-research---early-development_202612-132334-1",
     "job:workday:roche:xmlname-2027-summer-intern---molecular-lab-research-and-early-development--mlred---oncology-and-genomics-molecular-personalize-healthcare-solutions--o-g-mphcs--subchapter_202611-130082",
     "job:workday:roche:xmlname-2027-summer-intern---multimodal-ai---lab-automation_202612-130830",
@@ -50957,6 +50959,7 @@
     "roche 2027 summer intern logistics engineering",
     "roche 2027 summer intern mechanical engineer systems and hardware development",
     "roche 2027 summer intern microfluidic systems integration research",
+    "roche 2027 summer intern molecular infectious diseases donor screening department within research early development",
     "roche 2027 summer intern molecular lab research and early development mlred oncology and genomics molecular personalize healthcare solutions og mphcs subchapter",
     "roche 2027 summer intern molecular lab research early development",
     "roche 2027 summer intern process engineering",

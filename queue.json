@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
-    "company": "Capital One",
-    "role": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
-    "location": "Toronto, ON",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T20:12:08.831052+00:00"
-  },
-  {
     "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Summer-P-C-Engineering-Intern--CT-_R-032773",
     "company": "Eversource Energy",
     "role": "2027 Summer P&C Engineering Intern (CT)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T05:32:15.884470+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Infectious-Diseases---Donor-Screening-Department-within-Research---Early-Development-_202612-130851",
+    "company": "Roche",
+    "role": "2027 Summer Intern - Molecular Infectious Diseases & Donor Screening Department within Research & Early Development",
+    "location": "Pleasanton",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T05:42:08.905785+00:00"
   }
 ]
