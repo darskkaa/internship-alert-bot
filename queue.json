@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510",
-    "company": "7-Eleven",
-    "role": "Software Engineer Intern",
-    "location": "Irving, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
     "apply_url": "https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false",
     "company": "General Dynamics Mission Systems",
     "role": "Digital Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T15:02:26.092459+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26781",
+    "company": "WSP",
+    "role": "Transmission Line Engineering Intern",
+    "location": "Madison, WI, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T15:32:18.070666+00:00"
   }
 ]
