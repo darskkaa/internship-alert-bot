@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://apply.workable.com/coldquanta/j/084601DB2C/apply",
-    "company": "Infleqtion",
-    "role": "Quantum Physicist Intern",
-    "location": "Madison, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:12:06.791856+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply",
     "company": "Infleqtion",
     "role": "Test Automation Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T21:32:12.969276+00:00"
+  },
+  {
+    "apply_url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
+    "company": "Vanderlande Industries",
+    "role": "Controls Support Engineer - Intern",
+    "location": "US Remote",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:52:29.769609+00:00"
   }
 ]

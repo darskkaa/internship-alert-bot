@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T21:42:25.058243+00:00",
+  "last_checked_utc": "2026-12-17T21:52:29.799523+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20931,6 +20931,7 @@
     "https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Operations-Data-Analyst-Intern_R29224",
     "https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Product-Analyst-Intern--Part-Time-_R29081",
     "https://vanderlande.wd3.myworkdayjobs.com/careers/job/Remote-United-States-of-America/Supply-Chain-Data---Analytics-Intern_JR38708",
+    "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
     "https://vanderlande.wd3.myworkdayjobs.com/careers/job/Veghel/Internship--ICT-Service-Centre-Support-Engineer_JR35998",
     "https://vanderlande.wd3.myworkdayjobs.com/careers/job/Veghel/Internship--Management-Systems---Business-Analysis_JR38332",
     "https://vanderlande.wd3.myworkdayjobs.com/careers/job/Veghel/internship--Integrated-Financial---Sustainability-Analytics_JR38135",
@@ -45859,6 +45860,7 @@
     "job:workday:valmont:embedded-systems-engineering-intern_r29223",
     "job:workday:valmont:operations-data-analyst-intern_r29224",
     "job:workday:valmont:product-analyst-intern--part-time-_r29081",
+    "job:workday:vanderlande:controls-support-engineer---intern_jr39106-1",
     "job:workday:vanderlande:internship--ict-service-centre-support-engineer_jr35998",
     "job:workday:vanderlande:internship--integrated-financial---sustainability-analytics_jr38135",
     "job:workday:vanderlande:internship--management-systems---business-analysis_jr38332",
@@ -54827,6 +54829,7 @@
     "valstad robotics software intern manipulation simulation",
     "valstad software engineer intern 3d manufacturing applications",
     "valstad software engineering intern 3d manufacturing applications",
+    "vanderlande industries controls support engineer intern",
     "vanderlande industries internship ict service centre support engineer",
     "vanderlande industries internship integrated financial sustainability analytics",
     "vanderlande industries internship management systems business analysis",
