@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
-    "company": "Celestica",
-    "role": "Supply Chain Management Data Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T03:12:11.186573+00:00"
-  },
-  {
     "apply_url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors",
     "company": "Celestica",
     "role": "Student Intern - Analytics Centre of Excellence",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T20:42:16.798773+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226",
+    "company": "Schonfeld",
+    "role": "2027 Equity Middle Office Operations Intern",
+    "location": "Greenwich, Connecticut, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:52:22.391575+00:00"
   }
 ]
