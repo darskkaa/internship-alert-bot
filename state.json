@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T08:52:08.430551+00:00",
+  "last_checked_utc": "2026-12-17T09:02:09.895869+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19816,6 +19816,7 @@
     "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Systems-Engineering_R92955-1",
     "https://smithnephew.wd5.myworkdayjobs.com/External/job/CR---Alajuela-Coyol/Intern-Industrial-Engineering--Coyol-_R92366",
     "https://smithnephew.wd5.myworkdayjobs.com/External/job/Mansfield-MA/Intern-Mechanical-Engineering_R92958",
+    "https://smithnephew.wd5.myworkdayjobs.com/External/job/Memphis-TN/Operational-Excellence-Engineering-Intern_R93364",
     "https://smithnephew.wd5.myworkdayjobs.com/External/job/POL---Wroclaw/IT-Service-Desk-Level-1-Intern_R91046",
     "https://smithnephew.wd5.myworkdayjobs.com/External/job/Pittsburgh-PA/Intern-Mechanical-Engineering_R92508",
     "https://smithnephew.wd5.myworkdayjobs.com/External/job/Pittsburgh-PA/Intern-System-Verification_R92481",
@@ -44824,6 +44825,7 @@
     "job:workday:smithnephew:intern-system-verification_r92481",
     "job:workday:smithnephew:intern-systems-engineering_r92955-1",
     "job:workday:smithnephew:it-service-desk-level-1-intern_r91046",
+    "job:workday:smithnephew:operational-excellence-engineering-intern_r93364",
     "job:workday:smucker:data-science-intern--summer-2027_116118",
     "job:workday:smucker:finance-technology-intern--summer-2027_116135",
     "job:workday:smucker:net-revenue-optimization-intern--summer-2027_116006",
@@ -52524,6 +52526,7 @@
     "smithnephew intern system verification",
     "smithnephew intern systems engineering",
     "smithnephew it service desk level 1 intern",
+    "smithnephew operational excellence engineering intern",
     "smithnephew robotics software engineer intern",
     "smiths detection customer reliability engineer intern pt",
     "smiths detection engineering intern",
