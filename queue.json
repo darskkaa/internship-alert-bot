@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382",
-    "company": "Landmark Credit Union",
-    "role": "Data Analytics Intern",
-    "location": "Brookfield, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:42:09.764211+00:00"
-  },
-  {
     "apply_url": "https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987",
     "company": "Vontier",
     "role": "Product Owner Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T00:42:06.869192+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483",
+    "company": "Antares Nuclear",
+    "role": "Systems Engineering Intern - Summer 2027",
+    "location": "Los Angeles",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T01:12:16.374356+00:00"
   }
 ]
