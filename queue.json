@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Summer - CLAO, Data Analyst Intern (8 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:22:18.791190+00:00"
-  },
-  {
-    "apply_url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124",
-    "company": "CIBC",
-    "role": "2027 Summer Intern  Data Science and Reporting",
-    "location": "Chicago, IL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:22:18.791190+00:00"
-  },
-  {
-    "apply_url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern-Regulatory-Science--Summer-2027-_R-263714",
-    "company": "Amgen",
-    "role": "Grad Intern Regulatory Science (Summer 2027)",
-    "location": "United States - Remote",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:22:18.791190+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167013696",
-    "company": "Eurofins",
-    "role": "Chemistry Method Development & Validation Intern",
-    "location": "Lancaster, PA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:22:18.791190+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/skydio/39c4238e-4f2d-4c38-8fae-0dde7a014561",
-    "company": "Skydio",
-    "role": "Computational Photography Intern",
-    "location": "FI Tampere",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:22:18.791190+00:00"
-  },
-  {
     "apply_url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382",
     "company": "Landmark Credit Union",
     "role": "Data Analytics Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false",
+    "company": "Mackenzie Investments",
+    "role": "AI Program Intern",
+    "location": "Ontario, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:42:06.869192+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Immunology---CVRM---Computational-Biology-and-Medicine---Mechanistic-Interpretability_202612-131531",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Immunology & CVRM - Computational Biology and Medicine - Mechanistic Interpretability",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:42:06.869192+00:00"
+  },
+  {
+    "apply_url": "https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283",
+    "company": "Clorox",
+    "role": "Data Analytics Intern (Part-time days)",
+    "location": "Spring Hill, KS - USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:42:06.869192+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc",
+    "company": "WPS Health Solutions",
+    "role": "Data & AI Governance Analyst Intern",
+    "location": "Madison, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:42:06.869192+00:00"
+  },
+  {
+    "apply_url": "https://uop.avature.net/careers/JobDetail/26122",
+    "company": "University of Phoenix",
+    "role": "Data Engineer Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:42:06.869192+00:00"
   }
 ]
