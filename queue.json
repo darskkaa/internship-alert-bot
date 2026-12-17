@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply",
-    "company": "Infleqtion",
-    "role": "Test Automation Engineer Intern",
-    "location": "Louisville, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:12:06.791856+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply",
-    "company": "Infleqtion",
-    "role": "Software Engineer Intern",
-    "location": "Madison, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:12:06.791856+00:00"
-  },
-  {
     "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Co-Op_R57910",
     "company": "Trimble",
     "role": "Mechanical Engineering Co-Op",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T21:52:29.769609+00:00"
+  },
+  {
+    "apply_url": "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Tijuana-Baja-California/Engineering-Change-Intern---Tijuana--MX_R0000410062",
+    "company": "Solar Turbines",
+    "role": "Engineering Change Intern | Tijuana, MX",
+    "location": "Tijuana, Baja California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T22:02:12.740197+00:00"
+  },
+  {
+    "apply_url": "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16940",
+    "company": "Zachry Group",
+    "role": "Engineer I&C - Intern",
+    "location": "Stonington, CT, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T22:02:12.740197+00:00"
   }
 ]
