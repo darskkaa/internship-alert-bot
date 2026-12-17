@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1",
-    "company": "Commonwealth of Massachusetts",
-    "role": "AI Engineering Co-op Intern",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:42:05.022631+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
-    "company": "Skydio",
-    "role": "Camera Systems Engineering Intern - Summer 2027",
-    "location": "San Mateo, California, United States",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:42:05.022631+00:00"
-  },
-  {
-    "apply_url": "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Mississauga/Jr-Engineering-Specialist--Co-op----Testing---Winter-Term--8-Months-_R00031818",
-    "company": "Johnson Electric",
-    "role": "Jr. Engineering Specialist (Co-op) \u2013 Testing | Winter Term (8 Months)",
-    "location": "Canada, Mississauga",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T01:02:12.827594+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/windborne-systems/c75120d7-ff69-4492-9666-58365d6d083a",
-    "company": "WindBorne Systems",
-    "role": "Electrical Engineering Intern (Sourcing/Manufacturing)",
-    "location": "Redwood City, CA",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T02:12:05.743953+00:00"
-  },
-  {
-    "apply_url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624",
-    "company": "Carnival Corporation",
-    "role": "Casino Marketing Analytics & AI Automation Intern",
-    "location": "Seattle, WA, Miami, FL, Doral, FL, Fort Lauderdale, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T02:42:07.915494+00:00"
-  },
-  {
-    "apply_url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404",
-    "company": "Carnival Corporation",
-    "role": "Ecommerce Product Intern",
-    "location": "Fort Lauderdale, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T02:42:07.915494+00:00"
-  },
-  {
     "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
     "company": "Airbus",
     "role": "Long-term Internship - Engineering Applications Developer",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T19:42:15.755694+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002",
+    "company": "Major League Baseball",
+    "role": "Baseball Operations Intern - Development & Analysis",
+    "location": "Cleveland, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:12:20.643196+00:00"
+  },
+  {
+    "apply_url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011",
+    "company": "Kontoor Brands",
+    "role": "Data Science Intern - Demand Planning",
+    "location": "Greensboro, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:12:20.643196+00:00"
+  },
+  {
+    "apply_url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77",
+    "company": "VELCO",
+    "role": "GIS Intern",
+    "location": "Rutland, VT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:12:20.643196+00:00"
+  },
+  {
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200",
+    "company": "Honeywell",
+    "role": "Cybersecurity Data Engineering & AI/Analytics Intern",
+    "location": "Charlotte, NC, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:12:20.643196+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
+    "company": "Planet Labs",
+    "role": "Radiometry Software Engineering Intern - Calibration & Validation",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:12:20.643196+00:00"
+  },
+  {
+    "apply_url": "https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US",
+    "company": "Resources for the Future",
+    "role": "Summer Research Intern - Building a Climate-Related Financial Risk Dashboard",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:12:20.643196+00:00"
   }
 ]
