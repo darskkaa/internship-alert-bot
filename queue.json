@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857",
-    "company": "City of Greeley",
-    "role": "Intern (II-III) - AI Development and Testing",
-    "location": "Greeley, CO, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:52:19.187516+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009",
-    "company": "Farm Credit Bank of Texas",
-    "role": "Data Engineer Intern - Cloud Data Platform, ML & AI",
-    "location": "Austin, TX",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:52:19.187516+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/RedBull/744000167090889",
     "company": "Red Bull",
     "role": "2027 Internship, Summer - Data Science",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T23:32:11.925896+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
+    "company": "Royal Bank of Canada",
+    "role": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T23:52:06.243944+00:00"
+  },
+  {
+    "apply_url": "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Glen-Rose-Texas/Summer-Intern-Undergrad---Engineering_40017173",
+    "company": "Vistra",
+    "role": "Summer Intern Undergrad - Engineering",
+    "location": "Glen Rose, Texas",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T23:52:06.243944+00:00"
   }
 ]
