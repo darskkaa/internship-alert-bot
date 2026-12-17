@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159",
-    "company": "The State Bar of California",
-    "role": "Office of Research & Statistics Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
     "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517",
     "company": "KLA",
     "role": "Software Engineering Intern \u2013 Tooling Analytics & Automation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T17:42:08.663786+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891",
+    "company": "Nokia",
+    "role": "Bell Labs AI-RAN Systems Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T17:52:20.094159+00:00"
   }
 ]
