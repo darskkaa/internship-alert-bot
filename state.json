@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T18:12:07.589492+00:00",
+  "last_checked_utc": "2026-12-17T18:22:09.816273+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16956,6 +16956,7 @@
     "https://momentive.wd1.myworkdayjobs.com/MC/job/US-WV-Friendly/Summer-2027-Product-Management-Intern_R9816",
     "https://momentive.wd1.myworkdayjobs.com/MC/job/US-WV-Friendly/Summer-2027-Reliability-Engineer-Intern_R9818-1",
     "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/AI-Developer-Intern_R-1756",
+    "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
     "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Applications-Engineer-Intern_R-2025",
     "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Applications-Engineer-Intern_R-2030",
     "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Applications-Engineer-Intern_R-2035",
@@ -42427,6 +42428,7 @@
     "job:workday:monolithicpower:field-applications-engineer-intern--mpsnow-_r-2003",
     "job:workday:monolithicpower:field-applications-engineer-intern--mpsnow-_r-2079",
     "job:workday:monolithicpower:field-applications-engineer-intern_r-2192",
+    "job:workday:monolithicpower:ios---ipados-engineering-intern_r-2190",
     "job:workday:monolithicpower:it-helpdesk-intern_r-2181",
     "job:workday:monolithicpower:product-marketing-engineer-intern--server-telecom_r-1965-1",
     "job:workday:monolithicpower:sales-engineer--intern-_r-1053",
@@ -48028,6 +48030,7 @@
     "monolithic power systems applications engineering intern",
     "monolithic power systems field applications engineer intern",
     "monolithic power systems field applications engineer intern mpsnow",
+    "monolithic power systems ios ipados engineering intern",
     "monolithic power systems it helpdesk intern",
     "monolithic power systems product marketing engineer intern",
     "monolithic power systems product marketing engineer intern server telecom",
