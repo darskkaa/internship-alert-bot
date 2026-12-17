@@ -1,125 +1,5 @@
 [
   {
-    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
-    "company": "T-Mobile",
-    "role": "AI Engineer Intern",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T17:12:18.773711+00:00"
-  },
-  {
-    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639",
-    "company": "T-Mobile",
-    "role": "AI Engineering Intern - IntentCX AI Agents Team",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T17:12:18.773711+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Cadiz-Area/XMLNAME--Discover-I-2027-2028-Airbus-Cadiz-Programme-Management--VSM--Internship_JR10462846",
-    "company": "Airbus",
-    "role": "#Discover I 2027-2028 Airbus Cadiz Programme Management (VSM) Internship",
-    "location": "Cadiz Area",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T17:12:18.773711+00:00"
-  },
-  {
-    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324",
-    "company": "State Street",
-    "role": "State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027",
-    "location": "Boston, Massachusetts",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T17:22:11.689102+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MN-BURNSVILLE-WEST--14300-Judicial-Rd--WEST-BLDG/Electrical-Engineer-Intern--Summer-2027--Onsite-_01865484-1",
-    "company": "RTX",
-    "role": "Electrical Engineer Intern (Summer 2027)(Onsite)",
-    "location": "US-MN-BURNSVILLE-WEST ~ 14300 Judicial Rd ~ WEST BLDG",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T17:52:19.725430+00:00"
-  },
-  {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Plant-Engineering-Intern--Summer-2027-_01893041",
-    "company": "RTX",
-    "role": "Plant Engineering Intern (Summer 2027)",
-    "location": "US-CT-WINDSOR LOCKS-B1 ~ 1 Hamilton Rd ~ BLDG 1",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T17:52:19.725430+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:02:07.845586+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Translation---AI-for-Biology-Translation--AIBT-_202612-131456",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - AI Biology & Translation (AIBT)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:02:07.845586+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine_202612-132113",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Computational Biology & Medicine",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:02:07.845586+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
-    "company": "Genentech",
-    "role": "2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:02:07.845586+00:00"
-  },
-  {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biochemistry---Protein-Science-Summer-Intern_R-266434",
-    "company": "AstraZeneca",
-    "role": "Biochemistry & Protein Science Summer Intern",
-    "location": "US - Gaithersburg - MD",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:12:23.302370+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84",
-    "company": "Xcimer Energy",
-    "role": "Summer 2027 Internship - Systems Engineering",
-    "location": "Denver, CO",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:12:23.302370+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050",
     "company": "Royal Bank of Canada",
     "role": "2027 Summer - CLAO, Data Analyst Intern (8 Months)",
@@ -2998,5 +2878,125 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-16T23:42:04.366489+00:00"
+  },
+  {
+    "apply_url": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935",
+    "company": "RLI",
+    "role": "Data Scientist Intern",
+    "location": "Peoria, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286",
+    "company": "Trimble",
+    "role": "Software Product Manager Intern",
+    "location": "Westminster, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040",
+    "company": "Genentech",
+    "role": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
+    "company": "Royal Bank of Canada",
+    "role": "Summer Markets Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233",
+    "company": "Intel",
+    "role": "AI/LLM Engineering PhD Intern",
+    "location": "US, Oregon, Hillsboro",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://boards.greenhouse.io/embed/job_app?token=8496320",
+    "company": "FanDuel",
+    "role": "Research & Insights Co-op",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RedBull/744000167520410",
+    "company": "Red Bull",
+    "role": "RBII Team Analysis Intern",
+    "location": "Morristown, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006",
+    "company": "Figure",
+    "role": "Middleware Intern",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Summer Intern - Data Analytics & Business Intelligence",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Summer Intern - Strategic Analysis & Forecasting",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20125",
+    "company": "Synopsys",
+    "role": "S&D Design Intern - Computational Geometry",
+    "location": "Boulder, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
+  },
+  {
+    "apply_url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+    "company": "Amazon",
+    "role": "NLP Engineer Intern - Artificial General Intelligence",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T00:12:12.578349+00:00"
   }
 ]
