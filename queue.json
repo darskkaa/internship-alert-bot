@@ -1,85 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1",
-    "company": "Royal Bank of Canada",
-    "role": "AI Engineer Intern - HR",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008",
-    "company": "DMC Engineering",
-    "role": "Test Systems Engineer Intern",
-    "location": "Seattle, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
-    "apply_url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119",
-    "company": "Staples",
-    "role": "Marketing Technology Software Engineer Intern",
-    "location": "Framingham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20050",
-    "company": "Synopsys",
-    "role": "AI Engineer Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
-    "apply_url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors",
-    "company": "Crocs",
-    "role": "Applied AI Intern",
-    "location": "Broomfield, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
-    "apply_url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors",
-    "company": "Crocs",
-    "role": "Business Intelligence Intern",
-    "location": "Broomfield, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
-    "apply_url": "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Wireless-Systems-Deployment-Technician-Internship--Student-Wage-_R0089761",
-    "company": "University of Virginia",
-    "role": "Wireless Systems Deployment Technician Internship (Student Wage)",
-    "location": "Charlottesville, VA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:22:14.424954+00:00"
-  },
-  {
-    "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541",
-    "company": "Workday",
-    "role": "Data Scientist Intern",
-    "location": "Pleasanton, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:42:05.022631+00:00"
-  },
-  {
     "apply_url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1",
     "company": "Commonwealth of Massachusetts",
     "role": "AI Engineering Co-op Intern",
@@ -2998,5 +2918,85 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T19:32:21.095659+00:00"
+  },
+  {
+    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
+    "company": "Motorola Solutions",
+    "role": "Android Platform Software Engineer Intern",
+    "location": "Schaumburg, IL, Plantation, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:42:15.755694+00:00"
+  },
+  {
+    "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1",
+    "company": "Analog Devices",
+    "role": "RF Design Engineer Intern",
+    "location": "Wilmington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:42:15.755694+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
+    "company": "RTX",
+    "role": "Networking and Machine Learning Research Intern",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:42:15.755694+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Graduate-Intern--Onsite-_01892577",
+    "company": "RTX",
+    "role": "Networking Research Graduate Intern (Onsite)",
+    "location": "US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:42:15.755694+00:00"
+  },
+  {
+    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275",
+    "company": "Draper",
+    "role": "Contested Environment Integration & Test Intern",
+    "location": "Cambridge, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:42:15.755694+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5082903101",
+    "company": "PhysicsX",
+    "role": "Research Scientist Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:42:15.755694+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20126",
+    "company": "Synopsys",
+    "role": "Simulation and Analysis Design Intern",
+    "location": "Canonsburg, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:42:15.755694+00:00"
+  },
+  {
+    "apply_url": "https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors",
+    "company": "Skyworks",
+    "role": "AI Engineering Co-op",
+    "location": "United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:42:15.755694+00:00"
   }
 ]
