@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T20:12:20.674608+00:00",
+  "last_checked_utc": "2026-12-17T20:22:14.615498+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7009,6 +7009,7 @@
     "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16669",
     "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16675",
     "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16691",
+    "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16935",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36103",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39284",
     "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39285",
@@ -34371,6 +34372,7 @@
     "job:oracle:fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com:16669",
     "job:oracle:fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com:16675",
     "job:oracle:fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com:16691",
+    "job:oracle:fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com:16935",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:36103",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:39487",
     "job:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:39743",
@@ -55716,6 +55718,7 @@
     "zachry group civilstructural engineering intern",
     "zachry group cyber security specialist i intern",
     "zachry group engineer i civilstructural intern",
+    "zachry group engineering internship",
     "zachry group engineering summer intern",
     "zachry group intern civil engineering",
     "zachry group intern electrical",

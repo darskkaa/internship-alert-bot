@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
-    "company": "Airbus",
-    "role": "Long-term Internship - Engineering Applications Developer",
-    "location": "Wichita, KS",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T03:02:16.664804+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
     "company": "Tahoe Therapeutics",
     "role": "Machine Learning Research Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T20:12:20.643196+00:00"
+  },
+  {
+    "apply_url": "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16935",
+    "company": "Zachry Group",
+    "role": "Engineering Internship",
+    "location": "Omaha, NE, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:22:14.576075+00:00"
   }
 ]
