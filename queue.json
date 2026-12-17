@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://guardify.recruitee.com/o/software-engineering-intern-1",
-    "company": "Guardify",
-    "role": "Software Engineering Intern",
-    "location": "Omaha, Nebraska, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:52:19.187516+00:00"
-  },
-  {
     "apply_url": "https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857",
     "company": "City of Greeley",
     "role": "Intern (II-III) - AI Development and Testing",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T23:22:19.746216+00:00"
+  },
+  {
+    "apply_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382",
+    "company": "LabCorp",
+    "role": "Intern - IT Business Analyst",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T23:32:11.925896+00:00"
   }
 ]
