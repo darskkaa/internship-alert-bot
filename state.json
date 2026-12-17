@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T20:32:16.635974+00:00",
+  "last_checked_utc": "2026-12-17T20:42:16.836638+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -14554,6 +14554,7 @@
     "https://jobs.paccar.com/job/Kirkland-Summer-2027-Product-Planning-Intern-WA-98033/1451437033/?ats=successfactors",
     "https://jobs.paccar.com/job/Kirkland-Summer-2027-Warranty-Data-Analyst-Intern-WA-98033/1449176033/?ats=successfactors",
     "https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors",
+    "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors",
     "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors",
     "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
     "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors",
@@ -20674,6 +20675,7 @@
     "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
     "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R57675-1",
     "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R57893",
+    "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1",
     "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295",
     "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
     "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
@@ -45630,6 +45632,7 @@
     "job:workday:trimble:product-engineering-intern_r58071",
     "job:workday:trimble:product-management-intern_r57675-1",
     "job:workday:trimble:product-management-intern_r57893",
+    "job:workday:trimble:product-management-intern_r58192-1",
     "job:workday:trimble:product-management-intern_r58295",
     "job:workday:trimble:product-management-intern_r58296",
     "job:workday:trimble:qa-engineer-intern_r57945",
@@ -49686,6 +49689,7 @@
     "paccar product planning intern",
     "paccar sales administration data analyst intern greenhouse gas",
     "paccar software developer intern",
+    "paccar software development intern",
     "paccar summer internship advanced controls automated vehicle diagnostics",
     "paccar warranty business intern",
     "paccar warranty data analyst intern",

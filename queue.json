@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors",
-    "company": "Celestica",
-    "role": "Student Intern - Software & Hardware Engineer",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T03:12:11.186573+00:00"
-  },
-  {
     "apply_url": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
     "company": "Celestica",
     "role": "Supply Chain Management Data Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T20:32:16.604033+00:00"
+  },
+  {
+    "apply_url": "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors",
+    "company": "Paccar",
+    "role": "Software Development Intern",
+    "location": "McKinney, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:42:16.798773+00:00"
   }
 ]
