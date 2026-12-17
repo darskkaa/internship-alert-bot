@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T14:42:12.176528+00:00",
+  "last_checked_utc": "2026-12-17T14:52:33.192906+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6591,6 +6591,7 @@
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99827",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99828",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829",
+    "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26866",
     "https://empower.wd12.myworkdayjobs.com/PanAgora/job/MA-Boston---PanAgora/Summer-2027-Intern_R0062297",
     "https://energynorthwest.wd1.myworkdayjobs.com/External/job/Richland-WA/Civil---Mechanical-Engineering-Intern---Year-Round_REQ26_352",
     "https://energynorthwest.wd1.myworkdayjobs.com/External/job/Richland-WA/Engineering-Intern---Year-Round_REQ26_351",
@@ -9194,6 +9195,7 @@
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009203",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009205",
+    "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009316",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26007510",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008230",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008442",
@@ -34605,6 +34607,7 @@
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009203",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009204",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009205",
+    "job:oracle:hdhl.fa.us6.oraclecloud.com:1009316",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26007510",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26008230",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26008442",
@@ -55359,6 +55362,7 @@
     "wr berkley software developer intern java",
     "wsfs bank product intern",
     "wsp bridge engineering intern summer 2027",
+    "wsp civil engineering intern",
     "wsp civil engineering intern summer 2027",
     "wsp civil engineering intern transmission summer 2027",
     "wsp civil engineering oh tlines intern summer 2027",
