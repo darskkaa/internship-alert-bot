@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Intern---MS-Level_260005459",
-    "company": "Viavi Solutions",
-    "role": "Engineering Intern - MS Level",
-    "location": "Bothell, WA USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T20:02:30.615701+00:00"
-  },
-  {
     "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
     "company": "Capital One",
     "role": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T03:42:15.812024+00:00"
+  },
+  {
+    "apply_url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/INTERNSHIP---Modernizing-an-E-Government-Portal-with-Full-Stack-Development-and-DevOps_R0351904",
+    "company": "Thales",
+    "role": "INTERNSHIP - Modernizing an E-Government Portal with Full-Stack Development and DevOps",
+    "location": "Praha",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T05:32:15.884470+00:00"
   }
 ]
