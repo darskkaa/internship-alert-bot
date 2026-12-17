@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
-    "company": "Snap",
-    "role": "Software Engineer Intern - Summer 2027",
-    "location": "LA, NYC, Bellevue, WA, Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:12:06.791856+00:00"
-  },
-  {
-    "apply_url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
-    "company": "Snap",
-    "role": "Machine Learning Engineer Intern",
-    "location": "LA, Bellevue, WA, Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:12:06.791856+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/coldquanta/j/7AB448C2A1/apply",
-    "company": "Infleqtion",
-    "role": "QGG Intern",
-    "location": "Louisville, KY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T06:12:06.791856+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/coldquanta/j/084601DB2C/apply",
     "company": "Infleqtion",
     "role": "Quantum Physicist Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T21:12:06.781146+00:00"
+  },
+  {
+    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Dallas/XMLNAME-2027-Technology-Risk-Management-Summer-Intern_Req1642709",
+    "company": "Santander",
+    "role": "2027 Technology Risk Management Summer Intern",
+    "location": "Dallas",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:32:12.969276+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
+    "company": "Prophet",
+    "role": "Software Engineer Intern \u2014 AI Foundry & Digital Growth",
+    "location": "New York",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:32:12.969276+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167759530",
+    "company": "Eurofins",
+    "role": "Facilities Intern (Mechanical Systems & Preventive Maintenance)",
+    "location": "Lancaster, PA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:32:12.969276+00:00"
   }
 ]
