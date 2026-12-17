@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35253",
-    "company": "Navy Federal",
-    "role": "Intern - Year Round (HR Data Risk Governance)",
-    "location": "Vienna, VA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T20:32:20.228367+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104",
     "company": "Northrop Grumman",
     "role": "2027 Guidance Navigation Control Engineer Intern - Gilbert AZ",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T09:22:15.134885+00:00"
+  },
+  {
+    "apply_url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+    "company": "GreenLancer",
+    "role": "Software Engineer Intern - Summer 2027 Internship",
+    "location": "Detroit, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T10:42:23.983203+00:00"
   }
 ]
