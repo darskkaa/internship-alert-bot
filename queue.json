@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011-1",
-    "company": "Royal Bank of Canada",
-    "role": "Data Analyst Student Intern - Commercial Banking",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1",
     "company": "Royal Bank of Canada",
     "role": "AI Engineer Intern - HR",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T19:22:11.673951+00:00"
+  },
+  {
+    "apply_url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747",
+    "company": "3M",
+    "role": "Internship - 2027 MBA Product Management Intern - Transportation & Electronics Business Group (TEBG)",
+    "location": "US, Minnesota, Maplewood",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T19:32:21.095659+00:00"
   }
 ]
