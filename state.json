@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T15:02:26.121820+00:00",
+  "last_checked_utc": "2026-12-17T15:12:17.733339+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6298,6 +6298,7 @@
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283408",
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817",
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
+    "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284957",
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285130",
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620",
     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621",
@@ -33921,6 +33922,7 @@
     "job:oracle:egup.fa.us2.oraclecloud.com:20283408",
     "job:oracle:egup.fa.us2.oraclecloud.com:20284817",
     "job:oracle:egup.fa.us2.oraclecloud.com:20284865",
+    "job:oracle:egup.fa.us2.oraclecloud.com:20284957",
     "job:oracle:egup.fa.us2.oraclecloud.com:20285130",
     "job:oracle:egup.fa.us2.oraclecloud.com:20286620",
     "job:oracle:egup.fa.us2.oraclecloud.com:20286621",
