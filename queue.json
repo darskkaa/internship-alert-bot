@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009",
-    "company": "Intel",
-    "role": "Software Engineer Undergraduate Intern",
-    "location": "US, Oregon, Hillsboro",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:42:09.764211+00:00"
-  },
-  {
-    "apply_url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors",
-    "company": "NetJets",
-    "role": "Software Engineer Intern",
-    "location": "Columbus, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T18:42:09.764211+00:00"
-  },
-  {
-    "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864",
-    "company": "Samsung",
-    "role": "Mobile Networks Marketing & Strategy Intern",
-    "location": "6625 Excellence Way, Plano, TX, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:12:10.052636+00:00"
-  },
-  {
-    "apply_url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors",
-    "company": "Scotiabank",
-    "role": "Wealth Management Data Analytics Internship/Co-op",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:12:10.052636+00:00"
-  },
-  {
-    "apply_url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors",
-    "company": "Scotiabank",
-    "role": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:12:10.052636+00:00"
-  },
-  {
     "apply_url": "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors",
     "company": "Ascend Learning",
     "role": "Software Engineer Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T01:32:53.557135+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
+    "company": "Royal Bank of Canada",
+    "role": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
+    "location": "Bedford, NS, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T02:42:15.716964+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+    "company": "Smartsheet",
+    "role": "Software Engineer Intern - Create, Onboarding & Learning Team",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T02:42:15.716964+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/293242",
+    "company": "Tesla",
+    "role": "Machine Learning Software Engineer Intern - Information Security",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T02:42:15.716964+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/293239",
+    "company": "Tesla",
+    "role": "Software Engineer Intern - Service Engineering Toolbox Team",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T02:42:15.716964+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/289496",
+    "company": "Tesla",
+    "role": "Embedded Software Engineer Intern - Silicon Development",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T02:42:15.716964+00:00"
   }
 ]
