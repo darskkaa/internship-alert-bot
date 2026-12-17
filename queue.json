@@ -1,95 +1,5 @@
 [
   {
-    "apply_url": "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors",
-    "company": "Ascend Learning",
-    "role": "Software Engineer Intern",
-    "location": "Leawood, KS",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:12:10.052636+00:00"
-  },
-  {
-    "apply_url": "https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6",
-    "company": "Investment Company Institute",
-    "role": "Statistical Research Intern",
-    "location": "Washington, DC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:12:10.052636+00:00"
-  },
-  {
-    "apply_url": "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
-    "company": "Illinois Housing Development Authority",
-    "role": "Software Engineer Intern",
-    "location": "Chicago, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:12:10.052636+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
-    "company": "Skydio",
-    "role": "Wireless Software Engineer Intern - Summer 2027",
-    "location": "San Mateo, California, United States",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:12:10.052636+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
-    "company": "Figure",
-    "role": "Systems Integration Engineer Intern",
-    "location": "San Jose, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:12:10.052636+00:00"
-  },
-  {
-    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314",
-    "company": "Johnson Controls",
-    "role": "Air Cooled Chiller Engineering Intern",
-    "location": "New Freedom-Pennsylvania-United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:22:28.393061+00:00"
-  },
-  {
-    "apply_url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time---IT-Summer-Internship---Research_REQ_0000085038-1",
-    "company": "PennState University",
-    "role": "Part-Time - IT Summer Internship - Research",
-    "location": "Penn State University Park",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:32:21.661451+00:00"
-  },
-  {
-    "apply_url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-Erie-The-Behrend-College/Pennsylvania-Sea-Grant-2027-Summer-Undergraduate-Internship-Program---Science-Communications_REQ_0000085011-1",
-    "company": "PennState University",
-    "role": "Pennsylvania Sea Grant 2027 Summer Undergraduate Internship Program \u2013 Science Communications",
-    "location": "Penn State Erie, The Behrend College",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:32:21.661451+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158",
-    "company": "Propio Language Services",
-    "role": "Data Analytics Intern",
-    "location": "Overland Park, KS",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T19:42:17.902125+00:00"
-  },
-  {
     "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662",
     "company": "Aptima",
     "role": "Software Engineer Intern",
@@ -2998,5 +2908,95 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T02:42:15.716964+00:00"
+  },
+  {
+    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+    "company": "Applied Materials",
+    "role": "AI/Machine Learning Engineering Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
+    "company": "Handshake",
+    "role": "Software Engineer Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.apple.com/en-us/details/200700423",
+    "company": "Apple",
+    "role": "AIML Resident - Proactive AI",
+    "location": "Cupertino, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.apple.com/en-us/details/200700419",
+    "company": "Apple",
+    "role": "AIML Resident - Applied Sensing & Health",
+    "location": "Cupertino, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.apple.com/en-us/details/200700397",
+    "company": "Apple",
+    "role": "AI/ML Resident - Human Centered Machine Learning",
+    "location": "Pittsburgh, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.apple.com/en-us/details/200700448",
+    "company": "Apple",
+    "role": "AI/ML Resident - Multimodal Intelligence",
+    "location": "Cupertino, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.apple.com/en-us/details/200700404",
+    "company": "Apple",
+    "role": "AIML Resident - Audio Algorithms",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.apple.com/en-us/details/200700015",
+    "company": "Apple",
+    "role": "AI/ML Resident - Machine Intelligence Neural Design",
+    "location": "Cupertino, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.apple.com/en-us/details/200700440",
+    "company": "Apple",
+    "role": "AIML Resident - Cellular Software AIML",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T03:12:08.427732+00:00"
   }
 ]
