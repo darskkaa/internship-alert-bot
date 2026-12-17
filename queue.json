@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us",
-    "company": "Foot Locker",
-    "role": "GenAI & Automation Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
-    "apply_url": "https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us",
-    "company": "Foot Locker",
-    "role": "Technology Intern - Merchandising",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
     "apply_url": "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us",
     "company": "Foot Locker",
     "role": "Technology Intern - iOS Mobile Engineering",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T16:42:11.159015+00:00"
+  },
+  {
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306",
+    "company": "Honeywell",
+    "role": "Full Stack Software Engineer (Masters Co-op)",
+    "location": "Atlanta, GA, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T16:51:44.699867+00:00"
+  },
+  {
+    "apply_url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892",
+    "company": "Analytical Mechanics Associates",
+    "role": "Cyber Security Intern",
+    "location": "Hampton, VA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T16:51:44.699867+00:00"
   }
 ]
