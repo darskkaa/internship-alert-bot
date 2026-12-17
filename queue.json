@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
-    "company": "Infleqtion",
-    "role": "Embedded Systems Intern - Time-Sensitive Networks",
-    "location": "Madison, WI, Chicago, IL, Louisville, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T05:12:15.650747+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/apply",
-    "company": "Infleqtion",
-    "role": "Embedded Systems Intern - Hardware Acceleration for QEC",
-    "location": "Madison, WI, Chicago, IL, Louisville, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T05:12:15.650747+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply",
-    "company": "Infleqtion",
-    "role": "Embedded Systems Intern - Distributed Online Decoders",
-    "location": "Madison, WI, Chicago, IL, Louisville, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T05:12:15.650747+00:00"
-  },
-  {
     "apply_url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
     "company": "Snap",
     "role": "Software Engineer Intern - Summer 2027",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T21:02:19.308571+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-1",
+    "company": "GE Vernova",
+    "role": "GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)",
+    "location": "Schenectady",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:12:06.781146+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485",
+    "company": "Planet",
+    "role": "Intern, Geometric Software Engineer",
+    "location": "San Francisco, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:12:06.781146+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
+    "company": "Planet",
+    "role": "Intern, Edge AI",
+    "location": "San Francisco, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:12:06.781146+00:00"
   }
 ]
