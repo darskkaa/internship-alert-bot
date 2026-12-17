@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us",
-    "company": "Foot Locker",
-    "role": "Technology Intern - iOS Mobile Engineering",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-    "company": "Microsoft",
-    "role": "Research Intern - Data Accelerator Pathfinding",
-    "location": "Hillsboro, OR, Mountain View, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T23:42:05.794829+00:00"
-  },
-  {
     "apply_url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b",
     "company": "CoServ",
     "role": "Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T16:51:44.699867+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587",
+    "company": "WSP",
+    "role": "Intern, Geotechnical Engineering - Summer 2027 - 4 Months",
+    "location": "Ottawa, ON, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T17:02:26.576099+00:00"
+  },
+  {
+    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Service-Automation_R-01374120",
+    "company": "Thermo Fisher Scientific",
+    "role": "Intern \u2013 Service Automation",
+    "location": "Brno, Czechia",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T17:02:26.576099+00:00"
   }
 ]
