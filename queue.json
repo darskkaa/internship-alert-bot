@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763",
-    "company": "Trimble",
-    "role": "Hardware/Software Test Engineer Intern",
-    "location": "US - OH, Dayton",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T20:22:29.680829+00:00"
-  },
-  {
     "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35253",
     "company": "Navy Federal",
     "role": "Intern - Year Round (HR Data Risk Governance)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T09:02:09.861629+00:00"
+  },
+  {
+    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610",
+    "company": "Adobe",
+    "role": "2027 Intern - Design Research",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T09:22:15.134885+00:00"
   }
 ]

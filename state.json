@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T09:02:09.895869+00:00",
+  "last_checked_utc": "2026-12-17T09:22:15.162056+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1603,6 +1603,7 @@
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997",
+    "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Experience-Researcher_R172996",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519",
@@ -22068,6 +22069,7 @@
     "adobe 2027 intern applied and research scientistengineer",
     "adobe 2027 intern data ai innovation",
     "adobe 2027 intern design engineer",
+    "adobe 2027 intern design research",
     "adobe 2027 intern emerging technology innovation",
     "adobe 2027 intern experience researcher",
     "adobe 2027 intern machine learning engineer",
@@ -35715,6 +35717,7 @@
     "job:workday:adobe:xmlname-2027-intern---ai---architecture_r172998",
     "job:workday:adobe:xmlname-2027-intern---applied-and-research-scientist-engineer_r172064",
     "job:workday:adobe:xmlname-2027-intern---data--ai---innovation_r172997",
+    "job:workday:adobe:xmlname-2027-intern---design-research_r173610",
     "job:workday:adobe:xmlname-2027-intern---engineering-designer_r173616",
     "job:workday:adobe:xmlname-2027-intern---experience-design_r173804",
     "job:workday:adobe:xmlname-2027-intern---experience-researcher_r172996",
