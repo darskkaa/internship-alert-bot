@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Service-Desk-Intern_R0032296",
-    "company": "Global Partners",
-    "role": "IT Service Desk Intern",
-    "location": "Newton Office\u00a0",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-14T20:22:29.680829+00:00"
-  },
-  {
     "apply_url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1",
     "company": "Global Partners",
     "role": "IT Retail L2 Support Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T08:42:10.528149+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/the-exploration-company/57ad3844-0bc2-4884-90c3-29893feb3995",
+    "company": "The Exploration Company",
+    "role": "Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling [In-Orbit Cryo Systems]",
+    "location": "Luxembourg",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T08:52:08.400776+00:00"
   }
 ]
