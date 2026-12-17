@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
-    "company": "Tahoe Therapeutics",
-    "role": "Machine Learning Research Intern",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T03:12:11.186573+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors",
-    "company": "AMETEK",
-    "role": "Engineering Automation and AI Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T03:12:11.186573+00:00"
-  },
-  {
-    "apply_url": "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors",
-    "company": "Celestica",
-    "role": "AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence",
-    "location": "Ontario, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T03:12:11.186573+00:00"
-  },
-  {
     "apply_url": "https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors",
     "company": "Celestica",
     "role": "Student Intern - Software & Hardware Engineer",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T20:22:14.576075+00:00"
+  },
+  {
+    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hartford-CT/XMLNAME-2027-Summer--Engineering-Intern--Asset-Management_R-032637",
+    "company": "Eversource Energy",
+    "role": "2027 Summer: Engineering Intern, Asset Management",
+    "location": "Hartford, CT",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:32:16.604033+00:00"
+  },
+  {
+    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Summer--Engineering-Intern--Protection---Controls--NH-_R-032769",
+    "company": "Eversource Energy",
+    "role": "2027 Summer: Engineering Intern, Protection & Controls (NH)",
+    "location": "Manchester, NH",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:32:16.604033+00:00"
+  },
+  {
+    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Summer--Engineering-Intern--Compliance--Standards-and-Support--P-C_R-032771",
+    "company": "Eversource Energy",
+    "role": "2027 Summer: Engineering Intern, Compliance, Standards and Support, P&C",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T20:32:16.604033+00:00"
   }
 ]
