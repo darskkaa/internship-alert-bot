@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/MFE-Summer-Associate--Global-Markets_R260026728-1",
-    "company": "Bank of Montreal",
-    "role": "MFE Summer Associate Intern - Global Markets",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1",
-    "company": "Bloom Energy",
-    "role": "Procurement Data Analyst Intern",
-    "location": "San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T00:12:16.295865+00:00"
-  },
-  {
     "apply_url": "https://careers-kyowa-kirin.icims.com/jobs/3801/job?mobile=true&needsRedirect=false",
     "company": "Kyowa Kirin",
     "role": "Data & AI Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T18:22:09.780835+00:00"
+  },
+  {
+    "apply_url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1",
+    "company": "Vertex Pharmaceuticals",
+    "role": "Summer 2027 Intern, Statistical Programming (Remote)",
+    "location": "Boston, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T18:42:47.264502+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
+    "company": "Nokia",
+    "role": "Bell Labs Applied AI/ML Research Solutions Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T18:42:47.264502+00:00"
   }
 ]
