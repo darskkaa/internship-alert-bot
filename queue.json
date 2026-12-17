@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors",
-    "company": "Celestica",
-    "role": "Student Intern - Analytics Centre of Excellence",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T03:12:11.186573+00:00"
-  },
-  {
-    "apply_url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors",
-    "company": "Celestica",
-    "role": "Engineering Data Analytics Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T03:12:11.186573+00:00"
-  },
-  {
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207",
-    "company": "Seaman Corporation",
-    "role": "Product Management & Pricing Intern",
-    "location": "Wooster, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T04:12:13.940071+00:00"
-  },
-  {
-    "apply_url": "https://magna.wd3.myworkdayjobs.com/magna/job/Bangalore-IN/Intern--IT-Infrastructure---Engineering_R00273228",
-    "company": "Magna",
-    "role": "Intern, IT Infrastructure & Engineering",
-    "location": "Bangalore, IN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T04:12:13.940071+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
     "company": "Infleqtion",
     "role": "Embedded Systems Intern - Time-Sensitive Networks",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-17T20:52:22.391575+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Cell-Therapy-Analytical-Development--Ophthalmology---RPE-Characterization-_202612-132620",
+    "company": "Genentech",
+    "role": "2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development (Ophthalmology / RPE Characterization)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:02:19.308571+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development----Analytical-Development---Wet-Dry-Lab_202612-132465",
+    "company": "Genentech",
+    "role": "2027 Fall Intern - Pharma Technical Development -  Analytical Development \u2013 Wet/Dry Lab",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:02:19.308571+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329",
+    "company": "Genentech",
+    "role": "2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:02:19.308571+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Analytical-Development--Wet-Lab-_202612-132174",
+    "company": "Genentech",
+    "role": "2027 Fall Intern \u2013 Pharma Technical Development \u2013 Analytical Development (Wet-Lab)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-17T21:02:19.308571+00:00"
   }
 ]
