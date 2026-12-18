@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T12:22:15.304932+00:00",
+  "last_checked_utc": "2026-12-18T12:52:15.028320+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7199,6 +7199,7 @@
     "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261259",
     "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261292",
     "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394",
+    "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
     "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Plano-TX/Campus---Risk-Analyst-Program-Intern_JR2821",
     "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Campus---Technology-Program-Intern_JR2810",
     "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815",
@@ -34692,6 +34693,7 @@
     "job:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261259",
     "job:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261292",
     "job:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261394",
+    "job:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488",
     "job:oracle:hbbq.fa.us2.oraclecloud.com:4767",
     "job:oracle:hbbq.fa.us2.oraclecloud.com:4868",
     "job:oracle:hcgn.fa.us2.oraclecloud.com:49276",
