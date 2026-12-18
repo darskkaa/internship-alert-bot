@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc",
-    "company": "RFA Engineering",
-    "role": "Software Engineer Intern",
-    "location": "Dubuque, IA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T15:42:08.014031+00:00"
-  },
-  {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027",
-    "company": "Siemens",
-    "role": "Graduate Research and Software Development Intern - Ops-Sw",
-    "location": "Livonia, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T15:42:08.014031+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
-    "company": "Whisker",
-    "role": "Machine Learning Engineer Intern",
-    "location": "Auburn Hills, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T15:42:08.014031+00:00"
-  },
-  {
-    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
-    "company": "Mackenzie Investments",
-    "role": "Investment Management Intern - AI Fixed Income",
-    "location": "Montreal, QC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:12:23.546832+00:00"
-  },
-  {
     "apply_url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1",
     "company": "Avis Budget Group",
     "role": "Ecommerce Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T00:32:23.349763+00:00"
+  },
+  {
+    "apply_url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420",
+    "company": "Lozier",
+    "role": "Enterprise Analytics Intern",
+    "location": "Omaha, NE",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:40:50.653443+00:00"
+  },
+  {
+    "apply_url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
+    "company": "Toshiba America Electronic Components",
+    "role": "Firmware Engineer Intern",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:40:50.653443+00:00"
+  },
+  {
+    "apply_url": "https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern",
+    "company": "Toshiba America Electronic Components",
+    "role": "Servo Engineer Intern",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:40:50.653443+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
+    "company": "Planet Labs",
+    "role": "Electrical Engineer Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:40:50.653443+00:00"
   }
 ]
