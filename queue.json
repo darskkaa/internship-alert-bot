@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Compressor-Design-Engineer-Intern_WD30287752",
-    "company": "Johnson Controls",
-    "role": "Compressor Design Engineer Intern",
-    "location": "New Freedom-Pennsylvania-United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T08:12:09.224194+00:00"
-  },
-  {
-    "apply_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/From-Idea-to-AI-Agent--Engineering-Internship--Master-_596226",
-    "company": "Philips",
-    "role": "From Idea to AI Agent: Engineering Internship (Master)",
-    "location": "Eindhoven",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T10:52:11.852444+00:00"
-  },
-  {
-    "apply_url": "https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Laem-Chabang/Automation-Engineering-Internship-2027--Michelin-Talent-_R-2026046324",
-    "company": "Michelin",
-    "role": "Automation Engineering Internship 2027 (Michelin Talent)",
-    "location": "5 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T11:32:14.961041+00:00"
-  },
-  {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Associate-Scientist-Lab-Sciences-Intern_R2882944",
-    "company": "Sanofi",
-    "role": "Associate Scientist Lab Sciences Intern",
-    "location": "Gent",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T13:52:20.770408+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009",
-    "company": "Cartesian",
-    "role": "Applied ML/CS PhD Internship (3-6 months)",
-    "location": "Cambridge, MA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T14:42:14.856453+00:00"
-  },
-  {
-    "apply_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017537",
-    "company": "Texas Instruments",
-    "role": "Applications Engineering Intern",
-    "location": "Dallas, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T14:52:11.103220+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Sequence-Engineer_J-00360399",
-    "company": "ASML",
-    "role": "Internship - Sequence Engineer",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T15:32:23.086865+00:00"
-  },
-  {
     "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301",
     "company": "Barclays",
     "role": "Customer and Digital Data Science Intern",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T00:02:19.302218+00:00"
+  },
+  {
+    "apply_url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398",
+    "company": "Rocket Companies",
+    "role": "Marketing Application Developer Intern",
+    "location": "Detroit, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:12:04.949765+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/77e89f80-3818-4329-a0a1-6eb2b421f70c/application?embed=true",
+    "company": "Niantic Spatial",
+    "role": "PhD R&D Semantics Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:12:04.949765+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d/application?embed=true",
+    "company": "Niantic Spatial",
+    "role": "PhD Reconstruction Research Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:12:04.949765+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a/application?embed=true",
+    "company": "Niantic Spatial",
+    "role": "PhD Localization Research Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:12:04.949765+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f/application?embed=true",
+    "company": "Niantic Spatial",
+    "role": "PhD Research Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:12:04.949765+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764",
+    "company": "Whisker",
+    "role": "Consumer Insights Intern",
+    "location": "Auburn Hills, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:12:04.949765+00:00"
+  },
+  {
+    "apply_url": "https://extantaero.bamboohr.com/careers/206/",
+    "company": "Extant Aerospace",
+    "role": "Test Engineer Intern",
+    "location": "Melbourne, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:12:04.949765+00:00"
   }
 ]
