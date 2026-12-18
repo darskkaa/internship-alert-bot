@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301",
-    "company": "Barclays",
-    "role": "Customer and Digital Data Science Intern",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T15:42:08.014031+00:00"
-  },
-  {
-    "apply_url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326",
-    "company": "M&T Bank",
-    "role": "Corporate Summer Internship Program - Mortgage Servicing Analytics Intern",
-    "location": "Amherst, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T15:42:08.014031+00:00"
-  },
-  {
     "apply_url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc",
     "company": "RFA Engineering",
     "role": "Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T00:12:04.949765+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Technical-Talent-Development-Intern--BS-BA---Summer-2027_2605526",
+    "company": "Marvell",
+    "role": "Technical Talent Development Intern, BS/BA - Summer 2027",
+    "location": "Santa Clara, CA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:32:23.349763+00:00"
+  },
+  {
+    "apply_url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+    "company": "Roblox",
+    "role": "[2027] Analytics Data Product Intern",
+    "location": "San Mateo, CA, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:32:23.349763+00:00"
   }
 ]
