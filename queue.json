@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
-    "company": "NVIDIA",
-    "role": "Industrial Automation and Simulation Intern - Omniverse Product Management",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T02:42:13.839855+00:00"
-  },
-  {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Oak-Ridge/Mechanical-Engineering-Intern---Summer-2027_R0178240-1",
-    "company": "Amentum",
-    "role": "Mechanical Engineering Intern - Summer 2027",
-    "location": "US-TN-Oak Ridge",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T02:42:13.839855+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true",
-    "company": "Collaborative Robotics",
-    "role": "Software Engineer Intern - Agentic Robotics",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T02:42:13.839855+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true",
-    "company": "Collaborative Robotics",
-    "role": "AI Research Engineer Intern",
-    "location": "Seattle, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T02:42:13.839855+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true",
-    "company": "Collaborative Robotics",
-    "role": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T02:42:13.839855+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true",
-    "company": "Collaborative Robotics",
-    "role": "Software Engineer Intern - Autonomy",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T02:42:13.839855+00:00"
-  },
-  {
     "apply_url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164",
     "company": "Savannah River National Laboratory",
     "role": "ASPIRE Software Developer Undergraduate Intern",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T19:12:18.985533+00:00"
+  },
+  {
+    "apply_url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
+    "company": "Biogen",
+    "role": "Real World Data Analytics Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T19:42:23.921750+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876",
+    "company": "Oil-Dri Corporation of America",
+    "role": "Application Delivery Intern",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T19:42:23.921750+00:00"
+  },
+  {
+    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
+    "company": "Rubrik",
+    "role": "Product Management Intern - MBA",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T19:42:23.921750+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011",
+    "company": "Nokia",
+    "role": "RFIC Design Intern",
+    "location": "New Providence, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T19:42:23.921750+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20122",
+    "company": "Synopsys",
+    "role": "S&A Mechanical Intern",
+    "location": "Canonsburg, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T19:42:23.921750+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167955439",
+    "company": "Renesas Electronics",
+    "role": "Application Engineering Intern",
+    "location": "Palm Bay, Florida, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T19:42:23.921750+00:00"
   }
 ]
