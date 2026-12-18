@@ -1,115 +1,5 @@
 [
   {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Intern-System-Support_R260034112",
-    "company": "Bank of Montreal",
-    "role": "Intern System Support",
-    "location": "Toronto, ON, CAN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T18:52:26.629613+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017461776",
-    "company": "AbbVie",
-    "role": "2027 Combination Product Development Lab and Verification Intern",
-    "location": "North Chicago, IL, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T19:12:13.349291+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000167290089",
-    "company": "AECOM",
-    "role": "Risk Management Intern",
-    "location": "New York, NY, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T19:12:13.349291+00:00"
-  },
-  {
-    "apply_url": "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Bedford-Park-IL/Process-Engineering-Co-Op--Controls-_Req-41002-1",
-    "company": "Ingredion",
-    "role": "Process Engineering Co-Op (Controls)",
-    "location": "Bedford Park, IL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T19:22:07.423271+00:00"
-  },
-  {
-    "apply_url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474",
-    "company": "onsemi",
-    "role": "Summer 2027 Mask Design Automation Intern",
-    "location": "Allen, TX, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T19:22:07.423271+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
-    "company": "Silna Health",
-    "role": "Applied AI Engineer Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T19:42:11.717206+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3",
-    "company": "GE Vernova",
-    "role": "Product Management Leadership Program Intern",
-    "location": "Schenectady, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T19:42:11.717206+00:00"
-  },
-  {
-    "apply_url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333",
-    "company": "Ralliant",
-    "role": "AI Product Quality & Innovation Intern (Summer 2027)",
-    "location": "Beaverton, OR, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T19:42:11.717206+00:00"
-  },
-  {
-    "apply_url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
-    "company": "Scotiabank",
-    "role": "GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T19:42:11.717206+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1",
-    "company": "Royal Bank of Canada",
-    "role": "Procurement Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T20:12:08.631394+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true",
-    "company": "Shield AI",
-    "role": "Software Engineer Co-op - Hardware Test",
-    "location": "Seattle, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T20:12:08.631394+00:00"
-  },
-  {
     "apply_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625",
     "company": "CrowdStrike",
     "role": "Rev Ops Launch Intern - Summer 2027",
@@ -2998,5 +2888,115 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T10:12:19.818167+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
+    "company": "Corsair",
+    "role": "AI & Automation Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
+    "company": "Corsair",
+    "role": "Software Engineer Intern: Web Platform",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
+    "company": "Corsair",
+    "role": "Software Engineering: Ecommerce Platform Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047",
+    "company": "Corsair",
+    "role": "Systems Analytics Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059",
+    "company": "Corsair",
+    "role": "HR Data Analytics Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
+    "company": "Corsair",
+    "role": "AI Innovation Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042",
+    "company": "Corsair",
+    "role": "Junior Front-End Developer Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038",
+    "company": "Corsair",
+    "role": "E-commerce Data Analytics Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
+    "company": "Corsair",
+    "role": "Software Engineer Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058",
+    "company": "Corsair",
+    "role": "Customer Care Intern",
+    "location": "Milpitas, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
+  },
+  {
+    "apply_url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2",
+    "company": "Arup",
+    "role": "Geospatial Digital Consulting Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:42:15.937428+00:00"
   }
 ]
