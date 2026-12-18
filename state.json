@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T16:12:17.173903+00:00",
+  "last_checked_utc": "2026-12-18T16:22:12.942514+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6955,6 +6955,7 @@
     "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26738",
     "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23239",
     "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23240",
+    "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23316",
     "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23339",
     "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23339?utm_source=Simplify&ref=Simplify",
     "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23342",
@@ -34489,6 +34490,7 @@
     "job:oracle:fa-errt-saasfaprod1.fa.ocs.oraclecloud.com:5540",
     "job:oracle:fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com:23239",
     "job:oracle:fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com:23240",
+    "job:oracle:fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com:23316",
     "job:oracle:fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com:23339",
     "job:oracle:fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com:23342",
     "job:oracle:fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com:23363",
@@ -48403,6 +48405,7 @@
     "montenson fieldoperations intern summer 2027 engineering operations estimating",
     "montenson investment analyst intern",
     "montenson risk management intern",
+    "montenson safety engineering intern summer 2027",
     "montenson sustainability engineer intern",
     "montenson system administrator intern",
     "moog artificial intelligence intern",
