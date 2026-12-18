@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T01:32:21.700330+00:00",
+  "last_checked_utc": "2026-12-18T01:42:16.677147+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19133,6 +19133,7 @@
     "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Florence-Kentucky-United-States/Manufacturing-Engineering-Co-Op_R26_00665",
     "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Fort-Wayne-Indiana-United-States/Electronics-Co-Op--Summer-2027-_R26_06205",
     "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Grafton-Wisconsin-United-States/Information-Technology-Summer-Intern_R26_04545-1",
+    "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650",
     "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Milwaukee-Wisconsin-United-States/Engineering-Summer-Intern_R26_04578-2",
     "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Milwaukee-Wisconsin-United-States/Strategic-Pricing-and-Analytics-Summer-Intern_R26_04973-1",
     "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Radford-Virginia-United-States/Engineering-Summer-Intern_R26_04578-2",
@@ -44332,6 +44333,7 @@
     "job:workday:redhat:technical-product-intern_r-059526-1",
     "job:workday:regalrexnord:electronics-co-op--summer-2027-_r26_06205",
     "job:workday:regalrexnord:engineering-summer-intern_r26_04578-2",
+    "job:workday:regalrexnord:information-technology-co-op_r26_06650",
     "job:workday:regalrexnord:information-technology-summer-intern_r26_04545-1",
     "job:workday:regalrexnord:manufacturing-engineering-co-op_r26_00665",
     "job:workday:regalrexnord:strategic-pricing-and-analytics-summer-intern_r26_04973-1",
@@ -50937,6 +50939,7 @@
     "reflect orbital mission operations engineering intern",
     "regal rexnord electronics coop",
     "regal rexnord engineering summer intern",
+    "regal rexnord information technology coop",
     "regal rexnord information technology summer intern",
     "regal rexnord manufacturing engineering coop",
     "regal rexnord strategic pricing and analytics summer intern",

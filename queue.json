@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530",
-    "company": "Renesas Electronics",
-    "role": "Embedded Electronics Intern",
-    "location": "Bourne End, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:12:23.546832+00:00"
-  },
-  {
     "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2",
     "company": "GE Vernova",
     "role": "Product Management Leadership Program - Summer Internship",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T01:32:21.665154+00:00"
+  },
+  {
+    "apply_url": "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650",
+    "company": "Regal Rexnord",
+    "role": "Information Technology Co-Op",
+    "location": "Lincoln, Missouri, United States",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T01:42:16.637533+00:00"
   }
 ]
