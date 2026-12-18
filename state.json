@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T18:42:17.921601+00:00",
+  "last_checked_utc": "2026-12-18T18:52:11.997387+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -21264,6 +21264,7 @@
     "https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--Software-Engineer_R-10068",
     "https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--Software-Engineer_R-10071",
     "https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--Technology-Innovation_R-10020",
+    "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Beaver-Valley/Summer-Intern-Undergrad---Engineering_40017198",
     "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Davis-Besse/Spring-Co-op-Undergrad---Engineering--Operations---Chemistry_40016923",
     "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Glen-Rose-Texas/Summer-Intern-Undergrad---Engineering_40017173",
     "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Irving-Texas/Internal--Audit-Information-Tech--IT--Internship_40016893",
@@ -46325,6 +46326,7 @@
     "job:workday:vst:internal--audit-information-tech--it--internship_40016893",
     "job:workday:vst:spring-co-op-undergrad---engineering--operations---chemistry_40016923",
     "job:workday:vst:summer-intern-undergrad---engineering_40017173",
+    "job:workday:vst:summer-intern-undergrad---engineering_40017198",
     "job:workday:walmart:r-2690831-summer-2027-corporate-intern---portfolio-and-development-intern_r-2690831",
     "job:workday:walmart:r-2690844--usa--corporate-intern---market-strategy-data-science-intern_r-2690844",
     "job:workday:walmart:summer-2027-corporate-intern--apd-automation-engineer---masters_r-2728213",
