@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/293013",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - SI Infrastructure",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T20:42:17.059768+00:00"
-  },
-  {
-    "apply_url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888",
-    "company": "Akamai Technologies",
-    "role": "Product Management Intern",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T20:42:17.059768+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616",
-    "company": "Nokia",
-    "role": "TRX Engineer Co-op",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T21:22:05.057251+00:00"
-  },
-  {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Marietta-Ohio-USA/Manufacturing-Engineering-Co-op_R-01366628",
-    "company": "Thermo Fisher Scientific",
-    "role": "Manufacturing Engineering Co-op",
-    "location": "Marietta, Ohio, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T21:22:05.057251+00:00"
-  },
-  {
-    "apply_url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916",
-    "company": "CSL",
-    "role": "ECP Co-Op - Data Engineering",
-    "location": "Americas, US-PA, King of Prussia, CSL Behring",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T21:32:21.488287+00:00"
-  },
-  {
     "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1",
     "company": "Intel",
     "role": "Graduate Technical Intern - Foundry Construction Engineering",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T15:32:20.463698+00:00"
+  },
+  {
+    "apply_url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1",
+    "company": "Learfield",
+    "role": "Partner Intelligence Intern",
+    "location": "Dallas, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T15:42:12.716402+00:00"
+  },
+  {
+    "apply_url": "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680",
+    "company": "SIDEARM Sports",
+    "role": "Partner Intelligence Intern",
+    "location": "Dallas, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T15:42:12.716402+00:00"
+  },
+  {
+    "apply_url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813",
+    "company": "Shell",
+    "role": "Digital Technology Intern",
+    "location": "Houston, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T15:42:12.716402+00:00"
+  },
+  {
+    "apply_url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Terneuzen-NLD/Campus-Internship-2027---Research---Development_R2070602",
+    "company": "Dow Chemical Company",
+    "role": "Campus Internship 2027 - Research & Development",
+    "location": "Terneuzen (NLD)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T15:42:12.716402+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699",
+    "company": "Continental Properties",
+    "role": "Data Governance Intern",
+    "location": "Menomonee Falls, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T15:42:12.716402+00:00"
   }
 ]
