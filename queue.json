@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/Fleet-Engineering-Intern_JR0000047571-1",
-    "company": "Marmon Holdings",
-    "role": "Fleet Engineering Intern",
-    "location": "Chicago, IL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T15:22:19.959171+00:00"
-  },
-  {
-    "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673",
-    "company": "Caterpillar",
-    "role": "Product Management Intern",
-    "location": "Peterborough, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T16:12:16.747298+00:00"
-  },
-  {
     "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
     "company": "T-Mobile",
     "role": "AI Product Innovation Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T20:52:24.668180+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/evolv-technology/j/164E81E772/",
+    "company": "Evolve Technology",
+    "role": "Front-End Software Engineering Intern (Summer 27')",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T22:22:13.260828+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
+    "company": "Ambiq",
+    "role": "MCU Software Security Summer Intern",
+    "location": "Austin, Texas, United States",
+    "source": "Zshah",
+    "sponsorship_flag": true,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T22:22:13.260828+00:00"
   }
 ]
