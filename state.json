@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T13:52:22.804815+00:00",
+  "last_checked_utc": "2026-12-18T14:32:26.556320+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5488,6 +5488,7 @@
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR109671",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR111181-1",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Site-Reliability-Engineer-Intern_JR110631",
+    "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR101510",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR109441",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR109673",
@@ -38385,6 +38386,7 @@
     "job:workday:copart:qa-engineering-intern_jr109671",
     "job:workday:copart:qa-engineering-intern_jr111181-1",
     "job:workday:copart:site-reliability-engineer-intern_jr110631",
+    "job:workday:copart:software-engineer-intern_jr113397",
     "job:workday:copart:software-engineering-intern_jr109673",
     "job:workday:copart:software-engineering-intern_jr109689",
     "job:workday:copart:software-engineering-intern_jr109964",
