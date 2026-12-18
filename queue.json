@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
-    "company": "Motorola Solutions",
-    "role": "Software Developer Intern",
-    "location": "Utah",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:12:23.546832+00:00"
-  },
-  {
     "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615",
     "company": "Marvell",
     "role": "Technical Sales Intern - Account Management",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T00:52:18.769959+00:00"
+  },
+  {
+    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718",
+    "company": "Micron Technology",
+    "role": "Process Engineer Intern - VMEC",
+    "location": "Manassas, VA -  Fab 6",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T01:12:15.745347+00:00"
   }
 ]

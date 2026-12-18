@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T01:02:06.002288+00:00",
+  "last_checked_utc": "2026-12-18T01:12:15.772387+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16897,6 +16897,7 @@
     "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---SHPE_JR114746",
     "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116573",
     "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Intern---Equipment-Engineer_JR114818",
+    "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718",
     "https://micron.wd1.myworkdayjobs.com/External/job/Meridian-ID/Intern---Marketing-Analytics_JR109458",
     "https://micron.wd1.myworkdayjobs.com/External/job/Minneapolis-MN/Intern---ASIC-Digital-Design_JR112163",
     "https://micron.wd1.myworkdayjobs.com/External/job/Minneapolis-MN/Intern---ASIC-Validation_JR111823",
@@ -42491,6 +42492,7 @@
     "job:workday:micron:intern--technology---amais_jr118214",
     "job:workday:micron:intern--ye-physical-failure-analysis-engineer_jr114537",
     "job:workday:micron:intern-tse-keg-engineer_jr119358",
+    "job:workday:micron:process-engineer-intern---vmec_jr116718",
     "job:workday:midlandsb:intern---ai-solutions-engineer_jr1461",
     "job:workday:midlandsb:intern---associate-solutions-engineer---data-warehouse_jr1462",
     "job:workday:midlandsb:intern---it-infrastructure_jr1471",
@@ -48064,6 +48066,7 @@
     "micron technology intern yeelectrical failure analysis engineer",
     "micron technology intern yield enhancement engineer",
     "micron technology marketing analytics intern global communications marketing",
+    "micron technology process engineer intern vmec",
     "micron technology product test engineer intern dram",
     "micron technology semiconductor research technology development intern",
     "micron technology technical customer management intern ai",
