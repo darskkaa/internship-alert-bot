@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149",
-    "company": "CACI",
-    "role": "Application Developer Intern",
-    "location": "King George, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T20:42:17.059768+00:00"
-  },
-  {
     "apply_url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291",
     "company": "onsemi",
     "role": "Summer 2027 - Device and Layout Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T14:52:19.226152+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100900",
+    "company": "WSP",
+    "role": "Co-op Student, Structural Engineering (Mining) - Summer 2027 - 4 to 8 Months",
+    "location": "Thunder Bay, ON, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T15:02:39.258711+00:00"
   }
 ]
