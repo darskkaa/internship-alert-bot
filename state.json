@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T10:42:15.978144+00:00",
+  "last_checked_utc": "2026-12-18T10:52:08.759392+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2976,6 +2976,7 @@
     "https://avav.wd1.myworkdayjobs.com/avav/job/Lawrence-KS/Software-Engineering-Intern_9360",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Leesburg-VA/Titan-SV-Software-Engineer-Intern_8901",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Software-Engineering-Intern_8613",
+    "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Minneapolis-MN/Software-Engineering-Intern_8940",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Minneapolis-MN/Summer-2027-Machine-Learning-Intern_8389",
@@ -2997,6 +2998,7 @@
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Electrical-Engineering-Intern_9143",
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201",
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Software-Engineering-Intern_8828",
+    "https://avav.wd1.myworkdayjobs.com/avav/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Finance-Systems-Intern_8899",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/GNC---Autonomy-Engineering-Intern_9222",
@@ -37036,6 +37038,7 @@
     "job:workday:avav:electrical-engineering-intern_9143",
     "job:workday:avav:electrical-engineering-intern_9185",
     "job:workday:avav:electrical-engineering-intern_9633",
+    "job:workday:avav:electrical-engineering-intern_9639",
     "job:workday:avav:engineering-intern_8597",
     "job:workday:avav:finance-systems-intern_8899",
     "job:workday:avav:gnc---autonomy-engineering-intern_9222",
