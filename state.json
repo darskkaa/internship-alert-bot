@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T00:40:50.681974+00:00",
+  "last_checked_utc": "2026-12-18T00:52:18.804123+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6087,6 +6087,7 @@
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020388",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020507",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020908",
+    "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
     "https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/92118",
     "https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/92135",
     "https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26173",
@@ -25934,6 +25935,7 @@
     "corning optical metrology engineer intern",
     "corning raw material engineering intern summer 2027",
     "corning vision system intern summer 2027",
+    "corsair data scientist intern",
     "corteva agentic ai engineer intern",
     "corteva ai engineer intern",
     "corteva crop health r d field science intern",
@@ -33891,6 +33893,7 @@
     "job:oracle:edbz.fa.us2.oraclecloud.com:25020388",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25020507",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25020908",
+    "job:oracle:edix.fa.us2.oraclecloud.com:9061",
     "job:oracle:edmn.fa.us2.oraclecloud.com:92118",
     "job:oracle:edmn.fa.us2.oraclecloud.com:92135",
     "job:oracle:edxn.fa.us2.oraclecloud.com:26173",
@@ -53641,6 +53644,7 @@
     "terranova software engineer intern",
     "terranova software engineering intern",
     "terranox ai summer intern aiml engineering",
+    "terrapower ai analyst intern",
     "terrapower ai developer intern",
     "terrapower ai developer intern finance",
     "terrapower ai developer intern hr technology workforce intelligence",

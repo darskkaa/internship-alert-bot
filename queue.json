@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1",
-    "company": "Avis Budget Group",
-    "role": "Ecommerce Intern",
-    "location": "Parsippany-Troy Hills, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:12:23.546832+00:00"
-  },
-  {
     "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
     "company": "Motorola Solutions",
     "role": "Software Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T00:40:50.653443+00:00"
+  },
+  {
+    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+    "company": "Corsair",
+    "role": "Data Scientist Intern",
+    "location": "Milpitas, CA, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T00:52:18.769959+00:00"
   }
 ]
