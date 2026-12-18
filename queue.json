@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160",
-    "company": "TD Bank",
-    "role": "Technology Industry Placement Intern",
-    "location": "Belfast, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T16:12:16.747298+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20043",
-    "company": "Synopsys",
-    "role": "AI Engineering Intern",
-    "location": "Mississauga, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T16:12:16.747298+00:00"
-  },
-  {
     "apply_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937",
     "company": "Cantor Fitzgerald",
     "role": "UK Technology Intern - FMX",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T22:52:08.242850+00:00"
+  },
+  {
+    "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Writing-and-Knowledge-Management-Intern_R-00198791",
+    "company": "Leidos",
+    "role": "Technical Writing and Knowledge Management Intern",
+    "location": "6314 Remote/Teleworker US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T23:02:20.917671+00:00"
+  },
+  {
+    "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788",
+    "company": "Leidos",
+    "role": "Network Orchestration and Analytics Engineering Intern",
+    "location": "6314 Remote/Teleworker US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T23:02:20.917671+00:00"
   }
 ]
