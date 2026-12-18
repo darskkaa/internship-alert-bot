@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Mt-Sterling/EHS-Internship---EHS-Risk-Mgt---Compliance-Support-for-Lexington-Operations_REQ-11231",
-    "company": "Neogen",
-    "role": "EHS Internship - EHS Risk Mgt. & Compliance Support for Lexington Operations",
-    "location": "Mt. Sterling",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T00:12:11.219379+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false",
-    "company": "nLIGHT",
-    "role": "Electrical Engineering Intern",
-    "location": "Camas, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T00:12:11.219379+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
     "company": "NVIDIA",
     "role": "Applied Physics ML Research Intern - Summer 2027",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T18:02:16.829443+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00359632",
+    "company": "ASML",
+    "role": "Internship - Process Engineer (Metrology, Inspection, and QC)",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:12:15.664622+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000167945329",
+    "company": "Western Digital",
+    "role": "Summer 2027 Intern - Signal Processing Engineer",
+    "location": "Rochester, MN, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:12:15.664622+00:00"
   }
 ]
