@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164",
-    "company": "Savannah River National Laboratory",
-    "role": "ASPIRE Software Developer Undergraduate Intern",
-    "location": "Aiken, SC, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": true,
-    "detected_at": "2026-12-16T03:02:06.231615+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c",
-    "company": "Woven",
-    "role": "Machine Learning Platform Engineer (Internship)",
-    "location": "Palo Alto, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T03:02:06.231615+00:00"
-  },
-  {
     "apply_url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004",
     "company": "Corcept Therapeutics",
     "role": "Oncology Data Strategy, Digital & Infrastructure Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T19:42:23.921750+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42800",
+    "company": "Nokia",
+    "role": "Topological Quantum Computing Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T19:52:21.866917+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799",
+    "company": "Nokia",
+    "role": "Quantum Optics and RF Hardware Intern",
+    "location": "United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T19:52:21.866917+00:00"
   }
 ]
