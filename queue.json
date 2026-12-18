@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713",
-    "company": "QTS",
-    "role": "Summer 2027 Internship: Associate Product Owner",
-    "location": "US GA Duluth",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T23:22:07.702757+00:00"
-  },
-  {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422",
-    "company": "Marvell",
-    "role": "Switch Architecture Intern",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T23:42:10.318636+00:00"
-  },
-  {
-    "apply_url": "https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us",
-    "company": "Pacific Northwest National Laboratory",
-    "role": "NSIP Undergraduate Intern - Physical Detection Systems & Deployment",
-    "location": "Seattle, WA, Richland, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T23:42:10.318636+00:00"
-  },
-  {
-    "apply_url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913",
-    "company": "BorgWarner",
-    "role": "Manufacturing Process Engineering Intern (Year-Round)",
-    "location": "Kokomo Technical Center - Indiana - USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T23:52:09.895409+00:00"
-  },
-  {
     "apply_url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874",
     "company": "BorgWarner",
     "role": "Engineering Intern - Powdered Metal Manfacturing",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T17:32:18.517829+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620",
+    "company": "Marvell",
+    "role": "Silicon Photonics & Validation Intern",
+    "location": "Ottawa, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T17:42:18.106645+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Global-Customer-Support-Intern_202612-132437",
+    "company": "Roche",
+    "role": "Global Technical Support & AI Intern",
+    "location": "Sant Cugat del Vall\u00e8s",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T17:42:18.106645+00:00"
+  },
+  {
+    "apply_url": "https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1",
+    "company": "Group 1001",
+    "role": "Quantitative Analysis Intern",
+    "location": "\u00a0Stamford, Connecticut",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T17:42:18.106645+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+    "company": "Verkada",
+    "role": "Product Design Mechanical Engineer (Summer Co-op)",
+    "location": "San Mateo, CA United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T17:42:18.106645+00:00"
   }
 ]
