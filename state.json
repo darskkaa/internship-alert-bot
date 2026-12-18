@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T20:12:36.986888+00:00",
+  "last_checked_utc": "2026-12-18T20:22:20.987363+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2264,6 +2264,8 @@
     "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/AMFAM---2027-Summer-GenAI-ML-Intern_R39514",
     "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Consumer-Research-and-Insights-Intern-2027_R39474",
     "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Cybersecurity-Intern_R39591",
+    "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1",
+    "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1",
     "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Intern---Application-Billing-Center-Developer_R39407",
     "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Intern---Collaboration-and-Communication-Technology_R39525",
     "https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Internal-Data-and-Analytics-Intern---Summer-2027_R39401",
@@ -36710,7 +36712,9 @@
     "job:workday:amfam:consumer-research-and-insights-intern-2027_r39474",
     "job:workday:amfam:cybersecurity-intern_r39591",
     "job:workday:amfam:enterprise-data-intern_r39510",
+    "job:workday:amfam:enterprise-data-intern_r39510-1",
     "job:workday:amfam:enterprise-data-intern_r39527",
+    "job:workday:amfam:enterprise-data-intern_r39527-1",
     "job:workday:amfam:intern---application-billing-center-developer_r39407",
     "job:workday:amfam:intern---collaboration-and-communication-technology_r39525",
     "job:workday:amfam:intern---data-engineering_r39426",
