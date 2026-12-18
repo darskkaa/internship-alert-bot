@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true",
-    "company": "Air Space Intelligence",
-    "role": "Software Engineer Intern",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T20:12:08.631394+00:00"
-  },
-  {
     "apply_url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004",
     "company": "Corcept Therapeutics",
     "role": "Data Science & Engineering Intern - Market Planning & Operations",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T11:12:20.126948+00:00"
+  },
+  {
+    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Lodz/Intern-in-Dynamic-Systems--f-m-_JR10467152",
+    "company": "Airbus",
+    "role": "Intern in Dynamic Systems (f/m)",
+    "location": "Lodz",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T12:22:15.269559+00:00"
   }
 ]

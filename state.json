@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T11:52:28.571819+00:00",
+  "last_checked_utc": "2026-12-18T12:22:15.304932+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1758,6 +1758,7 @@
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Immenstaad-am-Bodensee/Internship--d-f-m--in-Payload-Data-Processing-for-space-borne-Instruments_JR10454324",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Immenstaad-am-Bodensee/Internship--d-f-m--within-Digital-Twin-Spacecraft-Engineer_JR10455665",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Immenstaad-am-Bodensee/Internship-in-Satellite-On-Board-Data-Handling--Integration-of-Data-Handling-Unit--d-f-m-_JR10454434",
+    "https://ag.wd3.myworkdayjobs.com/Airbus/job/Lodz/Intern-in-Dynamic-Systems--f-m-_JR10467152",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Lodz/Stress-Engineer-Intern--f-m-_JR10457752",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Manching/Intern-within-Propulsion-System-Integration--d-f-m-_JR10455632",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Manching/intern--d-f-m---AI-Driven-Aerodynamic-Simulations_JR10460263",
@@ -22488,6 +22489,7 @@
     "airbus intern backend developer",
     "airbus intern dfm aidriven aerodynamic simulations",
     "airbus intern frontend developer",
+    "airbus intern in dynamic systems fm",
     "airbus intern system integration developer",
     "airbus intern within propulsion system integration dfm",
     "airbus internship dfm electrical engineering and test",
@@ -36140,6 +36142,7 @@
     "job:workday:ag:intern--d-f-m---ai-driven-aerodynamic-simulations_jr10460263",
     "job:workday:ag:intern-backend-developer_jr10451110",
     "job:workday:ag:intern-frontend-developer_jr10451058",
+    "job:workday:ag:intern-in-dynamic-systems--f-m-_jr10467152",
     "job:workday:ag:intern-system-integration-developer_jr10451063",
     "job:workday:ag:intern-within-propulsion-system-integration--d-f-m-_jr10455632",
     "job:workday:ag:internship---flight-test-anomaly-report--raev--management-process_jr10452016",
