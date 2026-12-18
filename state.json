@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T05:32:12.856350+00:00",
+  "last_checked_utc": "2026-12-18T05:52:17.091201+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18650,6 +18650,7 @@
     "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Calgary/September-2027---Data-Enablement--Non-CPA----8-month-Co-op---Calgary_754211WD-1",
     "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD",
     "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Hanoi/Intern--Cybersecurity---Privacy-Services--Data-privacy-focus-_769911WD",
+    "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Makati/Risk-Services-Intern_778508WD",
     "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milano---Via-Monte-Rosa-91/AI-Adoption-Intern---Milano--DIG-_693282WD",
     "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Montreal/May-2027---Cloud--Data-and-AI---Summer-Intern---Montreal_753364WD",
     "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Nicosia/XMLNAME-2027-Summer-Internship-Programme--Nicosia---Limassol-_776838WD",
@@ -44071,6 +44072,7 @@
     "job:workday:pwc:risk---reg---technology---analytics-senior-associate-intern---summer-2027_765386wd",
     "job:workday:pwc:risk-assurance-intern_770351wd",
     "job:workday:pwc:risk-consulting---financial-services-senior-associate-intern---summer-2027_758896wd",
+    "job:workday:pwc:risk-services-intern_778508wd",
     "job:workday:pwc:sap-security-intern---brescia--ots-_777879wd",
     "job:workday:pwc:silicon-valley---tax-jd---intern---summer-2027_6122618eib-1",
     "job:workday:pwc:state-and-local-tax--salt----data-engineering---intern---summer-2027_756411wd",
@@ -50467,6 +50469,7 @@
     "pricewaterhousecoopers pwc risk assurance intern",
     "pricewaterhousecoopers pwc risk consulting financial services senior associate intern summer 2027",
     "pricewaterhousecoopers pwc risk reg technology analytics senior associate intern summer 2027",
+    "pricewaterhousecoopers pwc risk services intern",
     "pricewaterhousecoopers pwc sap security intern brescia ots",
     "pricewaterhousecoopers pwc silicon valley tax jd intern summer 2027",
     "pricewaterhousecoopers pwc state and local tax intern salt data engineering",

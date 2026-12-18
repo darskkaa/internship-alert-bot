@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2",
-    "company": "GE Aerospace",
-    "role": "R5041604 Data Science and AI Digital Technology Intern",
-    "location": "Queretaro",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T17:42:17.366247+00:00"
-  },
-  {
     "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Wolverhampton-GBR/Undergraduate-Engineering-Internships-2027---Wolverhampton_R-26-22081",
     "company": "Moog",
     "role": "Undergraduate Engineering Internships 2027 - Wolverhampton",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T05:02:28.619469+00:00"
+  },
+  {
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Makati/Risk-Services-Intern_778508WD",
+    "company": "PricewaterhouseCoopers (PwC)",
+    "role": "Risk Services Intern",
+    "location": "Makati",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T05:52:17.060622+00:00"
   }
 ]
