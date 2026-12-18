@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:22:22.012495+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/olsson/jobs/5511437008",
-    "company": "Olsson",
-    "role": "Civil Engineering Internship - Rail Traffic",
-    "location": "Irvine, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:32:21.864606+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e",
-    "company": "Lands' End",
-    "role": "Master's Level Intern - Data Science & AI",
-    "location": "Dodgeville, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:42:22.089426+00:00"
-  },
-  {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
-    "company": "Microsoft",
-    "role": "Applied Scientist Intern - Robust Multi-Person Detection",
-    "location": "Cambridge, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:42:22.089426+00:00"
-  },
-  {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
-    "company": "Microsoft",
-    "role": "Applied Scientist Intern - Spoken-Language Text Generation",
-    "location": "Cambridge, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:42:22.089426+00:00"
-  },
-  {
-    "apply_url": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMinnesotaMankato-MN/Electrical-Engineering-Intern_R0018875",
-    "company": "Nidec",
-    "role": "Electrical Engineering Intern",
-    "location": "North America/USA/Minnesota/Mankato, MN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T17:02:22.319944+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Mechanical-or-Facilities-Engineering-Intern--Commerce-CA_R10264189",
     "company": "Northrop Grumman",
     "role": "2027 Mechanical or Facilities Engineering Intern- Commerce CA",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T02:02:19.524247+00:00"
+  },
+  {
+    "apply_url": "https://explore.jobs.netflix.net/careers/job/790320138886",
+    "company": "Netflix",
+    "role": "Video Algorithms & Media Systems Intern",
+    "location": "LA, Los Gatos, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T03:12:16.604825+00:00"
+  },
+  {
+    "apply_url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155",
+    "company": "The State Bar of California",
+    "role": "Tech Internship - Office of Chief Trial Counsel",
+    "location": "LA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T03:12:16.604825+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/293401",
+    "company": "Tesla",
+    "role": "Software Engineer Intern - Module Infrastructure, Terafab",
+    "location": "Austin, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T03:12:16.604825+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/293227",
+    "company": "Tesla",
+    "role": "Software Engineer Intern - Cell Data Engineering",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T03:12:16.604825+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/292512",
+    "company": "Tesla",
+    "role": "Mobile Applications Intern - Automated Diagnostics",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T03:12:16.604825+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false",
+    "company": "Barracuda Networks",
+    "role": "Marketing Data Intern",
+    "location": "Campbell, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T03:12:16.604825+00:00"
   }
 ]
