@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814",
-    "company": "Micron Technology",
-    "role": "Intern - HIG PSE Component Validation",
-    "location": "Boise, ID - Main Site",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T20:32:05.703685+00:00"
-  },
-  {
     "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149",
     "company": "CACI",
     "role": "Application Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T13:02:15.255060+00:00"
+  },
+  {
+    "apply_url": "https://slihrms.wd3.myworkdayjobs.com/careers/job/SG50-Cuscaden-RoadHPL-House/Engineering-Intern_R-173878",
+    "company": "AtkinsR\u00e9alis",
+    "role": "Engineering Intern",
+    "location": "SG.50 Cuscaden Road.HPL House",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T14:52:19.226152+00:00"
   }
 ]
