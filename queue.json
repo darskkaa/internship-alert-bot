@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T23:12:09.848464+00:00"
-  },
-  {
     "apply_url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713",
     "company": "QTS",
     "role": "Summer 2027 Internship: Associate Product Owner",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T17:22:25.516721+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009",
+    "company": "Pacific Fusion",
+    "role": "Summer 2027 Pulsed Power Engineering Internship",
+    "location": "Los Lunas, NM",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T17:32:18.517829+00:00"
   }
 ]
