@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615",
-    "company": "Marvell",
-    "role": "Technical Sales Intern - Account Management",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:12:23.546832+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Systems-Development---Systems-Engineer_202611-130726-1",
-    "company": "Roche",
-    "role": "2027 Summer Intern - Systems Development / Systems Engineer",
-    "location": "Pleasanton",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:12:23.546832+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Software-Engineering-Intern---12-Months_202612-131429",
-    "company": "Roche",
-    "role": "Internship in Software Engineering (in Basel for 9-12 months)",
-    "location": "Basel",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:12:23.546832+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530",
     "company": "Renesas Electronics",
     "role": "Embedded Electronics Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T01:12:15.745347+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer--Contamination-Control_J-00360687",
+    "company": "ASML",
+    "role": "Internship - Production Engineer: Contamination Control",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T01:32:21.665154+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---EXE-Factory-Quality-Engineer_J-00360923",
+    "company": "ASML",
+    "role": "Internship - EXE Factory Quality Engineer",
+    "location": "Wilton, CT, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T01:32:21.665154+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
+    "company": "Pika",
+    "role": "Growth Analytics Intern, Applied AI",
+    "location": "Palo Alto HQ",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T01:32:21.665154+00:00"
   }
 ]
