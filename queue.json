@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Wolverhampton-GBR/Undergraduate-Engineering-Internships-2027---Wolverhampton_R-26-22081",
-    "company": "Moog",
-    "role": "Undergraduate Engineering Internships 2027 - Wolverhampton",
-    "location": "Wolverhampton, GBR",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T18:02:16.722435+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007",
-    "company": "Clarity Innovations",
-    "role": "VR/RE Engineer Intern",
-    "location": "Herndon, VA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T18:22:15.443008+00:00"
-  },
-  {
-    "apply_url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-ALVA-Summer-2027-Engineering-Internship-Program--Paid-_JR2026531081",
-    "company": "The Boeing Company",
-    "role": "Boeing ALVA Summer 2027 Engineering Internship Program (Paid)",
-    "location": "5 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T18:32:17.848842+00:00"
-  },
-  {
     "apply_url": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1",
     "company": "Daimler Truck",
     "role": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T05:52:17.060622+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833",
+    "company": "Northrop Grumman",
+    "role": "2027 H/W Electronics Engineering Intern \u2013 Buffalo NY",
+    "location": "United States-New York-Buffalo",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T07:02:16.465389+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765",
+    "company": "Northrop Grumman",
+    "role": "2027 S/W Embedded Engineering Intern \u2013 Buffalo NY",
+    "location": "United States-New York-Buffalo",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T07:02:16.465389+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-Systems-Engineering-Intern---Buffalo-NY_R10264797",
+    "company": "Northrop Grumman",
+    "role": "2027 Systems Engineering Intern \u2013 Buffalo NY",
+    "location": "United States-New York-Buffalo",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T07:02:16.465389+00:00"
   }
 ]
