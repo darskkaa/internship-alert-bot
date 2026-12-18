@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Woodland-Hills/XMLNAME-2027-Mechanical-Engineer-Intern---Woodland-Hills-CA_R10249483",
-    "company": "Northrop Grumman",
-    "role": "2027 Mechanical Engineer Intern \u2013 Woodland Hills CA",
-    "location": "United States-California-Woodland Hills",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T22:52:19.650173+00:00"
-  },
-  {
-    "apply_url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Manchester-PA/Intern--Automation-Maintenance-Technician_R8790",
-    "company": "Symbotic",
-    "role": "Intern- Automation Maintenance Technician",
-    "location": "USA Manchester, PA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T22:52:19.650173+00:00"
-  },
-  {
     "apply_url": "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310299",
     "company": "Michael Baker International",
     "role": "Civil Engineering Intern, Water/Wastewater",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T16:22:12.907048+00:00"
+  },
+  {
+    "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+    "company": "Boston Dynamics",
+    "role": "Software Intern - Multiple Teams",
+    "location": "Waltham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T16:42:09.962943+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false",
+    "company": "Medical Associates Clinic & Health Plans",
+    "role": "IT AI Development Intern",
+    "location": "Dubuque, IA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T16:42:09.962943+00:00"
   }
 ]
