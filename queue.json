@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1",
-    "company": "Intel",
-    "role": "Graduate Technical Intern - Foundry Construction Engineering",
-    "location": "US, Arizona, Phoenix",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T22:42:07.482381+00:00"
-  },
-  {
     "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044",
     "company": "Intel",
     "role": "Agentic AI - Data Science & Analytics (Graduate Intern)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T15:42:12.716402+00:00"
+  },
+  {
+    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1",
+    "company": "Johnson Controls",
+    "role": "BEST Sales Intern - Security Systems",
+    "location": "Linthicum-Maryland-United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T16:02:38.541547+00:00"
   }
 ]
