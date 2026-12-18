@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Gen-AI---Knowledge-Systems-Intern--Lab-Digitalization-_202612-132355",
-    "company": "Roche",
-    "role": "Gen AI & Knowledge Systems Intern (Lab Digitalization)",
-    "location": "Petaling Jaya",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T13:32:15.905914+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000167447249",
-    "company": "AECOM",
-    "role": "Water Engineering Intern",
-    "location": "Calgary, AB, Canada",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T14:42:12.770412+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821",
-    "company": "Nokia",
-    "role": "Nokia Bell Labs Thermal Research Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T14:52:18.039881+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879",
-    "company": "Nokia",
-    "role": "Nokia Bell Labs RFIC Research Co-op",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T14:52:18.039881+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000167449799",
     "company": "AECOM",
     "role": "Traffic Engineer Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T20:12:36.956074+00:00"
+  },
+  {
+    "apply_url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006",
+    "company": "Kontoor Brands",
+    "role": "Data & Analytics Intern - Analytics & Data Governance",
+    "location": "Greensboro, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T20:42:20.381045+00:00"
+  },
+  {
+    "apply_url": "https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790",
+    "company": "Aggreko",
+    "role": "Software Engineer Intern",
+    "location": "Glasgow, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T20:42:20.381045+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773",
+    "company": "Marvell",
+    "role": "Analog Layout Intern Co-op",
+    "location": "Vancouver, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T20:42:20.381045+00:00"
+  },
+  {
+    "apply_url": "https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors",
+    "company": "Corning",
+    "role": "Software Engineer Intern",
+    "location": "Fairport, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T20:42:20.381045+00:00"
   }
 ]
