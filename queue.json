@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Industrial-Engineer---Supply-Chain_J-00359463",
-    "company": "ASML",
-    "role": "Internship - Industrial Engineer / Supply Chain",
-    "location": "San Diego, CA, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T01:52:11.551397+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Bulk-Grid-Monitoring-and-Dynamic-Security-Assessment_R14673",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate Year Round Intern : Bulk Grid Monitoring and Dynamic Security Assessment",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T02:12:14.881912+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern----Agentic-SI-for-Power-System-EMT-Modeling-and-Simulations_R14674",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate Year Round Intern  - Agentic SI for Power System EMT Modeling and Simulations",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T02:12:14.881912+00:00"
-  },
-  {
     "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Value-and-Implementation-Outcomes-Research-Oncology---Co-op_R426937",
     "company": "Merck",
     "role": "2027 Future Talent Program - Value and Implementation Outcomes Research Oncology - Co-op",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T18:32:35.353069+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108",
+    "company": "Marvell",
+    "role": "Design Verification Intern - BS/MS - 2027",
+    "location": "Ottawa, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:42:17.881302+00:00"
+  },
+  {
+    "apply_url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/CORP-Evansville-Head-Division-Office-IN/Product-Development-Engineering-Intern---Summer_REQ_99851-2",
+    "company": "Amcor",
+    "role": "Product Development Engineering Intern - Summer",
+    "location": "CORP Evansville Head Division Office IN\u00a0",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:42:17.881302+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+    "company": "Tanium",
+    "role": "AI Data Scientist Intern - Summer 2027",
+    "location": "Durham, NC (Hybrid); Emeryville, CA (Hybrid)",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:42:17.881302+00:00"
   }
 ]
