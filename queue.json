@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2",
-    "company": "GE Vernova",
-    "role": "Product Management Leadership Program - Summer Internship",
-    "location": "Schenectady",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T16:22:22.012495+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986",
     "company": "Genentech",
     "role": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T01:42:16.637533+00:00"
+  },
+  {
+    "apply_url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119",
+    "company": "Hitachi",
+    "role": "Robotics Intern",
+    "location": "Novi, Michigan, United States",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T02:02:19.524247+00:00"
   }
 ]
