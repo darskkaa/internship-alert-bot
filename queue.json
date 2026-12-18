@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1",
-    "company": "Daimler Truck",
-    "role": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
-    "location": "Portland, OR US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T18:42:08.716893+00:00"
-  },
-  {
     "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Intern-System-Support_R260034112",
     "company": "Bank of Montreal",
     "role": "Intern System Support",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T07:02:16.465389+00:00"
+  },
+  {
+    "apply_url": "https://explore.jobs.netflix.net/careers/job/790320171999",
+    "company": "Netflix",
+    "role": "Internet Measurement Research Intern - Openconnect Edge & Traffic Control",
+    "location": "LA, Los Gatos, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T10:12:19.818167+00:00"
   }
 ]
