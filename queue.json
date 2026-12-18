@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
-    "company": "T-Mobile",
-    "role": "AI Product Innovation Intern",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T16:12:16.747298+00:00"
-  },
-  {
     "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160",
     "company": "TD Bank",
     "role": "Technology Industry Placement Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": true,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T22:22:13.260828+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939",
+    "company": "OpusClip",
+    "role": "Product Manager Intern",
+    "location": "Mountain View",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T22:52:08.242850+00:00"
   }
 ]
