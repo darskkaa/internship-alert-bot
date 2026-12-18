@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T19:12:19.016424+00:00",
+  "last_checked_utc": "2026-12-18T19:22:09.523177+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17005,6 +17005,7 @@
     "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379",
     "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Memory-Systems-Architecture---AI_JR112524",
     "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR115209",
+    "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703",
     "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Segment-Marketing-Data-Analyst_JR116851",
     "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763",
     "https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/Effingham-IL/Intern---AI-Solutions-Engineer_JR1461",
@@ -42703,6 +42704,7 @@
     "job:workday:micron:intern---ssd-firmware---cicd_jr114542",
     "job:workday:micron:intern---ssd-firmware_jr115209",
     "job:workday:micron:intern---ssd-firmware_jr115210",
+    "job:workday:micron:intern---ssd-firmware_jr120703",
     "job:workday:micron:intern---ssd-hardware-engineering_jr114232",
     "job:workday:micron:intern---system-engineer--hbm_jr113469",
     "job:workday:micron:intern---technical-customer-management--ai_jr109454",
