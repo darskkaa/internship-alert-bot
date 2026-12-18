@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
-    "company": "PricewaterhouseCoopers (PwC)",
-    "role": "May 2027 - Tax Technology Enabled Delivery (Non-CPA) - 4 month Co-op - Toronto",
-    "location": "Toronto",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T17:22:18.913449+00:00"
-  },
-  {
     "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140",
     "company": "Johnson Controls",
     "role": "Air Handling Product Management & Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T03:42:20.669209+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern-in-AI-for-Genomics-and-Drug-Safety--Basel--10-12-Months-_202612-132275",
+    "company": "Roche",
+    "role": "Intern in AI for Genomics and Drug Safety (Basel, 10-12 Months)",
+    "location": "Basel",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T04:02:13.480146+00:00"
   }
 ]
