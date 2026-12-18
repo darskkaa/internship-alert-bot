@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937",
-    "company": "Cantor Fitzgerald",
-    "role": "UK Technology Intern - FMX",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T16:12:16.747298+00:00"
-  },
-  {
     "apply_url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
     "company": "CareSource",
     "role": "AI Healthcare Operations Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T23:02:20.917671+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
+    "company": "Evolve Technology",
+    "role": "Front-End Software Engineer Intern",
+    "location": "Waltham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T23:12:11.358434+00:00"
   }
 ]
