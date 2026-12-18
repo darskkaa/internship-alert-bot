@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874",
-    "company": "BorgWarner",
-    "role": "Engineering Intern - Powdered Metal Manfacturing",
-    "location": "Livonia - Michigan - USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T23:52:09.895409+00:00"
-  },
-  {
     "apply_url": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Mt-Sterling/EHS-Internship---EHS-Risk-Mgt---Compliance-Support-for-Lexington-Operations_REQ-11231",
     "company": "Neogen",
     "role": "EHS Internship - EHS Risk Mgt. & Compliance Support for Lexington Operations",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T17:42:18.106645+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/McWaneInc/3743990017540716",
+    "company": "McWane",
+    "role": "Kennedy Valve- Engineering Intern",
+    "location": "Elmira, NY, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:02:16.829443+00:00"
   }
 ]
