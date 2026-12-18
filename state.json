@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T19:22:09.523177+00:00",
+  "last_checked_utc": "2026-12-18T19:32:15.305302+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17144,6 +17144,7 @@
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-20429",
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-20430",
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-21581-1",
+    "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-21961",
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-22115",
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Project-Engineering_R-26-21724",
     "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Software-Engineering_R-26-18885-1",
@@ -42870,6 +42871,7 @@
     "job:workday:moog:intern--product-engineering_r-26-20430",
     "job:workday:moog:intern--product-engineering_r-26-21581-1",
     "job:workday:moog:intern--product-engineering_r-26-21684-1",
+    "job:workday:moog:intern--product-engineering_r-26-21961",
     "job:workday:moog:intern--product-engineering_r-26-22115",
     "job:workday:moog:intern--project-engineering_r-26-21724",
     "job:workday:moog:intern--quality-engineering_r-26-19822",
@@ -49155,6 +49157,7 @@
     "nokia bell labs machine learning ai intern",
     "nokia bell labs platform asic research intern",
     "nokia bell labs radio systems 6g intern",
+    "nokia bell labs rfic research coop",
     "nokia customer engineering coop",
     "nokia data analytics ai coop",
     "nokia deepfield software engineer coop",
