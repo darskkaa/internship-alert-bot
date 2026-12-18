@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
-    "company": "NVIDIA",
-    "role": "Applied Physics ML Research Intern - Summer 2027",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T00:42:13.797229+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply",
-    "company": "Empire State Realty Trust",
-    "role": "AI Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T00:42:13.797229+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
-    "company": "WPS Health Solutions",
-    "role": "Data Analyst Intern",
-    "location": "Madison, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T00:42:13.797229+00:00"
-  },
-  {
     "apply_url": "https://liveoakbancshares.wd1.myworkdayjobs.com/Live_Oak/job/Wilmington-NC/Intern---Exercise-Science---Training_R-002746",
     "company": "Live Oak Bank",
     "role": "Intern - Exercise Science & Training",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T18:12:15.664622+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Enabling-Science-_202612-132472",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Enabling Science",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:22:22.794880+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+    "company": "GoFundMe",
+    "role": "Infrastructure Security Intern (2027)",
+    "location": "San Francisco, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:22:22.794880+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8494675",
+    "company": "Braze",
+    "role": "Application Security Intern",
+    "location": "New York City",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T18:22:22.794880+00:00"
   }
 ]
