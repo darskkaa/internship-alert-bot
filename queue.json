@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Mechanical-or-Facilities-Engineering-Intern--Commerce-CA_R10264189",
-    "company": "Northrop Grumman",
-    "role": "2027 Mechanical or Facilities Engineering Intern- Commerce CA",
-    "location": "United States-California-Commerce",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T17:12:23.070648+00:00"
-  },
-  {
-    "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859",
-    "company": "Samsung",
-    "role": "Product Management Intern",
-    "location": "6625 Excellence Way, Plano, TX, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T17:22:18.913449+00:00"
-  },
-  {
     "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
     "company": "PricewaterhouseCoopers (PwC)",
     "role": "May 2027 - Tax Technology Enabled Delivery (Non-CPA) - 4 month Co-op - Toronto",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T03:12:16.604825+00:00"
+  },
+  {
+    "apply_url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
+    "company": "Lux Aeterna",
+    "role": "Software Engineer Intern - Ground & Operations",
+    "location": "Denver, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T03:42:20.669209+00:00"
+  },
+  {
+    "apply_url": "https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer",
+    "company": "Lux Aeterna",
+    "role": "Electrical Engineer Intern",
+    "location": "Denver, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T03:42:20.669209+00:00"
   }
 ]
