@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291",
-    "company": "onsemi",
-    "role": "Summer 2027 - Device and Layout Engineering Intern",
-    "location": "Scottsdale, AZ, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-15T20:42:17.059768+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/293013",
     "company": "Tesla",
     "role": "Software Engineer Intern - SI Infrastructure",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-18T15:02:39.258711+00:00"
+  },
+  {
+    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283",
+    "company": "CACI",
+    "role": "Cyber Engineering Intern - Summer 2027",
+    "location": "Aberdeen Proving Ground, MD, US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-18T15:32:20.463698+00:00"
   }
 ]
