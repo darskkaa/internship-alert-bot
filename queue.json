@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600",
-    "company": "CrowdStrike",
-    "role": "Marketing and Analytics Launch Intern",
-    "location": "Redmond, WA, Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:12:19.158817+00:00"
-  },
-  {
     "apply_url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
     "company": "Royal Bank of Canada",
     "role": "Data Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-19T06:20:17.393187+00:00"
+  },
+  {
+    "apply_url": "https://thales.wd3.myworkdayjobs.com/Careers/job/MAKATI/Product-Support-Engineer-Intern_R0350309",
+    "company": "Thales",
+    "role": "Product Support Engineer Intern",
+    "location": "MAKATI",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T06:32:15.418721+00:00"
   }
 ]
