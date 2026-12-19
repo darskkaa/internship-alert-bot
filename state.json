@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-19T05:02:08.837971+00:00",
+  "last_checked_utc": "2026-12-19T06:20:17.434128+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20884,6 +20884,7 @@
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Geospatial-Product-Engineering-Intern_R58213",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Navigation---Machine-Learning-Engineering-Intern--16-Months-_R57980",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Software-Engineering-Intern_R57963",
+    "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/AI-Developer-Intern_R58194",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/People-Development-AI---Digital-Learning-Intern_R57819",
@@ -46161,6 +46162,7 @@
     "job:workday:trimble:geospatial-product-engineering-intern_r58213",
     "job:workday:trimble:hardware-software-test-engineer-intern_r58763",
     "job:workday:trimble:hardware-software-testing-intern_r57677-1",
+    "job:workday:trimble:intern-undergraduate---non-technical_r58224",
     "job:workday:trimble:mechanical-engineering-co-op_r57910",
     "job:workday:trimble:mechanical-engineering-intern_r58158",
     "job:workday:trimble:navigation---machine-learning-engineering-intern--16-months-_r57980",
@@ -55180,6 +55182,7 @@
     "trimble software engineering intern",
     "trimble software product manager intern",
     "trimble software testing engineer intern",
+    "trimble technical support intern",
     "trimble workplace experience data and automation intern",
     "trinity life sciences data science intern",
     "trinzic defense intel computer science intern",
