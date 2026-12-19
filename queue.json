@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761",
-    "company": "Alexion",
-    "role": "Statistical Programming Intern",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:12:19.158817+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718",
     "company": "Roche",
     "role": "Digital Pathology Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-19T01:02:10.066795+00:00"
+  },
+  {
+    "apply_url": "https://www.revmed.com/careers-list/?gh_jid=8238215003",
+    "company": "Revolution Medicines",
+    "role": "R&D Information Operations Intern - Research Informatics",
+    "location": "Redwood City, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T03:12:13.136075+00:00"
   }
 ]
