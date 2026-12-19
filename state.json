@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-19T06:32:15.454010+00:00",
+  "last_checked_utc": "2026-12-19T09:52:22.158462+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2375,6 +2375,7 @@
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R265319-1",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1",
+    "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/Mechanical-Engineering-Intern_R267571",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/AI-ML-Engineer-Intern_R265579",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Algorithm-Development-Engineer-Intern_R265306-1",
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Analog-Design-Engineer-Intern_R265297",
@@ -23328,6 +23329,7 @@
     "analog devices manufacturing engineer intern",
     "analog devices manufacturing test engineering intern",
     "analog devices mechanical engineer advanced robotics intern",
+    "analog devices mechanical engineering intern",
     "analog devices mechatronics engineering intern",
     "analog devices mixed signal engineer intern",
     "analog devices process development engineering intern",
@@ -36933,6 +36935,7 @@
     "job:workday:analogdevices:manufacturing-engineer-intern_r265301",
     "job:workday:analogdevices:manufacturing-test-engineering-intern_r269924",
     "job:workday:analogdevices:mechanical-engineer---advanced-robotics-intern_r268505",
+    "job:workday:analogdevices:mechanical-engineering-intern_r267571",
     "job:workday:analogdevices:mechatronics-engineering-intern_r268831",
     "job:workday:analogdevices:mixed-signal-engineer-intern_r265299",
     "job:workday:analogdevices:process-development-engineering-intern_r269925",
