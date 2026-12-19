@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651",
-    "company": "Jabil",
-    "role": "Automation Engineer (MDC) Intern",
-    "location": "Clinton, MA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:02:22.911497+00:00"
-  },
-  {
     "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761",
     "company": "Alexion",
     "role": "Statistical Programming Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-19T00:42:11.320905+00:00"
+  },
+  {
+    "apply_url": "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287",
+    "company": "Generac",
+    "role": "Intern IT - Desk Support",
+    "location": "Waukesha, WI - USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T01:02:10.066795+00:00"
   }
 ]

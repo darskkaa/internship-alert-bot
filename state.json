@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-19T00:42:11.356488+00:00",
+  "last_checked_utc": "2026-12-19T01:02:10.091870+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7691,6 +7691,7 @@
     "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17736",
     "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-Engineering_JR16473",
     "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-Engineering_JR17282",
+    "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287",
     "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Mechanical-Engineering-Intern---Summer-2027_JR16957",
     "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Mechanical-Engineering-Intern---Transfer-Switch---Summer-2027_JR17048",
     "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/XMLNAME-2027-Summer-Intern-Digital-Manufacturing-Engineering_JR16255",
@@ -28187,6 +28188,7 @@
     "generac intern engineering",
     "generac intern firmware engineering",
     "generac intern hardware",
+    "generac intern it desk support",
     "generac mechanical design engineering intern",
     "generac mechanical engineering intern summer 2027",
     "generac mechanical engineering intern transfer switch summer 2027",
@@ -39612,6 +39614,7 @@
     "job:workday:generac:intern-engineering_jr17287",
     "job:workday:generac:intern-engineering_jr18960",
     "job:workday:generac:intern-hardware_jr17325",
+    "job:workday:generac:intern-it---desk-support_jr19287",
     "job:workday:generac:mechanical-design-engineering-intern_jr14679",
     "job:workday:generac:mechanical-engineering-intern---summer-2027_jr16957",
     "job:workday:generac:mechanical-engineering-intern---transfer-switch---summer-2027_jr17048",
