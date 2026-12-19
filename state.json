@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-19T03:12:13.170094+00:00",
+  "last_checked_utc": "2026-12-19T03:32:18.129179+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19946,6 +19946,7 @@
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Canada---Markham/Engineering-Intern_2026-24630",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Electrical-Engineering-Intern_2026-23433",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Electrical-Engineering-Intern_2026-24188",
+    "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Engineering-Intern_2026-26075-1",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Florida---Wesley-Chapel/Electrical-Engineering-Intern_2026-22684",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Electrical-Engineering-Intern---Automation_2026-22932",
     "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Electrical-Engineering-Intern_2026-22931-1",
@@ -45358,6 +45359,7 @@
     "job:workday:selinc:engineering-intern_2026-24373-1",
     "job:workday:selinc:engineering-intern_2026-24630",
     "job:workday:selinc:engineering-intern_2026-24655",
+    "job:workday:selinc:engineering-intern_2026-26075-1",
     "job:workday:selinc:hardware-engineering-intern_2026-23159",
     "job:workday:selinc:it-technician-intern_2026-25247",
     "job:workday:selinc:mechanical-engineering-intern_2026-23436",
