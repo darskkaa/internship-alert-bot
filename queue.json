@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
-    "company": "The Wonderful Company",
-    "role": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
-    "location": "Shafter, CA, LA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:12:19.158817+00:00"
-  },
-  {
     "apply_url": "https://lifeattiktok.com/search/7670281449669790005",
     "company": "TikTok",
     "role": "Software Engineer Intern - Video-on-Demand Algorithm",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-19T11:52:13.531059+00:00"
+  },
+  {
+    "apply_url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Strategy-and-Risk-Intern_R-0000034090",
+    "company": "The Federal Reserve System",
+    "role": "2027 Summer Internship Program - Strategy and Risk Intern",
+    "location": "Atlanta, GA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T14:42:24.444961+00:00"
   }
 ]
