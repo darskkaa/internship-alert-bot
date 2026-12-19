@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
-    "company": "Nightwing Intelligence Solutions",
-    "role": "Software Developer Intern/Co-op",
-    "location": "Huntsville, AL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T19:42:09.207648+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - AI Biology & Translation",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T19:42:09.207648+00:00"
-  },
-  {
-    "apply_url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors",
-    "company": "Amtrak",
-    "role": "System Engineer Intern",
-    "location": "Wilmington, DE",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T19:42:09.207648+00:00"
-  },
-  {
-    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
-    "company": "Salesforce",
-    "role": "Finance Intern - Finance Operations Associate",
-    "location": "Indianapolis, IN, Atlanta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T19:42:09.207648+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20028",
-    "company": "Synopsys",
-    "role": "R&D Engineering Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T19:42:09.207648+00:00"
-  },
-  {
     "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651",
     "company": "Jabil",
     "role": "Automation Engineer (MDC) Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-19T00:12:44.190519+00:00"
+  },
+  {
+    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
+    "company": "Santander",
+    "role": "Digital Product Management & Transformation Intern",
+    "location": "Miami, FL, NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T00:42:11.320905+00:00"
+  },
+  {
+    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833",
+    "company": "Santander",
+    "role": "Data & Analytics Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T00:42:11.320905+00:00"
+  },
+  {
+    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+    "company": "Rubrik",
+    "role": "Software Engineer Intern - Summer 2027",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T00:42:11.320905+00:00"
+  },
+  {
+    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
+    "company": "Rubrik",
+    "role": "Product Management Intern - Identity Resilience",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T00:42:11.320905+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003",
+    "company": "Forward Networks",
+    "role": "UI Engineer Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T00:42:11.320905+00:00"
   }
 ]
