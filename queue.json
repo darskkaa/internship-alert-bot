@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
-    "company": "Royal Bank of Canada",
-    "role": "Technical Systems Analyst Co-op - Technology & Operations",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:12:19.158817+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
     "company": "The Wonderful Company",
     "role": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-19T10:42:14.975381+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+    "company": "Exowatt",
+    "role": "Physical Systems & AI Spring Intern (Austin)",
+    "location": "Austin, TX",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-19T11:52:13.531059+00:00"
   }
 ]
