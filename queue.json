@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://lifeattiktok.com/search/7670281449669790005",
-    "company": "TikTok",
-    "role": "Software Engineer Intern - Video-on-Demand Algorithm",
-    "location": "San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:12:19.158817+00:00"
-  },
-  {
     "apply_url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
     "company": "Port Authority NY NJ",
     "role": "Summer Intern - Data Analytics & Digital Products",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-19T14:42:24.444961+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005",
+    "company": "The New York Times",
+    "role": "Cybersecurity Intern",
+    "location": "New York, NY",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-20T05:12:23.410048+00:00"
   }
 ]
