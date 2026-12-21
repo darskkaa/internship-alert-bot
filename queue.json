@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CR---Alajuela-Coyol/Intern-Industrial-Engineering--Coyol-_R92366",
-    "company": "Smith+Nephew",
-    "role": "Intern Industrial Engineering (Coyol)",
-    "location": "CR - Alajuela, Coyol",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T21:22:06.620034+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/RedBull/744000167524309",
-    "company": "Red Bull",
-    "role": "2027 Internship, Summer - Data Analytics & CRM",
-    "location": "Harrison, NJ, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T21:22:06.620034+00:00"
-  },
-  {
-    "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
-    "company": "Anduril",
-    "role": "2027 Software Engineer Intern - Connected Warfare",
-    "location": "Washington, District of Columbia, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T21:22:06.620034+00:00"
-  },
-  {
-    "apply_url": "https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/EHS-Internship---EHS-Risk-Mgt---Compliance-Support_REQ-11226",
-    "company": "Neogen",
-    "role": "EHS Internship - EHS Risk Mgt. & Compliance Support",
-    "location": "Lansing, MI",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T21:42:12.838935+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab",
-    "company": "Toyota Research Institute",
-    "role": "Robotics Intern, Interactive Robot Policy Learning",
-    "location": "Cambridge, MA",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T21:42:12.838935+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Clearwater/GE-Vernova-Manufacturing-Engineer-Intern---Summer-2027_R5059246-2",
-    "company": "GE Vernova",
-    "role": "GE Vernova Manufacturing Engineer Intern - Summer 2027",
-    "location": "Clearwater",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T21:52:16.324958+00:00"
-  },
-  {
     "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376",
     "company": "Airbus",
     "role": "Short-term Internship - Support & Services Data Analyst",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T16:02:33.425303+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404",
+    "company": "Royal Bank of Canada",
+    "role": "Quantitative Risk Intern - Group Risk Management",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T16:12:42.938237+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101384",
+    "company": "WSP",
+    "role": "Intern, Civil Engineering - Summer 2027 - 4 Months",
+    "location": "Thornhill, ON, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T16:12:42.938237+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006",
+    "company": "SharkNinja",
+    "role": "Product Development Intern",
+    "location": "Needham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T16:12:42.938237+00:00"
+  },
+  {
+    "apply_url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
+    "company": "Motional",
+    "role": "Research Engineering Intern - Behaviors",
+    "location": "Boston, MA, Pittsburgh, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T16:12:42.938237+00:00"
+  },
+  {
+    "apply_url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+    "company": "Motional",
+    "role": "Engineer Intern - Infrastructure, Data Foundry",
+    "location": "Pittsburgh, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T16:12:42.938237+00:00"
+  },
+  {
+    "apply_url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors",
+    "company": "Paccar",
+    "role": "Pricing & Sales Analytics Intern",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T16:12:42.938237+00:00"
   }
 ]
