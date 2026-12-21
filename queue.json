@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
-    "company": "TerraPower",
-    "role": "AI Developer Intern",
-    "location": "Bellevue, WA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T22:42:09.605532+00:00"
-  },
-  {
     "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/Engineering-Intern_J2472167",
     "company": "Jabil",
     "role": "Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T16:42:33.758141+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Real-World-Data-Insights--6-months-in-Basel-_202612-132421",
+    "company": "Roche",
+    "role": "Internship in Real World Data Insights (6 months in Basel)",
+    "location": "Basel",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T17:02:32.031401+00:00"
   }
 ]
