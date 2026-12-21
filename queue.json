@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
-    "company": "Handshake",
-    "role": "Software Engineer Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
-    "apply_url": "https://jobs.apple.com/en-us/details/200700423",
-    "company": "Apple",
-    "role": "AIML Resident - Proactive AI",
-    "location": "Cupertino, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
-    "apply_url": "https://jobs.apple.com/en-us/details/200700419",
-    "company": "Apple",
-    "role": "AIML Resident - Applied Sensing & Health",
-    "location": "Cupertino, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
-    "apply_url": "https://jobs.apple.com/en-us/details/200700397",
-    "company": "Apple",
-    "role": "AI/ML Resident - Human Centered Machine Learning",
-    "location": "Pittsburgh, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
-    "apply_url": "https://jobs.apple.com/en-us/details/200700448",
-    "company": "Apple",
-    "role": "AI/ML Resident - Multimodal Intelligence",
-    "location": "Cupertino, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
-    "apply_url": "https://jobs.apple.com/en-us/details/200700404",
-    "company": "Apple",
-    "role": "AIML Resident - Audio Algorithms",
-    "location": "Cambridge, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
-    "apply_url": "https://jobs.apple.com/en-us/details/200700015",
-    "company": "Apple",
-    "role": "AI/ML Resident - Machine Intelligence Neural Design",
-    "location": "Cupertino, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
     "apply_url": "https://jobs.apple.com/en-us/details/200700440",
     "company": "Apple",
     "role": "AIML Resident - Cellular Software AIML",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T20:22:15.884435+00:00"
+  },
+  {
+    "apply_url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025",
+    "company": "GEICO",
+    "role": "AI Applied Research & Machine Learning Intern",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:42:11.866261+00:00"
+  },
+  {
+    "apply_url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
+    "company": "Callaway Golf",
+    "role": "Artificial Intelligence Intern",
+    "location": "Carlsbad, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:42:11.866261+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582",
+    "company": "Royal Bank of Canada",
+    "role": "Credit Modeling & Methodology Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:42:11.866261+00:00"
+  },
+  {
+    "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+    "company": "T-Mobile",
+    "role": "Product Manager Intern - AI Consumer Services",
+    "location": "Bellevue, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:42:11.866261+00:00"
+  },
+  {
+    "apply_url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Psychiatry-Research-Operations-Co-op_RQ4090452",
+    "company": "Mass General Brigham",
+    "role": "Psychiatry Research Operations Co-op",
+    "location": "Boston-MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:42:11.866261+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Business & Data Analytics Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:42:11.866261+00:00"
+  },
+  {
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
+    "company": "Microsoft",
+    "role": "Research Intern - Algorithms for Inference Acceleration",
+    "location": "United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:42:11.866261+00:00"
   }
 ]
