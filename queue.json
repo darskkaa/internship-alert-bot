@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Lab-Research---Early-Development_202612-132334-1",
-    "company": "Roche",
-    "role": "2027 Summer Intern - Molecular Lab Research & Early Development",
-    "location": "Pleasanton",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:32:15.570225+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009",
-    "company": "National Life",
-    "role": "Actuarial Systems Intern - Summer 2027",
-    "location": "Addison, TX; Montpelier, VT",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:32:15.570225+00:00"
-  },
-  {
     "apply_url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
     "company": "Barracuda Networks",
     "role": "Data Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T07:22:26.971484+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true",
+    "company": "SPAICE Technology",
+    "role": "Computer Vision Intern",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T11:42:17.903248+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/VusionGroupSA/744000168213263",
+    "company": "Vusion",
+    "role": "Solution Engineer (Intern)",
+    "location": "Alcobendas, MD, Spain",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T11:42:17.903248+00:00"
   }
 ]
