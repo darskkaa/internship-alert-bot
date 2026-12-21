@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://uop.avature.net/careers/JobDetail/26122",
-    "company": "University of Phoenix",
-    "role": "Data Engineer Intern",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T00:42:06.869192+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483",
-    "company": "Antares Nuclear",
-    "role": "Systems Engineering Intern - Summer 2027",
-    "location": "Los Angeles",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T01:12:16.374356+00:00"
-  },
-  {
-    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer--Engineering-Intern--Reliability---Resiliency-Planning_R-032768",
-    "company": "Eversource Energy",
-    "role": "2027 Summer: Engineering Intern, Reliability & Resiliency Planning",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T01:32:53.557135+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
-    "company": "Royal Bank of Canada",
-    "role": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
-    "location": "Bedford, NS, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T02:42:15.716964+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
-    "company": "Smartsheet",
-    "role": "Software Engineer Intern - Create, Onboarding & Learning Team",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T02:42:15.716964+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/293242",
-    "company": "Tesla",
-    "role": "Machine Learning Software Engineer Intern - Information Security",
-    "location": "Bellevue, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T02:42:15.716964+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/293239",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - Service Engineering Toolbox Team",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T02:42:15.716964+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/289496",
     "company": "Tesla",
     "role": "Embedded Software Engineer Intern - Silicon Development",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T19:42:22.119304+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1",
+    "company": "Royal Bank of Canada",
+    "role": "Credit Modeling Intern - Credit Modeling & Methodology",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:12:31.459325+00:00"
+  },
+  {
+    "apply_url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
+    "company": "Motional",
+    "role": "Research Engineering Intern - Actions, Motion Planning",
+    "location": "Boston, MA, Pittsburgh, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:12:31.459325+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436",
+    "company": "Henry Ford Health",
+    "role": "Product Operations Intern - Government Products",
+    "location": "Remote in USA, Troy, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:12:31.459325+00:00"
+  },
+  {
+    "apply_url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
+    "company": "Motional",
+    "role": "Research Engineer Intern - PhD, Infrastructure",
+    "location": "Boston, MA, Pittsburgh, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:12:31.459325+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686",
+    "company": "Henry Ford Health",
+    "role": "College Intern Data Analytics",
+    "location": "Troy, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:12:31.459325+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968",
+    "company": "The Wonderful Company",
+    "role": "CSR Intern - Health and Wellness Data and Analytics",
+    "location": "Shafter, CA, LA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:12:31.459325+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/293546",
+    "company": "Tesla",
+    "role": "Embedded Software Engineer Intern",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:12:31.459325+00:00"
   }
 ]
