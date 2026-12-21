@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd",
-    "company": "CoServ",
-    "role": "GIS Real Estate Intern",
-    "location": "Corinth, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:42:11.316183+00:00"
-  },
-  {
     "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
     "company": "Salesforce",
     "role": "Summer 2027 Intern - Slack Research, PhD",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T12:22:10.830490+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080",
+    "company": "Roche",
+    "role": "Internship in Data Science",
+    "location": "Basel",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T13:12:14.572205+00:00"
   }
 ]

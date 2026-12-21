@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T12:22:10.863057+00:00",
+  "last_checked_utc": "2026-12-21T13:12:14.610671+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19527,6 +19527,7 @@
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship---Agentic-AI-for-Environmental-Regulatory-Compliance_202609-124819",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-Process-Engineer--for-12-months-in-Basel-_202610-127127",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-AI-for-Laboratory-Automation--Pharma-Research---Early-Development-_202610-125772",
+    "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Manufacturing-Science-and-Technology--12-months-_202611-128573",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Machine-Learning---AI-Intern---Drug-Discovery--Basel--6-months-_202612-131127",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Portfolio-Strategy-and-Insights-Interns--Basel--up-to-12-months-_202606-116569-1",
@@ -44916,6 +44917,7 @@
     "job:workday:roche:internship--generative-ai-designer--as-of-january-2027-for-12-months-in-rotkreuz-_202610-127757",
     "job:workday:roche:internship--international-product-manager-intern-in-neurology--12-months-in-rotkreuz-_202611-130294",
     "job:workday:roche:internship-in-ai-for-laboratory-automation--pharma-research---early-development-_202610-125772",
+    "job:workday:roche:internship-in-data-science_202612-132080",
     "job:workday:roche:internship-in-external-quality-for-students-in-life-sciences--12-months--kaiseraugst-_202610-126953",
     "job:workday:roche:internship-in-manufacturing-science-and-technology--12-months-_202611-128573",
     "job:workday:roche:internship-in-the-cardiometabolic-international-business-team---core-lab--as-of-1st-march-2026-for-12-months-in-rotkreuz--as-an-international-product-manager--ipm-_202611-130660",
@@ -51897,6 +51899,7 @@
     "roche internship data and digital enablement prlabd mfd",
     "roche internship generative ai designer as of january 2027 for 12 months in rotkreuz",
     "roche internship in ai for laboratory automation pharma research early development",
+    "roche internship in data science",
     "roche internship in external quality for students in life sciences 12 months kaiseraugst",
     "roche internship in manufacturing science and technology 12 months",
     "roche internship in software engineering in basel for 912 months",
