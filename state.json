@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T17:02:32.069028+00:00",
+  "last_checked_utc": "2026-12-21T17:12:31.551964+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19234,6 +19234,7 @@
     "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/VANCOUVER-British-Columbia-Canada/Developer--RBC-Amplify-2027--Vancouver_R-0000191199-2",
     "https://rcoc.bamboohr.com/careers/314/",
     "https://realtyincome.wd108.myworkdayjobs.com/realty_income_careers/job/San-Diego-California/Technology-Intern---Multiple-Opportunities_R-100339",
+    "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/The-Center/EV-Thermal-Systems-Engineer-Intern_JR101951",
     "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Intern--Prototype-Engineering_JR101557",
     "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4361617",
     "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4450195",
@@ -44812,6 +44813,7 @@
     "job:workday:rbc:xmlname-2027-winter-student-opportunities-technology---operations---quantum-computing-specialist--8-months_r-0000188860",
     "job:workday:rbc:xmlname-2027-winter-student-opportunities-technology---operations---quantum-computing-specialist--8-months_r-0000188860-1",
     "job:workday:realtyincome:technology-intern---multiple-opportunities_r-100339",
+    "job:workday:recar:ev-thermal-systems-engineer-intern_jr101951",
     "job:workday:recar:intern--prototype-engineering_jr101557",
     "job:workday:redhat:ai-ecosystem-intern_r-059053-1",
     "job:workday:redhat:ai-ecosystem-intern_r-059276",
@@ -53400,6 +53402,7 @@
     "skyworks systems modeling intern",
     "skyworks timing analog mixed signal design intern",
     "skyworks timing icvalidation intern",
+    "slate auto ev thermal systems engineer intern",
     "slate auto intern prototype engineering",
     "smartlyio business analytics intern",
     "smartlyio corporate communications intern",
