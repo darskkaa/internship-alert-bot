@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T15:42:20.253339+00:00",
+  "last_checked_utc": "2026-12-21T15:52:26.697910+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7652,6 +7652,7 @@
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Ciudad-Juarez/EID-Intern---AME-Engineering_R4050536",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Ciudad-Juarez/EID-Intern---Engineering_R4050412-2",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Ciudad-Juarez/EID-Intern--Engineering_R4050362-1",
+    "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Advanced-Manufacturing-Engineering-Intern-Co-op_R4051481-1",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Intern-Advanced-Manufacturing-Engineering_R4050326-1",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Krakow/Software-Engineer-Intern_R4040613",
     "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/OH05-01-Beachwood-Science-Park-Drive/Algorithms-Research-Intern_R4047143-1",
@@ -28019,6 +28020,7 @@
     "ge appliances engineering coop",
     "ge appliances software engineer coop software engineering",
     "ge appliances technologyintern",
+    "ge healthcare advanced manufacturing engineering interncoop",
     "ge healthcare algorithms research intern",
     "ge healthcare data analytics intern",
     "ge healthcare eid intern ame engineering",
@@ -39632,6 +39634,7 @@
     "job:workday:geaerospace:test-and-manufacturing-operations-intern---bohemia--ny---summer-2027_r5042960-1",
     "job:workday:geaerospace:unison-engineering-part-time-intern---us---summer-2027_r5040163-1",
     "job:workday:geaerospace:us-engineering-intern---muskegon--mi---summer-2027_r5041531-1",
+    "job:workday:gehc:advanced-manufacturing-engineering-intern-co-op_r4051481-1",
     "job:workday:gehc:algorithms-research-intern_r4047143-1",
     "job:workday:gehc:edison-engineering-development-program-intern---software_r4043933-2",
     "job:workday:gehc:edison-engineering-development-program-internship---hardware_r4043923-1",
