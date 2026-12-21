@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.apple.com/en-us/details/200700440",
-    "company": "Apple",
-    "role": "AIML Resident - Cellular Software AIML",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
-    "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Security---Aviation-Group-Advocacy---Awareness---Intern_R431524",
-    "company": "Merck",
-    "role": "2027 Future Talent Program - Global Security & Aviation Group Advocacy & Awareness - Intern",
-    "location": "USA - New Jersey - Rahway",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:20:08.440162+00:00"
-  },
-  {
     "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Security-and-Enterprise-Resilience---Intern_R431528",
     "company": "Merck",
     "role": "2027 Future Talent Program - Global Security and Enterprise Resilience - Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T20:42:11.866261+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Center-for-Advanced-Light-Microscopy--Research-Pathology_202612-132784",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Center for Advanced Light Microscopy, Research Pathology",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T21:52:12.083476+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genome-Engineering-and-Functional-Genomics--Animal-Genetic-Technologies_202612-132489",
+    "company": "Genentech",
+    "role": "2027 Summer Intern \u2013 Genome Engineering and Functional Genomics, Animal Genetic Technologies",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T21:52:12.083476+00:00"
   }
 ]
