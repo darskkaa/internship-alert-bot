@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false",
-    "company": "Port Authority NY NJ",
-    "role": "Summer Intern - Data Analytics & Business Intelligence",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T00:12:12.578349+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false",
-    "company": "Port Authority NY NJ",
-    "role": "Summer Intern - Strategic Analysis & Forecasting",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T00:12:12.578349+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20125",
-    "company": "Synopsys",
-    "role": "S&D Design Intern - Computational Geometry",
-    "location": "Boulder, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T00:12:12.578349+00:00"
-  },
-  {
     "apply_url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
     "company": "Amazon",
     "role": "NLP Engineer Intern - Artificial General Intelligence",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T18:32:16.641223+00:00"
+  },
+  {
+    "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712",
+    "company": "Booz Allen",
+    "role": "Software Engineer Intern",
+    "location": "McLean, VA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T18:52:26.054668+00:00"
+  },
+  {
+    "apply_url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+    "company": "Airbnb",
+    "role": "Data Science Intern, Guest & Host (PhD)",
+    "location": "San Francisco, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T18:52:26.054668+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/bgeinc/jobs/5517440008",
+    "company": "BGE",
+    "role": "KATY - Structural Engineering - Transportation, Internship",
+    "location": "23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T18:52:26.054668+00:00"
   }
 ]
