@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false",
-    "company": "Mackenzie Investments",
-    "role": "AI Program Intern",
-    "location": "Ontario, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T00:42:06.869192+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Immunology---CVRM---Computational-Biology-and-Medicine---Mechanistic-Interpretability_202612-131531",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Immunology & CVRM - Computational Biology and Medicine - Mechanistic Interpretability",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T00:42:06.869192+00:00"
-  },
-  {
-    "apply_url": "https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283",
-    "company": "Clorox",
-    "role": "Data Analytics Intern (Part-time days)",
-    "location": "Spring Hill, KS - USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T00:42:06.869192+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc",
-    "company": "WPS Health Solutions",
-    "role": "Data & AI Governance Analyst Intern",
-    "location": "Madison, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T00:42:06.869192+00:00"
-  },
-  {
     "apply_url": "https://uop.avature.net/careers/JobDetail/26122",
     "company": "University of Phoenix",
     "role": "Data Engineer Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T19:12:28.500638+00:00"
+  },
+  {
+    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+    "company": "State Street",
+    "role": "Software Engineer/AI Engineering Technology Intern",
+    "location": "Boston, MA, Quincy, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T19:42:22.119304+00:00"
+  },
+  {
+    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Miami/XMLNAME-2027-Capital-Risk-Summer-Intern_Req1642820",
+    "company": "Santander",
+    "role": "2027 Capital Risk Summer Intern",
+    "location": "Miami",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T19:42:22.119304+00:00"
+  },
+  {
+    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
+    "company": "Santander",
+    "role": "2027 Digital Product Management Summer Intern",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T19:42:22.119304+00:00"
+  },
+  {
+    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055",
+    "company": "Santander",
+    "role": "2027 Risk Model Development Summer Intern",
+    "location": "Boston",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T19:42:22.119304+00:00"
   }
 ]
