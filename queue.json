@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Global-Security-and-Enterprise-Resilience---Intern_R431528",
-    "company": "Merck",
-    "role": "2027 Future Talent Program - Global Security and Enterprise Resilience - Intern",
-    "location": "USA - New Jersey - Rahway",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:20:08.440162+00:00"
-  },
-  {
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
     "company": "NVIDIA",
     "role": "PhD Research Intern - Agentic Cybersecurity",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T21:52:12.083476+00:00"
+  },
+  {
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160311",
+    "company": "Honeywell",
+    "role": "Engineering/Construction Project Controls PP&C Intern  (Masters level)",
+    "location": "Rosemont, IL, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T22:32:18.178711+00:00"
   }
 ]
