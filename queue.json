@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
-    "company": "Bank of Montreal",
-    "role": "Global Markets Analyst Intern - Quantitative",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:42:15.812024+00:00"
-  },
-  {
     "apply_url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/INTERNSHIP---Modernizing-an-E-Government-Portal-with-Full-Stack-Development-and-DevOps_R0351904",
     "company": "Thales",
     "role": "INTERNSHIP - Modernizing an E-Government Portal with Full-Stack Development and DevOps",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T23:02:23.634297+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+    "company": "Verkada",
+    "role": "Hardware Engineer (Summer Co-Op 2027)",
+    "location": "San Mateo, CA United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T23:32:19.395017+00:00"
   }
 ]
