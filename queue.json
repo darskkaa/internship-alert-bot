@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
-    "company": "Figure",
-    "role": "Embedded Software Engineering Intern [Summer 2027]",
-    "location": "San Jose, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T23:42:04.366489+00:00"
-  },
-  {
     "apply_url": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935",
     "company": "RLI",
     "role": "Data Scientist Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T17:52:20.141060+00:00"
+  },
+  {
+    "apply_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+    "company": "Jonas Software",
+    "role": "AI Software Engineering Intern",
+    "location": "Canada - Markham - Ontario",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T18:02:34.659241+00:00"
   }
 ]

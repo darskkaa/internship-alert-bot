@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T17:52:20.179771+00:00",
+  "last_checked_utc": "2026-12-21T18:02:34.689228+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20584,6 +20584,7 @@
     "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI---Research-Intern--M-A_R55694",
     "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Enablement-Co-op_R51041-1",
     "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Engineer-Intern_R55956-1",
+    "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
     "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Toronto---Ontario/DevOps-Winter-Intern_R55074",
     "https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers/job/Remote---USA/Cyber-Security-Intern_R52980-2",
     "https://tamus.wd1.myworkdayjobs.com/TAMIU_Student_Employment/job/Laredo-TX/Intern--Information-Technology--End-User-Support--OIT-_R-095335",
@@ -45961,6 +45962,7 @@
     "job:workday:talentmanagementsolution:ai---research-intern--m-a_r55694",
     "job:workday:talentmanagementsolution:ai-enablement-co-op_r51041-1",
     "job:workday:talentmanagementsolution:ai-engineer-intern_r55956-1",
+    "job:workday:talentmanagementsolution:ai-software-engineering-intern_r55999-1",
     "job:workday:talentmanagementsolution:cyber-security-intern_r52980-2",
     "job:workday:talentmanagementsolution:devops-winter-intern_r55074",
     "job:workday:tamus:intern--information-technology--end-user-support--oit-_r-095335",
@@ -47093,6 +47095,7 @@
     "jonas software ai enablement coop",
     "jonas software ai engineer intern",
     "jonas software ai research intern ma",
+    "jonas software ai software engineering intern",
     "jonas software devops winter intern",
     "jonas software junior systems administrator intern",
     "jones lang lasalle ai intern",
