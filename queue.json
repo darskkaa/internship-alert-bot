@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Internship_01895101",
-    "company": "RTX",
-    "role": "Systems Engineering Internship",
-    "location": "US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T23:13:51.939452+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736958006",
-    "company": "Figure",
-    "role": "Test Automation Intern [Summer 2027]",
-    "location": "San Jose, CA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T23:32:24.169219+00:00"
-  },
-  {
     "apply_url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730",
     "company": "Hewlett Packard Enterprise",
     "role": "Quantum Computing Research Associate Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T17:22:24.614640+00:00"
+  },
+  {
+    "apply_url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/The-Center/Intern--Interiors-Engineering_JR101952",
+    "company": "Slate Auto",
+    "role": "Intern, Interiors Engineering",
+    "location": "The Center",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T17:32:20.432870+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
+    "company": "Centerfield",
+    "role": "Software Engineer Intern",
+    "location": "Los Angeles, California",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T17:32:20.432870+00:00"
   }
 ]
