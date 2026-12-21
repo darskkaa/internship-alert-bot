@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/289496",
-    "company": "Tesla",
-    "role": "Embedded Software Engineer Intern - Silicon Development",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T02:42:15.716964+00:00"
-  },
-  {
-    "apply_url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
-    "company": "Applied Materials",
-    "role": "AI/Machine Learning Engineering Intern",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:12:08.427732+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
     "company": "Handshake",
     "role": "Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T20:12:31.459325+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
+    "company": "Kodiak Robotics",
+    "role": "Hardware Internships - General Application",
+    "location": "Mountain View, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:22:15.884435+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
+    "company": "Kodiak Robotics",
+    "role": "Software Internships - General Application",
+    "location": "Mountain View, CA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T20:22:15.884435+00:00"
   }
 ]

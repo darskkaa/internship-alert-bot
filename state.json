@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T20:12:31.490004+00:00",
+  "last_checked_utc": "2026-12-21T20:22:15.914865+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -11780,6 +11780,8 @@
     "https://job-boards.greenhouse.io/knowbe4/jobs/8919274002",
     "https://job-boards.greenhouse.io/knowbe4/jobs/8919280002",
     "https://job-boards.greenhouse.io/knowbe4/jobs/8928056002",
+    "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
+    "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
     "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002",
     "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009",
     "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
@@ -31585,6 +31587,8 @@
     "job:greenhouse:4556489009",
     "job:greenhouse:4556920009",
     "job:greenhouse:4557005009",
+    "job:greenhouse:4560162009",
+    "job:greenhouse:4562504009",
     "job:greenhouse:4562833005",
     "job:greenhouse:4595665005",
     "job:greenhouse:4605514005",
@@ -47518,6 +47522,8 @@
     "koch industries digital technology data intern",
     "koch industries product management intern",
     "koch industries product management intern aerospace defense solutions",
+    "kodiak robotics hardware internships general application",
+    "kodiak robotics software internships general application",
     "kognitos forward deployed engineer intern mountain view",
     "kognitos software engineer intern ainative",
     "kognitos software engineer intern ainative fall 2026",
