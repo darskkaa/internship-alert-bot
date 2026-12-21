@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
-    "company": "NVIDIA",
-    "role": "PhD Research Intern - Agentic Cybersecurity",
-    "location": "Canada, Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:42:15.812024+00:00"
-  },
-  {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938",
-    "company": "NVIDIA",
-    "role": "Technical Marketing Engineer Intern",
-    "location": "United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:42:15.812024+00:00"
-  },
-  {
-    "apply_url": "https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ",
-    "company": "Equitable Holdings",
-    "role": "Marketing Insights & Analytics Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T03:42:15.812024+00:00"
-  },
-  {
     "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
     "company": "Bank of Montreal",
     "role": "Global Markets Analyst Intern - Quantitative",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T22:32:18.178711+00:00"
+  },
+  {
+    "apply_url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1",
+    "company": "Centific",
+    "role": "Technical Intern (Masters or PhD)-20",
+    "location": "Remote Work( USA)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T23:02:23.634297+00:00"
+  },
+  {
+    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121290",
+    "company": "Howmet Aerospace",
+    "role": "Facilities Engineer Internship - Summer 2027",
+    "location": "LaPorte, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T23:02:23.634297+00:00"
+  },
+  {
+    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288",
+    "company": "Howmet Aerospace",
+    "role": "Quality Engineer Internship - Summer 2027",
+    "location": "LaPorte, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T23:02:23.634297+00:00"
   }
 ]
