@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T21:52:12.125734+00:00",
+  "last_checked_utc": "2026-12-21T22:02:23.922074+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16041,6 +16041,7 @@
     "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00195265",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00198482",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199060",
+    "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Radar-Engineer-Intern_R-00191986",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Radar-Engineering-Intern_R-00196931-1",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Engineering-Intern_R-00198842",
@@ -42408,6 +42409,7 @@
     "job:workday:leidos:missile-systems-engineer-intern_r-00195265",
     "job:workday:leidos:missile-systems-engineer-intern_r-00198482",
     "job:workday:leidos:missile-systems-engineer-intern_r-00199060",
+    "job:workday:leidos:missile-systems-engineer-intern_r-00199701",
     "job:workday:leidos:naval-architecture-and-marine-engineering-intern_r-00194266",
     "job:workday:leidos:network-engineering---operations-intern_r-00197462",
     "job:workday:leidos:network-orchestration-and-analytics-engineering-intern_r-00198788",
