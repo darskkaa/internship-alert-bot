@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Data and Digital Catalysts",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T21:02:12.747943+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Agentic-AI---Digital-Pathology_202612-132323",
     "company": "Genentech",
     "role": "2027 Summer Intern \u2013 Agentic AI & Digital Pathology",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T15:12:21.516787+00:00"
+  },
+  {
+    "apply_url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071",
+    "company": "Marsh",
+    "role": "Government Health Consulting Financial Intern",
+    "location": "Seattle, WA, Phoenix, AZ, Minneapolis, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T15:42:20.219553+00:00"
   }
 ]

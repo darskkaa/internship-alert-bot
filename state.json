@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T15:12:21.556706+00:00",
+  "last_checked_utc": "2026-12-21T15:42:20.253339+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17138,6 +17138,7 @@
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/George-Town---Lebuh/Intern---Risk-Management--Penang-_R_369110-1",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/Houston---Dallas/Marsh-Risk-Early-Career-Program--Summer-Intern-2027--Risk-Consulting--Central-Market_R_371500",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/Los-Angeles---West-5th/Marsh-Risk-Early-Career-Program--Summer-Intern-2027---Brokerage---West-Market_R_369622",
+    "https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/New-York---1166/Marsh-Risk-Early-Career-Program--Summer-Intern-2027---Brokerage---New-York_R_369484",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/New-York---1166/Marsh-Risk-Early-Career-Program--Summer-Intern-2027---ICG_R_369926",
     "https://mmc.wd1.myworkdayjobs.com/mmc/job/New-York---1166/Summer-Intern--Master-s-Finance-Innovation---Technology--FIT---New-York--2027_R_369586",
@@ -42975,6 +42976,8 @@
     "job:workday:mmc:actuarial-science-intern_r_368596",
     "job:workday:mmc:digital-ai-intern_r_372370",
     "job:workday:mmc:environmental-consulting-and-risk-management-intern_r_368602",
+    "job:workday:mmc:government-health-consulting-financial-summer-intern---college-program-2027_r_362071",
+    "job:workday:mmc:government-health-consulting-informatics-summer-intern---college-program-2027_r_362073",
     "job:workday:mmc:intern---risk-management--penang-_r_369110-1",
     "job:workday:mmc:marsh-risk-early-career-program--summer-intern-2027---actuarial-analytics--nyc-and-chicago_r_370673",
     "job:workday:mmc:marsh-risk-early-career-program--summer-intern-2027---brokerage---central-market_r_369618",
@@ -48023,6 +48026,7 @@
     "marsh digital ai intern",
     "marsh environmental consulting and risk management intern",
     "marsh finance innovation technology intern masters finance innovation technology",
+    "marsh government health consulting financial intern",
     "marsh government health consulting informatics intern college program",
     "marsh intern risk management penang",
     "marsh marsh risk early career program summer intern 2027 actuarial analytics nyc and chicago",
