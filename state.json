@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T01:32:29.910524+00:00",
+  "last_checked_utc": "2026-12-21T07:22:27.001213+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6218,6 +6218,7 @@
     "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/40227",
     "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/41119",
     "https://eezy.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20761",
+    "https://eezy.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21144",
     "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/218257",
     "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/218257?utm_source=Simplify&ref=Simplify",
     "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/231995",
@@ -23998,6 +23999,7 @@
     "atc intern system planning summer 2027",
     "atc internaudit and risk management summer 2027",
     "atc internoperations engineering summer 2027",
+    "atco may 2027 engineering electric division coop multiple",
     "atco may 2027 engineering natural gas division coop multiple",
     "athene business systems analyst intern",
     "athene derivatives operations coop 2027",
@@ -34292,6 +34294,7 @@
     "job:oracle:eexs.fa.us2.oraclecloud.com:40227",
     "job:oracle:eexs.fa.us2.oraclecloud.com:41119",
     "job:oracle:eezy.fa.ca2.oraclecloud.com:20761",
+    "job:oracle:eezy.fa.ca2.oraclecloud.com:21144",
     "job:oracle:efet.fa.us2.oraclecloud.com:218257",
     "job:oracle:efet.fa.us2.oraclecloud.com:231995",
     "job:oracle:efsp.fa.us6.oraclecloud.com:1436",

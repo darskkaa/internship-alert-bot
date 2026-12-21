@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
-    "company": "Microsoft",
-    "role": "Research Intern - Multiple Teams",
-    "location": "Cambridge, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:12:19.158817+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Molecular-Lab-Research---Early-Development_202612-132334-1",
     "company": "Roche",
     "role": "2027 Summer Intern - Molecular Lab Research & Early Development",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T01:32:29.879826+00:00"
+  },
+  {
+    "apply_url": "https://eezy.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21144",
+    "company": "ATCO",
+    "role": "May 2027 Engineering (Electric Division) Co-op (Multiple)",
+    "location": "Edmonton, AB, Canada",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T07:22:26.971484+00:00"
   }
 ]
