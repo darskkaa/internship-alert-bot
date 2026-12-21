@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
-    "company": "Port Authority NY NJ",
-    "role": "Summer Intern - Data Analytics & Digital Products",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:12:19.158817+00:00"
-  },
-  {
     "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
     "company": "Microsoft",
     "role": "Research Intern - Multiple Teams",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-20T05:12:23.410048+00:00"
+  },
+  {
+    "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619",
+    "company": "RTX",
+    "role": "Cyber/Electromagnetic Warfare Research Engineer \u2013 Summer 2027 Graduate Intern (Onsite)",
+    "location": "US-MA-CAMBRIDGE-BBN05 ~ 10 & 50 Moulton St ~ MOULTON B5",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T01:32:29.879826+00:00"
   }
 ]
