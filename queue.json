@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730",
-    "company": "Hewlett Packard Enterprise",
-    "role": "Quantum Computing Research Associate Intern",
-    "location": "Milpitas, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T23:42:04.366489+00:00"
-  },
-  {
-    "apply_url": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us",
-    "company": "Schneider Electric",
-    "role": "Software Engineer Intern",
-    "location": "Irvine, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T23:42:04.366489+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
-    "company": "Planet Labs",
-    "role": "Machine Learning & AI Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T23:42:04.366489+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
     "company": "Figure",
     "role": "Embedded Software Engineering Intern [Summer 2027]",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T17:32:20.432870+00:00"
+  },
+  {
+    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Advanced-TEM-Analysis-for-Semiconductor-Characterization-Intern---Summer-2027_JR120911",
+    "company": "Micron Technology",
+    "role": "Intern - Advanced TEM Analysis for Semiconductor Characterization",
+    "location": "Boise, ID - Main Site",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T17:52:20.141060+00:00"
+  },
+  {
+    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/Intern---SPG-Operations-AI_JR119437",
+    "company": "Micron Technology",
+    "role": "Intern - SPG Operations/AI",
+    "location": "Longmont-MAX- Office, CO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T17:52:20.141060+00:00"
+  },
+  {
+    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586",
+    "company": "ASML",
+    "role": "Internship-Algorithm Apps Engineer",
+    "location": "San Jose, CA, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T17:52:20.141060+00:00"
   }
 ]
