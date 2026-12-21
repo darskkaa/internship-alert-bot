@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
-    "company": "Salesforce",
-    "role": "Summer 2027 Intern - Slack Research, PhD",
-    "location": "California - San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-16T20:52:19.246098+00:00"
-  },
-  {
     "apply_url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---North-Charleston-SC/Boeing-BSC-Graduate-Student-Internship-Program--Paid----Engineering_JR2026531980",
     "company": "The Boeing Company",
     "role": "Boeing BSC Graduate Student Internship Program (Paid) \u2013 Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T13:12:14.572205+00:00"
+  },
+  {
+    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
+    "company": "Marvell",
+    "role": "AI engineer intern",
+    "location": "Petah-Tikva",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-21T13:52:20.941491+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-21T13:12:14.610671+00:00",
+  "last_checked_utc": "2026-12-21T13:52:20.975052+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16712,6 +16712,7 @@
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics-Intern---PhD_2502469-1",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-Infrastructure-Engineer-Intern_2604499",
+    "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-research-intern_2605267",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification---Intern_2604481-1",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479",
@@ -42576,6 +42577,7 @@
     "job:workday:marvell:advanced-packaging-intern--ms---summer-2027_2604519-1",
     "job:workday:marvell:ai-data-science-intern--ms---summer-2027_2603846",
     "job:workday:marvell:ai-data-science-intern--ms---summer-2027_2603846-1",
+    "job:workday:marvell:ai-engineer-intern_2605266",
     "job:workday:marvell:ai-infrastructure-engineer-intern--ms---summer-2027_2604829",
     "job:workday:marvell:ai-infrastructure-engineer-intern--ms---summer-2027_2604829-1",
     "job:workday:marvell:ai-infrastructure-engineer-intern_2604499",
@@ -48048,6 +48050,7 @@
     "marvell advanced packaging intern",
     "marvell ai data science intern",
     "marvell ai data science intern ms summer 2027",
+    "marvell ai engineer intern",
     "marvell ai infrastructure engineer intern",
     "marvell ai infrastructure engineer intern ms summer 2027",
     "marvell ai research intern",
