@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77",
-    "company": "VELCO",
-    "role": "GIS Intern",
-    "location": "Rutland, VT",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T20:12:20.643196+00:00"
-  },
-  {
     "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200",
     "company": "Honeywell",
     "role": "Cybersecurity Data Engineering & AI/Analytics Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T02:52:26.541986+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/293543",
+    "company": "Tesla",
+    "role": "Software Engineer Intern - Integration Tools",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T03:12:11.318253+00:00"
   }
 ]
