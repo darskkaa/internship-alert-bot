@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T20:42:13.140359+00:00",
+  "last_checked_utc": "2026-12-22T20:46:14.189585+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17160,6 +17160,7 @@
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Software-Engineer_JR108550",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR113469",
+    "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Technical-Program-Manager--Program-Management-Office--PMO-_JR115692",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Yield-Enhancement--Data-Analysis_JR109076",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern--Advanced-Modeling-and-AI-Solutions_JR118093",
@@ -43318,6 +43319,7 @@
     "job:workday:micron:intern---ssd-firmware_jr120703",
     "job:workday:micron:intern---ssd-hardware-engineering_jr114232",
     "job:workday:micron:intern---system-engineer--hbm_jr113469",
+    "job:workday:micron:intern---system-engineer--hbm_jr120704",
     "job:workday:micron:intern---technical-customer-management--ai_jr109454",
     "job:workday:micron:intern---technical-program-manager--program-management-office--pmo-_jr115692",
     "job:workday:micron:intern---ye-electrical-failure-analysis-engineer_jr114538",
