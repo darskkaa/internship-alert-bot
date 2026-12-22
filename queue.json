@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
-    "company": "Pika",
-    "role": "Growth Analytics Intern, Applied AI",
-    "location": "Palo Alto HQ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T01:32:21.665154+00:00"
-  },
-  {
-    "apply_url": "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650",
-    "company": "Regal Rexnord",
-    "role": "Information Technology Co-Op",
-    "location": "Lincoln, Missouri, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T01:42:16.637533+00:00"
-  },
-  {
     "apply_url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119",
     "company": "Hitachi",
     "role": "Robotics Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T22:12:36.152102+00:00"
+  },
+  {
+    "apply_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157",
+    "company": "Northwell Health",
+    "role": "Software Engineer Intern, Urology",
+    "location": "Lake Success, Nassau, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T22:22:14.335002+00:00"
+  },
+  {
+    "apply_url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
+    "company": "Savannah River National Laboratory",
+    "role": "Global Security Software Engineer ASPIRE Undergraduate Intern",
+    "location": "Aiken, SC, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T22:22:14.335002+00:00"
   }
 ]
