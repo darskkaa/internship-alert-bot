@@ -1,95 +1,5 @@
 [
   {
-    "apply_url": "https://explore.jobs.netflix.net/careers/job/790320138886",
-    "company": "Netflix",
-    "role": "Video Algorithms & Media Systems Intern",
-    "location": "LA, Los Gatos, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T03:12:16.604825+00:00"
-  },
-  {
-    "apply_url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155",
-    "company": "The State Bar of California",
-    "role": "Tech Internship - Office of Chief Trial Counsel",
-    "location": "LA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T03:12:16.604825+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/293401",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - Module Infrastructure, Terafab",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T03:12:16.604825+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/293227",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - Cell Data Engineering",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T03:12:16.604825+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/292512",
-    "company": "Tesla",
-    "role": "Mobile Applications Intern - Automated Diagnostics",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T03:12:16.604825+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false",
-    "company": "Barracuda Networks",
-    "role": "Marketing Data Intern",
-    "location": "Campbell, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T03:12:16.604825+00:00"
-  },
-  {
-    "apply_url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
-    "company": "Lux Aeterna",
-    "role": "Software Engineer Intern - Ground & Operations",
-    "location": "Denver, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T03:42:20.669209+00:00"
-  },
-  {
-    "apply_url": "https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer",
-    "company": "Lux Aeterna",
-    "role": "Electrical Engineer Intern",
-    "location": "Denver, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T03:42:20.669209+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern-in-AI-for-Genomics-and-Drug-Safety--Basel--10-12-Months-_202612-132275",
-    "company": "Roche",
-    "role": "Intern in AI for Genomics and Drug Safety (Basel, 10-12 Months)",
-    "location": "Basel",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T04:02:13.480146+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360696",
     "company": "ASML",
     "role": "Internship - Production Engineer",
@@ -2998,5 +2908,95 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T22:52:23.671927+00:00"
+  },
+  {
+    "apply_url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
+    "company": "Faith Technologies",
+    "role": "Data Engineering Intern",
+    "location": "Menasha, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
+  },
+  {
+    "apply_url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+    "company": "Faith Technologies",
+    "role": "AI Engineer Intern",
+    "location": "Menasha, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
+  },
+  {
+    "apply_url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+    "company": "Amentum",
+    "role": "Software Engineer Intern",
+    "location": "Huntsville, AL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
+  },
+  {
+    "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198",
+    "company": "Crane Co.",
+    "role": "Operations Analyst Intern",
+    "location": "Lynnwood, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+    "company": "CYLNDR Studios",
+    "role": "Junior Developer Intern",
+    "location": "Durham, NC, NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
+    "company": "Samsung Research America",
+    "role": "SoC Modeling Intern",
+    "location": "Mountain View, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
+  },
+  {
+    "apply_url": "https://encepta.bamboohr.com/careers/190/",
+    "company": "Encepta",
+    "role": "Data Architecture Co-op",
+    "location": "Burnaby, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
+  },
+  {
+    "apply_url": "https://www.tesla.com/careers/search/job/293429",
+    "company": "Tesla",
+    "role": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T23:42:23.229065+00:00"
   }
 ]
