@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
-    "company": "GreenLancer",
-    "role": "Software Engineer Intern - Summer 2027 Internship",
-    "location": "Detroit, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T10:42:23.983203+00:00"
-  },
-  {
-    "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496",
-    "company": "State Street",
-    "role": "State Street Product Team - Data Intelligence - Summer Internship 2027",
-    "location": "Boston, Massachusetts",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T13:32:31.418137+00:00"
-  },
-  {
-    "apply_url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineering_R4050564-1",
-    "company": "GE Healthcare",
-    "role": "Internship Software Engineer - Testautomatisierung",
-    "location": "Zipf",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T13:52:11.272668+00:00"
-  },
-  {
-    "apply_url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineer_R4050795-1",
-    "company": "GE Healthcare",
-    "role": "Internship Software Engineer",
-    "location": "Zipf",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T13:52:11.272668+00:00"
-  },
-  {
     "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
     "company": "Vertiv",
     "role": "AI Intern (January 2027)",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-21T23:42:19.460011+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
+    "company": "Element Biosciences",
+    "role": "Software Development Intern",
+    "location": "San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:12:16.053251+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/bessemer/job/5001244571500",
+    "company": "Bessemer Trust",
+    "role": "Software Engineer Intern",
+    "location": "Woodbridge Township, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:12:16.053251+00:00"
+  },
+  {
+    "apply_url": "https://mantech.avature.net/en_US/careers/JobDetail/67703",
+    "company": "ManTech",
+    "role": "C/C++ Developer Intern",
+    "location": "Lexington Park, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:12:16.053251+00:00"
+  },
+  {
+    "apply_url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors",
+    "company": "Carlsberg Britvic",
+    "role": "Supply Chain Intern",
+    "location": "Hemel Hempstead, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:12:16.053251+00:00"
   }
 ]
