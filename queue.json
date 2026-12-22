@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26837",
-    "company": "WSP",
-    "role": "Substation Engineering Intern",
-    "location": "Lakewood, CO, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T15:02:26.092459+00:00"
-  },
-  {
     "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26781",
     "company": "WSP",
     "role": "Transmission Line Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T00:21:06.016494+00:00"
+  },
+  {
+    "apply_url": "https://slihrms.wd3.myworkdayjobs.com/careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Intern---Summer-2027_R-174187",
+    "company": "AtkinsR\u00e9alis",
+    "role": "Water Infrastructure Intern - Summer 2027",
+    "location": "US.MI.Escanaba.3500 Ludington Street",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:22:39.548432+00:00"
   }
 ]
