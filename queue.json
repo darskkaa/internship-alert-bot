@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011",
-    "company": "Kontoor Brands",
-    "role": "Data Science Intern - Demand Planning",
-    "location": "Greensboro, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T20:12:20.643196+00:00"
-  },
-  {
     "apply_url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77",
     "company": "VELCO",
     "role": "GIS Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T02:42:16.652401+00:00"
+  },
+  {
+    "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815",
+    "company": "Samsung",
+    "role": "Sales Data Analyst Intern",
+    "location": "6625 Excellence Way, Plano, TX, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T02:52:26.541986+00:00"
   }
 ]
