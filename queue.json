@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Tijuana-Baja-California/Engineering-Change-Intern---Tijuana--MX_R0000410062",
-    "company": "Solar Turbines",
-    "role": "Engineering Change Intern | Tijuana, MX",
-    "location": "Tijuana, Baja California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T22:02:12.740197+00:00"
-  },
-  {
     "apply_url": "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16940",
     "company": "Zachry Group",
     "role": "Engineer I&C - Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T17:02:30.515093+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241719003",
+    "company": "Phoenix Contact",
+    "role": "Facilities Engineering Intern - Summer 2027",
+    "location": "Middletown, Pennsylvania ",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T17:12:19.870185+00:00"
   }
 ]
