@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
-    "company": "Skyworks",
-    "role": "Analog Mixed-Signal Integrated Circuit Design Intern",
-    "location": "Hillsboro, OR",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T16:42:11.159015+00:00"
-  },
-  {
     "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306",
     "company": "Honeywell",
     "role": "Full Stack Software Engineer (Masters Co-op)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T00:42:19.066495+00:00"
+  },
+  {
+    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Fremont-California-USA/Research---Development-Co-op_R-01376866",
+    "company": "Thermo Fisher Scientific",
+    "role": "Research & Development Co-op",
+    "location": "Fremont, California, USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T01:02:15.775020+00:00"
   }
 ]
