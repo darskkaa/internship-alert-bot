@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Laboratory--Wet-Lab-or-Dry-Lab-_202612-132478",
-    "company": "Genentech",
-    "role": "2027 Fall Intern - Pharma Technical Development - Laboratory (Wet-Lab or Dry-Lab)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T23:22:19.746216+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Pilot-Plant_202612-132451",
-    "company": "Genentech",
-    "role": "2027 Fall Intern - Pharma Technical Development \u2013 Pilot Plant",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T23:22:19.746216+00:00"
-  },
-  {
     "apply_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382",
     "company": "LabCorp",
     "role": "Intern - IT Business Analyst",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T17:22:24.749731+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T18:02:25.979546+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/astera/c032a5c7-56f7-4fa7-a172-9375172fe2ae",
+    "company": "Astera",
+    "role": "Research Intern",
+    "location": "Alameda",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T18:02:25.979546+00:00"
   }
 ]
