@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Summer--Engineering-Intern--Compliance--Standards-and-Support--P-C_R-032771",
-    "company": "Eversource Energy",
-    "role": "2027 Summer: Engineering Intern, Compliance, Standards and Support, P&C",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T20:32:16.604033+00:00"
-  },
-  {
     "apply_url": "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors",
     "company": "Paccar",
     "role": "Software Development Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T11:12:27.232190+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Digital-Enablement-Specialist---Procurement--AI---Automation--Intern_202612-133131",
+    "company": "Roche",
+    "role": "Digital Enablement \u2013 Procurement (AI & Automation) Intern",
+    "location": "Sant Cugat del Vall\u00e8s",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T13:42:14.837837+00:00"
   }
 ]

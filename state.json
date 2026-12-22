@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T12:42:39.734677+00:00",
+  "last_checked_utc": "2026-12-22T13:42:14.878040+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19689,6 +19689,7 @@
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship-in-the-Cardiometabolic-International-Business-Team---Core-Lab--as-of-1st-March-2026-for-12-months-in-Rotkreuz--as-an-International-Product-Manager--IPM-_202611-130660",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/AI-Business-Development-Intern_202611-128725",
+    "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Digital-Enablement-Specialist---Procurement--AI---Automation--Intern_202612-133131",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Global-Customer-Support-Intern_202612-132437",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Workforce-Optimization---Strategies--Data-Science--Intern_202610-125516",
     "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-129030",
@@ -45199,6 +45200,7 @@
     "job:workday:roche:data-science-industrial-placement---multiple-roles-within-biostats--data-management--real-world-data-and-more_202609-122536",
     "job:workday:roche:data-science-intern---master-thesis-student--basel--6-monate-_202609-124516",
     "job:workday:roche:device-engineering-intern--basel--12-months-_202610-127712",
+    "job:workday:roche:digital-enablement-specialist---procurement--ai---automation--intern_202612-133131",
     "job:workday:roche:enterprise-master-data-management---intern_202609-124194",
     "job:workday:roche:enterprise-master-data-management---intern_202612-132803",
     "job:workday:roche:field-service-assistant-engineer-intern_202610-126627",
@@ -52242,6 +52244,7 @@
     "roche data science intern master thesis student basel 6 monate",
     "roche data science intern multiple teams",
     "roche device engineering intern basel 12 months",
+    "roche digital enablement procurement ai automation intern",
     "roche digital pathology intern",
     "roche enterprise master data management intern",
     "roche field service assistant engineer intern",
