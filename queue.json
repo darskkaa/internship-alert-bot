@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26781",
-    "company": "WSP",
-    "role": "Transmission Line Engineering Intern",
-    "location": "Madison, WI, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T15:32:18.070666+00:00"
-  },
-  {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100679",
-    "company": "WSP",
-    "role": "Co-op Student, Structural Engineering - Summer 2027 - 4 Months",
-    "location": "Ottawa, ON, Canada",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T15:42:11.094492+00:00"
-  },
-  {
-    "apply_url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Vitry-sur-Seine/internship-6-months-biomarker-data-sciences-_R2883538",
-    "company": "Sanofi",
-    "role": "internship 6 months biomarker data sciences",
-    "location": "Vitry-sur-Seine",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T16:32:38.284051+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Research-Intern---AAV-engineering--Basel--9-12-month-_202612-132253",
-    "company": "Roche",
-    "role": "Research Intern - AAV engineering (Basel, 9-12 month)",
-    "location": "Basel",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T16:32:38.284051+00:00"
-  },
-  {
-    "apply_url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
-    "company": "G-Research",
-    "role": "Architecture and Innovation Software Engineer Intern",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T16:42:11.159015+00:00"
-  },
-  {
     "apply_url": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
     "company": "Skyworks",
     "role": "Analog Mixed-Signal Integrated Circuit Design Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T00:22:39.548432+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
+    "company": "NVIDIA",
+    "role": "Treasury Accounting AI Solution Engineer Intern",
+    "location": "Santa Clara, CA, United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:42:19.066495+00:00"
+  },
+  {
+    "apply_url": "https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595",
+    "company": "Self-Help Credit Union",
+    "role": "Clean Energy Impact Intern",
+    "location": "Durham, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:42:19.066495+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780",
+    "company": "Twenty-Six Defense",
+    "role": "Embedded Software Engineer Intern",
+    "location": "Roanoke, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:42:19.066495+00:00"
+  },
+  {
+    "apply_url": "https://nuro.ai/careersitem?gh_jid=8470431",
+    "company": "Nuro",
+    "role": "Scenario Reconstruction Intern",
+    "location": "Mountain View, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:42:19.066495+00:00"
+  },
+  {
+    "apply_url": "https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081",
+    "company": "Riddell",
+    "role": "AI and Automation Intern",
+    "location": "Irving, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:42:19.066495+00:00"
   }
 ]
