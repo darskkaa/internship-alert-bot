@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119",
-    "company": "Hitachi",
-    "role": "Robotics Intern",
-    "location": "Novi, Michigan, United States",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T02:02:19.524247+00:00"
-  },
-  {
     "apply_url": "https://explore.jobs.netflix.net/careers/job/790320138886",
     "company": "Netflix",
     "role": "Video Algorithms & Media Systems Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T22:22:14.335002+00:00"
+  },
+  {
+    "apply_url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767",
+    "company": "Semtech",
+    "role": "Salesforce QA & Data Analyst Co-Op",
+    "location": "CAN - Burlington, ON",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T22:52:23.671927+00:00"
   }
 ]
