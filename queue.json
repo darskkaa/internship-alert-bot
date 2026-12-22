@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
-    "company": "Corsair",
-    "role": "Data Scientist Intern",
-    "location": "Milpitas, CA, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T00:52:18.769959+00:00"
-  },
-  {
     "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718",
     "company": "Micron Technology",
     "role": "Process Engineer Intern - VMEC",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T20:42:13.054310+00:00"
+  },
+  {
+    "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474",
+    "company": "General Motors",
+    "role": "2027 Summer Intern \u2013 Manufacturing Weld Engineer",
+    "location": "Lake Orion, Michigan, United States of America",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T21:22:17.390746+00:00"
   }
 ]

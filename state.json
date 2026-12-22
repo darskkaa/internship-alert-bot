@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T20:46:14.189585+00:00",
+  "last_checked_utc": "2026-12-22T21:22:17.425575+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7752,6 +7752,7 @@
     "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Concord-North-Carolina-United-States-of-America/XMLNAME-2027-Summer-Intern---IndyCar-Race-Strategy---Analytics_JR-202619990",
     "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Concord-North-Carolina-United-States-of-America/XMLNAME-2027-Summer-Intern---IndyCar-Trackside-Engineering_JR-202619993",
     "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
+    "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474",
     "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Markham-Ontario-Canada/XMLNAME-2027-Winter-Co-op-Data-Engineering-Software-Developer_JR-202618353",
     "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Markham-Ontario-Canada/XMLNAME-2027-Winter-Co-op-Infotainment-Software-Developer_JR-202621159",
     "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Motorsports-Aero-Thermal-Engineering_JR-202619861",
@@ -28647,6 +28648,7 @@
     "general motors 2027 summer intern manufacturing controls engineer",
     "general motors 2027 summer intern manufacturing excellence industrial engineering",
     "general motors 2027 summer intern manufacturing industrial engineer",
+    "general motors 2027 summer intern manufacturing weld engineer",
     "general motors 2027 summer intern motorsports aerothermal engineering",
     "general motors 2027 summer intern onboard autonomy embodied ai",
     "general motors 2027 summer intern onboard autonomy embodied ai masters",
@@ -40075,6 +40077,7 @@
     "job:workday:generalmotors:xmlname-2027-summer-intern---manufacturing-engineering-global-automation_jr-202619348",
     "job:workday:generalmotors:xmlname-2027-summer-intern---manufacturing-excellence-industrial-engineering_jr-202622634",
     "job:workday:generalmotors:xmlname-2027-summer-intern---manufacturing-industrial-engineer-_jr-202619456",
+    "job:workday:generalmotors:xmlname-2027-summer-intern---manufacturing-weld-engineer_jr-202619474",
     "job:workday:generalmotors:xmlname-2027-summer-intern---motorsports-aero-thermal-engineering_jr-202619861",
     "job:workday:generalmotors:xmlname-2027-summer-intern---pfmea-manufacturing-engineer_jr-202619950",
     "job:workday:generalmotors:xmlname-2027-summer-intern---research---development---energy-and-propulsion-controls_jr-202622207",
