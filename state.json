@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T14:42:13.026041+00:00",
+  "last_checked_utc": "2026-12-22T15:02:34.134826+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -19294,6 +19294,7 @@
     "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/Developer--RBC-Amplify-2027--Toronto_R-0000191193",
     "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/Winter-2027---GRM--Financial-Crimes-Quality-Assurance-Intern--4-months-_R-0000184566-1",
     "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Global-Equities--AI-Engineer--16-Months--Co-op-_R-0000187401-2",
+    "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673",
     "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089",
     "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773",
     "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050",
@@ -44992,6 +44993,7 @@
     "job:workday:rbc:xmlname-2027-creditor-insurance--summer-product-analyst--4-months-_r-0000194819",
     "job:workday:rbc:xmlname-2027-insurance--summer-data-analyst--4-months-_r-0000195187",
     "job:workday:rbc:xmlname-2027-ph-n-institutional--summer-data-team-co-op--4-months-_r-0000194267",
+    "job:workday:rbc:xmlname-2027-summer----ecco--strategic-execution-program-data---analytics-intern--4-months-_r-0000195673",
     "job:workday:rbc:xmlname-2027-summer---cdo--business-intelligence-developer-engineer-intern--4-months-_r-0000194089",
     "job:workday:rbc:xmlname-2027-summer---cdo--business-intelligence-developer-engineer-intern--4-months-_r-0000194089-1",
     "job:workday:rbc:xmlname-2027-summer---cdo--data-analyst-intern--4-months-_r-0000194806",
@@ -52457,6 +52459,7 @@
     "royal bank of canada 2027 summer ecco data intern 4 months",
     "royal bank of canada 2027 summer ecco data scientist intern 4 months",
     "royal bank of canada 2027 summer ecco process risk coe intern 4 months",
+    "royal bank of canada 2027 summer ecco strategic execution program data analytics intern 4 months",
     "royal bank of canada 2027 summer grm high risk client management analyst intern 4 months",
     "royal bank of canada 2027 summer grm quantitative risk intern 4 months",
     "royal bank of canada 2027 summer hr ai engineer intern 4 months",
