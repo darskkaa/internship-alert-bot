@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Analytical-Development--Wet-Lab-_202612-132174",
-    "company": "Genentech",
-    "role": "2027 Fall Intern \u2013 Pharma Technical Development \u2013 Analytical Development (Wet-Lab)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T21:02:19.308571+00:00"
-  },
-  {
     "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-1",
     "company": "GE Vernova",
     "role": "GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T15:32:24.622740+00:00"
+  },
+  {
+    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
+    "company": "Salesforce",
+    "role": "Summer 2027 Intern - Slack Research, Undergrad",
+    "location": "California - San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T16:02:33.599668+00:00"
   }
 ]
