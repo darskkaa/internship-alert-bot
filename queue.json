@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hartford-CT/XMLNAME-2027-Summer--Engineering-Intern--Asset-Management_R-032637",
-    "company": "Eversource Energy",
-    "role": "2027 Summer: Engineering Intern, Asset Management",
-    "location": "Hartford, CT",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T20:32:16.604033+00:00"
-  },
-  {
     "apply_url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Summer--Engineering-Intern--Protection---Controls--NH-_R-032769",
     "company": "Eversource Energy",
     "role": "2027 Summer: Engineering Intern, Protection & Controls (NH)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T06:59:02.590951+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern---Computational---Applied-AI_202612-132593-1",
+    "company": "Roche",
+    "role": "Intern - Computational & Applied AI",
+    "location": "Basel",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T09:32:12.870465+00:00"
   }
 ]
