@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
-    "company": "Toshiba America Electronic Components",
-    "role": "Firmware Engineer Intern",
-    "location": "San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T00:40:50.653443+00:00"
-  },
-  {
-    "apply_url": "https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern",
-    "company": "Toshiba America Electronic Components",
-    "role": "Servo Engineer Intern",
-    "location": "San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T00:40:50.653443+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
-    "company": "Planet Labs",
-    "role": "Electrical Engineer Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T00:40:50.653443+00:00"
-  },
-  {
     "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
     "company": "Corsair",
     "role": "Data Scientist Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T20:32:23.641592+00:00"
+  },
+  {
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675",
+    "company": "NVIDIA",
+    "role": "Technical Marketing Engineer Intern - Physical AI",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T20:42:13.054310+00:00"
+  },
+  {
+    "apply_url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
+    "company": "AeroVironment",
+    "role": "Software Engineering Intern - Underwater Robotics",
+    "location": "Pottstown, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T20:42:13.054310+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true",
+    "company": "Collaborative Robotics",
+    "role": "Robotics Engineer Intern",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T20:42:13.054310+00:00"
   }
 ]
