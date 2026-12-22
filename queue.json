@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
-    "company": "Royal Bank of Canada",
-    "role": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T23:52:06.243944+00:00"
-  },
-  {
     "apply_url": "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Glen-Rose-Texas/Summer-Intern-Undergrad---Engineering_40017173",
     "company": "Vistra",
     "role": "Summer Intern Undergrad - Engineering",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T18:12:19.060091+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Queretaro/Intern-Electrical---Instrumentation-Design-Engineering-Systems-and--Process-Automation---Improvement_R5062694-3",
+    "company": "GE Vernova",
+    "role": "Intern Electrical & Instrumentation Design Engineering Systems and  Process Automation & Improvement",
+    "location": "Queretaro",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T19:12:29.993406+00:00"
   }
 ]
