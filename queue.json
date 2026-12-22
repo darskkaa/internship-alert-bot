@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587",
-    "company": "WSP",
-    "role": "Intern, Geotechnical Engineering - Summer 2027 - 4 Months",
-    "location": "Ottawa, ON, Canada",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T17:02:26.576099+00:00"
-  },
-  {
     "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Service-Automation_R-01374120",
     "company": "Thermo Fisher Scientific",
     "role": "Intern \u2013 Service Automation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T01:22:24.068145+00:00"
+  },
+  {
+    "apply_url": "https://alcoa.wd5.myworkdayjobs.com/Careers/job/United-States-PA-New-Kensington/Smelting-and-Casting-Technology---Summer-2027-Intern_Req-40590",
+    "company": "Alcoa",
+    "role": "Smelting and Casting Technology - Summer 2027 Intern",
+    "location": "United States, PA, New Kensington",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T01:52:06.663163+00:00"
   }
 ]
