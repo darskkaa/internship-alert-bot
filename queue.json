@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Cell-Therapy-Analytical-Development--Ophthalmology---RPE-Characterization-_202612-132620",
-    "company": "Genentech",
-    "role": "2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development (Ophthalmology / RPE Characterization)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T21:02:19.308571+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development----Analytical-Development---Wet-Dry-Lab_202612-132465",
     "company": "Genentech",
     "role": "2027 Fall Intern - Pharma Technical Development -  Analytical Development \u2013 Wet/Dry Lab",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T14:12:13.792448+00:00"
+  },
+  {
+    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Technical-Support_R-01374125",
+    "company": "Thermo Fisher Scientific",
+    "role": "Intern - Technical Support",
+    "location": "Brno, Czechia",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T14:22:30.681415+00:00"
   }
 ]

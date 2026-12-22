@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T14:12:13.828824+00:00",
+  "last_checked_utc": "2026-12-22T14:22:30.720600+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20919,6 +20919,7 @@
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---System-Engineering_R-01374025",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Systems-Design-Engineering--Vibration-_R-01374039",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Systems-Design-Engineering_R-01374041",
+    "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Technical-Support_R-01374125",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Verification---Validation---Mass-Spectrometer_R-01374022",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Internship---Scientist---Advanced-Technology_R-01345917",
     "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Software-Development-Intern_R-01374040",
@@ -46401,6 +46402,7 @@
     "job:workday:thermofisher:intern---system-engineering_r-01374025",
     "job:workday:thermofisher:intern---systems-design-engineering--vibration-_r-01374039",
     "job:workday:thermofisher:intern---systems-design-engineering_r-01374041",
+    "job:workday:thermofisher:intern---technical-support_r-01374125",
     "job:workday:thermofisher:intern---verification---validation---mass-spectrometer_r-01374022",
     "job:workday:thermofisher:internship---scientist---advanced-technology_r-01345917",
     "job:workday:thermofisher:internship-opportunity---clinical-operations---karlsruhe-or-munich_r-01334328",
@@ -55184,6 +55186,7 @@
     "thermo fisher scientific intern system engineering",
     "thermo fisher scientific intern systems design engineering",
     "thermo fisher scientific intern systems design engineering vibration",
+    "thermo fisher scientific intern technical support",
     "thermo fisher scientific intern verification validation mass spectrometer",
     "thermo fisher scientific internship scientist advanced technology",
     "thermo fisher scientific lab execution systems coop",
