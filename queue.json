@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors",
-    "company": "Paccar",
-    "role": "Software Development Intern",
-    "location": "McKinney, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T20:42:16.798773+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226",
     "company": "Schonfeld",
     "role": "2027 Equity Middle Office Operations Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T13:42:14.837837+00:00"
+  },
+  {
+    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008075",
+    "company": "Stantec",
+    "role": "Civil/Geotechnical Engineering Intern - Energy & Resources (Summer 2027)",
+    "location": "Denver, CO, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T13:52:23.081491+00:00"
   }
 ]
