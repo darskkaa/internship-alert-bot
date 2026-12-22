@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16940",
-    "company": "Zachry Group",
-    "role": "Engineer I&C - Intern",
-    "location": "Stonington, CT, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T22:02:12.740197+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall--Intern---Pharma-Technical-Development---Engineering-and-Manufacturing-Focus_202612-132491",
-    "company": "Genentech",
-    "role": "2027 Fall\u00a0 Intern - Pharma Technical Development - Engineering and Manufacturing Focus",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T23:22:19.746216+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Laboratory--Wet-Lab-or-Dry-Lab-_202612-132478",
     "company": "Genentech",
     "role": "2027 Fall Intern - Pharma Technical Development - Laboratory (Wet-Lab or Dry-Lab)",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T17:12:19.870185+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939",
+    "company": "Northrop Grumman",
+    "role": "2027 Quality Engineering Intern - Rolling Meadows IL",
+    "location": "United States-Illinois-Rolling Meadows",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T17:22:24.749731+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848",
+    "company": "Roche",
+    "role": "2027 Summer Intern - North America Data Support",
+    "location": "Branchburg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T17:22:24.749731+00:00"
   }
 ]
