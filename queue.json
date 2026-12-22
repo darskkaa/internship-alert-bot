@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Glen-Rose-Texas/Summer-Intern-Undergrad---Engineering_40017173",
-    "company": "Vistra",
-    "role": "Summer Intern Undergrad - Engineering",
-    "location": "Glen Rose, Texas",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T23:52:06.243944+00:00"
-  },
-  {
-    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117",
-    "company": "Adobe",
-    "role": "2027 Intern - User Researcher",
-    "location": "San Jose",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T00:02:19.302218+00:00"
-  },
-  {
-    "apply_url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398",
-    "company": "Rocket Companies",
-    "role": "Marketing Application Developer Intern",
-    "location": "Detroit, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T00:12:04.949765+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/77e89f80-3818-4329-a0a1-6eb2b421f70c/application?embed=true",
     "company": "Niantic Spatial",
     "role": "PhD R&D Semantics Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T19:12:29.993406+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/techo-bloc/744000168564360",
+    "company": "Techo-Bloc",
+    "role": "Data Management Intern - Operations",
+    "location": "Saint-Hubert, Longueuil, QC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T19:42:17.647965+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
+    "company": "Phoenix Contact",
+    "role": "Business Intelligence Intern",
+    "location": "Harrisburg, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T19:42:17.647965+00:00"
+  },
+  {
+    "apply_url": "https://careers.itw.com/global/en/job/JR11781",
+    "company": "Illinois Tool Works",
+    "role": "Software Development Intern",
+    "location": "Florida",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T19:42:17.647965+00:00"
   }
 ]
