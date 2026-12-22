@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200",
-    "company": "Honeywell",
-    "role": "Cybersecurity Data Engineering & AI/Analytics Intern",
-    "location": "Charlotte, NC, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T20:12:20.643196+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
     "company": "Planet Labs",
     "role": "Radiometry Software Engineering Intern - Calibration & Validation",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T03:12:11.318253+00:00"
+  },
+  {
+    "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Valladolid/Digitalization--Data---AI-Intern---Quality---Operations_367255",
+    "company": "Signify",
+    "role": "Digitalization, Data & AI Intern \u2013 Quality & Operations",
+    "location": "Valladolid",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T04:42:11.172077+00:00"
   }
 ]
