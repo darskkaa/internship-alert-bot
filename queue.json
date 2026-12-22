@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---EXE-Factory-Quality-Engineer_J-00360923",
-    "company": "ASML",
-    "role": "Internship - EXE Factory Quality Engineer",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T01:32:21.665154+00:00"
-  },
-  {
     "apply_url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
     "company": "Pika",
     "role": "Growth Analytics Intern, Applied AI",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T22:02:24.684605+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000168625309",
+    "company": "Western Digital",
+    "role": "Summer 2027 Internship - Information Technology",
+    "location": "San Jose, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T22:12:36.152102+00:00"
   }
 ]
