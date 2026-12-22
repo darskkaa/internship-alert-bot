@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/Cyber-Security-Intern_R-100892",
-    "company": "Analytical Mechanics Associates",
-    "role": "Cyber Security Intern",
-    "location": "Hampton, VA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T16:51:44.699867+00:00"
-  },
-  {
     "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587",
     "company": "WSP",
     "role": "Intern, Geotechnical Engineering - Summer 2027 - 4 Months",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T01:12:12.455241+00:00"
+  },
+  {
+    "apply_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Remote/Technical-Account-Management-Intern--Barcelona--ESP-_R31286",
+    "company": "Crowdstrike",
+    "role": "Technical Account Management Intern (Barcelona, ESP)",
+    "location": "Spain - Remote",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T01:22:24.068145+00:00"
   }
 ]
