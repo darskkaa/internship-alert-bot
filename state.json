@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T04:52:15.828372+00:00",
+  "last_checked_utc": "2026-12-22T06:22:25.694239+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2776,6 +2776,7 @@
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Design-Intern_J-00356190",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Mechanical-Engineer_J-00357103",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Optical-Alignment---Metrology-Competency-Engineer_J-00358865",
+    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Production-Engineer--Optical-Mechanical-_J-00359993",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---EXE-Factory-Quality-Engineer_J-00360923",
@@ -23987,6 +23988,7 @@
     "asml internship production data analyst",
     "asml internship production engineer",
     "asml internship production engineer contamination control",
+    "asml internship production engineer opticalmechanical",
     "asml internship proto operations engineer",
     "asml internship repair reuse database",
     "asml internship researcher",
@@ -37337,6 +37339,7 @@
     "job:workday:asml:internship----machine-learning-and-image-based-euv-system-setup_j-00356567",
     "job:workday:asml:internship----mechanical-engineer_j-00357103",
     "job:workday:asml:internship----optical-alignment---metrology-competency-engineer_j-00358865",
+    "job:workday:asml:internship----production-engineer--optical-mechanical-_j-00359993",
     "job:workday:asml:internship---ai-supply-planning-intern_j-00358893",
     "job:workday:asml:internship---application-software-qa-engineer_j-00354565",
     "job:workday:asml:internship---contract-management-and-ai_j-00357971",
