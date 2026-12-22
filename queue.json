@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
-    "company": "Roblox",
-    "role": "[2027] Analytics Data Product Intern",
-    "location": "San Mateo, CA, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T00:32:23.349763+00:00"
-  },
-  {
-    "apply_url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420",
-    "company": "Lozier",
-    "role": "Enterprise Analytics Intern",
-    "location": "Omaha, NE",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T00:40:50.653443+00:00"
-  },
-  {
     "apply_url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
     "company": "Toshiba America Electronic Components",
     "role": "Firmware Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T20:12:42.613888+00:00"
+  },
+  {
+    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727",
+    "company": "National Laboratory of the Rockies",
+    "role": "Graduate Intern (Spring) \u2013 Quantum Computing Emulation for Optimization",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T20:32:23.641592+00:00"
+  },
+  {
+    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Marietta-Ohio-USA/Manufacturing-Engineer-Co-Op_R-01380393-1",
+    "company": "Thermo Fisher Scientific",
+    "role": "Manufacturing Engineer Co-Op",
+    "location": "5 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T20:32:23.641592+00:00"
   }
 ]
