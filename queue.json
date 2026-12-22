@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000167759530",
-    "company": "Eurofins",
-    "role": "Facilities Intern (Mechanical Systems & Preventive Maintenance)",
-    "location": "Lancaster, PA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T21:32:12.969276+00:00"
-  },
-  {
-    "apply_url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
-    "company": "Vanderlande Industries",
-    "role": "Controls Support Engineer - Intern",
-    "location": "US Remote",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T21:52:29.769609+00:00"
-  },
-  {
     "apply_url": "https://cat.wd5.myworkdayjobs.com/solarturbines/job/Tijuana-Baja-California/Engineering-Change-Intern---Tijuana--MX_R0000410062",
     "company": "Solar Turbines",
     "role": "Engineering Change Intern | Tijuana, MX",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T16:32:18.488859+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
+    "company": "New Western Acquisitions",
+    "role": "Software Development Intern",
+    "location": "Irving, TX",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T17:02:30.515093+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
+    "company": "Echo Neurotechnologies",
+    "role": "ML Intern",
+    "location": "San Francisco, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T17:02:30.515093+00:00"
   }
 ]
