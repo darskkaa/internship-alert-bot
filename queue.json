@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-1",
-    "company": "GE Vernova",
-    "role": "GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)",
-    "location": "Schenectady",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T21:12:06.781146+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485",
-    "company": "Planet",
-    "role": "Intern, Geometric Software Engineer",
-    "location": "San Francisco, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T21:12:06.781146+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
-    "company": "Planet",
-    "role": "Intern, Edge AI",
-    "location": "San Francisco, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T21:12:06.781146+00:00"
-  },
-  {
     "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Dallas/XMLNAME-2027-Technology-Risk-Management-Summer-Intern_Req1642709",
     "company": "Santander",
     "role": "2027 Technology Risk Management Summer Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T16:02:33.599668+00:00"
+  },
+  {
+    "apply_url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720",
+    "company": "Centrica",
+    "role": "Commercial Analyst Intern",
+    "location": "United Kingdom",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T16:12:26.198811+00:00"
+  },
+  {
+    "apply_url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
+    "company": "Centrica",
+    "role": "Technology Intern",
+    "location": "Reading, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T16:12:26.198811+00:00"
+  },
+  {
+    "apply_url": "https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/Process-Engineer-Intern_R08306",
+    "company": "Charter Manufacturing",
+    "role": "Process Engineer Intern",
+    "location": "Charter Dura-Bar - Woodstock, IL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T16:12:26.198811+00:00"
   }
 ]
