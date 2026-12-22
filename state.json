@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T11:12:27.263051+00:00",
+  "last_checked_utc": "2026-12-22T12:02:18.604814+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17569,6 +17569,7 @@
     "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---Richmond---Virginia/Technical-Research-Intern---2027-Summer-Internship_R0027292",
     "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa---Des-Moines-1100-Locust-Street/Summer-2027-State-Product-Analyst-Intern---Personal-Lines_099794",
     "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777",
+    "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-E-O-Underwriting-Intern_101972",
     "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Metro/Summer-2027-Analytic-Consulting-Advisor-Internship_100235",
     "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Metro/Summer-2027-Economics-Internship_100099",
     "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Metro/Summer-2027-Enterprise-Risk-Management-Internship_100097",
@@ -43590,6 +43591,7 @@
     "job:workday:nasdaq:technical-research-intern---2027-summer-internship_r0027292",
     "job:workday:nationwide:summer-2027-commercial-lines-portfolio-management-intern_099989",
     "job:workday:nationwide:summer-2027-e-risk-cyber-underwriting-intern_101777",
+    "job:workday:nationwide:summer-2027-e-risk-e-o-underwriting-intern_101972",
     "job:workday:nationwide:summer-2027-enterprise-risk-management-internship_100097",
     "job:workday:nationwide:summer-2027-feature-engineer-internship_100233",
     "job:workday:nationwide:summer-2027-generative-ai-internship_100231",
@@ -49397,6 +49399,7 @@
     "nationwide summer 2027 commercial lines portfolio management intern",
     "nationwide summer 2027 enterprise risk management internship",
     "nationwide summer 2027 erisk cyber underwriting intern",
+    "nationwide summer 2027 erisk eo underwriting intern",
     "nationwide summer 2027 feature engineer internship",
     "nationwide summer 2027 generative ai internship",
     "nationwide summer 2027 state product analyst intern personal lines",
