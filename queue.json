@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
-    "company": "Vertiv",
-    "role": "AI Intern (January 2027)",
-    "location": "Huntsville, AL, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T14:42:12.145467+00:00"
-  },
-  {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26866",
-    "company": "WSP",
-    "role": "Civil Engineering Intern",
-    "location": "Chicago, IL, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T14:52:33.164780+00:00"
-  },
-  {
     "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26837",
     "company": "WSP",
     "role": "Substation Engineering Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T00:12:16.053251+00:00"
+  },
+  {
+    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Long-Term-Internship---A320-Liaison-Engineering_JR10467799",
+    "company": "Airbus",
+    "role": "Long-Term Internship - A320 Liaison Engineering",
+    "location": "Mobile Area, AL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:21:06.016494+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+    "company": "Robert Bosch Venture Capital",
+    "role": "AI/ML: Foundation Models - Intern",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T00:21:06.016494+00:00"
   }
 ]
