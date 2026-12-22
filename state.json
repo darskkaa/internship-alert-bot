@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T16:12:26.233330+00:00",
+  "last_checked_utc": "2026-12-22T16:22:40.620312+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9394,6 +9394,7 @@
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009205",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009316",
+    "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009463",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26007510",
@@ -35417,6 +35418,7 @@
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009204",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009205",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009316",
+    "job:oracle:hdhl.fa.us6.oraclecloud.com:1009441",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009460",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009463",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26007510",
@@ -54132,6 +54134,7 @@
     "stantec transportation engineering coopintern infrastructure summer 2027",
     "stantec transportation engineering intern infrastructure summer 2027",
     "stantec transportation planning intern infrastructure summer 2027",
+    "stantec transportation planning interncoop infrastructure summer 2027",
     "staples full stack software engineer intern",
     "staples marketing technology software engineer intern",
     "staples print marketing services intern",
