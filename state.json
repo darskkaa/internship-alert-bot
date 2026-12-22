@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T04:42:11.199304+00:00",
+  "last_checked_utc": "2026-12-22T04:52:15.828372+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18027,6 +18027,7 @@
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round----Separations-Engineering_R14447",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round----Separations-Engineering_R14529-1",
+    "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemical-Engineering_R14707",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630",
     "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555",
@@ -43997,6 +43998,7 @@
     "job:workday:nrel:post-undergraduate--fixed-term--intern---electrical-engineering_r14491",
     "job:workday:nrel:post-undergraduate-intern--year-round----separations-engineering_r14447",
     "job:workday:nrel:post-undergraduate-intern--year-round----separations-engineering_r14529-1",
+    "job:workday:nrel:post-undergraduate-intern--year-round--chemical-engineering_r14707",
     "job:workday:nrel:spring-semester-undergraduate-intern---vehicle-infrastructure-analysis_r14639",
     "job:workday:nrel:undergaduate-graduate-intern---interfacing-the-anderson-impurity-model-benchmark-for-correlated-electron-systems_r14630",
     "job:workday:nrel:undergraduate---graduate--spring---summer--intern---cyber-security-research---5g_r14555",
@@ -49326,6 +49328,7 @@
     "national laboratory of the rockies graduate yearround intern transportation systems analysis",
     "national laboratory of the rockies graduatephd graduate intern electrical engineering power electronics and grid modeling",
     "national laboratory of the rockies post undergraduate fixed term intern electrical engineering",
+    "national laboratory of the rockies postundergraduate intern yearround chemical engineering",
     "national laboratory of the rockies postundergraduate intern yearround separations engineering",
     "national laboratory of the rockies software and data infrastructure intern",
     "national laboratory of the rockies spring semester undergraduate intern vehicle infrastructure analysis",

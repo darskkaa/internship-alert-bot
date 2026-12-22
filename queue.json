@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
-    "company": "Planet Labs",
-    "role": "Radiometry Software Engineering Intern - Calibration & Validation",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-17T20:12:20.643196+00:00"
-  },
-  {
     "apply_url": "https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US",
     "company": "Resources for the Future",
     "role": "Summer Research Intern - Building a Climate-Related Financial Risk Dashboard",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T04:42:11.172077+00:00"
+  },
+  {
+    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemical-Engineering_R14707",
+    "company": "National Laboratory of the Rockies",
+    "role": "Post-Undergraduate Intern (Year-Round) Chemical Engineering",
+    "location": "Golden, CO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T04:52:15.794555+00:00"
   }
 ]
