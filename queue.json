@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718",
-    "company": "Micron Technology",
-    "role": "Process Engineer Intern - VMEC",
-    "location": "Manassas, VA -  Fab 6",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T01:12:15.745347+00:00"
-  },
-  {
     "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer--Contamination-Control_J-00360687",
     "company": "ASML",
     "role": "Internship - Production Engineer: Contamination Control",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-22T21:22:17.390746+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine--gRED-_202612-132617",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Computational Biology and Medicine (gRED)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-22T21:42:12.664508+00:00"
   }
 ]
