@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/CORP-Evansville-Head-Division-Office-IN/Product-Development-Engineering-Intern---Summer_REQ_99851-2",
-    "company": "Amcor",
-    "role": "Product Development Engineering Intern - Summer",
-    "location": "CORP Evansville Head Division Office IN\u00a0",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T18:42:17.881302+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
     "company": "Tanium",
     "role": "AI Data Scientist Intern - Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T20:33:33.306736+00:00"
+  },
+  {
+    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Rexdale-Ontario/Automation---Maintenance-Engineering-Co-op-Student-2_R17322",
+    "company": "Menasha Corporation",
+    "role": "Automation & Maintenance Engineering Co-op Student-2",
+    "location": "Rexdale, Ontario",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T21:02:14.649770+00:00"
   }
 ]

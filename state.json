@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-23T20:42:16.285793+00:00",
+  "last_checked_utc": "2026-12-23T21:02:14.682567+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -17126,6 +17126,7 @@
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Pricing-Data-Governance-Intern_R16565-1",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Rexdale-Ontario/Automation---Maintenance-Engineering-Co-op-Student-1_R17137",
+    "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Rexdale-Ontario/Automation---Maintenance-Engineering-Co-op-Student-2_R17322",
     "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Urbana-Ohio/Engineering-Student-Intern_R13573",
     "https://meredith.wd5.myworkdayjobs.com/EXT/job/Edmonton-AB---10160-103-St-NW/Cloud-Platform-Engineering-Intern_JR15684",
     "https://metlife.avature.net/en_US/ml/JobDetail/20701",
@@ -43378,6 +43379,7 @@
     "job:workday:meijer:store-analytics-intern--summer-2027_r000698651",
     "job:workday:meijer:supply-chain-mcqi-engineering-intern--summer-2027_r000699594",
     "job:workday:menasha:automation---maintenance-engineering-co-op-student-1_r17137",
+    "job:workday:menasha:automation---maintenance-engineering-co-op-student-2_r17322",
     "job:workday:menasha:data-analyst-intern_r16500",
     "job:workday:menasha:data-analytics-intern_r16535",
     "job:workday:menasha:engineering-intern_r16631",
@@ -48995,6 +48997,7 @@
     "memx information security intern summer 2027 hybrid",
     "memx information security intern summer 2027 hybrid nyc",
     "menasha corporation automation maintenance engineering coop student1",
+    "menasha corporation automation maintenance engineering coop student2",
     "menasha corporation data analyst intern",
     "menasha corporation data analytics intern",
     "menasha corporation engineering intern",
