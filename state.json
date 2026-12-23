@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-23T16:12:21.470377+00:00",
+  "last_checked_utc": "2026-12-23T16:32:25.033318+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20531,6 +20531,7 @@
     "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-XSight---May-2027---12-Months-_R10614",
     "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Cloud-Administrator--Intern-_R10569",
     "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Data-Scientist--Intern--Jan-2027-12-Months-_R10571",
+    "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Engineer-Intern----May-2027--12-months-_R10823",
     "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Test-Engineer-Intern--January-2027---12-months-_R10639",
     "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Test-Engineer-Intern--January-2027-12-Months-_R10437",
     "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Test-Engineer-Intern--May-2027-12-Months-_R10626",
@@ -46253,6 +46254,7 @@
     "job:workday:soti:associate-product-manager-intern--soti-xsight---may-2027---12-months-_r10614",
     "job:workday:soti:cloud-administrator--intern-_r10569",
     "job:workday:soti:data-scientist--intern--jan-2027-12-months-_r10571",
+    "job:workday:soti:performance-engineer-intern----may-2027--12-months-_r10823",
     "job:workday:soti:performance-test-engineer-intern--january-2027---12-months-_r10639",
     "job:workday:soti:performance-test-engineer-intern--january-2027-12-months-_r10437",
     "job:workday:soti:performance-test-engineer-intern--may-2027-12-months-_r10626",
@@ -54180,6 +54182,7 @@
     "soti cloud administrator intern",
     "soti cloud administrator intern january 2027 12 months",
     "soti data scientist intern jan 2027 12 months",
+    "soti performance engineer intern may 2027 12 months",
     "soti performance test engineer intern january 2027 12 months",
     "soti performance test engineer intern may 2027 12 months",
     "soti quality assurance specialist intern android may 2027 12 months",
