@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Makati/Risk-Services-Intern_778508WD",
-    "company": "PricewaterhouseCoopers (PwC)",
-    "role": "Risk Services Intern",
-    "location": "Makati",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T05:52:17.060622+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833",
-    "company": "Northrop Grumman",
-    "role": "2027 H/W Electronics Engineering Intern \u2013 Buffalo NY",
-    "location": "United States-New York-Buffalo",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T07:02:16.465389+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765",
-    "company": "Northrop Grumman",
-    "role": "2027 S/W Embedded Engineering Intern \u2013 Buffalo NY",
-    "location": "United States-New York-Buffalo",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T07:02:16.465389+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-Systems-Engineering-Intern---Buffalo-NY_R10264797",
-    "company": "Northrop Grumman",
-    "role": "2027 Systems Engineering Intern \u2013 Buffalo NY",
-    "location": "United States-New York-Buffalo",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T07:02:16.465389+00:00"
-  },
-  {
-    "apply_url": "https://explore.jobs.netflix.net/careers/job/790320171999",
-    "company": "Netflix",
-    "role": "Internet Measurement Research Intern - Openconnect Edge & Traffic Control",
-    "location": "LA, Los Gatos, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T10:12:19.818167+00:00"
-  },
-  {
     "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
     "company": "Corsair",
     "role": "AI & Automation Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T00:02:22.057337+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+    "company": "Bloom Energy",
+    "role": "System Test Engineering Software Intern",
+    "location": "Fremont, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T00:12:35.930497+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
+    "company": "Element Biosciences",
+    "role": "Embedded Systems Intern",
+    "location": "San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T00:12:35.930497+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+    "company": "Infleqtion",
+    "role": "Quantum Software Intern",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T00:12:35.930497+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20168",
+    "company": "Synopsys",
+    "role": "AI Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T00:12:35.930497+00:00"
+  },
+  {
+    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20153",
+    "company": "Synopsys",
+    "role": "Agentic AI for Digital Implementation Intern",
+    "location": "Sunnyvale, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T00:12:35.930497+00:00"
   }
 ]
