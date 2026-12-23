@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-22T23:42:23.261703+00:00",
+  "last_checked_utc": "2026-12-23T00:02:22.093829+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18496,6 +18496,8 @@
     "https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Software-Engineering-Internship_R17826",
     "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459",
     "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Electrical-Imagery-Test---Design-Engineer-Spring-Intern_R0176177",
+    "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+    "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Systems---Digital-Engineering-Support-Graduate-Spring-Intern_R0179124",
     "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Space-Nuclear-Propulsion-Materials-Test---Evaluation-Intern_R0172717",
     "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Systems---Digital-Engineering-Support-Spring-Intern_R0177638",
     "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MI-Detroit/Controls-and-Instrumentation-Engineer-Intern_R0177315",
@@ -23302,6 +23304,8 @@
     "amentum engineering technician intern",
     "amentum intern digital logic design engineer spring intern",
     "amentum intern electricalimagery test design engineer spring intern",
+    "amentum intern software engineer summer intern",
+    "amentum intern systems digital engineering support graduate spring intern",
     "amentum mechanical engineering intern",
     "amentum mechanical engineering intern summer 2027",
     "amentum mechanical engineering summer intern",
@@ -44524,6 +44528,7 @@
     "job:workday:pae:intern---digital---logic-design-engineer-spring-intern_r0177459",
     "job:workday:pae:intern---electrical-imagery-test---design-engineer-spring-intern_r0176177",
     "job:workday:pae:intern---software-engineer-summer-intern_r0179117",
+    "job:workday:pae:intern---systems---digital-engineering-support-graduate-spring-intern_r0179124",
     "job:workday:pae:mechanical-engineering-intern---summer-2027_r0178240-1",
     "job:workday:pae:mechanical-engineering-intern_r0174161",
     "job:workday:pae:mechanical-engineering-summer-intern_r0177443",
