@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
-    "company": "Moog",
-    "role": "Intern, Design Engineering - Embedded Systems",
-    "location": "Blacksburg, VA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T17:22:25.516721+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009",
     "company": "Pacific Fusion",
     "role": "Summer 2027 Pulsed Power Engineering Internship",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T18:12:22.837594+00:00"
+  },
+  {
+    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Donauwrth/Intern-within-Helicopter-Programme--and-Project-Management--d-f-m-_JR10457118",
+    "company": "Airbus",
+    "role": "Intern within Helicopter Programme- and Project Management (d/f/m)",
+    "location": "Donauw\u00f6rth",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T18:22:21.348908+00:00"
   }
 ]
