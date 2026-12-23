@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805",
-    "company": "Northrop Grumman",
-    "role": "Software Digital Engineering Intern",
-    "location": "Buffalo, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T11:12:20.126948+00:00"
-  },
-  {
     "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Lodz/Intern-in-Dynamic-Systems--f-m-_JR10467152",
     "company": "Airbus",
     "role": "Intern in Dynamic Systems (f/m)",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T07:42:13.040991+00:00"
+  },
+  {
+    "apply_url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/AI-Content-Creator---Growth-Intern_R108503",
+    "company": "Tencent",
+    "role": "AI Content Creator & Growth Intern",
+    "location": "US-California-Palo Alto",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T08:52:12.320603+00:00"
   }
 ]
