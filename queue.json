@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23316",
-    "company": "Montenson",
-    "role": "Safety Engineering Intern \u2013 Summer 2027",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T16:22:12.907048+00:00"
-  },
-  {
-    "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
-    "company": "Boston Dynamics",
-    "role": "Software Intern - Multiple Teams",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T16:42:09.962943+00:00"
-  },
-  {
     "apply_url": "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false",
     "company": "Medical Associates Clinic & Health Plans",
     "role": "IT AI Development Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T17:22:44.668574+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849",
+    "company": "Overview Energy",
+    "role": "Embedded Systems Intern",
+    "location": "Ashburn HQ",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T17:52:30.901529+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0",
+    "company": "Overview Energy",
+    "role": "Electrical Engineering Intern",
+    "location": "Ashburn HQ",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T17:52:30.901529+00:00"
   }
 ]
