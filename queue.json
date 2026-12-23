@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
-    "company": "Corsair",
-    "role": "AI Innovation Intern",
-    "location": "Milpitas, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T10:42:15.937428+00:00"
-  },
-  {
     "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042",
     "company": "Corsair",
     "role": "Junior Front-End Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T02:12:16.456044+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+    "company": "Tapestry",
+    "role": "2027 Intern, Software Engineering (Backend)",
+    "location": "New York, NY",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T02:42:09.872740+00:00"
   }
 ]
