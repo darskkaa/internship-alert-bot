@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1",
-    "company": "Group 1001",
-    "role": "Quantitative Analysis Intern",
-    "location": "\u00a0Stamford, Connecticut",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T17:42:18.106645+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
-    "company": "Verkada",
-    "role": "Product Design Mechanical Engineer (Summer Co-op)",
-    "location": "San Mateo, CA United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T17:42:18.106645+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/McWaneInc/3743990017540716",
-    "company": "McWane",
-    "role": "Kennedy Valve- Engineering Intern",
-    "location": "Elmira, NY, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T18:02:16.829443+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00359632",
-    "company": "ASML",
-    "role": "Internship - Process Engineer (Metrology, Inspection, and QC)",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T18:12:15.664622+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000167945329",
     "company": "Western Digital",
     "role": "Summer 2027 Intern - Signal Processing Engineer",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T19:32:18.653037+00:00"
+  },
+  {
+    "apply_url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
+    "company": "Neurocrine Biosciences",
+    "role": "Omnichannel Analytics Intern",
+    "location": "San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T19:42:13.977030+00:00"
+  },
+  {
+    "apply_url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
+    "company": "Neurocrine Biosciences",
+    "role": "R&D IT Analyst & Applied AI Intern",
+    "location": "San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T19:42:13.977030+00:00"
+  },
+  {
+    "apply_url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
+    "company": "Neurocrine Biosciences",
+    "role": "Clinical Solutions Data Engineering Intern",
+    "location": "San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T19:42:13.977030+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25",
+    "company": "Kepler Communications",
+    "role": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
+    "location": "Toronto, Ontario",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T19:42:13.977030+00:00"
   }
 ]
