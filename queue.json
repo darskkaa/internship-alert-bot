@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20122",
-    "company": "Synopsys",
-    "role": "S&A Mechanical Intern",
-    "location": "Canonsburg, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T19:42:23.921750+00:00"
-  },
-  {
     "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167955439",
     "company": "Renesas Electronics",
     "role": "Application Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": true,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T22:02:32.991989+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006",
+    "company": "SharkNinja",
+    "role": "Summer 2027 Electrical Engineering Intern (May to August)",
+    "location": "Needham, MA, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T22:12:21.636265+00:00"
   }
 ]
