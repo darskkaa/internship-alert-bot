@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100900",
-    "company": "WSP",
-    "role": "Co-op Student, Structural Engineering (Mining) - Summer 2027 - 4 to 8 Months",
-    "location": "Thunder Bay, ON, Canada",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T15:02:39.258711+00:00"
-  },
-  {
     "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283",
     "company": "CACI",
     "role": "Cyber Engineering Intern - Summer 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T15:22:20.131051+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168771364",
+    "company": "AECOM",
+    "role": "Fire Protection Engineering Intern",
+    "location": "Arlington, VA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T15:32:13.963658+00:00"
   }
 ]
