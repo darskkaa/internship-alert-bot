@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Enabling-Science-_202612-132472",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Enabling Science",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T18:22:22.794880+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
-    "company": "GoFundMe",
-    "role": "Infrastructure Security Intern (2027)",
-    "location": "San Francisco, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T18:22:22.794880+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8494675",
-    "company": "Braze",
-    "role": "Application Security Intern",
-    "location": "New York City",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T18:22:22.794880+00:00"
-  },
-  {
-    "apply_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---Advanced-Manufacturing-Lab---Laser-Manufacturing--2027-Internship_R5044911-1",
-    "company": "GE Aerospace",
-    "role": "GE Aerospace Research - Advanced Manufacturing Lab - Laser Manufacturing, 2027 Internship",
-    "location": "Niskayuna",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T18:32:35.353069+00:00"
-  },
-  {
     "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863",
     "company": "Accenture",
     "role": "AI/ML Computational Scientist - Advanced Degree Intern - NAELFY27",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T20:02:19.791363+00:00"
+  },
+  {
+    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Optical-Coating-Engineering-Intern---Summer-2027_336512",
+    "company": "CACI",
+    "role": "Optical Coating Engineering Intern - Summer 2027",
+    "location": "Danbury, CT, US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T20:12:35.844310+00:00"
+  },
+  {
+    "apply_url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Calgary-AB/Internship---Environmental-Engineer-Scientist--Hybrid-_R-102483",
+    "company": "Barr",
+    "role": "Internship \u2013 Environmental Engineer/Scientist (Hybrid)",
+    "location": "Calgary, AB",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T20:12:35.844310+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Roadside Tolling and Data Analytics Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T20:12:35.844310+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187",
+    "company": "INTERA",
+    "role": "Environmental Science Intern - Data Management & Technology",
+    "location": "Richland, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T20:12:35.844310+00:00"
   }
 ]
