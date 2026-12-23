@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009",
-    "company": "Pacific Fusion",
-    "role": "Summer 2027 Pulsed Power Engineering Internship",
-    "location": "Los Lunas, NM",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T17:32:18.517829+00:00"
-  },
-  {
     "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620",
     "company": "Marvell",
     "role": "Silicon Photonics & Validation Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T18:22:21.348908+00:00"
+  },
+  {
+    "apply_url": "https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305",
+    "company": "Moss & Associates",
+    "role": "Data Analytics Spring Internship",
+    "location": "FORT LAUDERDALE, FL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T19:22:30.139446+00:00"
   }
 ]
