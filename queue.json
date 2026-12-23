@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047",
-    "company": "Corsair",
-    "role": "Systems Analytics Intern",
-    "location": "Milpitas, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T10:42:15.937428+00:00"
-  },
-  {
-    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059",
-    "company": "Corsair",
-    "role": "HR Data Analytics Intern",
-    "location": "Milpitas, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T10:42:15.937428+00:00"
-  },
-  {
     "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
     "company": "Corsair",
     "role": "AI Innovation Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T01:52:12.503201+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866",
+    "company": "Bloom Energy",
+    "role": "Stack Engineering Intern",
+    "location": "San Jose, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T02:12:16.456044+00:00"
+  },
+  {
+    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945",
+    "company": "Bloom Energy",
+    "role": "System Test Engineering Intern",
+    "location": "Fremont, California",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T02:12:16.456044+00:00"
   }
 ]
