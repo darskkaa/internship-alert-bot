@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false",
-    "company": "Medical Associates Clinic & Health Plans",
-    "role": "IT AI Development Intern",
-    "location": "Dubuque, IA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T16:42:09.962943+00:00"
-  },
-  {
     "apply_url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/St-Etienne-FRA/Mechanical-Engineering-Intern_260005498",
     "company": "Viavi Solutions",
     "role": "Mechanical Engineering Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T17:52:30.901529+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/overviewenergy/a2bac66b-8d74-4f76-963c-2d193c1b4263",
+    "company": "Overview Energy",
+    "role": "Space Systems Intern",
+    "location": "Ashburn HQ",
+    "source": "Ashby",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T18:02:29.525000+00:00"
   }
 ]
