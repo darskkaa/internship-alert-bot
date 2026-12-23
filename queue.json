@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
-    "company": "Biogen",
-    "role": "Real World Data Analytics Intern",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T19:42:23.921750+00:00"
-  },
-  {
     "apply_url": "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876",
     "company": "Oil-Dri Corporation of America",
     "role": "Application Delivery Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T21:12:27.599172+00:00"
+  },
+  {
+    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+    "company": "Adobe",
+    "role": "2027 Intern - GTM AI Product Management Intern",
+    "location": "San Jose",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T21:42:13.864417+00:00"
   }
 ]
