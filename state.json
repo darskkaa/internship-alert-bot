@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-23T01:22:31.029960+00:00",
+  "last_checked_utc": "2026-12-23T01:52:12.538654+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20407,6 +20407,7 @@
     "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Hagerstown-MD/Systems-Security-Engineer-Intern---Summer-2027--For-SNC-Summer-2026-Interns-Only-_R0030540",
     "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Hagerstown-MD/Systems-Security-Engineering-Intern--Summer-2027-_R0030783",
     "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Hagerstown-MD/Test-Engineering-Intern--Summer-2027-_R0030772",
+    "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254",
     "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Aerodynamics-Engineer-Intern---Summer-2027_R0031131",
     "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Aerospace-Engineer-I--For-2026-Interns-Only-_R0030592",
     "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Aerospace-Engineering-Intern--Summer-2027-_R0030735",
@@ -46081,6 +46082,7 @@
     "job:workday:snc:aerospace-engineering-intern--summer-2027-_r0030735",
     "job:workday:snc:aerospace-engineering-intern--summer-2027-_r0030737",
     "job:workday:snc:aerospace-engineering-intern--summer-2027-intern-_r0030736",
+    "job:workday:snc:ai-intern--summer-2027-_r0031254",
     "job:workday:snc:cybersecurity-analyst-intern_r0031269",
     "job:workday:snc:data-science-intern--summer-2027-_r0031257",
     "job:workday:snc:devops-engineer-intern--summer-2027-_r0031238-1",
@@ -53771,6 +53773,7 @@
     "sierra nevada corporation aerospace engineer i for 2026 interns only",
     "sierra nevada corporation aerospace engineering intern summer 2027",
     "sierra nevada corporation aerospace engineering intern summer 2027 intern",
+    "sierra nevada corporation ai intern summer 2027",
     "sierra nevada corporation cybersecurity analyst intern",
     "sierra nevada corporation data science intern summer 2027",
     "sierra nevada corporation devops engineer intern summer 2027",
