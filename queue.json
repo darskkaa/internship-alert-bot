@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058",
-    "company": "Corsair",
-    "role": "Customer Care Intern",
-    "location": "Milpitas, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T10:42:15.937428+00:00"
-  },
-  {
-    "apply_url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2",
-    "company": "Arup",
-    "role": "Geospatial Digital Consulting Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T10:42:15.937428+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805",
     "company": "Northrop Grumman",
     "role": "Software Digital Engineering Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T05:42:15.696435+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Systems-Engineering-Intern---Charlottesville-VA_R10265172-1",
+    "company": "Northrop Grumman",
+    "role": "2027 Systems Engineering Intern \u2013 Charlottesville VA",
+    "location": "United States-Virginia-Charlottesville",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T07:42:13.040991+00:00"
+  },
+  {
+    "apply_url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545",
+    "company": "Tencent",
+    "role": "Researcher Intern",
+    "location": "US-California-Palo Alto",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T07:42:13.040991+00:00"
   }
 ]
