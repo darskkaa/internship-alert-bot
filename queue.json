@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283",
-    "company": "CACI",
-    "role": "Cyber Engineering Intern - Summer 2027",
-    "location": "Aberdeen Proving Ground, MD, US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T15:32:20.463698+00:00"
-  },
-  {
     "apply_url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1",
     "company": "Learfield",
     "role": "Partner Intelligence Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T15:32:13.963658+00:00"
+  },
+  {
+    "apply_url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+    "company": "United Educators",
+    "role": "Data Engineer Intern",
+    "location": "Bethesda, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T15:42:25.203344+00:00"
   }
 ]
