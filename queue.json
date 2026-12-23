@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064",
-    "company": "Corsair",
-    "role": "Site Reliability Engineering Intern",
-    "location": "Milpitas, CA, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T13:02:15.255060+00:00"
-  },
-  {
-    "apply_url": "https://slihrms.wd3.myworkdayjobs.com/careers/job/SG50-Cuscaden-RoadHPL-House/Engineering-Intern_R-173878",
-    "company": "AtkinsR\u00e9alis",
-    "role": "Engineering Intern",
-    "location": "SG.50 Cuscaden Road.HPL House",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T14:52:19.226152+00:00"
-  },
-  {
     "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100900",
     "company": "WSP",
     "role": "Co-op Student, Structural Engineering (Mining) - Summer 2027 - 4 to 8 Months",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T13:52:27.047692+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Research-Intern---Analytical-Chemistry--Mass-Spectrometry-_202612-133068",
+    "company": "Genentech",
+    "role": "Summer Research Intern - Analytical Chemistry (Mass Spectrometry)",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T15:22:20.131051+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040",
+    "company": "Genentech",
+    "role": "2027 Summer Intern: Research Pathology; Histopathology",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T15:22:20.131051+00:00"
   }
 ]
