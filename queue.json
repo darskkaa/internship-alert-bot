@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167955439",
-    "company": "Renesas Electronics",
-    "role": "Application Engineering Intern",
-    "location": "Palm Bay, Florida, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T19:42:23.921750+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42800",
-    "company": "Nokia",
-    "role": "Topological Quantum Computing Intern",
-    "location": "United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T19:52:21.866917+00:00"
-  },
-  {
     "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799",
     "company": "Nokia",
     "role": "Quantum Optics and RF Hardware Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T22:12:21.636265+00:00"
+  },
+  {
+    "apply_url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
+    "company": "KIPP DC",
+    "role": "Data Analyst Intern",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T23:42:14.051856+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+    "company": "Evolve Technology",
+    "role": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+    "location": "Waltham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T23:42:14.051856+00:00"
   }
 ]
