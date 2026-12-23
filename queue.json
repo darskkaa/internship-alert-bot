@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
-    "company": "Corsair",
-    "role": "AI & Automation Intern",
-    "location": "Milpitas, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T10:42:15.937428+00:00"
-  },
-  {
-    "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
-    "company": "Corsair",
-    "role": "Software Engineer Intern: Web Platform",
-    "location": "Milpitas, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T10:42:15.937428+00:00"
-  },
-  {
     "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
     "company": "Corsair",
     "role": "Software Engineering: Ecommerce Platform Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T00:12:35.930497+00:00"
+  },
+  {
+    "apply_url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+    "company": "Rio Tinto",
+    "role": "Data Engineer Intern",
+    "location": "Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T00:42:24.131305+00:00"
+  },
+  {
+    "apply_url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+    "company": "Chubb",
+    "role": "Summer Intern - Analytics",
+    "location": "Markham, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T00:42:24.131305+00:00"
   }
 ]
