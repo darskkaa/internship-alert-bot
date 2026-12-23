@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813",
-    "company": "Shell",
-    "role": "Digital Technology Intern",
-    "location": "Houston, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T15:42:12.716402+00:00"
-  },
-  {
-    "apply_url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Terneuzen-NLD/Campus-Internship-2027---Research---Development_R2070602",
-    "company": "Dow Chemical Company",
-    "role": "Campus Internship 2027 - Research & Development",
-    "location": "Terneuzen (NLD)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T15:42:12.716402+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699",
-    "company": "Continental Properties",
-    "role": "Data Governance Intern",
-    "location": "Menomonee Falls, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T15:42:12.716402+00:00"
-  },
-  {
-    "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Linthicum-Maryland-United-States-of-America/BEST-Sales-Intern---Security-Systems_WD30287524-1",
-    "company": "Johnson Controls",
-    "role": "BEST Sales Intern - Security Systems",
-    "location": "Linthicum-Maryland-United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T16:02:38.541547+00:00"
-  },
-  {
     "apply_url": "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23239",
     "company": "Montenson",
     "role": "Electrical Engineering Intern \u2013 Summer 2027",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T16:32:25.000368+00:00"
+  },
+  {
+    "apply_url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Wellington-St/Co-op-or-Intern--Cybersecurity---May-2027_JR7556",
+    "company": "BDO Canada",
+    "role": "Co-op or Intern, Cybersecurity - May 2027",
+    "location": "Toronto - Wellington St",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T16:52:16.489667+00:00"
+  },
+  {
+    "apply_url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Functional-Consulting--Business-Applications---Application-Engineering----May-2027_JR7557",
+    "company": "BDO Canada",
+    "role": "Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027",
+    "location": "4 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T16:52:16.489667+00:00"
+  },
+  {
+    "apply_url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
+    "company": "BDO Canada",
+    "role": "Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027",
+    "location": "6 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T16:52:16.489667+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
+    "company": "Engelhart",
+    "role": "Quantitative Research Internship",
+    "location": "Houston, Texas",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T16:52:16.489667+00:00"
   }
 ]
