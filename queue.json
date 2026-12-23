@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863",
-    "company": "Accenture",
-    "role": "AI/ML Computational Scientist - Advanced Degree Intern - NAELFY27",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T18:32:35.353069+00:00"
-  },
-  {
     "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108",
     "company": "Marvell",
     "role": "Design Verification Intern - BS/MS - 2027",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T20:12:35.844310+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
+    "company": "Samsung Research America",
+    "role": "2027 Summer Intern, Security Research Engineer (KNOX)",
+    "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T20:22:17.994776+00:00"
   }
 ]
