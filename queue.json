@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/St-Etienne-FRA/Mechanical-Engineering-Intern_260005498",
-    "company": "Viavi Solutions",
-    "role": "Mechanical Engineering Intern",
-    "location": "St. Etienne, FRA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T17:22:25.516721+00:00"
-  },
-  {
     "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
     "company": "Moog",
     "role": "Intern, Design Engineering - Embedded Systems",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T18:02:29.525000+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply",
+    "company": "tarte cosmetics",
+    "role": "Product Development Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T18:12:22.837594+00:00"
   }
 ]
