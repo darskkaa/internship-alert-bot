@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-23T20:22:18.027385+00:00",
+  "last_checked_utc": "2026-12-23T20:33:33.343558+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1611,6 +1611,7 @@
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Experience-Researcher_R172996",
+    "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001",
@@ -22734,6 +22735,7 @@
     "adobe 2027 intern design research",
     "adobe 2027 intern emerging technology innovation",
     "adobe 2027 intern experience researcher",
+    "adobe 2027 intern gtm ai engineer intern",
     "adobe 2027 intern machine learning engineer",
     "adobe 2027 intern product design",
     "adobe 2027 intern product design intern",
@@ -36800,6 +36802,7 @@
     "job:workday:adobe:xmlname-2027-intern---engineering-designer_r173616",
     "job:workday:adobe:xmlname-2027-intern---experience-design_r173804",
     "job:workday:adobe:xmlname-2027-intern---experience-researcher_r172996",
+    "job:workday:adobe:xmlname-2027-intern---gtm-ai-engineer-intern_r173509",
     "job:workday:adobe:xmlname-2027-intern---machine-learning-engineer_r171519",
     "job:workday:adobe:xmlname-2027-intern---product-design-intern_r172738",
     "job:workday:adobe:xmlname-2027-intern---product-manager--adobecom--ai-acquisition-growth-_r173408",
