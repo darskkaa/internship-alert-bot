@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876",
-    "company": "Oil-Dri Corporation of America",
-    "role": "Application Delivery Intern",
-    "location": "Chicago, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T19:42:23.921750+00:00"
-  },
-  {
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
-    "company": "Rubrik",
-    "role": "Product Management Intern - MBA",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T19:42:23.921750+00:00"
-  },
-  {
-    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011",
-    "company": "Nokia",
-    "role": "RFIC Design Intern",
-    "location": "New Providence, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T19:42:23.921750+00:00"
-  },
-  {
     "apply_url": "https://synopsys.avature.net/careers/JobDetail/20122",
     "company": "Synopsys",
     "role": "S&A Mechanical Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-23T21:42:13.864417+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Wavestone1/744000168797987",
+    "company": "Wavestone",
+    "role": "Internship Summer 2027 - Undergraduate Level  (Cybersecurity)",
+    "location": "Pittsburgh, PA, United States (Hybrid)",
+    "source": "Zshah",
+    "sponsorship_flag": true,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T22:02:32.991989+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Wavestone1/744000168801429",
+    "company": "Wavestone",
+    "role": "Internship Summer 2027 - Undergraduate Level (Data & AI)",
+    "location": "Pittsburgh, PA, United States (Hybrid)",
+    "source": "Zshah",
+    "sponsorship_flag": true,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T22:02:32.991989+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
+    "company": "OceanX",
+    "role": "Data & AI Intern",
+    "location": "New York City, NY",
+    "source": "Zshah",
+    "sponsorship_flag": true,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-23T22:02:32.991989+00:00"
   }
 ]
