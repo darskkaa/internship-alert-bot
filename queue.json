@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
-    "company": "Santander",
-    "role": "Digital Product Management & Transformation Intern",
-    "location": "Miami, FL, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:42:11.320905+00:00"
-  },
-  {
-    "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833",
-    "company": "Santander",
-    "role": "Data & Analytics Intern",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:42:11.320905+00:00"
-  },
-  {
     "apply_url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
     "company": "Rubrik",
     "role": "Software Engineer Intern - Summer 2027",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T15:42:23.246859+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
+    "company": "Genentech",
+    "role": "Summer Intern - Functional Genomics, Automation",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T16:12:26.969797+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+    "company": "Evolve Technology",
+    "role": "Applied Scientist Intern - CV & Sensor Fusion",
+    "location": "Waltham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T16:12:26.969797+00:00"
   }
 ]
