@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
-    "company": "Amazon",
-    "role": "Junior Software Development Engineer Intern - Junior Developer Program",
-    "location": "Detroit, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:12:44.190519+00:00"
-  },
-  {
     "apply_url": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
     "company": "Amazon",
     "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T13:42:09.667810+00:00"
+  },
+  {
+    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+    "company": "Guardant Health",
+    "role": "AI/Data Science Intern",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T14:12:35.220562+00:00"
   }
 ]
