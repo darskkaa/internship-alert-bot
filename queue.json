@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1",
-    "company": "Galderma",
-    "role": "Sales Capabilities Data Analyst Intern",
-    "location": "Boston, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:12:36.956074+00:00"
-  },
-  {
     "apply_url": "https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1",
     "company": "Learfield Amplify",
     "role": "Marketing Data & Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T00:12:31.787248+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
+    "company": "Silna Health",
+    "role": "AI Deployment Analyst Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T00:42:13.807334+00:00"
   }
 ]
