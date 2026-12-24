@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T07:32:11.187495+00:00",
+  "last_checked_utc": "2026-12-24T09:12:26.394622+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7963,6 +7963,7 @@
     "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-1",
     "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Niskayuna/GE-Vernova-Battery-Engineering---Technology-Intern---Summer-2027_R5049890-3",
     "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Oakbrook-Terrace/GE-Vernova-GSI-Engineering-Intern---Summer-2027_R5054877-3",
+    "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Other/Field-Engineer-Intern_26-2866-1",
     "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Queretaro/Document-Controller-Intern---Grid-Engineering_R5056137-2",
     "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Queretaro/Intern-Electrical---Instrumentation-Design-Engineering-Systems-and--Process-Automation---Improvement_R5062694-3",
     "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Remote/Field-Engineer-Intern_26-2845",
@@ -14018,6 +14019,7 @@
     "https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9",
     "https://jobs.ashbyhq.com/voleon/ef2b0892-1772-4240-a535-4043d66d848e",
     "https://jobs.ashbyhq.com/walrusfi/7dd09f17-cfff-48d8-8e4e-c3e016fe8cf5",
+    "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
     "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
     "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true",
     "https://jobs.ashbyhq.com/wealthsimple/50dcb3a5-b896-42c6-8173-0f6a95718ead",
@@ -40481,6 +40483,7 @@
     "job:workday:gevernova:field-engineer-intern_26-2845",
     "job:workday:gevernova:field-engineer-intern_26-2859",
     "job:workday:gevernova:field-engineer-intern_26-2860",
+    "job:workday:gevernova:field-engineer-intern_26-2866-1",
     "job:workday:gevernova:field-engineer-intern_26-2872",
     "job:workday:gevernova:field-engineer-intern_26-2872-1",
     "job:workday:gevernova:field-engineer-intern_r5054427-1",
@@ -57054,6 +57057,7 @@
     "waymo vehicle dynamics modeling and simulation intern msphd",
     "waymo vehicle intent and prediction intern",
     "wayve intern",
+    "wayve intern spatial ai",
     "wayve spatial ai intern",
     "wealthsimple intern finance",
     "weave data engineer intern",
