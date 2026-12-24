@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T14:12:35.251471+00:00",
+  "last_checked_utc": "2026-12-24T14:42:19.824378+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -8108,6 +8108,7 @@
     "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/MMSC-Category-Technology-Internship_R-57187-2",
     "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/Software-Engineer-Intern--Low-Code-_R-57375-2",
     "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+    "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1",
     "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
     "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
     "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
@@ -40653,6 +40654,7 @@
     "job:workday:gfs:vendor---customer-master-data-internship_r-57341",
     "job:workday:gh:ai-data-science-intern_r-101701-1",
     "job:workday:gh:clinical-education-intern_r-101672-1",
+    "job:workday:gh:machine-learning-intern_r-101683-1",
     "job:workday:gh:performance-analytics-intern_r-101707-2",
     "job:workday:gh:software-ai-intern_r-101694-1",
     "job:workday:gh:software-ai-intern_r-101696-1",
