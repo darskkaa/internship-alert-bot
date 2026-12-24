@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
-    "company": "Boston Dynamics",
-    "role": "Software Engineer Intern - Multiple Teams",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:12:36.956074+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply",
     "company": "Monarch Quantum",
     "role": "Technology Track Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T02:12:17.080498+00:00"
+  },
+  {
+    "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Market-Regulation---Data-Investigations-Intern---Summer-2027_35165",
+    "company": "CME Group",
+    "role": "Market Regulation - Data Investigations Intern - Summer 2027",
+    "location": "Chicago - 20 S. Wacker",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T02:22:15.166191+00:00"
   }
 ]
