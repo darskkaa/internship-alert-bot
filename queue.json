@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
-    "company": "Cisco",
-    "role": "Software Engineer Full Stack / Backend 1 Intern",
-    "location": "Research Triangle Park, Durham, NC, Milpitas, CA, SF, San Jose, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Implementation-Science---Policy-Intern--Master-s-PhD-Level_R-266967",
-    "company": "AstraZeneca",
-    "role": "Implementation Science & Policy Intern, Master's-PhD Level",
-    "location": "US - Wilmington - DE",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:12:44.190519+00:00"
-  },
-  {
     "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Real-World-Evidence---Health-Economics-Outcomes-Research-Intern--PhD-Level_R-266966",
     "company": "AstraZeneca",
     "role": "Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T11:02:32.699620+00:00"
+  },
+  {
+    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+    "company": "Guardant Health",
+    "role": "Performance Analytics Intern",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T12:12:12.384489+00:00"
+  },
+  {
+    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+    "company": "Guardant Health",
+    "role": "Software AI Intern",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T12:12:12.384489+00:00"
   }
 ]
