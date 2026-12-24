@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T12:12:12.419343+00:00",
+  "last_checked_utc": "2026-12-24T13:12:15.997909+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -8109,6 +8109,8 @@
     "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/Software-Engineer-Intern--Low-Code-_R-57375-2",
     "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
     "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+    "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+    "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
     "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--AB--Calgary---685-Centre-Street-Southwest/Engineering-Intern--Buildings_6565-1",
     "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--AB--Calgary---685-Centre-Street-Southwest/Intern--Electrical-Designer_6601",
     "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--BC--Vancouver---200-Granville-Street/Intern-Engineering-Designer--Bridge_6441-1",
@@ -29532,6 +29534,8 @@
     "gti energy data science intern",
     "guardant health performance analytics intern",
     "guardant health software ai intern",
+    "guardant health software engineer intern",
+    "guardant health web applications intern",
     "guardian life 2027 guardian summer intern corporate finance risk agency accounting",
     "guardian life 2027 guardian summer intern corporate finance risk compensation benefits fpa",
     "guardian life 2027 guardian summer intern corporate finance risk corporate tax",
@@ -40644,6 +40648,8 @@
     "job:workday:gfs:vendor---customer-master-data-internship_r-57341",
     "job:workday:gh:performance-analytics-intern_r-101707-2",
     "job:workday:gh:software-ai-intern_r-101696-1",
+    "job:workday:gh:software-engineer-intern--_r-101699-1",
+    "job:workday:gh:web-applications-intern_r-101704-1",
     "job:workday:gi:civil-engineering-intern_6344",
     "job:workday:gi:civil-engineering-intern_6724",
     "job:workday:gi:electrical-engineering-intern-co-op_6631",

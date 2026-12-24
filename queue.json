@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Real-World-Evidence---Health-Economics-Outcomes-Research-Intern--PhD-Level_R-266966",
-    "company": "AstraZeneca",
-    "role": "Real World Evidence & Health Economics Outcomes Research Intern, PhD-Level",
-    "location": "US - Wilmington - DE",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:12:44.190519+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/densityai/jobs/4435621009",
-    "company": "DensityAI",
-    "role": "Technical Intern",
-    "location": "Mountain View, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:12:44.190519+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/burford-capital/j/620DED398F/apply",
     "company": "Burford Capital",
     "role": "Summer Analyst Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T12:12:12.384489+00:00"
+  },
+  {
+    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
+    "company": "Guardant Health",
+    "role": "Web Applications Intern",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T13:12:15.958055+00:00"
+  },
+  {
+    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+    "company": "Guardant Health",
+    "role": "Software Engineer Intern",
+    "location": "Palo Alto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T13:12:15.958055+00:00"
   }
 ]
