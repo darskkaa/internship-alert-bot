@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224",
-    "company": "Trimble",
-    "role": "Technical Support Intern",
-    "location": "US - CA, San Diego",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T06:20:17.393187+00:00"
-  },
-  {
     "apply_url": "https://thales.wd3.myworkdayjobs.com/Careers/job/MAKATI/Product-Support-Engineer-Intern_R0350309",
     "company": "Thales",
     "role": "Product Support Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T20:02:25.542667+00:00"
+  },
+  {
+    "apply_url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
+    "company": "Public Service Enterprise Group",
+    "role": "IT Intern - EAPS Integration",
+    "location": "Newark, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T20:12:15.979146+00:00"
   }
 ]
