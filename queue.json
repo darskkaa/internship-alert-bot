@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/293427",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - Robotaxi Experience",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/283995",
     "company": "Tesla",
     "role": "Software Engineer Intern - Vehicle UI Development",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T06:12:19.766003+00:00"
+  },
+  {
+    "apply_url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018",
+    "company": "Great American Insurance Company",
+    "role": "Product Management Intern (Summer 2027)",
+    "location": "Cincinnati, OH (USA)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T07:32:11.159702+00:00"
   }
 ]
