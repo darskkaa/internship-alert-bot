@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T16:52:16.835708+00:00",
+  "last_checked_utc": "2026-12-24T19:42:22.889629+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16125,6 +16125,7 @@
     "https://landolakes.wd1.myworkdayjobs.com/landolakes/job/River-Falls-WI-USA/WinField-United-Research---Development-Lab-Intern--Summer-2027_R-40232",
     "https://landolakes.wd1.myworkdayjobs.com/landolakes/job/River-Falls-WI-USA/WinField-United-Summer-Research-Technician-Intern---River-Falls--WI_R-40734",
     "https://landolakes.wd1.myworkdayjobs.com/landolakes/job/Virtual-USA/WinField-United-Summer-Research-Technician-Internship---Central_R-40719",
+    "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506",
     "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1",
     "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680",
     "https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1",
@@ -42916,6 +42917,7 @@
     "job:workday:landolakes:winfield-united-research---development-lab-intern--summer-2027_r-40232",
     "job:workday:landolakes:winfield-united-summer-research-technician-intern---river-falls--wi_r-40734",
     "job:workday:landolakes:winfield-united-summer-research-technician-internship---central_r-40719",
+    "job:workday:lbwl:intern--gis_jr100506",
     "job:workday:learfield:marketing-data---analyst-intern_r101698-1",
     "job:workday:learfield:partner-intelligence-intern_r101680",
     "job:workday:learfield:partner-intelligence-intern_r101680-1",
@@ -48288,6 +48290,7 @@
     "lands end masters level intern data science ai",
     "langan engineering environmental services gis intern coop gis",
     "langan engineering environmental services interncoop cyber security spring summer 2027",
+    "lansing board of water light geographical information system intern",
     "later ai automation coop fall 2026",
     "later creator campaigns recruiter coop",
     "later data analytics coop",
