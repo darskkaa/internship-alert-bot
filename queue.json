@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://www.revmed.com/careers-list/?gh_jid=8238215003",
-    "company": "Revolution Medicines",
-    "role": "R&D Information Operations Intern - Research Informatics",
-    "location": "Redwood City, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T03:12:13.136075+00:00"
-  },
-  {
     "apply_url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224",
     "company": "Trimble",
     "role": "Technical Support Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T16:52:16.800634+00:00"
+  },
+  {
+    "apply_url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
+    "company": "SOTI",
+    "role": "Software Developer Intern (DevOps) (May 2027 12 Months)",
+    "location": "Mississauga, Canada \u2013 Meadowvale Office (HQ)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T20:02:25.542667+00:00"
   }
 ]
