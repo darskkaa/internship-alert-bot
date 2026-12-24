@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1",
-    "company": "Learfield Amplify",
-    "role": "Marketing Data & Analyst Intern",
-    "location": "Irvine, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:12:36.956074+00:00"
-  },
-  {
     "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
     "company": "Boston Dynamics",
     "role": "Software Engineer Intern - Multiple Teams",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T00:42:13.807334+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/evolv-technology/j/46D1F60503/",
+    "company": "Evolve Technology",
+    "role": "ML Engineer Intern, Edge AI & Model Optimization (Summer 27)",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T02:12:17.080498+00:00"
   }
 ]
