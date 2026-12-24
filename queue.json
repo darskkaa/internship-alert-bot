@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/283995",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - Vehicle UI Development",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
     "apply_url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
     "company": "Cisco",
     "role": "Software Engineer Full Stack / Backend 1 Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T07:32:11.159702+00:00"
+  },
+  {
+    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Operations---Database-Administration-Intern--She-He-They-_R00383772",
+    "company": "Accenture",
+    "role": "Cloud Operations & Database Administration Intern (She/He/They)",
+    "location": "N/A",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T11:02:32.699620+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T10:42:07.650146+00:00",
+  "last_checked_utc": "2026-12-24T11:02:32.729972+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -1589,6 +1589,7 @@
     "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Backend-Developer-Internship-Program--She-He-They-_R00280950",
     "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-DevOps-Engineer-Intern_14778770-1",
     "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Infrastructure---DevOps-Internship-Program--He-She-They-_R00365816",
+    "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Operations---Database-Administration-Intern--She-He-They-_R00383772",
     "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cybersecurity-Consultant-Internship-Program--She-He-They-_R00350253",
     "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Functional-Analyst---MarTech-Trainee--Adobe-Experience-Cloud----Internship-Program--She-He-They-_R00335218",
     "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/GenAI-Engineering-Internship-Program--She-He-They-_R00319522",
@@ -22676,6 +22677,7 @@
     "accenture backend developer internship program shehethey",
     "accenture cloud devops engineer intern",
     "accenture cloud infrastructure devops internship program heshethey",
+    "accenture cloud operations database administration intern shehethey",
     "accenture cloud transformation internship",
     "accenture cybersecurity analyst internship program shehethey",
     "accenture cybersecurity internship",
@@ -36879,6 +36881,7 @@
     "job:workday:accenture:c--developer---intern_r00273549",
     "job:workday:accenture:cloud-devops-engineer-intern_14778770-1",
     "job:workday:accenture:cloud-infrastructure---devops-internship-program--he-she-they-_r00365816",
+    "job:workday:accenture:cloud-operations---database-administration-intern--she-he-they-_r00383772",
     "job:workday:accenture:cloud-transformation-internship_r00355331",
     "job:workday:accenture:cybersecurity-consultant-internship-program--she-he-they-_r00350253",
     "job:workday:accenture:cybersecurity-internship_r00364331",
