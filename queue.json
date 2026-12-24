@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
-    "company": "Rubrik",
-    "role": "Software Engineer Intern - Summer 2027",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:42:11.320905+00:00"
-  },
-  {
     "apply_url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
     "company": "Rubrik",
     "role": "Product Management Intern - Identity Resilience",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T16:12:26.969797+00:00"
+  },
+  {
+    "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
+    "company": "S&P Global",
+    "role": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
+    "location": "London, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T16:42:33.421679+00:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T16:12:27.000271+00:00",
+  "last_checked_utc": "2026-12-24T16:42:33.454041+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20702,6 +20702,7 @@
     "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cambridge-MA/Software-Engineer---Summer-Intern-2027_331717-2",
     "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2",
     "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--iLevel---GP-MDS_332651-1",
+    "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
     "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/CA-ON-Brampton-Office/Software-Engineer-Intern_R-001353",
     "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001398",
     "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
@@ -46567,6 +46568,7 @@
     "job:workday:spgi:machine-learning-engineer---summer-intern-2027_331714-1",
     "job:workday:spgi:software-engineer---summer-intern-2027_331717-1",
     "job:workday:spgi:software-engineer---summer-intern-2027_331717-2",
+    "job:workday:spgi:summer-intern---client-analytics-and-insights---totem_333901-1",
     "job:workday:spgi:summer-intern--client-services--equity-analytics-products_332606-1",
     "job:workday:spgi:summer-intern--financial-risk-analytics-product_332618-2",
     "job:workday:spgi:summer-intern--fixed-income-pricing_332613-2",
@@ -54527,6 +54529,7 @@
     "southwest power pool it corporate applications internship programmerdeveloper",
     "southwest power pool market monitoring intern",
     "southwest power pool operations developer intern",
+    "sp global client analytics and insights intern client analytics and insights totem",
     "sp global machine learning engineer intern",
     "sp global machine learning engineer summer intern 2027",
     "sp global managed data services intern ilevel gp mds",
