@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
-    "company": "Amazon",
-    "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:12:44.190519+00:00"
-  },
-  {
-    "apply_url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program",
-    "company": "Amazon",
-    "role": "Junior Software Development Engineer Intern",
-    "location": "Tempe, AZ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:12:44.190519+00:00"
-  },
-  {
     "apply_url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
     "company": "Santander",
     "role": "Digital Product Management & Transformation Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T14:12:35.220562+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
+    "company": "Summit Credit Union",
+    "role": "Software/Application Engineer Intern",
+    "location": "Cottage Grove, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T15:42:23.246859+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
+    "company": "Summit Credit Union",
+    "role": "Data Analyst Intern",
+    "location": "Cottage Grove, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T15:42:23.246859+00:00"
   }
 ]
