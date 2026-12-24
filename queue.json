@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply",
-    "company": "Monarch Quantum",
-    "role": "Technology Track Intern",
-    "location": "Boston, MA, San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:12:36.956074+00:00"
-  },
-  {
-    "apply_url": "https://eaton.eightfold.ai/careers/job/687240420337",
-    "company": "Eaton",
-    "role": "Software Engineering Intern - Research & Development Engineering",
-    "location": "Burlington, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:12:36.956074+00:00"
-  },
-  {
-    "apply_url": "https://investure.bamboohr.com/careers/87/",
-    "company": "Investure",
-    "role": "Software Engineer Intern",
-    "location": "Charlottesville, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:12:36.956074+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/eulerity/jobs/4737530006",
     "company": "Eulerity",
     "role": "AI-First Product Manager Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T02:22:15.166191+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply",
+    "company": "CLO Virtual Fashion",
+    "role": "R&D Intern",
+    "location": "United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T02:42:07.579406+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22",
+    "company": "Consumers Credit Union",
+    "role": "Product Management Intern",
+    "location": "Lake Forest, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T02:42:07.579406+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
+    "company": "Consumers Credit Union",
+    "role": "Enterprise Data Solutions Intern",
+    "location": "Lake Forest, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T02:42:07.579406+00:00"
   }
 ]
