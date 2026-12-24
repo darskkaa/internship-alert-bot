@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T20:52:20.485580+00:00",
+  "last_checked_utc": "2026-12-24T22:12:10.143997+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7376,6 +7376,7 @@
     "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
     "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Plano-TX/Campus---Risk-Analyst-Program-Intern_JR2821",
     "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Campus---Technology-Program-Intern_JR2810",
+    "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1",
     "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815",
     "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Finance-Analytics-Intern--Analytics---Modeling-Program-_JR2814",
     "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Treasury---Capital-Markets-Program-Intern--Quantitative-Research-Track-_JR2872",
@@ -28002,6 +28003,7 @@
     "fannie mae campus technology program intern",
     "fannie mae campus treasury capital markets program intern quantitative research track",
     "fannie mae data science intern analytics modeling program",
+    "fannie mae enterprise cybersecurity program intern",
     "fannie mae finance analytics intern analytics modeling program",
     "fannie mae technology program intern",
     "fannie mae treasury capital markets intern quantitative research track",
@@ -40031,6 +40033,7 @@
     "job:workday:fanniemae:campus---finance-analytics-intern--analytics---modeling-program-_jr2814",
     "job:workday:fanniemae:campus---risk-analyst-program-intern_jr2821",
     "job:workday:fanniemae:campus---technology-program-intern_jr2810",
+    "job:workday:fanniemae:enterprise---cybersecurity-program---intern_jr2812-1",
     "job:workday:fau:data-analyst-internship_req23060",
     "job:workday:fenwick:ai-enablement-intern_r2987-1",
     "job:workday:fenwick:forward-deployed-operations-intern_r2964",
