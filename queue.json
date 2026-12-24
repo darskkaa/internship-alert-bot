@@ -1,205 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/eulerity/jobs/4737530006",
-    "company": "Eulerity",
-    "role": "AI-First Product Manager Intern",
-    "location": "New York, New York",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:12:36.956074+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/eulerity/jobs/4737533006",
-    "company": "Eulerity",
-    "role": "Forward Deployed Engineer Intern",
-    "location": "New York, New York",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:12:36.956074+00:00"
-  },
-  {
-    "apply_url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006",
-    "company": "Kontoor Brands",
-    "role": "Data & Analytics Intern - Analytics & Data Governance",
-    "location": "Greensboro, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:42:20.381045+00:00"
-  },
-  {
-    "apply_url": "https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790",
-    "company": "Aggreko",
-    "role": "Software Engineer Intern",
-    "location": "Glasgow, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:42:20.381045+00:00"
-  },
-  {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773",
-    "company": "Marvell",
-    "role": "Analog Layout Intern Co-op",
-    "location": "Vancouver, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:42:20.381045+00:00"
-  },
-  {
-    "apply_url": "https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors",
-    "company": "Corning",
-    "role": "Software Engineer Intern",
-    "location": "Fairport, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:42:20.381045+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064",
-    "company": "Apex",
-    "role": "Software Engineering (FPGA) Internship (Summer 2027)",
-    "location": "Los Angeles",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T20:52:24.668180+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/evolv-technology/j/164E81E772/",
-    "company": "Evolve Technology",
-    "role": "Front-End Software Engineering Intern (Summer 27')",
-    "location": "Waltham, Massachusetts, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T22:22:13.260828+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
-    "company": "Ambiq",
-    "role": "MCU Software Security Summer Intern",
-    "location": "Austin, Texas, United States",
-    "source": "Zshah",
-    "sponsorship_flag": true,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T22:22:13.260828+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939",
-    "company": "OpusClip",
-    "role": "Product Manager Intern",
-    "location": "Mountain View",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T22:52:08.242850+00:00"
-  },
-  {
-    "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Writing-and-Knowledge-Management-Intern_R-00198791",
-    "company": "Leidos",
-    "role": "Technical Writing and Knowledge Management Intern",
-    "location": "6314 Remote/Teleworker US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:02:20.917671+00:00"
-  },
-  {
-    "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788",
-    "company": "Leidos",
-    "role": "Network Orchestration and Analytics Engineering Intern",
-    "location": "6314 Remote/Teleworker US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:02:20.917671+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
-    "company": "Evolve Technology",
-    "role": "Front-End Software Engineer Intern",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:12:11.358434+00:00"
-  },
-  {
-    "apply_url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015",
-    "company": "Great American Insurance Company",
-    "role": "Technical Analyst Intern - Summer 2027",
-    "location": "Cincinnati, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
-    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808",
-    "company": "Salesforce",
-    "role": "Product & Program Management Intern",
-    "location": "SF, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129",
-    "company": "Apex Clean Energy",
-    "role": "Performance Engineering Summer Associate Intern",
-    "location": "Charlottesville, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-    "company": "Microsoft",
-    "role": "Research Intern - AI Systems Architecture & Codesign",
-    "location": "Redmond, WA, Mountain View, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply",
-    "company": "Mirego",
-    "role": "Software Developer Intern",
-    "location": "Montreal, QC, Canada, Qu\u00e9bec City, QC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/292366",
-    "company": "Tesla",
-    "role": "Software Integration Engineer Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/293236",
-    "company": "Tesla",
-    "role": "Computer Vision Engineer Intern - Cell Qualification",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-18T23:42:26.974790+00:00"
-  },
-  {
     "apply_url": "https://www.tesla.com/careers/search/job/293388",
     "company": "Tesla",
     "role": "Software Engineer Intern - Linux Update Systems",
@@ -2998,5 +2798,205 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T02:42:07.579406+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444384",
+    "company": "Cummins",
+    "role": "Electronic Systems - Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444417",
+    "company": "Cummins",
+    "role": "Materials Science - Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444421",
+    "company": "Cummins",
+    "role": "Product Engineering \u2013 Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444431",
+    "company": "Cummins",
+    "role": "Service Engineering Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444425",
+    "company": "Cummins",
+    "role": "Product Systems Design - Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444423",
+    "company": "Cummins",
+    "role": "Product Functional Test - Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444439",
+    "company": "Cummins",
+    "role": "Product Systems Validation \u2013 Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444488",
+    "company": "Cummins",
+    "role": "Technical Information Systems Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398",
+    "company": "Cummins",
+    "role": "Thermal and Fluid Sciences Engineering - Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444434",
+    "company": "Cummins",
+    "role": "Structural, Dynamic and Acoustic Systems - Summer Internship Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444424",
+    "company": "Cummins",
+    "role": "Product Systems Design - Co-Op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444420",
+    "company": "Cummins",
+    "role": "Product Engineering - Co-op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444418",
+    "company": "Cummins",
+    "role": "Materials Science and Engineering - Co-Op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444422",
+    "company": "Cummins",
+    "role": "Product Functional Test - Co-Op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444429",
+    "company": "Cummins",
+    "role": "Service Engineering - Co-op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433",
+    "company": "Cummins",
+    "role": "Structural, Dynamic and Acoustic Systems - Co-Op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444436",
+    "company": "Cummins",
+    "role": "Technical Information Systems - Co-Op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444484",
+    "company": "Cummins",
+    "role": "Product Systems Validation - Co-Op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383",
+    "company": "Cummins",
+    "role": "Electronic Systems - Co-Op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
+  },
+  {
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444437",
+    "company": "Cummins",
+    "role": "Thermal and Fluid Sciences Engineering Co-Op Positions",
+    "location": "Columbus, IN, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T05:12:11.207055+00:00"
   }
 ]
