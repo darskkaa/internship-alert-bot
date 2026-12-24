@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
-    "company": "Rubrik",
-    "role": "Product Management Intern - Identity Resilience",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:42:11.320905+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003",
-    "company": "Forward Networks",
-    "role": "UI Engineer Intern",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T00:42:11.320905+00:00"
-  },
-  {
-    "apply_url": "https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287",
-    "company": "Generac",
-    "role": "Intern IT - Desk Support",
-    "location": "Waukesha, WI - USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T01:02:10.066795+00:00"
-  },
-  {
     "apply_url": "https://www.revmed.com/careers-list/?gh_jid=8238215003",
     "company": "Revolution Medicines",
     "role": "R&D Information Operations Intern - Research Informatics",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T16:42:33.421679+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/",
+    "company": "Evolve Technology",
+    "role": "Applied Scientist Intern, CV & Sensor Fusion (Summer 27)",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T16:52:16.800634+00:00"
+  },
+  {
+    "apply_url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Brooklyn-NY/Engineering-Summer-2027-Internship---Brooklyn--NY_REQ555040",
+    "company": "Jones Lang LaSalle",
+    "role": "Engineering Summer 2027 Internship - Brooklyn, NY",
+    "location": "Brooklyn, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T16:52:16.800634+00:00"
+  },
+  {
+    "apply_url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1",
+    "company": "Jones Lang LaSalle",
+    "role": "Data Center Engineering & Project Management Summer 2027 Internship - Bear, DE",
+    "location": "Bear, DE",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-24T16:52:16.800634+00:00"
   }
 ]
