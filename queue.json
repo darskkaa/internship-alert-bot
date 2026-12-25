@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://www.tesla.com/careers/search/job/293527",
-    "company": "Tesla",
-    "role": "Data Engineer Intern - Fleet Data, Self-Driving",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T10:42:14.975381+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
-    "company": "Exowatt",
-    "role": "Physical Systems & AI Spring Intern (Austin)",
-    "location": "Austin, TX",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T11:52:13.531059+00:00"
-  },
-  {
     "apply_url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Strategy-and-Risk-Intern_R-0000034090",
     "company": "The Federal Reserve System",
     "role": "2027 Summer Internship Program - Strategy and Risk Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-24T22:12:10.111461+00:00"
+  },
+  {
+    "apply_url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
+    "company": "Dedicated Computing",
+    "role": "Component Engineering Intern - BOM Change and Lifecycle",
+    "location": "Waukesha, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T00:12:17.897512+00:00"
+  },
+  {
+    "apply_url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
+    "company": "Type One Energy",
+    "role": "Computational Physicist Intern",
+    "location": "Vancouver, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T00:12:17.897512+00:00"
   }
 ]
