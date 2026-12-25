@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080",
-    "company": "Roche",
-    "role": "Internship in Data Science",
-    "location": "Basel",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T13:12:14.572205+00:00"
-  },
-  {
-    "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
-    "company": "Marvell",
-    "role": "AI engineer intern",
-    "location": "Petah-Tikva",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T13:52:20.941491+00:00"
-  },
-  {
-    "apply_url": "https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/Main-Campus-Columbus-OH/Research-Intern---RI-Mental---Behav-Hlt-Youngstrom_R-29446-1",
-    "company": "Nationwide Children's Hospital",
-    "role": "Research Intern - RI Mental & Behav Hlt Youngstrom",
-    "location": "Main Campus, Columbus, OH",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T14:32:36.666414+00:00"
-  },
-  {
-    "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544",
-    "company": "Motorola Solutions",
-    "role": "Front End Software Engineer Intern",
-    "location": "Glasgow, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T15:12:21.516787+00:00"
-  },
-  {
-    "apply_url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071",
-    "company": "Marsh",
-    "role": "Government Health Consulting Financial Intern",
-    "location": "Seattle, WA, Phoenix, AZ, Minneapolis, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T15:42:20.219553+00:00"
-  },
-  {
-    "apply_url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Advanced-Manufacturing-Engineering-Intern-Co-op_R4051481-1",
-    "company": "GE Healthcare",
-    "role": "Advanced Manufacturing Engineering Intern/Co-op",
-    "location": "Florence SC USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T15:52:26.654971+00:00"
-  },
-  {
-    "apply_url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385",
-    "company": "Carrier Global",
-    "role": "Quality Engineer Intern - Summer",
-    "location": "CAT02: Carrier -Collierville, 97 South Byhalia Road, Collierville, TN, 38017 USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T16:02:33.425303+00:00"
-  },
-  {
     "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460",
     "company": "Stantec",
     "role": "Process Engineering Intern - Buildings (Summer 2027)",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-25T15:12:18.200191+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc",
+    "company": "TowneBank",
+    "role": "Customer Information Systems Intern - Multiple Teams",
+    "location": "Suffolk, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:42:22.911038+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423",
+    "company": "TowneBank",
+    "role": "Enterprise Stress Testing Intern",
+    "location": "Suffolk, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:42:22.911038+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0",
+    "company": "TowneBank",
+    "role": "Summer Intern - Data",
+    "location": "Raleigh, NC, Norfolk, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:42:22.911038+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295",
+    "company": "Intuitive Machines",
+    "role": "Flight Software Intern",
+    "location": "Houston, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:42:22.911038+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800",
+    "company": "Brady",
+    "role": "Software Development Intern",
+    "location": "Milwaukee, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:42:22.911038+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
+    "company": "Brady",
+    "role": "Embedded Firmware Engineer Intern",
+    "location": "Lexington, KY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:42:22.911038+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
+    "company": "Ruan",
+    "role": "Application Development Intern",
+    "location": "Des Moines, IA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:42:22.911038+00:00"
   }
 ]
