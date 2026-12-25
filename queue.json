@@ -1,75 +1,5 @@
 [
   {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288",
-    "company": "Howmet Aerospace",
-    "role": "Quality Engineer Internship - Summer 2027",
-    "location": "LaPorte, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:02:23.634297+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
-    "company": "Verkada",
-    "role": "Hardware Engineer (Summer Co-Op 2027)",
-    "location": "San Mateo, CA United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:32:19.395017+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106",
-    "company": "WEG",
-    "role": "Application Engineer Intern",
-    "location": "Duluth, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:42:19.460011+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273",
-    "company": "WEG",
-    "role": "Product Management Intern",
-    "location": "Duluth, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:42:19.460011+00:00"
-  },
-  {
-    "apply_url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433",
-    "company": "Nissan",
-    "role": "Customer Loyalty Data Analytics Intern",
-    "location": "Franklin, TN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:42:19.460011+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701",
-    "company": "Royal Bank of Canada",
-    "role": "GenAI Engineer Co-op",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:42:19.460011+00:00"
-  },
-  {
-    "apply_url": "https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors",
-    "company": "Corbion",
-    "role": "Data Lab Intern",
-    "location": "Lenexa, KS",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:42:19.460011+00:00"
-  },
-  {
     "apply_url": "https://synopsys.avature.net/careers/JobDetail/20154",
     "company": "Synopsys",
     "role": "AI for Power and Ground Design Intern",
@@ -2998,5 +2928,75 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-25T16:42:14.410331+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+    "company": "SetPoint Medical",
+    "role": "Software/Firmware Engineer Intern/Co-op",
+    "location": "Valencia, Santa Clarita, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T19:42:18.990368+00:00"
+  },
+  {
+    "apply_url": "https://lamresearch.eightfold.ai/careers/job/1099557272232",
+    "company": "Lam Research",
+    "role": "Computational Software Engineer Intern",
+    "location": "Waltham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T19:42:18.990368+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200",
+    "company": "Stellantis",
+    "role": "Value Creation Program Student Intern - VCP",
+    "location": "Auburn Hills, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T19:42:18.990368+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200",
+    "company": "Stellantis",
+    "role": "North America Planning Student Program Intern - Feature Planning",
+    "location": "Auburn Hills, MI, Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T19:42:18.990368+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500",
+    "company": "Stellantis",
+    "role": "Brands Student Program Intern - Jeep",
+    "location": "Auburn Hills, MI, Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T19:42:18.990368+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300",
+    "company": "Stellantis",
+    "role": "Planning Student Program Intern - Data Analytics",
+    "location": "Auburn Hills, MI, Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T19:42:18.990368+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206",
+    "company": "Stellantis",
+    "role": "Product Design Office \u2013 AI Design Intern - PDO",
+    "location": "Auburn Hills, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T19:42:18.990368+00:00"
   }
 ]
