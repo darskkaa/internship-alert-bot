@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Strategy-and-Risk-Intern_R-0000034090",
-    "company": "The Federal Reserve System",
-    "role": "2027 Summer Internship Program - Strategy and Risk Intern",
-    "location": "Atlanta, GA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-19T14:42:24.444961+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005",
     "company": "The New York Times",
     "role": "Cybersecurity Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-25T00:12:17.897512+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9",
+    "company": "Institute of Nuclear Power Operations",
+    "role": "Programmer Analyst Co-op - Application Services, Fall 2026",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T10:42:18.109920+00:00"
   }
 ]
