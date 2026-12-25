@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-25T02:42:14.188343+00:00",
+  "last_checked_utc": "2026-12-25T02:52:18.716853+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2854,6 +2854,7 @@
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer--Contamination-Control_J-00360687",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360696",
+    "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360922",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Researcher_J-00361177",
     "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Researcher_J-00361178",
@@ -37895,6 +37896,7 @@
     "job:workday:asml:internship---production-data-analyst_j-00358884",
     "job:workday:asml:internship---production-engineer--contamination-control_j-00360687",
     "job:workday:asml:internship---production-engineer_j-00360696",
+    "job:workday:asml:internship---production-engineer_j-00360922",
     "job:workday:asml:internship---proto-operations-engineer_j-00359449",
     "job:workday:asml:internship---researcher_j-00361177",
     "job:workday:asml:internship---researcher_j-00361178",
