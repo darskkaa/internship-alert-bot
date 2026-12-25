@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://eezy.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21144",
-    "company": "ATCO",
-    "role": "May 2027 Engineering (Electric Division) Co-op (Multiple)",
-    "location": "Edmonton, AB, Canada",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T07:22:26.971484+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true",
-    "company": "SPAICE Technology",
-    "role": "Computer Vision Intern",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T11:42:17.903248+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/VusionGroupSA/744000168213263",
-    "company": "Vusion",
-    "role": "Solution Engineer (Intern)",
-    "location": "Alcobendas, MD, Spain",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T11:42:17.903248+00:00"
-  },
-  {
-    "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/WP-Rotterdam---Wilgenplas/Internship---Mechanical-Engineering---AI-Ready-Data-Centre-Cooling_REQ-10126523",
-    "company": "ING",
-    "role": "Internship - Mechanical Engineering - AI-Ready Data Centre Cooling",
-    "location": "WP (Rotterdam - Wilgenplas)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T12:22:10.830490+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080",
     "company": "Roche",
     "role": "Internship in Data Science",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-25T11:42:31.461328+00:00"
+  },
+  {
+    "apply_url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739",
+    "company": "Takeda",
+    "role": "Business Excellence Intern",
+    "location": "Round Lake, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:12:18.200191+00:00"
+  },
+  {
+    "apply_url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743",
+    "company": "Takeda",
+    "role": "Deviation Data Analysis and Continuous Improvement Intern",
+    "location": "Brooklyn Park, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:12:18.200191+00:00"
+  },
+  {
+    "apply_url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+    "company": "Takeda",
+    "role": "Manufacturing Science AI/ML Intern",
+    "location": "Round Lake, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:12:18.200191+00:00"
+  },
+  {
+    "apply_url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+    "company": "Plexus",
+    "role": "Software Engineer Intern - Summer 2027",
+    "location": "Neenah, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T15:12:18.200191+00:00"
   }
 ]
