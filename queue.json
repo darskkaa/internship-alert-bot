@@ -1,275 +1,5 @@
 [
   {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20154",
-    "company": "Synopsys",
-    "role": "AI for Power and Ground Design Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:42:19.460011+00:00"
-  },
-  {
-    "apply_url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
-    "company": "Entergy",
-    "role": "Student Intern - Data Scientist/Engineering",
-    "location": "New Orleans, LA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:42:19.460011+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
-    "company": "Element Biosciences",
-    "role": "Software Development Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:12:16.053251+00:00"
-  },
-  {
-    "apply_url": "https://myjobs.adp.com/bessemer/job/5001244571500",
-    "company": "Bessemer Trust",
-    "role": "Software Engineer Intern",
-    "location": "Woodbridge Township, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:12:16.053251+00:00"
-  },
-  {
-    "apply_url": "https://mantech.avature.net/en_US/careers/JobDetail/67703",
-    "company": "ManTech",
-    "role": "C/C++ Developer Intern",
-    "location": "Lexington Park, MD",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:12:16.053251+00:00"
-  },
-  {
-    "apply_url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors",
-    "company": "Carlsberg Britvic",
-    "role": "Supply Chain Intern",
-    "location": "Hemel Hempstead, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:12:16.053251+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Long-Term-Internship---A320-Liaison-Engineering_JR10467799",
-    "company": "Airbus",
-    "role": "Long-Term Internship - A320 Liaison Engineering",
-    "location": "Mobile Area, AL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:21:06.016494+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
-    "company": "Robert Bosch Venture Capital",
-    "role": "AI/ML: Foundation Models - Intern",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:21:06.016494+00:00"
-  },
-  {
-    "apply_url": "https://slihrms.wd3.myworkdayjobs.com/careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Intern---Summer-2027_R-174187",
-    "company": "AtkinsR\u00e9alis",
-    "role": "Water Infrastructure Intern - Summer 2027",
-    "location": "US.MI.Escanaba.3500 Ludington Street",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:22:39.548432+00:00"
-  },
-  {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
-    "company": "NVIDIA",
-    "role": "Treasury Accounting AI Solution Engineer Intern",
-    "location": "Santa Clara, CA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:42:19.066495+00:00"
-  },
-  {
-    "apply_url": "https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595",
-    "company": "Self-Help Credit Union",
-    "role": "Clean Energy Impact Intern",
-    "location": "Durham, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:42:19.066495+00:00"
-  },
-  {
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780",
-    "company": "Twenty-Six Defense",
-    "role": "Embedded Software Engineer Intern",
-    "location": "Roanoke, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:42:19.066495+00:00"
-  },
-  {
-    "apply_url": "https://nuro.ai/careersitem?gh_jid=8470431",
-    "company": "Nuro",
-    "role": "Scenario Reconstruction Intern",
-    "location": "Mountain View, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:42:19.066495+00:00"
-  },
-  {
-    "apply_url": "https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081",
-    "company": "Riddell",
-    "role": "AI and Automation Intern",
-    "location": "Irving, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T00:42:19.066495+00:00"
-  },
-  {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Fremont-California-USA/Research---Development-Co-op_R-01376866",
-    "company": "Thermo Fisher Scientific",
-    "role": "Research & Development Co-op",
-    "location": "Fremont, California, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T01:02:15.775020+00:00"
-  },
-  {
-    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26",
-    "company": "Microchip Technology",
-    "role": "Intern-Engineering (Product Validation)",
-    "location": "AZ - Chandler",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T01:12:12.455241+00:00"
-  },
-  {
-    "apply_url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Remote/Technical-Account-Management-Intern--Barcelona--ESP-_R31286",
-    "company": "Crowdstrike",
-    "role": "Technical Account Management Intern (Barcelona, ESP)",
-    "location": "Spain - Remote",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T01:22:24.068145+00:00"
-  },
-  {
-    "apply_url": "https://alcoa.wd5.myworkdayjobs.com/Careers/job/United-States-PA-New-Kensington/Smelting-and-Casting-Technology---Summer-2027-Intern_Req-40590",
-    "company": "Alcoa",
-    "role": "Smelting and Casting Technology - Summer 2027 Intern",
-    "location": "United States, PA, New Kensington",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T01:52:06.663163+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "Semiconductor Equipment Engineering Intern",
-    "location": "United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "NFT Optimization in Comsol Intern",
-    "location": "United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "Engineering Intern - Technical Storage Product Analysis",
-    "location": "Shakopee, MN, Longmont, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "IT Intern",
-    "location": "Londonderry, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "Physical Intelligence Engineering Intern",
-    "location": "Shakopee, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "Physical Intelligence Engineer Intern",
-    "location": "Shakopee, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "Generative AI & Machine Learning Engineer Intern",
-    "location": "United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/Bloomington-Reader-Characterization-Intern-Summer-2027-MN/1443691900/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "Reader Characterization Intern",
-    "location": "United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "Device Physics Intern",
-    "location": "Bloomington, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
     "apply_url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
     "company": "Seagate Technology",
     "role": "Software Engineer Intern - Edge Engineering, Client Software",
@@ -2998,5 +2728,275 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-25T19:42:18.990368+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
+    "company": "BetaNXT",
+    "role": "Product Engineering Intern",
+    "location": "Cary, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105",
+    "company": "BetaNXT",
+    "role": "Product Management Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://newyorklife.eightfold.ai/careers/job/45406361",
+    "company": "New York Life Insurance Company",
+    "role": "IBM i Developer Intern",
+    "location": "Tampa, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443153850250",
+    "company": "Autodesk",
+    "role": "PhD Research Intern - AI Research",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443153846546",
+    "company": "Autodesk",
+    "role": "Software Engineer Intern - Time Tracking",
+    "location": "Birmingham, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154045299",
+    "company": "Autodesk",
+    "role": "Software Engineer Intern - C++/.Net, Time Tracking",
+    "location": "Sheffield, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154510155",
+    "company": "Autodesk",
+    "role": "Cloud Developer Intern - Time Tracking",
+    "location": "Montreal, QC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154567435",
+    "company": "Autodesk",
+    "role": "Software Developer Intern - Time Tracking",
+    "location": "Montreal, QC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154034919",
+    "company": "Autodesk",
+    "role": "Researcher Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154045294",
+    "company": "Autodesk",
+    "role": "Software Engineer Intern - JavaScript, Time Tracking",
+    "location": "Sheffield, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
+    "company": "Hidden Level",
+    "role": "Embedded Software Engineer Intern",
+    "location": "Syracuse, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
+    "company": "Hidden Level",
+    "role": "Full Stack Software Engineer Intern - Summer 2027",
+    "location": "Syracuse, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30",
+    "company": "Los Angeles Capital",
+    "role": "Global Trading Intern",
+    "location": "LA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868",
+    "company": "Mapei",
+    "role": "Analytics Specialist Intern",
+    "location": "Deerfield Beach, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291",
+    "company": "Tenet Healthcare",
+    "role": "Data Engineer Intern",
+    "location": "Dallas, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
+    "company": "Northrop Grumman Federal Credit Union",
+    "role": "Data Analyst Intern",
+    "location": "Gardena, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988",
+    "company": "Oceaneering",
+    "role": "Software Engineer Intern",
+    "location": "Hanover, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+    "company": "Oceaneering",
+    "role": "C++ Robotics Algorithm Developer Intern",
+    "location": "Austin, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514",
+    "company": "Oceaneering",
+    "role": "C++ Software Intern",
+    "location": "Austin, TX, Lafayette, LA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
+    "company": "Lockheed Martin",
+    "role": "Software Engineer Intern - RMS Core",
+    "location": "Orlando, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
+    "company": "Lockheed Martin",
+    "role": "Software Engineer Intern - Technical, Space",
+    "location": "Herndon, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+    "company": "Lockheed Martin",
+    "role": "Cyber Software Engineer Intern - Space",
+    "location": "Herndon, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+    "company": "Lockheed Martin",
+    "role": "Computer Vision Summer Intern - Space",
+    "location": "Littleton, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
+    "company": "Lockheed Martin",
+    "role": "Electrical Engineer Intern - Electronics, RMS Manufacturing",
+    "location": "Orlando, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+    "company": "Lockheed Martin",
+    "role": "Engineering Intern - RMS Core",
+    "location": "Mt Laurel Township, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477783263",
+    "company": "Lockheed Martin",
+    "role": "Software Engineer Intern - Space",
+    "location": "Huntsville, AL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
+  },
+  {
+    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
+    "company": "Lockheed Martin",
+    "role": "Software Engineer Intern - Simulation, RMS Core",
+    "location": "Orlando, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T20:12:16.108842+00:00"
   }
 ]
