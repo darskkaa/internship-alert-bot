@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-25T02:12:10.077369+00:00",
+  "last_checked_utc": "2026-12-25T02:42:14.188343+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5152,6 +5152,7 @@
     "https://carrier.wd5.myworkdayjobs.com/jobs/job/CANHQ-CCS-HQ---Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/Software-Engineering-Intern---Summer_30220161",
     "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAP27-ALC--Harrisburg-6345-Flank-Drive-Harrisburg-PA-17112-USA/Building-Automation-Field-Engineer-Intern---Summer_30218662-1",
     "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385",
+    "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Mechanical-Engineering---Co-op_30223795",
     "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Project-Engineering-Intern---Summer_30220971",
     "https://carrier.wd5.myworkdayjobs.com/jobs/job/OH07-3868-Congress-Parkway-Richfield-OH-44286-USA/General-Engineering-Intern---Summer_30221656",
     "https://carrier.wd5.myworkdayjobs.com/jobs/job/UK-Field-Based-Field-Based-United-Kingdom/Engineering-Apprenticeship_30190431",
@@ -25934,6 +25935,7 @@
     "carrier global engineering apprentice",
     "carrier global general engineering intern summer",
     "carrier global lab assistant engineering coop",
+    "carrier global mechanical engineering coop",
     "carrier global mechanical engineering intern spring",
     "carrier global mechanical engineering intern summer",
     "carrier global new product development engineering intern summer",
@@ -38993,6 +38995,7 @@
     "job:workday:carrier:general-engineering-intern---summer_30222053-2",
     "job:workday:carrier:intern--chemmtrlsengrg_30220163",
     "job:workday:carrier:lab-assistant-engineering---co-op_30220677",
+    "job:workday:carrier:mechanical-engineering---co-op_30223795",
     "job:workday:carrier:mechanical-engineering-intern---spring_30220992",
     "job:workday:carrier:mechanical-engineering-intern---summer_30220093",
     "job:workday:carrier:mechanical-engineering-intern---summer_30220247",
