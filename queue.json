@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors",
-    "company": "Seagate Technology",
-    "role": "Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling",
-    "location": "United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
     "apply_url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors",
     "company": "Rolls-Royce Motorcars",
     "role": "Quality Systems Apex Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-25T20:40:37.685205+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+    "company": "District Municipality of Muskoka",
+    "role": "Summer Student - 911 Verification Intern - Verification",
+    "location": "Bracebridge, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T23:42:04.894814+00:00"
   }
 ]
