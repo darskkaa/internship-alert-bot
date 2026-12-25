@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160311",
-    "company": "Honeywell",
-    "role": "Engineering/Construction Project Controls PP&C Intern  (Masters level)",
-    "location": "Rosemont, IL, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T22:32:18.178711+00:00"
-  },
-  {
-    "apply_url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1",
-    "company": "Centific",
-    "role": "Technical Intern (Masters or PhD)-20",
-    "location": "Remote Work( USA)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:02:23.634297+00:00"
-  },
-  {
-    "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121290",
-    "company": "Howmet Aerospace",
-    "role": "Facilities Engineer Internship - Summer 2027",
-    "location": "LaPorte, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-21T23:02:23.634297+00:00"
-  },
-  {
     "apply_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121288",
     "company": "Howmet Aerospace",
     "role": "Quality Engineer Internship - Summer 2027",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-25T16:12:16.359054+00:00"
+  },
+  {
+    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
+    "company": "Siemens",
+    "role": "Software Development Intern - Lifecycle Collaboration Software",
+    "location": "Troy, MI, Livonia, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T16:42:14.410331+00:00"
+  },
+  {
+    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
+    "company": "Siemens",
+    "role": "Software Developer Intern",
+    "location": "Burlington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T16:42:14.410331+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+    "company": "Investment Company Institute",
+    "role": "Software Development & CRM Engineer Intern",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-25T16:42:14.410331+00:00"
   }
 ]
