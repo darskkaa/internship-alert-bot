@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-26T12:12:25.348337+00:00",
+  "last_checked_utc": "2026-12-26T13:32:18.088865+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3048,6 +3048,7 @@
     "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Test-Engineering-Intern---Space-Technologies_9253",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Centreville-VA/Machine-Learning-Engineering-Intern_8941",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Centreville-VA/Software-Engineering-Intern_8593",
+    "https://avav.wd1.myworkdayjobs.com/avav/job/Germantown-MD/Digital-Business-Technology-Infrastructure--DBT--Intern_8883",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Germantown-MD/Hypersonic-RF-Software-Engineering-Intern_8993",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Huntsville-AL/Aeromechanical-Engineering-Intern_8786",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Lawrence-KS/GNC---Autonomy-Engineering-Intern_9363",
@@ -3074,6 +3075,7 @@
     "https://avav.wd1.myworkdayjobs.com/avav/job/Pottstown-PA/Electrical-Engineer-Intern_9103",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Pottstown-PA/Manufacturing-Engineering-Intern_9104",
     "https://avav.wd1.myworkdayjobs.com/avav/job/Pottstown-PA/Mechanical-Engineering-Intern_8627",
+    "https://avav.wd1.myworkdayjobs.com/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Electrical-Engineering-Intern_9143",
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Mechanical-Engineering-Intern--Titan_9201",
     "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Software-Engineering-Intern_8828",
@@ -38481,6 +38483,7 @@
     "job:workday:avav:cyber-internship_9430",
     "job:workday:avav:data-analytics-and-genai-intern_9513",
     "job:workday:avav:data-analytics-and-genai-intern_9515",
+    "job:workday:avav:digital-business-technology-infrastructure--dbt--intern_8883",
     "job:workday:avav:electrical-engineer-intern_9103",
     "job:workday:avav:electrical-engineering-intern---space-technologies_9256",
     "job:workday:avav:electrical-engineering-intern_8788",
