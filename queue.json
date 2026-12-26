@@ -1,315 +1,5 @@
 [
   {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939",
-    "company": "Northrop Grumman",
-    "role": "2027 Quality Engineering Intern - Rolling Meadows IL",
-    "location": "United States-Illinois-Rolling Meadows",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T17:22:24.749731+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848",
-    "company": "Roche",
-    "role": "2027 Summer Intern - North America Data Support",
-    "location": "Branchburg",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T17:22:24.749731+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T18:02:25.979546+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/astera/c032a5c7-56f7-4fa7-a172-9375172fe2ae",
-    "company": "Astera",
-    "role": "Research Intern",
-    "location": "Alameda",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T18:02:25.979546+00:00"
-  },
-  {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Systems---Digital-Engineering-Support-Spring-Intern_R0177638",
-    "company": "Amentum",
-    "role": "Systems & Digital Engineering Support Spring Intern",
-    "location": "US-AL-Huntsville",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T18:12:19.060091+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Queretaro/Intern-Electrical---Instrumentation-Design-Engineering-Systems-and--Process-Automation---Improvement_R5062694-3",
-    "company": "GE Vernova",
-    "role": "Intern Electrical & Instrumentation Design Engineering Systems and  Process Automation & Improvement",
-    "location": "Queretaro",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T19:12:29.993406+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/techo-bloc/744000168564360",
-    "company": "Techo-Bloc",
-    "role": "Data Management Intern - Operations",
-    "location": "Saint-Hubert, Longueuil, QC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T19:42:17.647965+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
-    "company": "Phoenix Contact",
-    "role": "Business Intelligence Intern",
-    "location": "Harrisburg, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T19:42:17.647965+00:00"
-  },
-  {
-    "apply_url": "https://careers.itw.com/global/en/job/JR11781",
-    "company": "Illinois Tool Works",
-    "role": "Software Development Intern",
-    "location": "Florida",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T19:42:17.647965+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1",
-    "company": "Royal Bank of Canada",
-    "role": "Financial Crimes Reporting Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:12:42.613888+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931",
-    "company": "Royal Bank of Canada",
-    "role": "Data Analyst Co-op - AI Analytics, Automation",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:12:42.613888+00:00"
-  },
-  {
-    "apply_url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
-    "company": "Sun Life",
-    "role": "Data Analyst Intern",
-    "location": "Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:12:42.613888+00:00"
-  },
-  {
-    "apply_url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
-    "company": "TD Synnex",
-    "role": "AI Pioneer Internship",
-    "location": "Greenville, SC, Gilbert, AZ, Clearwater, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:12:42.613888+00:00"
-  },
-  {
-    "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
-    "company": "Waymo",
-    "role": "Machine Learning Intern",
-    "location": "Mountain View, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:12:42.613888+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792",
-    "company": "AccuWeather",
-    "role": "Forecasting Intern",
-    "location": "Wichita, KS",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:12:42.613888+00:00"
-  },
-  {
-    "apply_url": "https://rallyassets.bamboohr.com/careers/77/",
-    "company": "Rally Assets",
-    "role": "Impact Analyst Intern - Two positions available",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:12:42.613888+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727",
-    "company": "National Laboratory of the Rockies",
-    "role": "Graduate Intern (Spring) \u2013 Quantum Computing Emulation for Optimization",
-    "location": "2 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:32:23.641592+00:00"
-  },
-  {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Marietta-Ohio-USA/Manufacturing-Engineer-Co-Op_R-01380393-1",
-    "company": "Thermo Fisher Scientific",
-    "role": "Manufacturing Engineer Co-Op",
-    "location": "5 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:32:23.641592+00:00"
-  },
-  {
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675",
-    "company": "NVIDIA",
-    "role": "Technical Marketing Engineer Intern - Physical AI",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:42:13.054310+00:00"
-  },
-  {
-    "apply_url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
-    "company": "AeroVironment",
-    "role": "Software Engineering Intern - Underwater Robotics",
-    "location": "Pottstown, PA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:42:13.054310+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true",
-    "company": "Collaborative Robotics",
-    "role": "Robotics Engineer Intern",
-    "location": "Santa Clara, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T20:42:13.054310+00:00"
-  },
-  {
-    "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474",
-    "company": "General Motors",
-    "role": "2027 Summer Intern \u2013 Manufacturing Weld Engineer",
-    "location": "Lake Orion, Michigan, United States of America",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T21:22:17.390746+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine--gRED-_202612-132617",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Computational Biology and Medicine (gRED)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T21:42:12.664508+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
-    "company": "Kepler Communications",
-    "role": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
-    "location": "Toronto, Ontario",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T22:02:24.684605+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000168625309",
-    "company": "Western Digital",
-    "role": "Summer 2027 Internship - Information Technology",
-    "location": "San Jose, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T22:12:36.152102+00:00"
-  },
-  {
-    "apply_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157",
-    "company": "Northwell Health",
-    "role": "Software Engineer Intern, Urology",
-    "location": "Lake Success, Nassau, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T22:22:14.335002+00:00"
-  },
-  {
-    "apply_url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
-    "company": "Savannah River National Laboratory",
-    "role": "Global Security Software Engineer ASPIRE Undergraduate Intern",
-    "location": "Aiken, SC, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T22:22:14.335002+00:00"
-  },
-  {
-    "apply_url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767",
-    "company": "Semtech",
-    "role": "Salesforce QA & Data Analyst Co-Op",
-    "location": "CAN - Burlington, ON",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T22:52:23.671927+00:00"
-  },
-  {
-    "apply_url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
-    "company": "Faith Technologies",
-    "role": "Data Engineering Intern",
-    "location": "Menasha, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
-    "apply_url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
-    "company": "Faith Technologies",
-    "role": "AI Engineer Intern",
-    "location": "Menasha, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
-    "company": "Amentum",
-    "role": "Software Engineer Intern",
-    "location": "Huntsville, AL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
     "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198",
     "company": "Crane Co.",
     "role": "Operations Analyst Intern",
@@ -2998,5 +2688,315 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720",
+    "company": "Nsight",
+    "role": "Marketing Analytics Intern",
+    "location": "Green Bay, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6",
+    "company": "St. Louis CITY SC",
+    "role": "Product Management Intern",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors",
+    "company": "Mativ Holdings",
+    "role": "Data Science and Business Analytics Intern",
+    "location": "Alpharetta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors",
+    "company": "EssilorLuxottica",
+    "role": "Business Transformation & Analytics Intern",
+    "location": "Mason, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Claims-Operations-Strategy-&-Innovation-Summer-2027-Intern-OH-45040/1457797533/?ats=successfactors",
+    "company": "EssilorLuxottica",
+    "role": "Claims Operations Strategy & Innovation Intern",
+    "location": "Mason, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors",
+    "company": "Sephora",
+    "role": "Ecommerce Engineer Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors",
+    "company": "Sephora",
+    "role": "AI Analyst Intern - Merchandising",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors",
+    "company": "Sephora",
+    "role": "Applied AI & Automation Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors",
+    "company": "Aecon Group",
+    "role": "GIS Analyst Co-op",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors",
+    "company": "Lam Research",
+    "role": "Computational Software Engineering Intern",
+    "location": "Waltham, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors",
+    "company": "Canadian National Railway",
+    "role": "Energy Management Intern - Network Operations",
+    "location": "Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors",
+    "company": "Canadian National Railway",
+    "role": "Railcar Productivity Intern - Network Operations",
+    "location": "Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors",
+    "company": "Canadian National Railway",
+    "role": "Market Analyst Automotive Intern",
+    "location": "Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors",
+    "company": "Canadian National Railway",
+    "role": "Software Engineering Developer Intern",
+    "location": "Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors",
+    "company": "Canadian National Railway",
+    "role": "Onboard and Network Developer Intern",
+    "location": "Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors",
+    "company": "Canadian National Railway",
+    "role": "Software Engineering Intern",
+    "location": "Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors",
+    "company": "Chiesi",
+    "role": "Data Science & Analytics Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors",
+    "company": "Chiesi",
+    "role": "Compliance Analyst Intern",
+    "location": "Cary, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors",
+    "company": "Chiesi",
+    "role": "Data Governance Intern",
+    "location": "Cary, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors",
+    "company": "Chiesi",
+    "role": "AI Analyst Intern",
+    "location": "Cary, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors",
+    "company": "Hubbell",
+    "role": "Finance \u2013 Pricing Data Analytics Intern",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors",
+    "company": "Hubbell",
+    "role": "Finance Intern - Analytics & Reporting",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors",
+    "company": "Hubbell",
+    "role": "Marketing Intern - Digital Analytics",
+    "location": "Greenville, SC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors",
+    "company": "Hubbell",
+    "role": "Engineering Intern - AI Software",
+    "location": "Herndon, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors",
+    "company": "Hubbell",
+    "role": "Engineering Intern - Software",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200/?ats=successfactors",
+    "company": "Hubbell",
+    "role": "Finance Intern - Reporting & Automation",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors",
+    "company": "Hubbell",
+    "role": "Test Engineering Intern",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors",
+    "company": "Hubbell",
+    "role": "Operations Intern - SAP Data Analytics",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006",
+    "company": "Kimball International",
+    "role": "Information Technology Integration Engineer Intern",
+    "location": "Jasper, IN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors",
+    "company": "CRH",
+    "role": "Data Engineering Intern",
+    "location": "Atlanta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors",
+    "company": "Teleflex",
+    "role": "Software Engineer Intern",
+    "location": "Morrisville, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:12:24.760092+00:00"
   }
 ]
