@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
-    "company": "Adobe",
-    "role": "2027 Intern - GTM AI Engineer Intern",
-    "location": "San Jose",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T20:33:33.306736+00:00"
-  },
-  {
-    "apply_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Rexdale-Ontario/Automation---Maintenance-Engineering-Co-op-Student-2_R17322",
-    "company": "Menasha Corporation",
-    "role": "Automation & Maintenance Engineering Co-op Student-2",
-    "location": "Rexdale, Ontario",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T21:02:14.649770+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine--CBM----Neuroscience-_202612-132321",
-    "company": "Genentech",
-    "role": "2027 Summer Intern - Computational Biology and Medicine (CBM) - Neuroscience",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T21:12:27.599172+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/evolv-technology/j/0419C27B80/apply",
     "company": "Evolve Technology",
     "role": "Electrical Engineer Intern",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T19:42:13.419942+00:00"
+  },
+  {
+    "apply_url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+    "company": "City of Mountain View",
+    "role": "Information Technology Intern - GIS",
+    "location": "Mountain View, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T20:42:10.449377+00:00"
+  },
+  {
+    "apply_url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0",
+    "company": "City of Huntsville",
+    "role": "GIS Technical Assistant Intern",
+    "location": "Huntsville, AL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T20:42:10.449377+00:00"
+  },
+  {
+    "apply_url": "https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf",
+    "company": "American Society of Anesthesiologists",
+    "role": "Quality Summer Intern - Product Management",
+    "location": "Schaumburg, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T20:42:10.449377+00:00"
   }
 ]
