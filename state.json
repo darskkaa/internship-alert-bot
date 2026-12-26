@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-26T06:12:26.347070+00:00",
+  "last_checked_utc": "2026-12-26T07:42:08.323337+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -57989,5 +57989,7 @@
     "zynga ai production intern",
     "zynga machine learning engineer intern"
   ],
-  "source_failures": {}
+  "source_failures": {
+    "fetch_simplify": 1
+  }
 }
