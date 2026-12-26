@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
-    "company": "Samsung Research America",
-    "role": "2027 Summer Intern, Security Research Engineer (KNOX)",
-    "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T20:22:17.994776+00:00"
-  },
-  {
     "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
     "company": "Adobe",
     "role": "2027 Intern - GTM AI Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T16:42:33.537459+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4",
+    "company": "Air Transport Services Group",
+    "role": "Talent Acquisition Systems and Analytics Intern",
+    "location": "Wilmington, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T19:42:13.419942+00:00"
   }
 ]
