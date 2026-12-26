@@ -1,115 +1,5 @@
 [
   {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945",
-    "company": "Bloom Energy",
-    "role": "System Test Engineering Intern",
-    "location": "Fremont, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T02:12:16.456044+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
-    "company": "Tapestry",
-    "role": "2027 Intern, Software Engineering (Backend)",
-    "location": "New York, NY",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T02:42:09.872740+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer---Optical-Cleaning-and-Contamination-Control-_J-00361356",
-    "company": "ASML",
-    "role": "Internship - Process Engineer ( Optical Cleaning and Contamination Control)",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T05:42:15.696435+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Optical-Coating-_J-00360178",
-    "company": "ASML",
-    "role": "Internship - Process Engineer (Optical Coating)",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T05:42:15.696435+00:00"
-  },
-  {
-    "apply_url": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463",
-    "company": "Amcor",
-    "role": "Automation Intern",
-    "location": "RPSNA Evansville (EVV) IN",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T05:42:15.696435+00:00"
-  },
-  {
-    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Systems-Engineering-Intern---Charlottesville-VA_R10265172-1",
-    "company": "Northrop Grumman",
-    "role": "2027 Systems Engineering Intern \u2013 Charlottesville VA",
-    "location": "United States-Virginia-Charlottesville",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T07:42:13.040991+00:00"
-  },
-  {
-    "apply_url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545",
-    "company": "Tencent",
-    "role": "Researcher Intern",
-    "location": "US-California-Palo Alto",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T07:42:13.040991+00:00"
-  },
-  {
-    "apply_url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/AI-Content-Creator---Growth-Intern_R108503",
-    "company": "Tencent",
-    "role": "AI Content Creator & Growth Intern",
-    "location": "US-California-Palo Alto",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T08:52:12.320603+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
-    "company": "QuEra Computing",
-    "role": "Applied AI Engineer-Intern",
-    "location": "Boston, MA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T13:22:17.466546+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Pallavaram/Intern--Technical-Application-Engineering_R5034253-1",
-    "company": "GE Vernova",
-    "role": "Intern- Technical Application Engineering",
-    "location": "Pallavaram",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T13:52:27.047692+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Research-Intern---Analytical-Chemistry--Mass-Spectrometry-_202612-133068",
-    "company": "Genentech",
-    "role": "Summer Research Intern - Analytical Chemistry (Mass Spectrometry)",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T15:22:20.131051+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040",
     "company": "Genentech",
     "role": "2027 Summer Intern: Research Pathology; Histopathology",
@@ -2998,5 +2888,115 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
+    "company": "Sargent & Lundy",
+    "role": "Software Engineer Intern - Summer 2027",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986",
+    "company": "Sargent & Lundy",
+    "role": "AI & Automation Intern",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692",
+    "company": "PADNOS",
+    "role": "Business Analyst Intern",
+    "location": "Livonia, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors",
+    "company": "QinetiQ",
+    "role": "Software Engineering Year In Industry Placement Intern",
+    "location": "Farnborough, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors",
+    "company": "New York Power Authority",
+    "role": "Product Development Intern",
+    "location": "White Plains, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+    "company": "New York Power Authority",
+    "role": "AI Engineer Intern",
+    "location": "White Plains, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
+    "company": "New York Power Authority",
+    "role": "Data Management Intern",
+    "location": "White Plains, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors",
+    "company": "Southwire",
+    "role": "Senior Analyst Intern - Quality Data & Systems",
+    "location": "Carrollton, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af",
+    "company": "Boats Group",
+    "role": "Product Manager Intern",
+    "location": "Miami, FL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157",
+    "company": "National Basketball Players Association",
+    "role": "Data & Analytics Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12",
+    "company": "National Basketball Players Association",
+    "role": "Player Operations, Research & Analytics Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T12:12:25.306226+00:00"
   }
 ]
