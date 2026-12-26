@@ -1,135 +1,5 @@
 [
   {
-    "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869",
-    "company": "Booz Allen",
-    "role": "Hardware Test Engineer Intern",
-    "location": "Rome, NY",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T17:02:20.165475+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
-    "company": "Samsung Research America",
-    "role": "2027 Summer Intern, Agentic Browser Research Engineer",
-    "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T17:22:44.668574+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849",
-    "company": "Overview Energy",
-    "role": "Embedded Systems Intern",
-    "location": "Ashburn HQ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T17:52:30.901529+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0",
-    "company": "Overview Energy",
-    "role": "Electrical Engineering Intern",
-    "location": "Ashburn HQ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T17:52:30.901529+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/overviewenergy/a2bac66b-8d74-4f76-963c-2d193c1b4263",
-    "company": "Overview Energy",
-    "role": "Space Systems Intern",
-    "location": "Ashburn HQ",
-    "source": "Ashby",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T18:02:29.525000+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply",
-    "company": "tarte cosmetics",
-    "role": "Product Development Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T18:12:22.837594+00:00"
-  },
-  {
-    "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Donauwrth/Intern-within-Helicopter-Programme--and-Project-Management--d-f-m-_JR10457118",
-    "company": "Airbus",
-    "role": "Intern within Helicopter Programme- and Project Management (d/f/m)",
-    "location": "Donauw\u00f6rth",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T18:22:21.348908+00:00"
-  },
-  {
-    "apply_url": "https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305",
-    "company": "Moss & Associates",
-    "role": "Data Analytics Spring Internship",
-    "location": "FORT LAUDERDALE, FL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T19:22:30.139446+00:00"
-  },
-  {
-    "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Equity-Research-Analyst-Summer-Internship-Program-2027-New-York_JR-0000083413",
-    "company": "Barclays",
-    "role": "Equity Research Analyst Summer Internship Program 2027 New York",
-    "location": "New York, 745 7th Avenue",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T19:32:18.653037+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003",
-    "company": "Rocket Lab USA",
-    "role": "Spacecraft Operations Automation Intern",
-    "location": "Auckland, NZ",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T19:32:18.653037+00:00"
-  },
-  {
-    "apply_url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
-    "company": "Neurocrine Biosciences",
-    "role": "Omnichannel Analytics Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T19:42:13.977030+00:00"
-  },
-  {
-    "apply_url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
-    "company": "Neurocrine Biosciences",
-    "role": "R&D IT Analyst & Applied AI Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T19:42:13.977030+00:00"
-  },
-  {
-    "apply_url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
-    "company": "Neurocrine Biosciences",
-    "role": "Clinical Solutions Data Engineering Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T19:42:13.977030+00:00"
-  },
-  {
     "apply_url": "https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25",
     "company": "Kepler Communications",
     "role": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
@@ -2998,5 +2868,135 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755",
+    "company": "Midwest Heritage",
+    "role": "Financial Data Analyst Intern",
+    "location": "West Des Moines, IA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge",
+    "company": "Barge Design Solutions",
+    "role": "Digital Data and Analytics Intern",
+    "location": "Nashville, TN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9",
+    "company": "Elmington",
+    "role": "Data Analytics Intern - Business Intelligence",
+    "location": "Nashville, TN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou",
+    "company": "MedPro Group",
+    "role": "Application Developer Intern",
+    "location": "Fort Wayne, IN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply",
+    "company": "Allen Institute",
+    "role": "ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
+    "location": "Seattle, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply",
+    "company": "StataCorp",
+    "role": "Econometrics Intern",
+    "location": "College Station, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply",
+    "company": "StataCorp",
+    "role": "Statistics Intern",
+    "location": "College Station, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
+    "company": "Chartway Credit Union",
+    "role": "Data Engineering Intern",
+    "location": "Virginia Beach, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway",
+    "company": "Chartway Credit Union",
+    "role": "Core Developer Intern - Core Developer",
+    "location": "Virginia Beach, VA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde",
+    "company": "Linde",
+    "role": "AI/Digital Intern",
+    "location": "Tonawanda, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel",
+    "company": "Henkel",
+    "role": "Business Analytics Intern",
+    "location": "Culver City, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel",
+    "company": "Henkel",
+    "role": "R&D Consumer Technology & Insights Intern - Summer 2027",
+    "location": "Darien, CT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel",
+    "company": "Henkel",
+    "role": "Pricing and Analytics Intern",
+    "location": "Rocky Hill, CT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:12:13.389916+00:00"
   }
 ]
