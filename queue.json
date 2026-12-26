@@ -1,295 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors",
-    "company": "Rolls-Royce Motorcars",
-    "role": "E/E Analysis Co-op",
-    "location": "Spartanburg, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors",
-    "company": "Rolls-Royce Motorcars",
-    "role": "Quality & Data Analytics Co-op",
-    "location": "Spartanburg, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors",
-    "company": "Rolls-Royce Motorcars",
-    "role": "Software Engineer Co-op - Data/AI",
-    "location": "Greenville, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors",
-    "company": "Rolls-Royce Motorcars",
-    "role": "Digitalization Software Developer Intern",
-    "location": "Woodruff, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors",
-    "company": "Rolls-Royce Motorcars",
-    "role": "Production Digitalization Intern - Data / Computer Science",
-    "location": "Woodruff, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors",
-    "company": "Rolls-Royce Motorcars",
-    "role": "IT Innovation & Research Intern - Summer 2027",
-    "location": "Greenville, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
-    "apply_url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815",
-    "company": "Samsung",
-    "role": "Sales Data Analyst Intern",
-    "location": "6625 Excellence Way, Plano, TX, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:52:26.541986+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/293543",
-    "company": "Tesla",
-    "role": "Software Engineer Intern - Integration Tools",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T03:12:11.318253+00:00"
-  },
-  {
-    "apply_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Valladolid/Digitalization--Data---AI-Intern---Quality---Operations_367255",
-    "company": "Signify",
-    "role": "Digitalization, Data & AI Intern \u2013 Quality & Operations",
-    "location": "Valladolid",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T04:42:11.172077+00:00"
-  },
-  {
-    "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemical-Engineering_R14707",
-    "company": "National Laboratory of the Rockies",
-    "role": "Post-Undergraduate Intern (Year-Round) Chemical Engineering",
-    "location": "Golden, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T04:52:15.794555+00:00"
-  },
-  {
-    "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Production-Engineer--Optical-Mechanical-_J-00359993",
-    "company": "ASML",
-    "role": "Internship -  Production Engineer (Optical/Mechanical)",
-    "location": "Wilton, CT, USA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T06:22:25.657992+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Summer-Financial-Risk-Internal-Audit-Intern--4-Months-_R-0000195668",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Capital Markets, Summer Financial Risk Internal Audit Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T06:59:02.590951+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern---Computational---Applied-AI_202612-132593-1",
-    "company": "Roche",
-    "role": "Intern - Computational & Applied AI",
-    "location": "Basel",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T09:32:12.870465+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
-    "company": "Element Biosciences",
-    "role": "AI Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T11:12:27.232190+00:00"
-  },
-  {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Digital-Enablement-Specialist---Procurement--AI---Automation--Intern_202612-133131",
-    "company": "Roche",
-    "role": "Digital Enablement \u2013 Procurement (AI & Automation) Intern",
-    "location": "Sant Cugat del Vall\u00e8s",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T13:42:14.837837+00:00"
-  },
-  {
-    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008075",
-    "company": "Stantec",
-    "role": "Civil/Geotechnical Engineering Intern - Energy & Resources (Summer 2027)",
-    "location": "Denver, CO, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T13:52:23.081491+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-    "company": "Robert Bosch Venture Capital",
-    "role": "Software Engineering Intern \u2013 Agentic AI Platform",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T14:12:13.792448+00:00"
-  },
-  {
-    "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Technical-Support_R-01374125",
-    "company": "Thermo Fisher Scientific",
-    "role": "Intern - Technical Support",
-    "location": "Brno, Czechia",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T14:22:30.681415+00:00"
-  },
-  {
-    "apply_url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673",
-    "company": "Royal Bank of Canada",
-    "role": "2027 Summer  - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months)",
-    "location": "TORONTO, Ontario, Canada",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T15:02:34.101783+00:00"
-  },
-  {
-    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-1",
-    "company": "GE Vernova",
-    "role": "GE Vernova Lean Manufacturing Engineering Intern - Summer 2027",
-    "location": "Chamblee",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T15:32:24.622740+00:00"
-  },
-  {
-    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
-    "company": "Salesforce",
-    "role": "Summer 2027 Intern - Slack Research, Undergrad",
-    "location": "California - San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T16:02:33.599668+00:00"
-  },
-  {
-    "apply_url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720",
-    "company": "Centrica",
-    "role": "Commercial Analyst Intern",
-    "location": "United Kingdom",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T16:12:26.198811+00:00"
-  },
-  {
-    "apply_url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
-    "company": "Centrica",
-    "role": "Technology Intern",
-    "location": "Reading, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T16:12:26.198811+00:00"
-  },
-  {
-    "apply_url": "https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/Process-Engineer-Intern_R08306",
-    "company": "Charter Manufacturing",
-    "role": "Process Engineer Intern",
-    "location": "Charter Dura-Bar - Woodstock, IL",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T16:12:26.198811+00:00"
-  },
-  {
-    "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441",
-    "company": "Stantec",
-    "role": "Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)",
-    "location": "Boston, MA, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T16:22:40.589876+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
-    "company": "Intuitive Surgical",
-    "role": "Computer Vision Software Engineering Intern",
-    "location": "Sunnyvale, CA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T16:32:18.488859+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
-    "company": "New Western Acquisitions",
-    "role": "Software Development Intern",
-    "location": "Irving, TX",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T17:02:30.515093+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
-    "company": "Echo Neurotechnologies",
-    "role": "ML Intern",
-    "location": "San Francisco, CA",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T17:02:30.515093+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241719003",
-    "company": "Phoenix Contact",
-    "role": "Facilities Engineering Intern - Summer 2027",
-    "location": "Middletown, Pennsylvania ",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T17:12:19.870185+00:00"
-  },
-  {
     "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939",
     "company": "Northrop Grumman",
     "role": "2027 Quality Engineering Intern - Rolling Meadows IL",
@@ -2998,5 +2708,295 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T00:12:11.238712+00:00"
+  },
+  {
+    "apply_url": "https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors",
+    "company": "SPX Technologies",
+    "role": "Procurement Analytics Intern",
+    "location": "Elk Grove Village, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors",
+    "company": "SPX Technologies",
+    "role": "Software Engineer Generative AI Intern",
+    "location": "Elk Grove Village, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors",
+    "company": "Yazaki",
+    "role": "Software Engineer Intern - EI Software",
+    "location": "Canton, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors",
+    "company": "Yazaki",
+    "role": "Electric Engineer Intern - Electronic Hardware",
+    "location": "Canton, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors",
+    "company": "Yazaki",
+    "role": "Data Management Intern - General Purchasing",
+    "location": "Canton, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors",
+    "company": "Yazaki",
+    "role": "Electrical Engineer Intern - Electronic Hardware",
+    "location": "Canton, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12",
+    "company": "Miller Industries, LLC",
+    "role": "Design Automation Development Intern",
+    "location": "Fenton, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37",
+    "company": "Dallas Mavericks",
+    "role": "Business Analytics Intern",
+    "location": "Dallas, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors",
+    "company": "Purdue University",
+    "role": "Undergraduate Realtime Simulation Programmer Intern",
+    "location": "West Lafayette, IN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Advanced Undersea Systems and Technology Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Optical Engineer Intern",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Human Health and Performance Systems Co-op",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-(Group-03-31)-MA-02420/1434252800/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Systems & Architectures, Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Embedded and AI Systems Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Rapid Prototyping Electrical Engineer Co-op - Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Quantum-Technologies-(Group-09-98)-MA-02420/1459566700/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Advanced Quantum Technologies Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Tactical Autonomy Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Human Health and Performance Systems Co-op - Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Multiple Teams",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-(AIML)-Group-04-47-MA-02420/1441840900/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Research Program Intern - Multiple Teams",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Quantum-Enabled-Computation-(Group-08-89)-MA-02420/1440162000/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Quantum-Enabled Computation Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Transportation Safety and Resilience Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Air Traffic Control Systems, Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - Homeland Sensors and Analytics Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Biomedical Image Processing & Machine Learning Co-op",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
+  },
+  {
+    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors",
+    "company": "MIT Lincoln Laboratory",
+    "role": "Research Program Microelectronics Intern - Advanced Imager Technology Group",
+    "location": "Lexington, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T10:42:21.528515+00:00"
   }
 ]
