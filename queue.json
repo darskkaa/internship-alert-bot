@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors",
-    "company": "Rolls-Royce Motorcars",
-    "role": "Quality Systems Apex Co-op",
-    "location": "Spartanburg, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T02:42:16.652401+00:00"
-  },
-  {
     "apply_url": "https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors",
     "company": "Rolls-Royce Motorcars",
     "role": "E/E Analysis Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-25T23:42:04.894814+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+    "company": "Municipality of Chatham-Kent",
+    "role": "Student Geographic Information Systems Intern - GIS",
+    "location": "Chatham-Kent, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T00:12:11.238712+00:00"
   }
 ]
