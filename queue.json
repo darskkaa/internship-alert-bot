@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25",
-    "company": "Kepler Communications",
-    "role": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
-    "location": "Toronto, Ontario",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T19:42:13.977030+00:00"
-  },
-  {
-    "apply_url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
-    "company": "Kepler Communications",
-    "role": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
-    "location": "Toronto, Ontario",
-    "source": "Lever",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T20:02:19.791363+00:00"
-  },
-  {
-    "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Optical-Coating-Engineering-Intern---Summer-2027_336512",
-    "company": "CACI",
-    "role": "Optical Coating Engineering Intern - Summer 2027",
-    "location": "Danbury, CT, US",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T20:12:35.844310+00:00"
-  },
-  {
-    "apply_url": "https://barr.wd1.myworkdayjobs.com/barrcareers/job/Calgary-AB/Internship---Environmental-Engineer-Scientist--Hybrid-_R-102483",
-    "company": "Barr",
-    "role": "Internship \u2013 Environmental Engineer/Scientist (Hybrid)",
-    "location": "Calgary, AB",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T20:12:35.844310+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
-    "company": "Port Authority NY NJ",
-    "role": "Roadside Tolling and Data Analytics Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T20:12:35.844310+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187",
-    "company": "INTERA",
-    "role": "Environmental Science Intern - Data Management & Technology",
-    "location": "Richland, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T20:12:35.844310+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
     "company": "Samsung Research America",
     "role": "2027 Summer Intern, Security Research Engineer (KNOX)",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T16:12:13.389916+00:00"
+  },
+  {
+    "apply_url": "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply",
+    "company": "Americo Financial Life and Annuity",
+    "role": "Software Development Intern",
+    "location": "Kansas City, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:42:33.537459+00:00"
+  },
+  {
+    "apply_url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820832",
+    "company": "STMicroelectronics",
+    "role": "Robot Arm Pick-and-Place Methodology Development Including Machine Vision / Triangulation Intern - Techno Character., Modeling",
+    "location": "Edinburgh, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:42:33.537459+00:00"
+  },
+  {
+    "apply_url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820798",
+    "company": "STMicroelectronics",
+    "role": "Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering",
+    "location": "Edinburgh, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:42:33.537459+00:00"
+  },
+  {
+    "apply_url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820470",
+    "company": "STMicroelectronics",
+    "role": "Metasurface Spectrometer Proof of Concept Intern - Techno Character. & Modeling",
+    "location": "Edinburgh, UK",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:42:33.537459+00:00"
+  },
+  {
+    "apply_url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
+    "company": "STMicroelectronics",
+    "role": "Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development",
+    "location": "Carmel, IN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:42:33.537459+00:00"
+  },
+  {
+    "apply_url": "https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher",
+    "company": "Simon-Kucher",
+    "role": "Data Science Intern - Elevate",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T16:42:33.537459+00:00"
   }
 ]
