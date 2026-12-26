@@ -1,165 +1,5 @@
 [
   {
-    "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198",
-    "company": "Crane Co.",
-    "role": "Operations Analyst Intern",
-    "location": "Lynnwood, WA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
-    "company": "CYLNDR Studios",
-    "role": "Junior Developer Intern",
-    "location": "Durham, NC, NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
-    "company": "Samsung Research America",
-    "role": "SoC Modeling Intern",
-    "location": "Mountain View, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
-    "apply_url": "https://encepta.bamboohr.com/careers/190/",
-    "company": "Encepta",
-    "role": "Data Architecture Co-op",
-    "location": "Burnaby, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
-    "company": "Port Authority NY NJ",
-    "role": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
-    "apply_url": "https://www.tesla.com/careers/search/job/293429",
-    "company": "Tesla",
-    "role": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-22T23:42:23.229065+00:00"
-  },
-  {
-    "apply_url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Systems---Digital-Engineering-Support-Graduate-Spring-Intern_R0179124",
-    "company": "Amentum",
-    "role": "Intern - Systems & Digital Engineering Support Graduate Spring Intern",
-    "location": "US-AL-Huntsville",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T00:02:22.057337+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
-    "company": "Bloom Energy",
-    "role": "System Test Engineering Software Intern",
-    "location": "Fremont, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T00:12:35.930497+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
-    "company": "Element Biosciences",
-    "role": "Embedded Systems Intern",
-    "location": "San Diego, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T00:12:35.930497+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
-    "company": "Infleqtion",
-    "role": "Quantum Software Intern",
-    "location": "Chicago, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T00:12:35.930497+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20168",
-    "company": "Synopsys",
-    "role": "AI Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T00:12:35.930497+00:00"
-  },
-  {
-    "apply_url": "https://synopsys.avature.net/careers/JobDetail/20153",
-    "company": "Synopsys",
-    "role": "Agentic AI for Digital Implementation Intern",
-    "location": "Sunnyvale, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T00:12:35.930497+00:00"
-  },
-  {
-    "apply_url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
-    "company": "Rio Tinto",
-    "role": "Data Engineer Intern",
-    "location": "Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T00:42:24.131305+00:00"
-  },
-  {
-    "apply_url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
-    "company": "Chubb",
-    "role": "Summer Intern - Analytics",
-    "location": "Markham, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T00:42:24.131305+00:00"
-  },
-  {
-    "apply_url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254",
-    "company": "Sierra Nevada Corporation",
-    "role": "AI Intern (Summer 2027)",
-    "location": "Lone Tree, CO",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T01:52:12.503201+00:00"
-  },
-  {
-    "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866",
-    "company": "Bloom Energy",
-    "role": "Stack Engineering Intern",
-    "location": "San Jose, California",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T02:12:16.456044+00:00"
-  },
-  {
     "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945",
     "company": "Bloom Energy",
     "role": "System Test Engineering Intern",
@@ -2998,5 +2838,165 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T11:12:24.760092+00:00"
+  },
+  {
+    "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42721",
+    "company": "Nokia",
+    "role": "AI-Driven Automation of the Access Network Dashboard \u2013 Internship Morocco PFE",
+    "location": "Morocco",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors",
+    "company": "Precision Drilling Corporation",
+    "role": "Energy & Emissions Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors",
+    "company": "Precision Drilling Corporation",
+    "role": "Data Developer Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors",
+    "company": "Precision Drilling Corporation",
+    "role": "Drilling Engineering Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors",
+    "company": "Precision Drilling Corporation",
+    "role": "Rig Automation Software Engineer Intern",
+    "location": "Nisku, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors",
+    "company": "Huntington Ingalls Industries",
+    "role": "Software Engineer Intern",
+    "location": "Columbia, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false",
+    "company": "Capcom",
+    "role": "Data Science & Business Analytics Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech",
+    "company": "MACOM",
+    "role": "Linear Photonics Software Engineer Intern",
+    "location": "Hamilton Township, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a",
+    "company": "Ayar Labs",
+    "role": "Photonics Design Intern - Advanced Filter Design",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e",
+    "company": "Ayar Labs",
+    "role": "Experimentalist Intern - Lasers and Opto-electronic System",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb",
+    "company": "Ayar Labs",
+    "role": "Photonic Device Design Intern",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685",
+    "company": "Ayar Labs",
+    "role": "Optical Packaging Intern - Optical Validation & Statistical Analysis",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004",
+    "company": "Ayar Labs",
+    "role": "Photonics Design Intern - Multiphysics Design",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1",
+    "company": "Ayar Labs",
+    "role": "Semiconductor Laser Modeling and Characterization Intern",
+    "location": "San Jose, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027",
+    "company": "JPL",
+    "role": "Interactive / Web Development Intern",
+    "location": "Harrisburg, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1",
+    "company": "Berkshire Hathaway Specialty Insurance",
+    "role": "Technology Intern",
+    "location": "Stevens Point, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T11:42:12.100092+00:00"
   }
 ]
