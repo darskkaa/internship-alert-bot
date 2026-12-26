@@ -1,105 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040",
-    "company": "Genentech",
-    "role": "2027 Summer Intern: Research Pathology; Histopathology",
-    "location": "South San Francisco",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T15:22:20.131051+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168771364",
-    "company": "AECOM",
-    "role": "Fire Protection Engineering Intern",
-    "location": "Arlington, VA, United States",
-    "source": "SmartRecruiters",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T15:32:13.963658+00:00"
-  },
-  {
-    "apply_url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
-    "company": "United Educators",
-    "role": "Data Engineer Intern",
-    "location": "Bethesda, MD",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T15:42:25.203344+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false",
-    "company": "INNIO",
-    "role": "Product Management Intern",
-    "location": "Waukesha, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T16:12:21.435347+00:00"
-  },
-  {
-    "apply_url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Engineer-Intern----May-2027--12-months-_R10823",
-    "company": "SOTI",
-    "role": "Performance Engineer Intern - (May 2027 ,12 Months)",
-    "location": "Mississauga, Canada \u2013 Meadowvale Office (HQ)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T16:32:25.000368+00:00"
-  },
-  {
-    "apply_url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Wellington-St/Co-op-or-Intern--Cybersecurity---May-2027_JR7556",
-    "company": "BDO Canada",
-    "role": "Co-op or Intern, Cybersecurity - May 2027",
-    "location": "Toronto - Wellington St",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T16:52:16.489667+00:00"
-  },
-  {
-    "apply_url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Functional-Consulting--Business-Applications---Application-Engineering----May-2027_JR7557",
-    "company": "BDO Canada",
-    "role": "Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027",
-    "location": "4 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T16:52:16.489667+00:00"
-  },
-  {
-    "apply_url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
-    "company": "BDO Canada",
-    "role": "Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027",
-    "location": "6 Locations",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T16:52:16.489667+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
-    "company": "Engelhart",
-    "role": "Quantitative Research Internship",
-    "location": "Houston, Texas",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T16:52:16.489667+00:00"
-  },
-  {
-    "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
-    "company": "Thomson Reuters",
-    "role": "Research Engineer Intern",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T17:02:20.165475+00:00"
-  },
-  {
     "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869",
     "company": "Booz Allen",
     "role": "Hardware Test Engineer Intern",
@@ -2998,5 +2898,105 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T12:12:25.306226+00:00"
+  },
+  {
+    "apply_url": "https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor",
+    "company": "Interfor",
+    "role": "GIS Intern",
+    "location": "Castlegar, BC, Canada, Grand Forks, BC, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66",
+    "company": "Edible Brands",
+    "role": "Software Engineer Intern",
+    "location": "Sandy Springs, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60",
+    "company": "Edible Brands",
+    "role": "Data Analytics Intern",
+    "location": "Sandy Springs, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs",
+    "company": "Farm Bureau Financial Services",
+    "role": "Information Technology Intern",
+    "location": "West Des Moines, IA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6827/application?c=fbfs",
+    "company": "Farm Bureau Financial Services",
+    "role": "Information Technology Intern - Data Management",
+    "location": "West Des Moines, IA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371",
+    "company": "Rocketdyne",
+    "role": "Electrical Engineer Intern",
+    "location": "Mason, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply",
+    "company": "Mitsubishi Electric Research Laboratories",
+    "role": "Radar/Sensor Reasoning Models Intern",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply",
+    "company": "Mitsubishi Electric Research Laboratories",
+    "role": "Human-Robot Interaction Based on Multimodal Scene Understanding Intern",
+    "location": "Cambridge, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
+    "company": "Electronic Theatre Controls (ETC)",
+    "role": "Software Engineer Intern",
+    "location": "Middleton, WI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
+  },
+  {
+    "apply_url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors",
+    "company": "Teradyne",
+    "role": "Mixed-Signal and Analog Circuit Design Engineer Intern",
+    "location": "Agoura Hills, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-26T15:42:14.182987+00:00"
   }
 ]
