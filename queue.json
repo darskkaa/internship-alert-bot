@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://apply.workable.com/evolv-technology/j/0419C27B80/apply",
-    "company": "Evolve Technology",
-    "role": "Electrical Engineer Intern",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T21:12:27.599172+00:00"
-  },
-  {
     "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
     "company": "Adobe",
     "role": "2027 Intern - GTM AI Product Management Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-26T20:42:10.449377+00:00"
+  },
+  {
+    "apply_url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
+    "company": "Village of Hoffman Estates",
+    "role": "Spatial Technology Intern",
+    "location": "Hoffman Estates, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T00:42:09.052754+00:00"
   }
 ]
