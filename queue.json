@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079",
-    "company": "Genentech",
-    "role": "Intern - Multiple Teams",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T00:12:31.787248+00:00"
-  },
-  {
-    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333",
-    "company": "Micron Technology",
-    "role": "Intern - DRAM and Emerging Memory Test Development Engineer",
-    "location": "Boise, ID - Main Site",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T00:12:31.787248+00:00"
-  },
-  {
-    "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017",
-    "company": "Micron Technology",
-    "role": "Intern - AI Hardware and Memory Systems",
-    "location": "Folsom, CA",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T00:12:31.787248+00:00"
-  },
-  {
-    "apply_url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009",
-    "company": "Connor, Clark & Lunn Financial Group",
-    "role": "Investment Data Architecture Intern",
-    "location": "Vancouver, BC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T00:12:31.787248+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004",
-    "company": "OceanX",
-    "role": "Ocean Data Applications Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T00:12:31.787248+00:00"
-  },
-  {
-    "apply_url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false",
-    "company": "Metropolitan Transportation Authority",
-    "role": "Ridership Analysis Modeling Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T00:12:31.787248+00:00"
-  },
-  {
     "apply_url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
     "company": "Cincinnati Financial",
     "role": "Data Science Intern",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-27T23:12:25.015094+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200",
+    "company": "Plymouth Rock Assurance",
+    "role": "Data Science Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T23:42:40.633983+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1",
+    "company": "Geronimo Power",
+    "role": "Meteorology Performance Analysis Intern",
+    "location": "Bloomington, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T23:42:40.633983+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200",
+    "company": "OceanFirst Bank",
+    "role": "Data and Engineering Intern - Data and Engineering",
+    "location": "Red Bank, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T23:42:40.633983+00:00"
+  },
+  {
+    "apply_url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+    "company": "OceanFirst Bank",
+    "role": "Department Intern - Data and Engineering",
+    "location": "Red Bank, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T23:42:40.633983+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1",
+    "company": "Beech-Nut Nutrition Company",
+    "role": "Category and Business Analytics Intern - Sales",
+    "location": "New Jersey, Amsterdam, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T23:42:40.633983+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8",
+    "company": "Beech-Nut Nutrition Company",
+    "role": "Engineering Co-op",
+    "location": "Amsterdam, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T23:42:40.633983+00:00"
   }
 ]
