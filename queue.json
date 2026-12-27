@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
-    "company": "KIPP DC",
-    "role": "Data Analyst Intern",
-    "location": "Washington, DC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T23:42:14.051856+00:00"
-  },
-  {
     "apply_url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
     "company": "Evolve Technology",
     "role": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-27T22:52:16.836466+00:00"
+  },
+  {
+    "apply_url": "https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8263",
+    "company": "Powell",
+    "role": "Electrical Engineering Intern",
+    "location": "Houston, TX, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T23:02:09.626868+00:00"
   }
 ]

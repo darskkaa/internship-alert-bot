@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-27T22:52:16.862014+00:00",
+  "last_checked_utc": "2026-12-27T23:02:09.653896+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6702,6 +6702,8 @@
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2061",
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2134",
     "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2275",
+    "https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8263",
+    "https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8264",
     "https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8273",
     "https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35350",
     "https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35613",
@@ -35690,6 +35692,8 @@
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2061",
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2134",
     "job:oracle:ekbq.fa.em2.oraclecloud.com:2275",
+    "job:oracle:ekcf.fa.us6.oraclecloud.com:8263",
+    "job:oracle:ekcf.fa.us6.oraclecloud.com:8264",
     "job:oracle:ekcf.fa.us6.oraclecloud.com:8273",
     "job:oracle:ekkh.fa.us2.oraclecloud.com:35350",
     "job:oracle:ekkh.fa.us2.oraclecloud.com:35726",
@@ -52549,6 +52553,7 @@
     "post holdings data engineer intern",
     "post holdings data science intern summer 2027",
     "post holdings product rd intern summer 2027",
+    "powell electrical engineering intern",
     "powell manufacturing engineering intern",
     "ppl ai governance automation intern",
     "pqshield hardware engineer intern placement year",
