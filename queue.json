@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006",
-    "company": "SharkNinja",
-    "role": "Summer 2027 Electrical Engineering Intern (May to August)",
-    "location": "Needham, MA, United States",
-    "source": "Greenhouse",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T22:12:21.636265+00:00"
-  },
-  {
     "apply_url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
     "company": "KIPP DC",
     "role": "Data Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-27T11:12:20.139198+00:00"
+  },
+  {
+    "apply_url": "https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8273",
+    "company": "Powell",
+    "role": "Manufacturing Engineering Intern",
+    "location": "Northlake, IL, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T22:52:16.836466+00:00"
   }
 ]
