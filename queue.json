@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.smartrecruiters.com/Wavestone1/744000168797987",
-    "company": "Wavestone",
-    "role": "Internship Summer 2027 - Undergraduate Level  (Cybersecurity)",
-    "location": "Pittsburgh, PA, United States (Hybrid)",
-    "source": "Zshah",
-    "sponsorship_flag": true,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T22:02:32.991989+00:00"
-  },
-  {
-    "apply_url": "https://jobs.smartrecruiters.com/Wavestone1/744000168801429",
-    "company": "Wavestone",
-    "role": "Internship Summer 2027 - Undergraduate Level (Data & AI)",
-    "location": "Pittsburgh, PA, United States (Hybrid)",
-    "source": "Zshah",
-    "sponsorship_flag": true,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T22:02:32.991989+00:00"
-  },
-  {
-    "apply_url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
-    "company": "OceanX",
-    "role": "Data & AI Intern",
-    "location": "New York City, NY",
-    "source": "Zshah",
-    "sponsorship_flag": true,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-23T22:02:32.991989+00:00"
-  },
-  {
     "apply_url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006",
     "company": "SharkNinja",
     "role": "Summer 2027 Electrical Engineering Intern (May to August)",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-27T03:22:07.849752+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+    "company": "CLEAR",
+    "role": "Product Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T11:12:20.139198+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+    "company": "CLEAR",
+    "role": "Product Intern - Travel",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T11:12:20.139198+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+    "company": "CLEAR",
+    "role": "Engineering Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-27T11:12:20.139198+00:00"
   }
 ]
