@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T16:52:25.719667+00:00",
+  "last_checked_utc": "2026-12-28T17:12:28.482068+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20150,6 +20150,7 @@
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT_202612-131320",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Agentic-AI---Digital-Pathology_202612-132323",
+    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Bioanalytical-Sciences_202611-130707",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Biostatistics-and-Analytical-Data-Sciences_202611-128787",
@@ -29210,6 +29211,7 @@
     "genentech 2027 summer intern ai foundational research aibt delta",
     "genentech 2027 summer intern aibt",
     "genentech 2027 summer intern aibt cscoe agentic ai for drug discovery",
+    "genentech 2027 summer intern applied ai for in vivo scientific workflows",
     "genentech 2027 summer intern bioanalytical sciences",
     "genentech 2027 summer intern bioanalytical sciences rbio project management ai operations",
     "genentech 2027 summer intern biostatistics and analytical data sciences",
@@ -46519,6 +46521,7 @@
     "job:workday:roche:xmlname-2027-summer-intern---ai-foundational-research--aibt--delta-_202612-132642-1",
     "job:workday:roche:xmlname-2027-summer-intern---aibt-cscoe--agentic-ai-for-drug-discovery-_202612-131832",
     "job:workday:roche:xmlname-2027-summer-intern---aibt_202612-131320",
+    "job:workday:roche:xmlname-2027-summer-intern---applied-ai-for-in-vivo-scientific-workflows_202612-133248",
     "job:workday:roche:xmlname-2027-summer-intern---bioanalytical-sciences---rbio-project-management---ai-operations_202612-132140-1",
     "job:workday:roche:xmlname-2027-summer-intern---bioanalytical-sciences_202611-130707",
     "job:workday:roche:xmlname-2027-summer-intern---biostatistics-and-analytical-data-sciences_202611-128787",
