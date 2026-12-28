@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T17:42:17.730221+00:00",
+  "last_checked_utc": "2026-12-28T18:52:35.607337+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -10698,6 +10698,7 @@
     "https://intel.wd1.myworkdayjobs.com/external/job/PRC-Shanghai/Operations-Research-Engineer-Intern_JR0286945",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Intern_JR0282641",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730",
+    "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Module-Engineering-PhD-Intern_JR0286932",
@@ -31192,6 +31193,7 @@
     "intel ai software engineering graduate intern",
     "intel ai software engineering intern",
     "intel ai software engineering phd intern",
+    "intel ai software engineering summer intern",
     "intel ai software technical intern",
     "intel ai software technical mastersphd intern",
     "intel ai solution architect graduate intern",
@@ -43039,6 +43041,7 @@
     "job:workday:intel:ai-software-engineering-graduate-intern_jr0287917",
     "job:workday:intel:ai-software-engineering-intern_jr0288896",
     "job:workday:intel:ai-software-engineering-phd-intern_jr0286730",
+    "job:workday:intel:ai-software-engineering-summer-intern_jr0288283",
     "job:workday:intel:ai-software-technical-intern_jr0287544",
     "job:workday:intel:ai-solution-architect---graduate-intern_jr0287524",
     "job:workday:intel:ai-solution-architect---graduate-intern_jr0287531",

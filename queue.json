@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444422",
-    "company": "Cummins",
-    "role": "Product Functional Test - Co-Op Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
     "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444429",
     "company": "Cummins",
     "role": "Service Engineering - Co-op Positions",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T17:42:17.697265+00:00"
+  },
+  {
+    "apply_url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
+    "company": "Intel",
+    "role": "AI Software Engineering Summer Intern",
+    "location": "US, Arizona, Phoenix",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T18:52:35.576217+00:00"
   }
 ]
