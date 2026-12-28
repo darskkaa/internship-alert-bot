@@ -1,95 +1,5 @@
 [
   {
-    "apply_url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739",
-    "company": "Takeda",
-    "role": "Business Excellence Intern",
-    "location": "Round Lake, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:12:18.200191+00:00"
-  },
-  {
-    "apply_url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743",
-    "company": "Takeda",
-    "role": "Deviation Data Analysis and Continuous Improvement Intern",
-    "location": "Brooklyn Park, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:12:18.200191+00:00"
-  },
-  {
-    "apply_url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
-    "company": "Takeda",
-    "role": "Manufacturing Science AI/ML Intern",
-    "location": "Round Lake, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:12:18.200191+00:00"
-  },
-  {
-    "apply_url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
-    "company": "Plexus",
-    "role": "Software Engineer Intern - Summer 2027",
-    "location": "Neenah, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:12:18.200191+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc",
-    "company": "TowneBank",
-    "role": "Customer Information Systems Intern - Multiple Teams",
-    "location": "Suffolk, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:42:22.911038+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423",
-    "company": "TowneBank",
-    "role": "Enterprise Stress Testing Intern",
-    "location": "Suffolk, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:42:22.911038+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0",
-    "company": "TowneBank",
-    "role": "Summer Intern - Data",
-    "location": "Raleigh, NC, Norfolk, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:42:22.911038+00:00"
-  },
-  {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295",
-    "company": "Intuitive Machines",
-    "role": "Flight Software Intern",
-    "location": "Houston, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:42:22.911038+00:00"
-  },
-  {
-    "apply_url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800",
-    "company": "Brady",
-    "role": "Software Development Intern",
-    "location": "Milwaukee, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:42:22.911038+00:00"
-  },
-  {
     "apply_url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
     "company": "Brady",
     "role": "Embedded Firmware Engineer Intern",
@@ -2998,5 +2908,95 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T22:42:28.465757+00:00"
+  },
+  {
+    "apply_url": "http://codal.jobs/?gh_jid=5520773008",
+    "company": "Codal",
+    "role": "Full Stack Software Engineer Intern",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845",
+    "company": "Mobius Logic",
+    "role": "Computational Research & Autonomous Systems Intern",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765",
+    "company": "Boston Children's Hospital",
+    "role": "Research Data Quality Intern - College COACH Program",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055",
+    "company": "Boston Children's Hospital",
+    "role": "Innovation Intern - COACH College Program",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841",
+    "company": "Boston Children's Hospital",
+    "role": "People Analytics Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860",
+    "company": "Boston Children's Hospital",
+    "role": "Clinical Informatics Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854",
+    "company": "Boston Children's Hospital",
+    "role": "AI + Healthcare Intern - COACH College Program",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
+    "company": "Boston Children's Hospital",
+    "role": "Machine Learning in Brain Image Analysis Intern - COACH College",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
+    "company": "Boston Children's Hospital",
+    "role": "Software Engineer Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T23:42:17.779543+00:00"
   }
 ]
