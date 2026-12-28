@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T13:32:27.701651+00:00",
+  "last_checked_utc": "2026-12-28T13:42:15.374143+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9675,6 +9675,9 @@
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009463",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009466",
+    "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009469",
+    "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009490",
+    "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009491",
     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009492",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26007510",
     "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008230",
@@ -36428,6 +36431,9 @@
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009460",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009463",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009466",
+    "job:oracle:hdhl.fa.us6.oraclecloud.com:1009469",
+    "job:oracle:hdhl.fa.us6.oraclecloud.com:1009490",
+    "job:oracle:hdhl.fa.us6.oraclecloud.com:1009491",
     "job:oracle:hdhl.fa.us6.oraclecloud.com:1009492",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26007510",
     "job:oracle:hdjq.fa.us2.oraclecloud.com:26008230",
