@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
-    "company": "Cincinnati Financial",
-    "role": "Data Science Intern",
-    "location": "Fairfield, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T00:12:31.787248+00:00"
-  },
-  {
-    "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
-    "company": "Silna Health",
-    "role": "AI Deployment Analyst Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T00:42:13.807334+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/evolv-technology/j/46D1F60503/",
-    "company": "Evolve Technology",
-    "role": "ML Engineer Intern, Edge AI & Model Optimization (Summer 27)",
-    "location": "Waltham, Massachusetts, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T02:12:17.080498+00:00"
-  },
-  {
     "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Market-Regulation---Data-Investigations-Intern---Summer-2027_35165",
     "company": "CME Group",
     "role": "Market Regulation - Data Investigations Intern - Summer 2027",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-27T23:42:40.633983+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1",
+    "company": "RouteOne",
+    "role": "Business Intelligence Intern",
+    "location": "Farmington Hills, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T00:12:22.511199+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
+    "company": "RouteOne",
+    "role": "Software Engineer Intern - Java",
+    "location": "Farmington Hills, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T00:12:22.511199+00:00"
+  },
+  {
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
+    "company": "RouteOne",
+    "role": "Software Engineer Intern",
+    "location": "Farmington Hills, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T00:12:22.511199+00:00"
   }
 ]
