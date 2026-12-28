@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444431",
-    "company": "Cummins",
-    "role": "Service Engineering Summer Internship Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444425",
-    "company": "Cummins",
-    "role": "Product Systems Design - Summer Internship Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
     "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444423",
     "company": "Cummins",
     "role": "Product Functional Test - Summer Internship Positions",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T11:12:14.345366+00:00"
+  },
+  {
+    "apply_url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644",
+    "company": "Canadian Tire",
+    "role": "Digital Customer Experience Student Intern",
+    "location": "Oakville, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T11:42:14.528719+00:00"
+  },
+  {
+    "apply_url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564",
+    "company": "Applied Technical Services",
+    "role": "Agentic AI Developer Intern",
+    "location": "Marietta, GA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T11:42:14.528719+00:00"
   }
 ]
