@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T17:12:28.482068+00:00",
+  "last_checked_utc": "2026-12-28T17:22:22.769530+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6822,6 +6822,7 @@
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101249",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101299",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101384",
+    "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101586",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101862",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/86808",
@@ -35805,6 +35806,7 @@
     "job:oracle:emit.fa.ca3.oraclecloud.com:101249",
     "job:oracle:emit.fa.ca3.oraclecloud.com:101299",
     "job:oracle:emit.fa.ca3.oraclecloud.com:101384",
+    "job:oracle:emit.fa.ca3.oraclecloud.com:101586",
     "job:oracle:emit.fa.ca3.oraclecloud.com:101688",
     "job:oracle:emit.fa.ca3.oraclecloud.com:101862",
     "job:oracle:emit.fa.ca3.oraclecloud.com:94097",
