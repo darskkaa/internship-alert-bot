@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444418",
-    "company": "Cummins",
-    "role": "Materials Science and Engineering - Co-Op Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
     "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444422",
     "company": "Cummins",
     "role": "Product Functional Test - Co-Op Positions",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T17:12:28.453729+00:00"
+  },
+  {
+    "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1",
+    "company": "Draper",
+    "role": "UI/UX Design Intern (Summer 2027)",
+    "location": "Cambridge, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T17:42:17.697265+00:00"
   }
 ]
