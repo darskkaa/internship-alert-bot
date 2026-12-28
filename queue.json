@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444421",
-    "company": "Cummins",
-    "role": "Product Engineering \u2013 Summer Internship Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
     "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444431",
     "company": "Cummins",
     "role": "Service Engineering Summer Internship Positions",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T10:42:14.659725+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors",
+    "company": "Ball",
+    "role": "Sustainability Engineer Intern",
+    "location": "Westminster, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T11:12:14.345366+00:00"
   }
 ]
