@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
-    "company": "Township of Springwater",
-    "role": "Student \u2013 Information Technology/GIS Intern",
-    "location": "Minesing, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T11:42:31.461328+00:00"
-  },
-  {
     "apply_url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739",
     "company": "Takeda",
     "role": "Business Excellence Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T20:42:24.495605+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8",
+    "company": "Institute of Foundation Models",
+    "role": "AI Research Intern - Product",
+    "location": "Sunnyvale, CA",
+    "source": "Lever",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T22:42:28.465757+00:00"
   }
 ]
