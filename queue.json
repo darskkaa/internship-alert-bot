@@ -1,175 +1,5 @@
 [
   {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444429",
-    "company": "Cummins",
-    "role": "Service Engineering - Co-op Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444433",
-    "company": "Cummins",
-    "role": "Structural, Dynamic and Acoustic Systems - Co-Op Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444436",
-    "company": "Cummins",
-    "role": "Technical Information Systems - Co-Op Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444484",
-    "company": "Cummins",
-    "role": "Product Systems Validation - Co-Op Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383",
-    "company": "Cummins",
-    "role": "Electronic Systems - Co-Op Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444437",
-    "company": "Cummins",
-    "role": "Thermal and Fluid Sciences Engineering Co-Op Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T05:12:11.207055+00:00"
-  },
-  {
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444402",
-    "company": "Cummins",
-    "role": "Information Technology Summer Internship Positions",
-    "location": "Columbus, IN, United States",
-    "source": "Oracle Cloud",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T06:12:19.766003+00:00"
-  },
-  {
-    "apply_url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Product-Management-Intern--Summer-2027-_R10018",
-    "company": "Great American Insurance Company",
-    "role": "Product Management Intern (Summer 2027)",
-    "location": "Cincinnati, OH (USA)",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T07:32:11.159702+00:00"
-  },
-  {
-    "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Operations---Database-Administration-Intern--She-He-They-_R00383772",
-    "company": "Accenture",
-    "role": "Cloud Operations & Database Administration Intern (She/He/They)",
-    "location": "N/A",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T11:02:32.699620+00:00"
-  },
-  {
-    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
-    "company": "Guardant Health",
-    "role": "Performance Analytics Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T12:12:12.384489+00:00"
-  },
-  {
-    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
-    "company": "Guardant Health",
-    "role": "Software AI Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T12:12:12.384489+00:00"
-  },
-  {
-    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
-    "company": "Guardant Health",
-    "role": "Web Applications Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T13:12:15.958055+00:00"
-  },
-  {
-    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
-    "company": "Guardant Health",
-    "role": "Software Engineer Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T13:12:15.958055+00:00"
-  },
-  {
-    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
-    "company": "Guardant Health",
-    "role": "Machine Learning Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T13:42:09.667810+00:00"
-  },
-  {
-    "apply_url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
-    "company": "Guardant Health",
-    "role": "AI/Data Science Intern",
-    "location": "Palo Alto, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T14:12:35.220562+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
-    "company": "Summit Credit Union",
-    "role": "Software/Application Engineer Intern",
-    "location": "Cottage Grove, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T15:42:23.246859+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
-    "company": "Summit Credit Union",
-    "role": "Data Analyst Intern",
-    "location": "Cottage Grove, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T15:42:23.246859+00:00"
-  },
-  {
     "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
     "company": "Genentech",
     "role": "Summer Intern - Functional Genomics, Automation",
@@ -2998,5 +2828,175 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T18:52:35.576217+00:00"
+  },
+  {
+    "apply_url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360",
+    "company": "AriensCo",
+    "role": "Data Scientist Intern",
+    "location": "United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors",
+    "company": "ARC Resources",
+    "role": "Enablement and Reporting Summer Student Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors",
+    "company": "ARC Resources",
+    "role": "Information Management Summer Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+    "company": "RWE",
+    "role": "AI Engineer Intern",
+    "location": "Austin, TX, Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors",
+    "company": "Ingersoll Rand",
+    "role": "AI SAP Center of Excellence Intern",
+    "location": "Davidson, NC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.transmountain.com/job/Calgary-Indigenous-Relations,-Summer-Student-Albe/1291849547/?ats=successfactors",
+    "company": "Trans Mountain",
+    "role": "Indigenous Relations Summer Student Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors",
+    "company": "Trans Mountain",
+    "role": "IT Optimization and Innovation Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.transmountain.com/job/Calgary-%C3%89tudiant(e)-d'%C3%A9t%C3%A9,-Relations-avec-les-Autochtones-Albe/1291849447/?ats=successfactors",
+    "company": "Trans Mountain",
+    "role": "Student Intern - Indigenous Relations",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors",
+    "company": "Trans Mountain",
+    "role": "IT Enablement & Innovation Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://mtsi-va.eightfold.ai/careers/job/1133916569076",
+    "company": "MTSI",
+    "role": "Modeling & Simulation Analysis Intern",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://mtsi-va.eightfold.ai/careers/job/1133916568075",
+    "company": "MTSI",
+    "role": "Software Development Intern",
+    "location": "St. Louis, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://marsdd.bamboohr.com/careers/141/",
+    "company": "MaRS Discovery District",
+    "role": "Content Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Technology & Data Analytics Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Revenue & Recovery Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors",
+    "company": "Leonardo DRS",
+    "role": "Embedded Software Engineer Intern",
+    "location": "Goleta, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors",
+    "company": "Apex Tool Group",
+    "role": "Product Management Intern",
+    "location": "Hunt Valley, Cockeysville, MD",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
+    "company": "Intuitive Surgical",
+    "role": "Reinforcement Learning Engineer Intern",
+    "location": "Sunnyvale, CA, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T19:42:26.842324+00:00"
   }
 ]
