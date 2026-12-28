@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T16:42:31.659757+00:00",
+  "last_checked_utc": "2026-12-28T16:52:25.719667+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6329,6 +6329,7 @@
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017588",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017625",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017947",
+    "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018000",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018753",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019103",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019117",
@@ -6374,6 +6375,7 @@
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25017625",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25017705",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25017947",
+    "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25018000",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25018753",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25019103",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25019117",
@@ -35464,6 +35466,7 @@
     "job:oracle:edbz.fa.us2.oraclecloud.com:25017625",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25017705",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25017947",
+    "job:oracle:edbz.fa.us2.oraclecloud.com:25018000",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25018753",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25019103",
     "job:oracle:edbz.fa.us2.oraclecloud.com:25019117",
@@ -56259,6 +56262,7 @@
     "texas instruments test engineering intern phd",
     "texas instruments validationchar eng intern",
     "texas instruments web marketing intern digital experience analytics",
+    "texas instruments web marketing intern digital experience operations",
     "texas instruments web marketing intern frontend developer",
     "texas instruments web marketing intern user experience design",
     "textron aftermarket analyst intern",
