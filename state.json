@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T07:22:09.134956+00:00",
+  "last_checked_utc": "2026-12-28T08:52:14.588916+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7661,6 +7661,7 @@
     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Portsmouth-NH-TDY/Quality-Engineer-Intern_REQ35284",
     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Wilsonville-OR/Mechanical-Engineering-Intern---CW_REQ37514",
     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ36728",
+    "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433",
     "https://flowserve.wd1.myworkdayjobs.com/applied/job/Baton-Rouge-Louisiana-US/Engineering-Co-op_R-21926",
     "https://flowserve.wd1.myworkdayjobs.com/applied/job/Corpus-Christi-Texas-US/Engineering-Co-op_R-21449",
     "https://flowserve.wd1.myworkdayjobs.com/applied/job/Houston-Texas/Engineering-Co-op_R-21092",
@@ -40703,6 +40704,7 @@
     "job:workday:flextronics:quality-engineering-intern_wd232598",
     "job:workday:flextronics:quality-engineering-intern_wd232599-1",
     "job:workday:flir:college-intern---technical_req36728",
+    "job:workday:flir:college-intern---technical_req38433",
     "job:workday:flir:computer-engineering-intern_req29119",
     "job:workday:flir:eadsim-mbse-intern--summer-2027-_req36670-1",
     "job:workday:flir:eadsim-software-engineering-intern--summer-2027-_req36667",
