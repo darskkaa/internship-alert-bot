@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T20:42:24.563790+00:00",
+  "last_checked_utc": "2026-12-28T20:52:08.785750+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -9926,6 +9926,7 @@
     "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Component-Engineering_R0149585",
     "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Network-Engineering_R0145672-1",
     "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Onboard-Software-Developer_R0145042",
+    "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Power-System-Research-Intern_R0156128",
     "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/XMLNAME-2027-Summer-Electrical-Engineering-Intern--Raleigh_R0142463",
     "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/XMLNAME-2027-Summer-Engineering-Intern---Raleigh_R0142571",
     "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/XMLNAME-2027-Summer-Mechanical-Engineering-Intern---Raleigh_R0142887",
@@ -30544,6 +30545,7 @@
     "hitachi mechanical engineering interncoop",
     "hitachi mechanical engineering internshipcoop",
     "hitachi onboard software developer intern",
+    "hitachi power system research intern",
     "hitachi product hse compliance engineering intern summer 2027 16months",
     "hitachi research intern hardware implementation and validation energy storage and power electronics",
     "hitachi research intern knowledge engineering generative ai",
@@ -42541,6 +42543,7 @@
     "job:workday:hitachi:mechanical-engineering-internship-co-op_r0144975",
     "job:workday:hitachi:mechanical-engineering-internship-co-op_r0144977",
     "job:workday:hitachi:mechanical-engineering-internship-co-op_r0144979",
+    "job:workday:hitachi:power-system-research-intern_r0156128",
     "job:workday:hitachi:product-hse-compliance-engineering-intern--summer-2027--16months-_r0145360",
     "job:workday:hitachi:research-intern--hardware-implementation-and-validation--energy-storage-and-power-electronics-_r0144505",
     "job:workday:hitachi:research-intern--knowledge-engineering---generative-ai_r0148396",
