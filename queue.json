@@ -1,65 +1,5 @@
 [
   {
-    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
-    "company": "Genentech",
-    "role": "Summer Intern - Functional Genomics, Automation",
-    "location": "South SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T16:12:26.969797+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
-    "company": "Evolve Technology",
-    "role": "Applied Scientist Intern - CV & Sensor Fusion",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T16:12:26.969797+00:00"
-  },
-  {
-    "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
-    "company": "S&P Global",
-    "role": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
-    "location": "London, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T16:42:33.421679+00:00"
-  },
-  {
-    "apply_url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/",
-    "company": "Evolve Technology",
-    "role": "Applied Scientist Intern, CV & Sensor Fusion (Summer 27)",
-    "location": "Waltham, Massachusetts, United States",
-    "source": "Zshah",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T16:52:16.800634+00:00"
-  },
-  {
-    "apply_url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Brooklyn-NY/Engineering-Summer-2027-Internship---Brooklyn--NY_REQ555040",
-    "company": "Jones Lang LaSalle",
-    "role": "Engineering Summer 2027 Internship - Brooklyn, NY",
-    "location": "Brooklyn, NY",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T16:52:16.800634+00:00"
-  },
-  {
-    "apply_url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1",
-    "company": "Jones Lang LaSalle",
-    "role": "Data Center Engineering & Project Management Summer 2027 Internship - Bear, DE",
-    "location": "Bear, DE",
-    "source": "Workday",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-24T16:52:16.800634+00:00"
-  },
-  {
     "apply_url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
     "company": "SOTI",
     "role": "Software Developer Intern (DevOps) (May 2027 12 Months)",
@@ -2998,5 +2938,65 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T19:42:26.842324+00:00"
+  },
+  {
+    "apply_url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
+    "company": "Gallo",
+    "role": "Geospatial Data Science Intern",
+    "location": "Modesto, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T20:12:10.199503+00:00"
+  },
+  {
+    "apply_url": "https://kdrp.eightfold.ai/careers/job/1305714951841",
+    "company": "Keurig Dr Pepper",
+    "role": "Quality Data Analytics Intern - Quality Data Analytics, Research & Development",
+    "location": "Frisco, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T20:12:10.199503+00:00"
+  },
+  {
+    "apply_url": "https://maximus.avature.net/careers/Job-Description/45786",
+    "company": "Maximus",
+    "role": "Software Engineer Intern - Digital Solutions",
+    "location": "Princeton, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T20:12:10.199503+00:00"
+  },
+  {
+    "apply_url": "https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors",
+    "company": "Doosan",
+    "role": "Embedded Software Engineer Intern",
+    "location": "Bismarck, ND, Fargo, ND",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T20:12:10.199503+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f",
+    "company": "Miller Industries, LLC",
+    "role": "Software Development Intern",
+    "location": "Fenton, MI",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T20:12:10.199503+00:00"
+  },
+  {
+    "apply_url": "https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics",
+    "company": "Amazon",
+    "role": "Economics Apprentice - Amazon Economics",
+    "location": "Seattle, WA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-28T20:12:10.199503+00:00"
   }
 ]
