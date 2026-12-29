@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788",
-    "company": "IBM",
-    "role": "Power Firmware Developer Intern",
-    "location": "Austin, TX, Rochester, MN",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110",
-    "company": "IBM",
-    "role": "Hardware and Systems Developer Intern",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
-    "company": "IBM",
-    "role": "Quantum Data Scientist Intern",
-    "location": "Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
-    "company": "IBM",
-    "role": "AI-Native Hardware-Software Co-design Research Intern",
-    "location": "San Jose, CA, Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406",
     "company": "PennEngineering",
     "role": "AI & Data Intern",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T19:52:14.507464+00:00"
+  },
+  {
+    "apply_url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936",
+    "company": "Parsons",
+    "role": "Electro-Optical Systems / Computer Vision Intern",
+    "location": "Westminster, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:12:15.352971+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073",
+    "company": "Forj Medical",
+    "role": "Software Engineer Intern - Summer 2027",
+    "location": "Vadnais Heights, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:12:15.352971+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085",
+    "company": "Forj Medical",
+    "role": "Design Software Engineer Intern",
+    "location": "St Paul, MN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:12:15.352971+00:00"
+  },
+  {
+    "apply_url": "https://qualcomm.eightfold.ai/careers/job/446723037891",
+    "company": "Qualcomm",
+    "role": "Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams",
+    "location": "Boulder, CO, San Diego, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:12:15.352971+00:00"
   }
 ]
