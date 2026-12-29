@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509",
-    "company": "IBM",
-    "role": "Product Manager Intern",
-    "location": "Austin, TX, San Jose, CA, Durham, NC, Lowell, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
-    "company": "IBM",
-    "role": "AI Foundations Research Intern - Software Engineer",
-    "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
     "company": "IBM",
     "role": "AI Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T15:42:15.467801+00:00"
+  },
+  {
+    "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1",
+    "company": "GlobalFoundries",
+    "role": "Design Engineer Intern - CPU IP Engineering",
+    "location": "Santa Clara, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T16:12:24.694023+00:00"
+  },
+  {
+    "apply_url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+    "company": "Jack Henry",
+    "role": "AI Platform Support Engineer Intern",
+    "location": "Allen, TX, Springfield, MO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T16:12:24.694023+00:00"
   }
 ]
