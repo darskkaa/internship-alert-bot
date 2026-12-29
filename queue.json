@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135",
-    "company": "IBM",
-    "role": "Hardware Developer Intern - Supply Chain",
-    "location": "Rochester, NY, Poughkeepsie, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815",
-    "company": "IBM",
-    "role": "Application Developer Intern - Oracle",
-    "location": "Baton Rouge, LA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910",
-    "company": "IBM",
-    "role": "Quantum Error Correction Theory Intern",
-    "location": "Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130",
-    "company": "IBM",
-    "role": "Quantum Hardware Test Engineer Intern",
-    "location": "Poughkeepsie, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433",
-    "company": "IBM",
-    "role": "Quantum Algorithms and Quantum Machine Learning Intern",
-    "location": "Chicago, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509",
     "company": "IBM",
     "role": "Product Manager Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T14:42:19.338856+00:00"
+  },
+  {
+    "apply_url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648",
+    "company": "OMERS",
+    "role": "Data Analyst Intern - Capital Market Finance",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T15:42:15.467801+00:00"
+  },
+  {
+    "apply_url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654",
+    "company": "OMERS",
+    "role": "Full-Stack Developer Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T15:42:15.467801+00:00"
+  },
+  {
+    "apply_url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649",
+    "company": "OMERS",
+    "role": "Investment Data Operations Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T15:42:15.467801+00:00"
+  },
+  {
+    "apply_url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653",
+    "company": "OMERS",
+    "role": "Data Engineering Student Intern - Analytics & AI, 8 Months",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T15:42:15.467801+00:00"
+  },
+  {
+    "apply_url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655",
+    "company": "OMERS",
+    "role": "Software Engineer Co-op",
+    "location": "Toronto, ON, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T15:42:15.467801+00:00"
   }
 ]
