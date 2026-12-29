@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
-    "company": "Brady",
-    "role": "Embedded Firmware Engineer Intern",
-    "location": "Lexington, KY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:42:22.911038+00:00"
-  },
-  {
     "apply_url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
     "company": "Ruan",
     "role": "Application Development Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-28T23:42:17.779543+00:00"
+  },
+  {
+    "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Field-Service-Engineer-Intern_2643706",
+    "company": "KLA",
+    "role": "Field Service Engineer Intern",
+    "location": "Boise, ID",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T00:45:59.426167+00:00"
   }
 ]

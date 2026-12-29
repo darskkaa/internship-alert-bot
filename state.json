@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T23:42:17.813468+00:00",
+  "last_checked_utc": "2026-12-29T00:45:59.465422+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -16257,6 +16257,7 @@
     "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Application-Engineer-Intern_2643260",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineering-Intern_2642004",
+    "https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Field-Service-Engineer-Intern_2643706",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Boise-ID/Internship-Field-Service-Engineer_2643705-2",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569",
@@ -43554,6 +43555,7 @@
     "job:workday:kla:engineering-ai-analytics-for-robotics-intern_2643387",
     "job:workday:kla:engineering-intern_2642277",
     "job:workday:kla:engineering-intern_2642277-1",
+    "job:workday:kla:field-service-engineer-intern_2643706",
     "job:workday:kla:firmware-intern_2642154",
     "job:workday:kla:firmware-intern_2642154-1",
     "job:workday:kla:installation-opex-intern---systems-modernization---ai-analytics_2643745",
@@ -48987,6 +48989,7 @@
     "kla electrical engineering internship",
     "kla engineering ai analytics for robotics intern",
     "kla engineering intern",
+    "kla field service engineer intern",
     "kla firmware intern",
     "kla fpga engineer intern",
     "kla installation opex intern systems modernization ai analytics",
