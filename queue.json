@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
-    "company": "Siemens",
-    "role": "3D Tech Intern",
-    "location": "Huntsville, AL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926",
-    "company": "Siemens",
-    "role": "Software Development Intern - EDA",
-    "location": "Burlington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573",
     "company": "Siemens",
     "role": "Physical Design & Product Engineering Intern - EDA",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T20:52:16.036545+00:00"
+  },
+  {
+    "apply_url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-IL-Kankakee-CSL-Behring/Production-Engineering-Intern_R-299454",
+    "company": "CSL",
+    "role": "Production Engineering Intern",
+    "location": "Americas, US-IL, Kankakee, CSL Behring",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T21:32:16.684156+00:00"
+  },
+  {
+    "apply_url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-IL-Kankakee-CSL-Behring/EC---Utilities-Engineering-Intern_R-299453",
+    "company": "CSL",
+    "role": "EC - Utilities Engineering Intern",
+    "location": "Americas, US-IL, Kankakee, CSL Behring",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T21:32:16.684156+00:00"
   }
 ]
