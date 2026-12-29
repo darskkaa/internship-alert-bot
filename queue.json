@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
-    "company": "IBM",
-    "role": "Microsoft Agentic AI Engineer Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135",
     "company": "IBM",
     "role": "Hardware Developer Intern - Supply Chain",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T12:12:11.552585+00:00"
+  },
+  {
+    "apply_url": "https://pru.wd5.myworkdayjobs.com/pgim_careers/job/Luxembourg-City-Luxembourg/PGIM---Real-Estate-Private-Equity-Risk---Data-Intern_R-125692",
+    "company": "PGIM",
+    "role": "PGIM | Real Estate Private Equity Risk & Data Intern",
+    "location": "Luxembourg City, Luxembourg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T14:42:19.338856+00:00"
   }
 ]
