@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
-    "company": "Siemens",
-    "role": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
-    "location": "Detroit, MI, Wilsonville, OR",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788",
     "company": "IBM",
     "role": "Power Firmware Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T19:42:09.043819+00:00"
+  },
+  {
+    "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+    "company": "Salesforce",
+    "role": "Summer 2027 Intern - Product Management, Enterprise Security",
+    "location": "California - San Francisco +2 more",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T19:52:14.507464+00:00"
   }
 ]
