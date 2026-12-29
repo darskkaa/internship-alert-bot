@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-29T23:12:13.768024+00:00",
+  "last_checked_utc": "2026-12-29T23:42:22.759826+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -2989,6 +2989,9 @@
     "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
     "https://ats.rippling.com/lightguide/jobs/1675cecb-fa30-4ea6-9946-7f8a4ac83408",
     "https://ats.rippling.com/linea-energy/jobs/1247c5f0-eedf-4f15-9f81-065445d89d01",
+    "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+    "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706",
+    "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe",
     "https://ats.rippling.com/neosigma/jobs/a2ee1d26-a551-45d2-9854-6dbf8ed2c866",
     "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e",
     "https://ats.rippling.com/plmrcareers/jobs/d49be92b-8999-4f38-a39c-81500baadec7",
@@ -49660,6 +49663,7 @@
     "lockheed martin software engineer intern space",
     "lockheed martin software engineer intern technical space",
     "loft orbital test engineering intern test engineering",
+    "loop ai software engineer intern",
     "loram electrical engineering intern",
     "loram machine learning artificial intelligence ai intern",
     "loram mechanical engineering intern",

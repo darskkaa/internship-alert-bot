@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
-    "company": "Siemens",
-    "role": "Software Development Intern - Lifecycle Collaboration Software",
-    "location": "Troy, MI, Livonia, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:42:14.410331+00:00"
-  },
-  {
     "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
     "company": "Siemens",
     "role": "Software Developer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T22:11:03.419426+00:00"
+  },
+  {
+    "apply_url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+    "company": "Loop",
+    "role": "AI Software Engineer Intern",
+    "location": "Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T23:42:22.718163+00:00"
   }
 ]
