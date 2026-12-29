@@ -1,235 +1,5 @@
 [
   {
-    "apply_url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
-    "company": "Ruan",
-    "role": "Application Development Intern",
-    "location": "Des Moines, IA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T15:42:22.911038+00:00"
-  },
-  {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1",
-    "company": "iA",
-    "role": "Data Analyst Intern",
-    "location": "Binghamton, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1",
-    "company": "iA",
-    "role": "Product Management Intern",
-    "location": "Binghamton, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783",
-    "company": "Southern First Bank",
-    "role": "Information Technology Intern",
-    "location": "Greenville, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321",
-    "company": "Southern First Bank",
-    "role": "Development/Programming Intern",
-    "location": "Greenville, SC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://recruiting2.ultipro.com/SPA1004AURA/JobBoard/57b96f30-6a4b-42cc-8f73-d417a17b54e9/OpportunityDetail?opportunityId=8f854687-a620-4411-bc5e-f6f670f61af3",
-    "company": "Association of Universities for Research in Astronomy",
-    "role": "Post Bachelors Intern - Nggong",
-    "location": "Boulder, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095",
-    "company": "Siemens",
-    "role": "Software Development Intern - LCS",
-    "location": "Mason, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
-    "company": "Siemens",
-    "role": "Software Developer Intern - Lifecycle Collaboration Software",
-    "location": "Mason, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416",
-    "company": "IBM",
-    "role": "Microarchitecture / Software Intern - AI Accelerators Research",
-    "location": "Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798",
-    "company": "IBM",
-    "role": "Quantum Performance and Demonstrations Intern",
-    "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431",
-    "company": "IBM",
-    "role": "Quantum Data Analyst Intern",
-    "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
-    "company": "IBM",
-    "role": "Application Modernization Developer Intern",
-    "location": "Montreal, QC, Canada, Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509",
-    "company": "IBM",
-    "role": "AI & Automation Data Scientist Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
-    "company": "IBM",
-    "role": "Federal Software Engineer Intern - Software Engineering",
-    "location": "Ottawa, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497",
-    "company": "IBM",
-    "role": "Software Developer Intern",
-    "location": "Austin, TX, San Jose, CA, Durham, NC, Lowell, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094",
-    "company": "IBM",
-    "role": "Hardware Developer Intern",
-    "location": "Austin, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
-    "company": "IBM",
-    "role": "Back End Developer Intern",
-    "location": "Poughkeepsie, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574",
-    "company": "IBM",
-    "role": "Data Services Consultant Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901",
-    "company": "IBM",
-    "role": "Quantum Hardware EDA & Circuit Design Intern",
-    "location": "Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
-    "company": "IBM",
-    "role": "AI Foundations Research Intern - Research Scientist",
-    "location": "Cambridge, MA, San Jose, CA, Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
-    "company": "IBM",
-    "role": "Customer Experience Developer Intern",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818",
-    "company": "IBM",
-    "role": "Data Engineer Intern - AI & Analytics",
-    "location": "Baton Rouge, LA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
-    "company": "IBM",
-    "role": "Intern Applied AI Specialist - Cloud Full Stack Development",
-    "location": "Bedford, NS, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129",
     "company": "IBM",
     "role": "Research Intern - Superconducting Circuit Design for Quantum Computing",
@@ -2998,5 +2768,235 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T00:45:59.426167+00:00"
+  },
+  {
+    "apply_url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49510",
+    "company": "Paylocity",
+    "role": "Implementation Software Engineer Intern",
+    "location": "Schaumburg, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1",
+    "company": "S&P Global",
+    "role": "Upstream Intern - Impact",
+    "location": "Houston, TX, Washington, DC, Gurugram, Haryana, India, Spain, United Kingdom, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569",
+    "company": "S&P Global",
+    "role": "Etss Intern - Impact",
+    "location": "London, UK, Houston, TX, Washington, DC, Gurugram, Haryana, India, Spain, Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553",
+    "company": "S&P Global",
+    "role": "Fcrs Intern - Impact",
+    "location": "Houston, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1",
+    "company": "S&P Global",
+    "role": "Summer Intern - Gpcs, Impact",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276",
+    "company": "ASRC Federal",
+    "role": "Electronics Technician Intern",
+    "location": "Michigan",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply",
+    "company": "Cologix",
+    "role": "Data Center AI and Software Development Intern",
+    "location": "Columbus, OH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply",
+    "company": "Cologix",
+    "role": "Business Intelligence & Data Analytics Intern",
+    "location": "Ashburn, VA, Columbus, OH, Denver, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048",
+    "company": "General Atomics",
+    "role": "Undergraduate Intern - Technical",
+    "location": "Tyngsborough, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false",
+    "company": "Port Authority NY NJ",
+    "role": "Summer Intern - E-ZPass Customer Service & Data Analytics",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238",
+    "company": "Archer Daniels Midland",
+    "role": "Power BI & Database Management Intern",
+    "location": "Decatur, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907",
+    "company": "Archer Daniels Midland",
+    "role": "Audit Data Analytics Intern",
+    "location": "Decatur, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347",
+    "company": "BAE Systems",
+    "role": "Software Engineer 1 Intern",
+    "location": "United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764",
+    "company": "BAE Systems",
+    "role": "Technical Intern 3",
+    "location": "Fort Wayne, IN",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222",
+    "company": "BAE Systems",
+    "role": "Technical Intern 2",
+    "location": "United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043",
+    "company": "BAE Systems",
+    "role": "Technical Intern 4",
+    "location": "Manchester, NH, Nashua, NH, Hudson, NH, Merrimack, NH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042",
+    "company": "BAE Systems",
+    "role": "Software Intern 2",
+    "location": "Manchester, NH, Nashua, NH, Hudson, NH, Merrimack, NH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469",
+    "company": "BAE Systems",
+    "role": "Software Engineer 2 Intern",
+    "location": "Wayne, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180",
+    "company": "BAE Systems",
+    "role": "Technical 3 Intern",
+    "location": "United States",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
+    "company": "ALTREN AI",
+    "role": "AI Data Science Intern",
+    "location": "Santa Monica, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://apply.workable.com/altrenai/j/263B34D737/apply",
+    "company": "ALTREN AI",
+    "role": "AI Data Science Intern - Simulation Optimization and Reinforcement Learning",
+    "location": "Santa Monica, CA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474",
+    "company": "United States Steel",
+    "role": "IT / Software Intern",
+    "location": "Fairfield, AL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f",
+    "company": "Redwire",
+    "role": "Software Engineer Intern",
+    "location": "Centennial, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T02:12:28.458732+00:00"
   }
 ]
