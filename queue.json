@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797",
-    "company": "IBM",
-    "role": "Application Developer Intern",
-    "location": "Buffalo, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
     "company": "IBM",
     "role": "Quantum Control Distributed Runtime Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T16:42:17.463207+00:00"
+  },
+  {
+    "apply_url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Signal-Injection-Engineering-Intern_R2346",
+    "company": "Torch Technologies",
+    "role": "Signal Injection Engineering Intern",
+    "location": "Redstone Arsenal, AL",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T17:32:22.832655+00:00"
   }
 ]
