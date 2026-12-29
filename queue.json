@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
-    "company": "IBM",
-    "role": "Quantum Control Distributed Runtime Intern",
-    "location": "Cambridge, MA, Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361",
     "company": "IBM",
     "role": "Digital Product and Delivery Consultant Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T17:32:22.832655+00:00"
+  },
+  {
+    "apply_url": "https://flowserve.wd1.myworkdayjobs.com/applied/job/Hastings-Nebraska-US/Manufacturing-Engineering-Intern_R-22590",
+    "company": "Flowserve",
+    "role": "Manufacturing Engineering Intern",
+    "location": "Hastings, Nebraska US",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T17:52:13.677553+00:00"
   }
 ]
