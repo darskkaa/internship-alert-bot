@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129",
-    "company": "IBM",
-    "role": "Research Intern - Superconducting Circuit Design for Quantum Computing",
-    "location": "Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
     "company": "IBM",
     "role": "Microsoft Agentic AI Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T02:12:28.458732+00:00"
+  },
+  {
+    "apply_url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Luxembourg-City-Luxembourg/PGIM---Real-Estate-Private-Equity-Risk---Data-Intern_R-125692-1",
+    "company": "Prudential Financial",
+    "role": "PGIM | Real Estate Private Equity Risk & Data Intern",
+    "location": "Luxembourg City, Luxembourg",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T12:12:11.552585+00:00"
   }
 ]
