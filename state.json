@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-29T21:12:25.177847+00:00",
+  "last_checked_utc": "2026-12-29T21:22:06.944143+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5817,6 +5817,7 @@
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112593",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335",
+    "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR107937",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR110789",
     "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR111532",
@@ -40341,6 +40342,7 @@
     "job:workday:copart:software-engineering-intern_jr112072-1",
     "job:workday:copart:software-engineering-intern_jr112593",
     "job:workday:copart:software-engineering-intern_jr113335",
+    "job:workday:copart:software-engineering-intern_jr113572",
     "job:workday:copart:technology-product-analyst-intern_jr107937",
     "job:workday:copart:technology-product-analyst-intern_jr110789",
     "job:workday:copart:technology-product-analyst-intern_jr111532",
