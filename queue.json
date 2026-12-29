@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
-    "company": "IBM",
-    "role": "Data Engineer Intern - Data Services",
-    "location": "Baton Rouge, LA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
-    "company": "IBM",
-    "role": "Application Developer Intern - Contact Centre Solutions",
-    "location": "Bedford, NS, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
     "company": "Siemens",
     "role": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T18:32:27.590068+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true",
+    "company": "Altis",
+    "role": "Software Engineering Intern",
+    "location": "NYC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T19:42:09.043819+00:00"
+  },
+  {
+    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59",
+    "company": "Redwire",
+    "role": "Simulation Software Engineer Intern",
+    "location": "Denver, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T19:42:09.043819+00:00"
   }
 ]
