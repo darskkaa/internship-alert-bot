@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406",
-    "company": "PennEngineering",
-    "role": "AI & Data Intern",
-    "location": "Danboro, PA, United States",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106",
-    "company": "Hendrickson",
-    "role": "Machine Learning Co-op",
-    "location": "Canton, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900",
-    "company": "Shape Corp",
-    "role": "Digital Transformation Engineer Intern",
-    "location": "Grand Haven, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500",
-    "company": "Shape Corp",
-    "role": "Computer Science Engineer Intern",
-    "location": "Grand Haven, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
     "company": "Siemens",
     "role": "Software Engineer Intern - Product Engineering Software",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T20:12:15.352971+00:00"
+  },
+  {
+    "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Healthcare-Analytics-Undergraduate-Summer-Intern_1667862-1",
+    "company": "Centene",
+    "role": "Healthcare Analytics Undergraduate Summer Intern",
+    "location": "Remote-MO",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:42:22.018929+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
+    "company": "Sharp Electronics",
+    "role": "AI & Automation Intern",
+    "location": "Montvale, NJ",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:42:22.018929+00:00"
+  },
+  {
+    "apply_url": "https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn",
+    "company": "Just Born",
+    "role": "Innovation Intern - Summer 2027",
+    "location": "Bethlehem, PA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:42:22.018929+00:00"
+  },
+  {
+    "apply_url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177",
+    "company": "CareSource",
+    "role": "2027 Summer Internship - Quality and Performance Outcomes",
+    "location": "Remote in USA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:42:22.018929+00:00"
   }
 ]
