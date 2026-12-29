@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140",
-    "company": "IBM",
-    "role": "Quantum Control Systems FPGA Developer Intern",
-    "location": "Yorktown Heights, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
     "company": "IBM",
     "role": "Data Engineer Intern - Data Services",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T18:22:31.616164+00:00"
+  },
+  {
+    "apply_url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Layout-Engineering_R8861",
+    "company": "Symbotic",
+    "role": "Intern- Layout Engineering",
+    "location": "USA Wilmington,  MA - HQ",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T18:32:27.590068+00:00"
   }
 ]
