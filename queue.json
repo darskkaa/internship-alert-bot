@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
-    "company": "Siemens",
-    "role": "Software Engineer Intern - Product Engineering Software",
-    "location": "Costa Mesa, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
-    "company": "Siemens",
-    "role": "AI Software Developer Intern - T&I",
-    "location": "Mason, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
-    "company": "Siemens",
-    "role": "Software Development Intern - Simulation and Test Solutions",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://mclaren.avature.net/careers/JobDetail/59976",
-    "company": "McLaren",
-    "role": "Data Engineering Industrial Placement Intern",
-    "location": "Woking, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
-    "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
-    "company": "Siemens",
-    "role": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
-    "location": "Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:12:16.359054+00:00"
-  },
-  {
     "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
     "company": "Siemens",
     "role": "3D Tech Intern",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-29T20:42:22.018929+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440",
+    "company": "Our National Conversation",
+    "role": "Software Development Intern",
+    "location": "Los Angeles, CA, United States (Remote)",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:52:16.036545+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296",
+    "company": "Woven",
+    "role": "Software Engineer, Tooling (Internship)",
+    "location": "Ann Arbor, MI",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:52:16.036545+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02",
+    "company": "Woven",
+    "role": "Software Engineer, Embedded (Internship)",
+    "location": "Ann Arbor, MI",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:52:16.036545+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59",
+    "company": "ACDS",
+    "role": "Part-Time AI Operations Intern",
+    "location": "Lowell, AR",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:52:16.036545+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+    "company": "Engineers Gate",
+    "role": "Quantitative Researcher Intern",
+    "location": "New York",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-29T20:52:16.036545+00:00"
   }
 ]
