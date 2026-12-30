@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
-    "company": "Hidden Level",
-    "role": "Full Stack Software Engineer Intern - Summer 2027",
-    "location": "Syracuse, NY",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30",
     "company": "Los Angeles Capital",
     "role": "Global Trading Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T15:52:20.358357+00:00"
+  },
+  {
+    "apply_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101926",
+    "company": "WSP",
+    "role": "Civil Engineering (Underground Transmission) Intern - Summer 2027",
+    "location": "New York, NY, United States",
+    "source": "Oracle Cloud",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T16:02:37.669528+00:00"
   }
 ]
