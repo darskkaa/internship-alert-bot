@@ -1,125 +1,5 @@
 [
   {
-    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500",
-    "company": "Stellantis",
-    "role": "Brands Student Program Intern - Jeep",
-    "location": "Auburn Hills, MI, Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T19:42:18.990368+00:00"
-  },
-  {
-    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300",
-    "company": "Stellantis",
-    "role": "Planning Student Program Intern - Data Analytics",
-    "location": "Auburn Hills, MI, Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T19:42:18.990368+00:00"
-  },
-  {
-    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206",
-    "company": "Stellantis",
-    "role": "Product Design Office \u2013 AI Design Intern - PDO",
-    "location": "Auburn Hills, MI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T19:42:18.990368+00:00"
-  },
-  {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
-    "company": "BetaNXT",
-    "role": "Product Engineering Intern",
-    "location": "Cary, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105",
-    "company": "BetaNXT",
-    "role": "Product Management Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://newyorklife.eightfold.ai/careers/job/45406361",
-    "company": "New York Life Insurance Company",
-    "role": "IBM i Developer Intern",
-    "location": "Tampa, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443153850250",
-    "company": "Autodesk",
-    "role": "PhD Research Intern - AI Research",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443153846546",
-    "company": "Autodesk",
-    "role": "Software Engineer Intern - Time Tracking",
-    "location": "Birmingham, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154045299",
-    "company": "Autodesk",
-    "role": "Software Engineer Intern - C++/.Net, Time Tracking",
-    "location": "Sheffield, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154510155",
-    "company": "Autodesk",
-    "role": "Cloud Developer Intern - Time Tracking",
-    "location": "Montreal, QC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154567435",
-    "company": "Autodesk",
-    "role": "Software Developer Intern - Time Tracking",
-    "location": "Montreal, QC, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154034919",
-    "company": "Autodesk",
-    "role": "Researcher Intern",
-    "location": "NYC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
     "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154045294",
     "company": "Autodesk",
     "role": "Software Engineer Intern - JavaScript, Time Tracking",
@@ -2998,5 +2878,125 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T05:02:16.097344+00:00"
+  },
+  {
+    "apply_url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Luxembourg-Sige-Lux-House/INTERNSHIP---Risk-Management_REQ-10126762",
+    "company": "ING",
+    "role": "INTERNSHIP - Risk Management",
+    "location": "Luxembourg (Si\u00e8ge Lux House)",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399",
+    "company": "DC Water",
+    "role": "Engineering and Technical Services Planning Intern - Multiple Teams",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384",
+    "company": "DC Water",
+    "role": "Summer Intern - LFDC Inventory Data",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390",
+    "company": "DC Water",
+    "role": "Summer Intern - IT-Data and Analytics",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407",
+    "company": "DC Water",
+    "role": "Water Infrastructure Intern",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392",
+    "company": "DC Water",
+    "role": "Summer Intern - Innovation",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402",
+    "company": "DC Water",
+    "role": "Summer Intern - Pumping Data Analytics",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382",
+    "company": "DC Water",
+    "role": "Summer Intern - Operations Asset Management",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396",
+    "company": "DC Water",
+    "role": "Facilities Asset Data Analytics Intern",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412",
+    "company": "DC Water",
+    "role": "Summer Intern Project Management Information Systems Analyst",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394",
+    "company": "DC Water",
+    "role": "GIS Intern - GIS",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405",
+    "company": "DC Water",
+    "role": "Water Infrastructure Intern - Water Infrastructure",
+    "location": "Washington, DC",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T11:12:26.598323+00:00"
   }
 ]
