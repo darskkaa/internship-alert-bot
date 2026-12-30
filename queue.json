@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200",
-    "company": "Stellantis",
-    "role": "North America Planning Student Program Intern - Feature Planning",
-    "location": "Auburn Hills, MI, Remote in USA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T19:42:18.990368+00:00"
-  },
-  {
     "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500",
     "company": "Stellantis",
     "role": "Brands Student Program Intern - Jeep",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T03:32:15.848677+00:00"
+  },
+  {
+    "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000169355199",
+    "company": "AECOM",
+    "role": "Engineering Intern III",
+    "location": "Honolulu, HI, United States",
+    "source": "SmartRecruiters",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T05:02:16.097344+00:00"
   }
 ]
