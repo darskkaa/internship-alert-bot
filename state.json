@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-30T12:32:17.893588+00:00",
+  "last_checked_utc": "2026-12-30T15:52:20.391179+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -20331,6 +20331,7 @@
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Product-Technical-Development---Digital-Sciences-Focus_202610-126833",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Product-Technical-Development---Engineering-and-Manufacturing-Focus_202610-126831-1",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Product-Technical-Development---Laboratory--Wet-Lab-or-Dry-Lab--Focus_202610-126499",
+    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Protein-Sciences_202612-131289",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Science-Communications_202612-131983",
     "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Research-Oncology_202612-130866",
@@ -29494,6 +29495,7 @@
     "genentech 2027 summer intern product technical development digital sciences focus",
     "genentech 2027 summer intern product technical development engineering and manufacturing focus",
     "genentech 2027 summer intern product technical development laboratory wetlab or drylab focus",
+    "genentech 2027 summer intern protein sciences",
     "genentech 2027 summer intern public affairs access evidence for access technical institute",
     "genentech 2027 summer intern public affairs access science communications",
     "genentech 2027 summer intern research oncology",
@@ -46928,6 +46930,7 @@
     "job:workday:roche:xmlname-2027-summer-intern---product-technical-development---digital-sciences-focus_202610-126833",
     "job:workday:roche:xmlname-2027-summer-intern---product-technical-development---engineering-and-manufacturing-focus_202610-126831-1",
     "job:workday:roche:xmlname-2027-summer-intern---product-technical-development---laboratory--wet-lab-or-dry-lab--focus_202610-126499",
+    "job:workday:roche:xmlname-2027-summer-intern---protein-sciences_202612-131289",
     "job:workday:roche:xmlname-2027-summer-intern---public-affairs---access--evidence-for-access--technical-institute_202612-131036",
     "job:workday:roche:xmlname-2027-summer-intern---public-affairs---access--science-communications_202612-131983",
     "job:workday:roche:xmlname-2027-summer-intern---quality-control-processes-and-technology-_202612-131275",
