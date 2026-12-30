@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
-    "company": "Lockheed Martin",
-    "role": "Software Engineer Intern - Simulation, RMS Core",
-    "location": "Orlando, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
     "company": "Randa Apparel & Accessories",
     "role": "Data Analyst Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T20:32:20.488180+00:00"
+  },
+  {
+    "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Data-Engine-Intern_R0000410656",
+    "company": "Caterpillar Inc.",
+    "role": "Data Engine Intern",
+    "location": "Wuxi, Jiangsu",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T20:42:08.390113+00:00"
   }
 ]

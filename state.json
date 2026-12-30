@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-30T20:32:20.528200+00:00",
+  "last_checked_utc": "2026-12-30T20:42:08.430690+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -5380,6 +5380,7 @@
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149-1",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/San-Diego-California/Oil-and-Gas-Project-Application-Engineering-Intern_R0000403393-1",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Tianjin-Tianjin/Engineering-Intern_R0000407240-1",
+    "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Data-Engine-Intern_R0000410656",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Smart-Manufacturing-Engineering-Intern_R0000394667",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Software-Intern_R0000401086",
     "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Software-Intern_R0000407583",
@@ -26697,6 +26698,7 @@
     "caterpillar inc 2027 summer corporate intern information technology",
     "caterpillar inc 2027 summer corporate intern product support engineering",
     "caterpillar inc 2027 summer intern information technology",
+    "caterpillar inc data engine intern",
     "caterpillar inc engineering intern",
     "caterpillar inc intern engineering",
     "caterpillar inc oil and gas project application engineering intern",
@@ -40037,6 +40039,7 @@
     "job:workday:carrier:systems-engineering-intern---summer_30220566",
     "job:workday:carrier:test-engineering-intern---summer_30220233",
     "job:workday:cartech:business-continuity-data-analyst---reporting-intern_27047",
+    "job:workday:cat:data-engine-intern_r0000410656",
     "job:workday:cat:design-engineer--intern-_r0000402100",
     "job:workday:cat:engineering-change-intern---tijuana--mx_r0000410062",
     "job:workday:cat:engineering-intern_r0000407240-1",
