@@ -1,55 +1,5 @@
 [
   {
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
-    "company": "Lockheed Martin",
-    "role": "Software Engineer Intern - Technical, Space",
-    "location": "Herndon, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
-    "company": "Lockheed Martin",
-    "role": "Cyber Software Engineer Intern - Space",
-    "location": "Herndon, VA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
-    "company": "Lockheed Martin",
-    "role": "Computer Vision Summer Intern - Space",
-    "location": "Littleton, CO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
-    "company": "Lockheed Martin",
-    "role": "Electrical Engineer Intern - Electronics, RMS Manufacturing",
-    "location": "Orlando, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
-    "company": "Lockheed Martin",
-    "role": "Engineering Intern - RMS Core",
-    "location": "Mt Laurel Township, NJ",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
     "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477783263",
     "company": "Lockheed Martin",
     "role": "Software Engineer Intern - Space",
@@ -2998,5 +2948,55 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T19:02:28.903163+00:00"
+  },
+  {
+    "apply_url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354",
+    "company": "Haemonetics",
+    "role": "Service Org Analytics Intern",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T20:12:26.114784+00:00"
+  },
+  {
+    "apply_url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+    "company": "Haemonetics",
+    "role": "Software Development Intern - R&D",
+    "location": "Boston, MA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T20:12:26.114784+00:00"
+  },
+  {
+    "apply_url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true",
+    "company": "Terac",
+    "role": "Engineering Intern",
+    "location": "SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T20:12:26.114784+00:00"
+  },
+  {
+    "apply_url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602",
+    "company": "United Airlines",
+    "role": "Digital Technology Intern",
+    "location": "Houston, TX, Chicago, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T20:12:26.114784+00:00"
+  },
+  {
+    "apply_url": "https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1",
+    "company": "SIG SAUER",
+    "role": "Electrical Engineering Intern",
+    "location": "Exeter, NH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T20:12:26.114784+00:00"
   }
 ]
