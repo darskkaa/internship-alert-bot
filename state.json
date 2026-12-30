@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-30T02:32:11.122385+00:00",
+  "last_checked_utc": "2026-12-30T03:32:15.890563+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18711,6 +18711,7 @@
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/AI-Agent-Development-Engineer--RDSS-Intern-_JR2026971",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/APAC-Ecommerce-Backend-Intern---2027_JR2027030",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Design-Intern---2027_JR2032228",
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Intern---2027_JR2032226-1",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/DFT-Engineer--RDSS-Intern----2027_JR2026180",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Software-CAD-Engineer--VLSI--RDSS-Intern-_JR2026181",
@@ -45582,6 +45583,7 @@
     "job:workday:nvidia:applied-research-intern--nlp---fall-2026_jr2010488",
     "job:workday:nvidia:applied-research-scientist-intern--agentic-biology---summer-2027_jr2029307",
     "job:workday:nvidia:asic-design-intern---2027_jr2032228",
+    "job:workday:nvidia:asic-verification-intern---2027_jr2032226-1",
     "job:workday:nvidia:asic-verification-intern---summer-2027_jr2027982",
     "job:workday:nvidia:compiler-software-engineering-intern---summer-2027_jr2028607",
     "job:workday:nvidia:computer-architecture-intern---2027_jr2026052",
@@ -51922,6 +51924,7 @@
     "nvidia architecture research intern architecture 2027",
     "nvidia asic design intern 2027",
     "nvidia asic verification intern",
+    "nvidia asic verification intern 2027",
     "nvidia autonomous vehicles and robotics intern",
     "nvidia compiler software engineer intern",
     "nvidia compiler software engineering intern summer 2027",
