@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1",
-    "company": "Randa Apparel & Accessories",
-    "role": "IT Product/Project Management Intern",
-    "location": "Rosemont, IL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:40:37.685205+00:00"
-  },
-  {
-    "apply_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors",
-    "company": "Deloitte",
-    "role": "Analyst Intern - Financial Engineering & Modeling",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:40:37.685205+00:00"
-  },
-  {
     "apply_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors",
     "company": "Deloitte",
     "role": "Analyst Intern - Regulatory & Compliance Data & Technology Enablement",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T21:12:13.753270+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+    "company": "Astera Labs",
+    "role": "MRP Data Analyst Intern",
+    "location": "San Jose, CA",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T23:12:15.304742+00:00"
+  },
+  {
+    "apply_url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
+    "company": "Woven",
+    "role": "Software Engineer, Full Stack (Internship)",
+    "location": "Ann Arbor, MI",
+    "source": "Zshah",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T23:12:15.304742+00:00"
   }
 ]
