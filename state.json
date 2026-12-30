@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-30T19:02:28.935295+00:00",
+  "last_checked_utc": "2026-12-30T19:42:17.211896+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -6902,6 +6902,7 @@
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101862",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101926",
+    "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101947",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/86808",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94097",
     "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94171",
@@ -36136,6 +36137,7 @@
     "job:oracle:emit.fa.ca3.oraclecloud.com:101688",
     "job:oracle:emit.fa.ca3.oraclecloud.com:101862",
     "job:oracle:emit.fa.ca3.oraclecloud.com:101926",
+    "job:oracle:emit.fa.ca3.oraclecloud.com:101947",
     "job:oracle:emit.fa.ca3.oraclecloud.com:94097",
     "job:oracle:emit.fa.ca3.oraclecloud.com:94171",
     "job:oracle:emit.fa.ca3.oraclecloud.com:94561",
@@ -54183,6 +54185,7 @@
     "rocket companies data analyst intern summer 2027",
     "rocket companies marketing application developer intern",
     "rocket lab corporation flight software intern",
+    "rocket lab corporation information systems intern",
     "rocket lab flight software intern summer 2027",
     "rocket lab usa additive manufacturing intern summer 2027",
     "rocket lab usa avionics engineering intern summer 2027",
