@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
-    "company": "Randa Apparel & Accessories",
-    "role": "Data Analyst Intern",
-    "location": "Farmers Branch, TX",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:40:37.685205+00:00"
-  },
-  {
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1",
     "company": "Randa Apparel & Accessories",
     "role": "IT Product/Project Management Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T20:42:08.390113+00:00"
+  },
+  {
+    "apply_url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Internship---Summer-2027_R5063058-1",
+    "company": "GE Vernova",
+    "role": "GE Vernova Steam Service Engineering Internship - Summer 2027",
+    "location": "Richmond USA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T21:12:13.753270+00:00"
   }
 ]
