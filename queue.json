@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154045294",
-    "company": "Autodesk",
-    "role": "Software Engineer Intern - JavaScript, Time Tracking",
-    "location": "Sheffield, UK",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
     "company": "Hidden Level",
     "role": "Embedded Software Engineer Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T11:12:26.598323+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/msfcareers/jobs/5518942008",
+    "company": "Doctors Without Borders",
+    "role": "Social Media for Science Intern",
+    "location": "Washington, District of Columbia, United States",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T12:32:17.866181+00:00"
   }
 ]
