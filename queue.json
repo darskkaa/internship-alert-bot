@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
-    "company": "Lockheed Martin",
-    "role": "Software Engineer Intern - RMS Core",
-    "location": "Orlando, FL",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T20:12:16.108842+00:00"
-  },
-  {
     "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
     "company": "Lockheed Martin",
     "role": "Software Engineer Intern - Technical, Space",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T18:32:11.546679+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
+    "company": "Rocket Lab USA",
+    "role": "Information Systems Intern Summer 2027",
+    "location": "Albuquerque, NM",
+    "source": "Greenhouse",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T19:02:28.903163+00:00"
   }
 ]
