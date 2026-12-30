@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-30T00:42:10.797794+00:00",
+  "last_checked_utc": "2026-12-30T01:12:19.427818+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -21897,6 +21897,8 @@
     "https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217",
     "https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218",
     "https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Water-Resources-Engineering-Intern--T027-_JR100215",
+    "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2",
+    "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2",
     "https://tsys.wd1.myworkdayjobs.com/TSYS/job/COLUMBUS-GEORGIA/CyberSecurity-Intern_R0077068",
     "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
     "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Beatrice-NE/Design-Engineering-Intern---Exmark_JR17085",
@@ -48165,6 +48167,8 @@
     "job:workday:trwd:summer-2027-energy-intern--t047-_jr100217",
     "job:workday:trwd:summer-2027-infrastructure-engineering-intern--t036-_jr100218",
     "job:workday:trwd:summer-2027-water-resources-engineering-intern--t027-_jr100215",
+    "job:workday:tsc:computer-engineering-spring-intern_jr2877-2",
+    "job:workday:tsc:hardware-engineering-spring-intern_jr2876-2",
     "job:workday:tsys:cybersecurity-intern_r0077068",
     "job:workday:tt:ai---computer-vision-intern_r7675",
     "job:workday:ttc:advanced-manufacturing-engineering-intern---the-toro-company_jr17845",
@@ -57575,6 +57579,8 @@
     "truveta ml phd intern llms generative ai",
     "truveta software engineering intern",
     "truveta winter software engineering intern",
+    "tsc computer engineering spring intern",
+    "tsc hardware engineering spring intern",
     "ttm technologies electrical engineering intern",
     "ttm technologies software engineer intern",
     "ttp electronic engineer intern",

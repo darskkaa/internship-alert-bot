@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
-    "company": "Investment Company Institute",
-    "role": "Software Development & CRM Engineer Intern",
-    "location": "Washington, DC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T16:42:14.410331+00:00"
-  },
-  {
-    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
-    "company": "SetPoint Medical",
-    "role": "Software/Firmware Engineer Intern/Co-op",
-    "location": "Valencia, Santa Clarita, CA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T19:42:18.990368+00:00"
-  },
-  {
     "apply_url": "https://lamresearch.eightfold.ai/careers/job/1099557272232",
     "company": "Lam Research",
     "role": "Computational Software Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T00:42:10.756794+00:00"
+  },
+  {
+    "apply_url": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2",
+    "company": "TSC",
+    "role": "Computer Engineering Spring Intern",
+    "location": "Plymouth, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T01:12:19.391830+00:00"
+  },
+  {
+    "apply_url": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2",
+    "company": "TSC",
+    "role": "Hardware Engineering Spring Intern",
+    "location": "Plymouth, MA",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T01:12:19.391830+00:00"
   }
 ]
