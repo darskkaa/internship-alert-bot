@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://lamresearch.eightfold.ai/careers/job/1099557272232",
-    "company": "Lam Research",
-    "role": "Computational Software Engineer Intern",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-25T19:42:18.990368+00:00"
-  },
-  {
     "apply_url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200",
     "company": "Stellantis",
     "role": "Value Creation Program Student Intern - VCP",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-30T01:12:19.391830+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Science-Communications_202612-131983",
+    "company": "Genentech",
+    "role": "2027 Summer Intern - Public Affairs & Access: Science Communications",
+    "location": "South San Francisco",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-30T01:32:13.080809+00:00"
   }
 ]
