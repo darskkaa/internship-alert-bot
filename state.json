@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-31T15:42:12.940453+00:00",
+  "last_checked_utc": "2026-12-31T16:32:12.076400+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -12715,6 +12715,7 @@
     "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
     "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
     "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
+    "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046795003",
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003",
     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003",
@@ -35287,6 +35288,7 @@
     "job:greenhouse:8994178002",
     "job:greenhouse:8995772002",
     "job:greenhouse:8999284002",
+    "job:greenhouse:9001225002",
     "job:lever:00fbde18-a387-4c9f-97d4-77059aec7b56",
     "job:lever:0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
     "job:lever:016bbb58-857a-4367-b1aa-0cdc9f818478",
