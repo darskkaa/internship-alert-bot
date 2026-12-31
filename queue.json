@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
-    "company": "MIT Lincoln Laboratory",
-    "role": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards",
-    "location": "Lexington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T10:42:21.528515+00:00"
-  },
-  {
     "apply_url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
     "company": "MIT Lincoln Laboratory",
     "role": "Biomedical Image Processing & Machine Learning Co-op",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-31T15:32:13.314857+00:00"
+  },
+  {
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664",
+    "company": "Shamrock Trading",
+    "role": "Analytics Engineer Intern",
+    "location": "Overland Park, KS",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T15:42:12.896935+00:00"
   }
 ]
