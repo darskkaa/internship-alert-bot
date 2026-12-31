@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-31T10:42:11.576853+00:00",
+  "last_checked_utc": "2026-12-31T11:22:10.679989+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -3468,6 +3468,8 @@
     "https://bbh.wd5.myworkdayjobs.com/BBH/job/New-York/XMLNAME-2027-Investment-Research-Group-Summer-Internship_72881",
     "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Charlotte-NC-USA/Wholesale-Risk-Management---Insurance-Intern_R26_0000004070",
     "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Daytona-Beach-FL-USA/Technology-Solutions-Intern_R26_0000003183",
+    "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004530",
+    "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004531",
     "https://bbva.wd3.myworkdayjobs.com/BBVA/job/BBVA-One-Canada-Square-44th-Floor-Canary-Wharf--London-E14-5AA-UK/Business-Administration-Intern---Engineering_JR00116970",
     "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Application-Developer---Intern_R2026355",
     "https://bcbsks.wd1.myworkdayjobs.com/External/job/Topeka/Cyber-Security-Intern_R2026440",
@@ -39472,6 +39474,8 @@
     "job:workday:bbh:xmlname-2027-technology-summer-internship---infrastructure-engineering_73878",
     "job:workday:bbh:xmlname-2027-technology-summer-internship_72896",
     "job:workday:bbinsurance:technology-solutions-intern_r26_0000003183",
+    "job:workday:bbinsurance:technology-solutions-intern_r26_0000004530",
+    "job:workday:bbinsurance:technology-solutions-intern_r26_0000004531",
     "job:workday:bbinsurance:wholesale-risk-management---insurance-intern_r26_0000004070",
     "job:workday:bbva:business-administration-intern---engineering_jr00116970",
     "job:workday:bcbsks:application-developer---intern_r2026355",
