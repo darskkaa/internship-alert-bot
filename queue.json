@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
-    "company": "MIT Lincoln Laboratory",
-    "role": "Biomedical Image Processing & Machine Learning Co-op",
-    "location": "Lexington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T10:42:21.528515+00:00"
-  },
-  {
-    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors",
-    "company": "MIT Lincoln Laboratory",
-    "role": "Research Program Microelectronics Intern - Advanced Imager Technology Group",
-    "location": "Lexington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T10:42:21.528515+00:00"
-  },
-  {
     "apply_url": "https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720",
     "company": "Nsight",
     "role": "Marketing Analytics Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-31T15:42:12.896935+00:00"
+  },
+  {
+    "apply_url": "https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors",
+    "company": "CNH Industrial",
+    "role": "Geomatics Engineer Intern",
+    "location": "Calgary, AB, Canada",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T16:42:06.936882+00:00"
+  },
+  {
+    "apply_url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+    "company": "CNH Industrial",
+    "role": "Firmware Software Intern",
+    "location": "Oak Brook, IL",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T16:42:06.936882+00:00"
   }
 ]
