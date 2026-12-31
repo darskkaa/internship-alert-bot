@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6",
-    "company": "St. Louis CITY SC",
-    "role": "Product Management Intern",
-    "location": "St. Louis, MO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
-    "apply_url": "https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors",
-    "company": "Mativ Holdings",
-    "role": "Data Science and Business Analytics Intern",
-    "location": "Alpharetta, GA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
     "apply_url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors",
     "company": "EssilorLuxottica",
     "role": "Business Transformation & Analytics Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-31T18:32:12.628634+00:00"
+  },
+  {
+    "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632",
+    "company": "Genentech",
+    "role": "Summer Intern - R&D Autonomous Lab Accelerator",
+    "location": "South SF",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T20:12:12.500380+00:00"
+  },
+  {
+    "apply_url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+    "company": "Empower",
+    "role": "Data Scientist Intern",
+    "location": "Greenwood Village, CO",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T20:12:12.500380+00:00"
   }
 ]
