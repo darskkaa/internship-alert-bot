@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720",
-    "company": "Nsight",
-    "role": "Marketing Analytics Intern",
-    "location": "Green Bay, WI",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
     "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6",
     "company": "St. Louis CITY SC",
     "role": "Product Management Intern",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-31T16:42:06.936882+00:00"
+  },
+  {
+    "apply_url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+    "company": "Loblaw Companies",
+    "role": "Master Data Analyst, Co-Op",
+    "location": "2 Fraser Ave, Toronto, ON",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T18:32:12.628634+00:00"
   }
 ]
