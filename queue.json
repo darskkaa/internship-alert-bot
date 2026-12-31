@@ -1,35 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
-    "company": "MIT Lincoln Laboratory",
-    "role": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
-    "location": "Lexington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T10:42:21.528515+00:00"
-  },
-  {
-    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors",
-    "company": "MIT Lincoln Laboratory",
-    "role": "Human Health and Performance Systems Co-op - Group",
-    "location": "Lexington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T10:42:21.528515+00:00"
-  },
-  {
-    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors",
-    "company": "MIT Lincoln Laboratory",
-    "role": "Summer Research Program Intern - Multiple Teams",
-    "location": "Lexington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T10:42:21.528515+00:00"
-  },
-  {
     "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-(AIML)-Group-04-47-MA-02420/1441840900/?ats=successfactors",
     "company": "MIT Lincoln Laboratory",
     "role": "Research Program Intern - Multiple Teams",
@@ -2998,5 +2968,35 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-31T00:12:12.353894+00:00"
+  },
+  {
+    "apply_url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0",
+    "company": "State of Iowa",
+    "role": "Engineering Data Analytics Intern",
+    "location": "Ames, IA",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T00:42:23.425611+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004",
+    "company": "Dalio Family Office",
+    "role": "IT Data Intern - Summer 2027",
+    "location": "Westport, CT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T00:42:23.425611+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004",
+    "company": "Dalio Family Office",
+    "role": "Knowledge Engineer Intern",
+    "location": "Westport, CT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T00:42:23.425611+00:00"
   }
 ]
