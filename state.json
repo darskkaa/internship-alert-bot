@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-31T20:12:12.536989+00:00",
+  "last_checked_utc": "2026-12-31T20:32:16.937861+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7475,6 +7475,7 @@
     "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11183",
     "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11186",
     "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11503",
+    "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028",
     "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/391876",
     "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190",
     "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394029",
@@ -36535,6 +36536,7 @@
     "job:oracle:fa-eups-saasfaprod1.fa.ocs.oraclecloud.com:11183",
     "job:oracle:fa-eups-saasfaprod1.fa.ocs.oraclecloud.com:11186",
     "job:oracle:fa-eups-saasfaprod1.fa.ocs.oraclecloud.com:11503",
+    "job:oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:388028",
     "job:oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:391876",
     "job:oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:392190",
     "job:oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:394029",
