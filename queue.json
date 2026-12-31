@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors",
-    "company": "EssilorLuxottica",
-    "role": "Business Transformation & Analytics Intern",
-    "location": "Mason, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
-    "apply_url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Claims-Operations-Strategy-&-Innovation-Summer-2027-Intern-OH-45040/1457797533/?ats=successfactors",
-    "company": "EssilorLuxottica",
-    "role": "Claims Operations Strategy & Innovation Intern",
-    "location": "Mason, OH",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
     "apply_url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors",
     "company": "Sephora",
     "role": "Ecommerce Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-31T20:12:12.500380+00:00"
+  },
+  {
+    "apply_url": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221",
+    "company": "Hypertherm Associates",
+    "role": "Product Marketing Co-op Intern - Laser Business",
+    "location": "Lebanon, NH, Hanover, NH",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T20:42:11.859008+00:00"
+  },
+  {
+    "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+    "company": "Samsung Research America",
+    "role": "Information-Theoretic Foundations of On-Device Intelligence Intern",
+    "location": "Plano, TX",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T20:42:11.859008+00:00"
   }
 ]
