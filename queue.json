@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors",
-    "company": "MIT Lincoln Laboratory",
-    "role": "Summer Research Program Intern - Homeland Sensors and Analytics Group",
-    "location": "Lexington, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T10:42:21.528515+00:00"
-  },
-  {
     "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
     "company": "MIT Lincoln Laboratory",
     "role": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-31T14:22:15.307058+00:00"
+  },
+  {
+    "apply_url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---CLAO--Procurement-Intern-Analyst---Technology--4-Months-_R-0000196179",
+    "company": "Royal Bank of Canada",
+    "role": "Summer 2027 - CLAO, Procurement Intern Analyst - Technology (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2026-12-31T15:32:13.314857+00:00"
   }
 ]
