@@ -1,45 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors",
-    "company": "Sephora",
-    "role": "Applied AI & Automation Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
-    "apply_url": "https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors",
-    "company": "Aecon Group",
-    "role": "GIS Analyst Co-op",
-    "location": "Toronto, ON, Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
-    "apply_url": "https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors",
-    "company": "Lam Research",
-    "role": "Computational Software Engineering Intern",
-    "location": "Waltham, MA",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
-    "apply_url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors",
-    "company": "Canadian National Railway",
-    "role": "Energy Management Intern - Network Operations",
-    "location": "Canada",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
     "apply_url": "https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors",
     "company": "Canadian National Railway",
     "role": "Railcar Productivity Intern - Network Operations",
@@ -2998,5 +2958,45 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2027-01-01T06:32:19.896295+00:00"
+  },
+  {
+    "apply_url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/XMLNAME-2028-Sales---Trading-Summer-Analyst--Internship-_R0123156-1",
+    "company": "Truist Bank",
+    "role": "2028 Sales & Trading Summer Analyst (Internship)",
+    "location": "3 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T06:52:29.839347+00:00"
+  },
+  {
+    "apply_url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/XMLNAME-2028-Equity-Research-Summer-Analyst--Internship-_R0123158-1",
+    "company": "Truist Bank",
+    "role": "2028 Equity Research Summer Analyst (Internship)",
+    "location": "2 Locations",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T06:52:29.839347+00:00"
+  },
+  {
+    "apply_url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Charlotte-NC/XMLNAME-2028-Derivatives-Solutions-Summer-Analyst--Internship-_R0123162-1",
+    "company": "Truist Bank",
+    "role": "2028 Derivatives Solutions Summer Analyst (Internship)",
+    "location": "Charlotte, NC +1 more",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T06:52:29.839347+00:00"
+  },
+  {
+    "apply_url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/XMLNAME-2028-Equity-Capital-Markets-Summer-Analyst--Internship-_R0123167-1",
+    "company": "Truist Bank",
+    "role": "2028 Equity Capital Markets Summer Analyst (Internship)",
+    "location": "New York, NY",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T06:52:29.839347+00:00"
   }
 ]
