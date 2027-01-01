@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors",
-    "company": "Hubbell",
-    "role": "Finance Intern - Analytics & Reporting",
-    "location": "St. Louis, MO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
     "apply_url": "https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors",
     "company": "Hubbell",
     "role": "Marketing Intern - Digital Analytics",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2027-01-01T10:02:10.971647+00:00"
+  },
+  {
+    "apply_url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors",
+    "company": "Adidas",
+    "role": "AI & Automation Engineering Intern - Software Engineering",
+    "location": "Portland, OR",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T10:42:08.715741+00:00"
   }
 ]
