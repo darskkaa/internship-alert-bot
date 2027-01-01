@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2027-01-01T11:12:11.156396+00:00",
+  "last_checked_utc": "2027-01-01T12:12:03.952986+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -7221,6 +7221,8 @@
     "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82784",
     "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83098",
     "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84559",
+    "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+    "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290",
     "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
     "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004&utm_source=Simplify&ref=Simplify",
     "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
@@ -36442,6 +36444,8 @@
     "job:oracle:eofe.fa.us2.oraclecloud.com:82784",
     "job:oracle:eofe.fa.us2.oraclecloud.com:83098",
     "job:oracle:eofe.fa.us2.oraclecloud.com:84559",
+    "job:oracle:epej.fa.us2.oraclecloud.com:379280",
+    "job:oracle:epej.fa.us2.oraclecloud.com:379290",
     "job:oracle:eppr.fa.us2.oraclecloud.com:203746",
     "job:oracle:eppr.fa.us2.oraclecloud.com:207157",
     "job:oracle:epyc.fa.us2.oraclecloud.com:167672",
@@ -57142,6 +57146,8 @@
     "the campbells company rd food science coop fall term",
     "the campbells company rd food science coop spring term",
     "the campbells company rd process engineer coop",
+    "the church of jesus christ of latterday saints product management technical intern",
+    "the church of jesus christ of latterday saints software engineer technical intern",
     "the clearing house chips tech intern",
     "the clearing house data ai intern",
     "the clearing house realtime payments intern",

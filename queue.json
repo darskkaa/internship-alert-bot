@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors",
-    "company": "Hubbell",
-    "role": "Test Engineering Intern",
-    "location": "St. Louis, MO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
-    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors",
-    "company": "Hubbell",
-    "role": "Operations Intern - SAP Data Analytics",
-    "location": "St. Louis, MO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
     "apply_url": "https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006",
     "company": "Kimball International",
     "role": "Information Technology Integration Engineer Intern",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2027-01-01T11:12:11.114315+00:00"
+  },
+  {
+    "apply_url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290",
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "role": "Product Management Technical Intern",
+    "location": "Riverton, UT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T12:12:03.916918+00:00"
+  },
+  {
+    "apply_url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "role": "Software Engineer Technical Intern",
+    "location": "Riverton, UT, Lehi, UT",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T12:12:03.916918+00:00"
   }
 ]
