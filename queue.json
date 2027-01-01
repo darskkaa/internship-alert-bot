@@ -1,25 +1,5 @@
 [
   {
-    "apply_url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors",
-    "company": "Chiesi",
-    "role": "AI Analyst Intern",
-    "location": "Cary, NC",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
-    "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors",
-    "company": "Hubbell",
-    "role": "Finance \u2013 Pricing Data Analytics Intern",
-    "location": "St. Louis, MO",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
     "apply_url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors",
     "company": "Hubbell",
     "role": "Finance Intern - Analytics & Reporting",
@@ -2998,5 +2978,25 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2027-01-01T07:52:05.611121+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623",
+    "company": "Northrop Grumman",
+    "role": "2027 Process & Product Engineer Intern - Redondo Beach CA",
+    "location": "United States-California-Manhattan Beach",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T10:02:10.971647+00:00"
+  },
+  {
+    "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071",
+    "company": "Northrop Grumman",
+    "role": "2027 Quality Engineering Intern - Sunnyvale CA",
+    "location": "United States-California-Sunnyvale",
+    "source": "Workday",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T10:02:10.971647+00:00"
   }
 ]
