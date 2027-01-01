@@ -1,15 +1,5 @@
 [
   {
-    "apply_url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors",
-    "company": "Sephora",
-    "role": "Ecommerce Engineer Intern",
-    "location": "SF",
-    "source": "Simplify",
-    "sponsorship_flag": false,
-    "citizenship_flag": false,
-    "detected_at": "2026-12-26T11:12:24.760092+00:00"
-  },
-  {
     "apply_url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors",
     "company": "Sephora",
     "role": "AI Analyst Intern - Merchandising",
@@ -2998,5 +2988,15 @@
     "sponsorship_flag": false,
     "citizenship_flag": false,
     "detected_at": "2026-12-31T20:42:11.859008+00:00"
+  },
+  {
+    "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+    "company": "IBM",
+    "role": "AI Native Hardware & Software Codesign Intern",
+    "location": "San Jose, CA, Yorktown Heights, NY",
+    "source": "Simplify",
+    "sponsorship_flag": false,
+    "citizenship_flag": false,
+    "detected_at": "2027-01-01T00:12:07.178446+00:00"
   }
 ]
