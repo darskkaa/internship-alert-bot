@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2027-01-01T00:12:07.214564+00:00",
+  "last_checked_utc": "2027-01-01T06:32:19.928919+00:00",
   "seeded_feeds": [
     "Simplify-json",
     "Zshah",
@@ -18512,6 +18512,7 @@
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Intern---Linthicum-MD_R10261959",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Cybersecurity-Intern---Linthicum-MD_R10261960",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Electrical-Design-and-Technology-Internship---Linthicum-MD_R10254010",
+    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Electrical-Engineer-Intern---Linthicum-MD_R10256774",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Linthicum-Maryland_R10248910",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Sykesville-MD_R10258553",
@@ -45437,6 +45438,7 @@
     "job:workday:ngc:xmlname-2027-electrical-design-and-technology-internship---linthicum-md_r10254010",
     "job:workday:ngc:xmlname-2027-electrical-engineer-intern---field-engineering---baltimore-md_r10258965",
     "job:workday:ngc:xmlname-2027-electrical-engineer-intern---gilbert-az_r10262079",
+    "job:workday:ngc:xmlname-2027-electrical-engineer-intern---linthicum-md_r10256774",
     "job:workday:ngc:xmlname-2027-electrical-engineer-intern---manhatten-beach-ca_r10255685",
     "job:workday:ngc:xmlname-2027-electrical-engineer-intern---redondo-beach-ca_r10257204",
     "job:workday:ngc:xmlname-2027-electrical-engineer-intern--gilbert-az_r10258107",
@@ -51844,6 +51846,7 @@
     "northrop grumman 2027 electrical design and technology internship linthicum md",
     "northrop grumman 2027 electrical engineer intern field engineering baltimore md",
     "northrop grumman 2027 electrical engineer intern gilbert az",
+    "northrop grumman 2027 electrical engineer intern linthicum md",
     "northrop grumman 2027 electrical engineer intern manhatten beach ca",
     "northrop grumman 2027 electrical engineer intern mcclellan ca",
     "northrop grumman 2027 electrical engineer intern redondo beach ca",
